@@ -1,5 +1,5 @@
 {
- "act": "2026-12-25T10:09",
+ "act": "2026-12-25T10:11",
  "fuentes": {
   "El Mundo": {
    "grupo": "noticias",
@@ -15,13 +15,6 @@
    "bien": "2026-12-25",
    "u": "https://elpais.com/"
   },
-  "elDiario.es": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-25",
-   "u": "https://www.eldiario.es/"
-  },
   "La Vanguardia": {
    "grupo": "noticias",
    "ok": true,
@@ -29,12 +22,12 @@
    "bien": "2026-12-25",
    "u": "https://www.lavanguardia.com/"
   },
-  "elEconomista.es": {
+  "elDiario.es": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-25",
-   "u": "https://www.eleconomista.es/"
+   "u": "https://www.eldiario.es/"
   },
   "Cinco Días": {
    "grupo": "noticias",
@@ -42,6 +35,13 @@
    "n": 40,
    "bien": "2026-12-25",
    "u": "https://cincodias.elpais.com/"
+  },
+  "elEconomista.es": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-25",
+   "u": "https://www.eleconomista.es/"
   },
   "El Español": {
    "grupo": "noticias",
@@ -64,19 +64,19 @@
    "bien": "2026-12-25",
    "u": "https://elpais.com/ciencia/"
   },
-  "Unidad de Prácticas de la UA": {
-   "grupo": "practicas",
-   "ok": true,
-   "n": 2,
-   "bien": "2026-12-25",
-   "u": "https://sa.ua.es/es/practicas-empresa/"
-  },
   "Convocatorias de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 0,
    "bien": "2026-12-25",
    "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  },
+  "Unidad de Prácticas de la UA": {
+   "grupo": "practicas",
+   "ok": true,
+   "n": 2,
+   "bien": "2026-12-25",
+   "u": "https://sa.ua.es/es/practicas-empresa/"
   },
   "GIPE": {
    "grupo": "practicas",
@@ -127,20 +127,20 @@
    "bien": "2026-12-25",
    "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
   },
-  "Venta Oficial": {
-   "grupo": "planes",
-   "ok": false,
-   "n": 0,
-   "bien": "2026-12-25",
-   "u": "https://ventaoficial.es/conciertos/alicante/",
-   "error": "URLError: <urlopen error timed out>"
-  },
   "La Ganzúa": {
    "grupo": "planes",
    "ok": false,
    "n": 0,
    "bien": "2026-12-25",
    "u": "https://www.laganzua.net/conciertos/alicante",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  "Venta Oficial": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-25",
+   "u": "https://ventaoficial.es/conciertos/alicante/",
    "error": "URLError: <urlopen error timed out>"
   },
   "Venta Oficial Valencia": {
