@@ -1,0 +1,28 @@
+// Un cartel de cualquier disco, del tamaño de una historia: baldosa hidráulica con los colores de su portada y el título a todo lo ancho.
+import {$,esc,hash,iso,fl,PAL,GEN,FOR,uno,funda,inmersivo,decir,idPortada,srcP,tituloLimpio} from '../app.js';
+import {arte,busca} from './sonido.js';
+import {mosaico,colores} from './escena.js';
+const W=1080,H=1920;
+const trae=u=>new Promise((ok,ko)=>{const i=new Image;i.crossOrigin='anonymous';i.referrerPolicy='no-referrer';i.onload=()=>ok(i);i.onerror=()=>ko(Error('img'));i.src=u});
+/* La portada de verdad si se puede usar; si no, la que dibuja la propia app. */
+async function portada(d){if(!arte(d,600))await busca(d,1).catch(()=>{});const p=idPortada(d);for(const u of[arte(d,1000),p&&srcP(p)])if(u)try{const i=await trae(u),c=document.createElement('canvas');c.width=c.height=2;const x=c.getContext('2d');x.drawImage(i,0,0,2,2);x.getImageData(0,0,1,1);return i}catch{}
+ const t=document.createElement('div');t.innerHTML=funda(d);const s=t.querySelector('svg');s.setAttribute('xmlns','http://www.w3.org/2000/svg');s.setAttribute('width',900);s.setAttribute('height',900);return trae('data:image/svg+xml,'+encodeURIComponent(s.outerHTML))}
+/* Reparte el título en líneas parecidas de largas, para que todas llenen el ancho. */
+export function lineas(t,max=4){const P=t.split(/\s+/).filter(Boolean),n=Math.min(max,P.length,Math.max(1,Math.round(t.length/9)));let mejor=[t],bm=1e9;const prueba=(i,k,L)=>{if(k===1){const R=[...L,P.slice(i).join(' ')],m=Math.max(...R.map(x=>x.length)),q=Math.min(...R.map(x=>x.length)),v=m*2-q;if(v<bm){bm=v;mejor=R}return}for(let j=i+1;j<=P.length-k+1;j++)prueba(j,k-1,[...L,P.slice(i,j).join(' ')])};if(P.length<15)for(let k=1;k<=n;k++)prueba(0,k,[]);else mejor=[P.slice(0,4).join(' '),P.slice(4,8).join(' '),P.slice(8,12).join(' ')+'…'];return mejor}
+const lum=h=>{const n=parseInt(h.slice(1),16);return((n>>16)*.3+(n>>8&255)*.59+(n&255)*.11)};
+async function pinta(d){await Promise.all([document.fonts.load('900 100px Anybody'),document.fonts.load('600 40px Figtree')]);const im=await portada(d),cs=colores(im),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),S=[...cs].sort((a,b)=>lum(a)-lum(b)),osc=lum(S[0])<70?S[0]:'#14110f';
+ // Suelo
+ const m=mosaico(hash(d.a+d.t),cs,4),q=W/4;for(let y=0;y<H/q+1;y++)for(let i=0;i<4;i++)x.drawImage(m,(i%4)*256,(y%4)*256,256,256,i*q,y*q,q+1,q+1);
+ const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0000');g.addColorStop(.52,'#0002');g.addColorStop(.7,osc+'f2');g.addColorStop(1,osc);x.fillStyle=g;x.fillRect(0,0,W,H);
+ // Disco y funda
+ const L=770,X=110,Y=190;x.save();x.shadowColor='#000b';x.shadowBlur=70;x.shadowOffsetY=34;x.fillStyle='#0b0b0f';x.beginPath();x.arc(X+L*.79,Y+L/2,L*.478,0,7);x.fill();x.restore();for(let r=L*.47;r>L*.17;r-=3){x.strokeStyle=`rgba(255,255,255,${.03+(r*7%5)*.012})`;x.beginPath();x.arc(X+L*.79,Y+L/2,r,0,7);x.stroke()}
+ const k=x.createConicGradient?.(.5,X+L*.79,Y+L/2);if(k){for(const[a,o]of[[0,0],[.06,.3],[.13,0],[.5,0],[.56,.24],[.63,0],[1,0]])k.addColorStop(a,`rgba(255,255,255,${o})`);x.fillStyle=k;x.beginPath();x.arc(X+L*.79,Y+L/2,L*.47,0,7);x.fill()}
+ x.save();x.shadowColor='#000c';x.shadowBlur=60;x.shadowOffsetX=14;x.shadowOffsetY=30;x.fillStyle='#222';x.fillRect(X,Y,L,L);x.restore();x.drawImage(im,X,Y,L,L);x.strokeStyle='#ffffff30';x.lineWidth=2;x.strokeRect(X+1,Y+1,L-2,L-2);
+ // Título a todo lo ancho, apilado desde abajo
+ const claro='#fff8ec',T=lineas(tituloLimpio(d.t)||d.t),an=W-140;x.textBaseline='alphabetic';let F=T.map(t=>{x.font='900 100px Anybody,sans-serif';const w=x.measureText(t).width||1;return{t,s:Math.min(250,Math.max(64,an/w*100)),w}}),al=F.reduce((a,f)=>a+f.s*.86,0);const tope=H-300-(Y+L+70);if(al>tope){const z=tope/al;F=F.map(f=>({...f,s:f.s*z}))}
+ let y=H-250;for(const f of[...F].reverse()){x.font=`900 ${f.s}px Anybody,sans-serif`;x.save();x.translate(70,y);x.scale(Math.min(1.35,an/(f.w*f.s/100)),1);x.fillStyle=claro;x.fillText(f.t,0,0);x.restore();y-=f.s*.86}
+ const ac=S.find(h=>lum(h)-lum(osc)>115)||'#ffd27a';x.fillStyle=ac;x.font='600 52px Figtree,sans-serif';x.fillText(d.a+(d.y?`, ${d.y}`:''),70,H-160,an);x.fillStyle=claro;x.globalAlpha=.8;x.font='600 34px Figtree,sans-serif';x.fillText(`Sonando el ${fl(iso())}`,70,H-92);x.textAlign='right';x.font='900 38px Anybody,sans-serif';x.fillText('Cara B',W-70,H-92);return c}
+export async function cartel(id){const d=uno(id);if(!d)return;inmersivo('<div class="cosa cart"><h1>Tu cartel</h1><p id="ca-t">Imprimiendo…</p></div>','oscura');let c;try{c=await pinta(d)}catch(e){console.warn(e);if($('ca-t'))$('ca-t').textContent='No se ha podido hacer el cartel de este disco.';return}if(!$('ca-t'))return;
+ const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.9)),f=new File([b],`cara-b-${hash(d.a+d.t)}.jpg`,{type:'image/jpeg'}),u=URL.createObjectURL(b);if(!$('ca-t'))return URL.revokeObjectURL(u);const puede=!!navigator.canShare?.({files:[f]});
+ inmersivo(`<div class="cosa cart"><h1>Tu cartel</h1><div id="ca-i" role="img" aria-label="Cartel de ${esc(d.t)}, de ${esc(d.a)}"></div><div class="row centro">${puede?'<button type="button" class="main" id="ca-c">Compartir</button>':''}<button type="button" id="ca-g" class="${puede?'':'main'}">Guardar</button></div></div>`,'oscura',()=>URL.revokeObjectURL(u));$('ca-i').append(c);
+ if($('ca-c'))$('ca-c').onclick=()=>navigator.share({files:[f]}).catch(e=>e.name!=='AbortError'&&decir('Este dispositivo no deja compartirlo. Usa Guardar.'));$('ca-g').onclick=()=>{const a=document.createElement('a');a.href=u;a.download=f.name;a.click();decir('Guardado en tus descargas.')}}

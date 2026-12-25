@@ -1,0 +1,47 @@
+name: Actualizar Cara B
+# No usa ninguna "action" de terceros: solo git, python3 y curl, que ya vienen en la máquina.
+# Así no hay versiones que caduquen. El guardado diario evita, además, que GitHub pause la tarea.
+#
+# Seguridad: el paso que visita otras webs no tiene ninguna llave del repositorio. La llave (que GitHub
+# crea para cada vez y caduca al terminar) solo la ven el primer paso y el último, que no visitan nada
+# de fuera, y al repositorio solo entran los datos que pasan por revisar.py.
+on:
+  schedule:
+    - cron: '17 4 * * *'   # sobre las 5:17 en invierno y 6:17 en verano, hora de España
+    - cron: '43 13 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: cara-b
+jobs:
+  todo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - name: Bajar el código
+        env:
+          LLAVE: ${{ github.token }}
+        run: |
+          git clone --quiet --depth 1 "https://x-access-token:${LLAVE}@github.com/${GITHUB_REPOSITORY}.git" web
+          git -C web remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          mkdir lector && cp -r web/recolector web/datos lector/
+      - name: Leer las fuentes (sin llave)
+        run: timeout 18m python3 lector/recolector/recoger.py || echo "El lector no ha terminado bien; se guarda lo que haya leído"
+      - name: Revisar los datos, guardarlos y publicar
+        env:
+          LLAVE: ${{ github.token }}
+        run: |
+          python3 web/recolector/revisar.py lector/datos web/datos
+          cd web
+          git config user.name "cara-b"
+          git config user.email "cara-b@users.noreply.github.com"
+          git add datos
+          git commit --quiet -m "Datos del día" || true
+          REPO="https://x-access-token:${LLAVE}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3; do git push --quiet "$REPO" HEAD:main && break; git pull --quiet --rebase "$REPO" main; done
+          curl -sS -X POST -H "Authorization: Bearer ${LLAVE}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds" || true

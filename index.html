@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cara B</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; manifest-src 'self'; worker-src 'self'; media-src 'self' blob: https:; connect-src 'self' https://es.wikipedia.org https://en.wikipedia.org https://es.wikisource.org https://musicbrainz.org https://api.listenbrainz.org https://labs.api.listenbrainz.org https://itunes.apple.com https://audio-ssl.itunes.apple.com https://*.mzstatic.com https://coverartarchive.org https://archive.org https://*.archive.org https://api.open-meteo.com https://archive-api.open-meteo.com https://marine-api.open-meteo.com https://*.api.radio-browser.info https://tiles.openfreemap.org https://earthquake.usgs.gov https://api.wheretheiss.at https://raw.githubusercontent.com; form-action 'none'; base-uri 'none'">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<meta name="theme-color" id="tema" content="#0d1230">
+<link rel="preload" href="fuentes/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-hoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="i-prensa" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></symbol>
+<symbol id="i-discos" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15 4l4 16"/></symbol>
+<symbol id="i-planes" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM4 11h16M8 4v4M16 4v4"/></symbol>
+<symbol id="i-reto" viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9M15 6h5v5"/></symbol>
+<symbol id="i-prac" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM9 8V5h6v3M3 13h18"/></symbol>
+<symbol id="i-mas" viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-8c2 0 3 1 2.6 3L13 9h6c1.5 0 2.3 1.2 2 2.5l-1.6 6.5c-.3 1.2-1.2 2-2.4 2H7"/></symbol>
+<symbol id="i-menos" viewBox="0 0 24 24"><path d="M17 13V4h3v9zM17 13l-4 8c-2 0-3-1-2.6-3l.6-3H5c-1.5 0-2.3-1.2-2-2.5L4.6 6C4.9 4.8 5.8 4 7 4h10"/></symbol>
+<symbol id="i-otro" viewBox="0 0 24 24"><path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.5-1.7 5-4M14 9c1.2-1.3 2.5-2 4-2h3M18.5 4l3 3-3 3M18.5 14l3 3-3 3"/></symbol>
+<symbol id="i-cora" viewBox="0 0 24 24"><path d="M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 1.5C21 12 19 15 12 20z"/></symbol>
+<symbol id="i-no" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-vuelve" viewBox="0 0 24 24"><path d="M9 6L4 11l5 5M4 11h10a5 5 0 0 1 0 10h-2"/></symbol>
+<symbol id="i-cod" viewBox="0 0 24 24"><path d="M4 6v12M8 6v12M11 6v12M15 6v12M17.5 6v12M20 6v12"/></symbol>
+<symbol id="i-estilo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></symbol>
+<symbol id="i-suena" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></symbol>
+<symbol id="i-para" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9"/></symbol>
+<symbol id="i-ir" viewBox="0 0 24 24"><path d="M4 12L20 4l-7 16-2.5-6.5z"/></symbol>
+<symbol id="i-maqueta" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+<symbol id="i-menosz" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-masz" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 5v3M4.5 9.5l2 2M19.5 9.5l-2 2"/></symbol>
+<symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+<symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.500z"/></symbol>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></symbol>
+</svg>
+<main>
+
+<section id="v-hoy">
+<div id="azotea"><div id="esc" role="img" aria-label="Tocadiscos en una azotea frente al mar. Arrastra la aguja o gira el disco."><canvas id="e-c"></canvas><canvas id="e-m"></canvas><canvas id="e-f"></canvas><div id="e-w"><div id="e-po"></div><img id="e-me" alt=""><div id="e-di"><img id="e-dv" alt=""><svg id="e-su" viewBox="0 0 300 300"></svg><div id="e-ga"><div id="e-gi"></div><i></i></div><img id="e-ej" alt=""></div><img id="e-so" alt=""><img id="e-br" alt=""><img id="e-so0" alt=""><img id="e-br0" alt=""><i id="e-ll"></i></div></div><div id="plano"></div>
+<header class="az-top"><b>Cara B</b><span id="az-r"></span><button id="b-estilo" class="ico" type="button" aria-label="Cambiar los colores"><svg><use href="#i-estilo"/></svg></button></header>
+<div class="az-pie"><p id="az-p" aria-live="polite"></p><div id="disco"><p>Sacando los discos de las fundas…</p></div><p class="s" id="az-u"></p></div></div>
+<div id="hoja">
+<div class="ancho"><div class="az-op"><div class="lugar" role="group" aria-label="Dónde estás hoy"><button id="b-casa" type="button">Con los discos</button><button id="b-fuera" type="button">Fuera</button></div><div class="chips" id="animo" role="group" aria-label="Qué te apetece"></div></div>
+<div id="nov" hidden><button type="button" data-nove="1"><b>Hay cosas nuevas</b><span>Ver qué ha cambiado</span></button><button type="button" class="ico" data-nove="0" aria-label="Ahora no"><svg><use href="#i-no"/></svg></button></div><div id="ritos"></div><div id="porque"></div></div>
+<div id="pila" class="ancho bloque" hidden><h2 id="pi-t"></h2><div id="l-pila" class="tira"></div></div>
+<div class="ancho cols">
+<div class="col a">
+<div id="ojo" class="bloque" hidden><h2>No te lo pierdas</h2><div id="l-ojo"></div><a class="btn" id="b-prac" href="#practicas"></a></div>
+<div id="noticias" class="bloque" hidden><h2>Lo más contado</h2><div id="l-not"></div><a class="btn" href="#prensa">Ver toda la prensa</a></div>
+</div>
+<div class="col b">
+<div id="rato" class="bloque" hidden><h2>¿Cuánto rato tienes?</h2><div class="segmento" id="c-rato"><button type="button" data-rato="20" aria-pressed="false">20 min</button><button type="button" data-rato="30" aria-pressed="false">30 min</button><button type="button" data-rato="45" aria-pressed="false">45 min</button><button type="button" data-rato="60" aria-pressed="false">60 min</button></div><div id="l-rato"></div></div>
+<div id="fotod" class="bloque" hidden></div>
+<div id="dia" class="bloque"></div>
+<div id="hilo" class="bloque"><h2 id="h-t"></h2><p id="h-x"></p><div id="h-d" class="pareja"></div></div>
+<div id="poema" class="bloque" hidden><blockquote id="p-v"></blockquote><p class="s" id="p-a"></p></div>
+</div>
+</div>
+<div id="anio" class="ancho bloque"><h2 id="y-t"></h2><p id="y-x" class="s"></p><div id="y-d" class="tira"></div></div>
+</div>
+</section>
+
+<section id="v-prensa" class="ancho" hidden>
+<h1>Prensa</h1><p class="s" id="n-act"></p><div class="chips" id="c-prensa" role="group" aria-label="Elegir qué leer"></div><div id="l-prensa"></div><details id="n-med"><summary>Elegir periódicos</summary><div id="l-med" class="dos"></div></details>
+</section>
+
+<section id="v-discos" class="ancho" hidden>
+<div class="titular"><h1>Tus discos</h1><button id="b-add" class="main" type="button">Añadir</button><p class="s" id="d-cuenta"></p></div>
+<div class="chips subs" id="c-sub"><button type="button" data-sub="todos">Todos</button><button type="button" data-sub="cromos">Cromos</button><button type="button" data-sub="baldas">Estanterías</button><button type="button" data-sub="digital">Disco duro</button><button type="button" data-sub="faltan">Te faltan</button></div>
+<div id="s-todos">
+<div class="busca"><input id="q-disco" type="search" placeholder="Artista o disco" aria-label="Buscar en tus discos"><button id="b-cam" type="button"><svg><use href="#i-cod"/></svg>¿Lo tengo?</button></div>
+<div class="filtros"><select id="s-gen" aria-label="Género"></select><select id="s-est" aria-label="Mostrar"><option value="">Todos los discos</option><option value="fav">Mis favoritos</option><option value="si">Marcados con «Más así»</option><option value="V">Vinilos</option><option value="CD">CD</option><option value="mio">Añadidos por mí</option><option value="d">Dañados</option><option value="q">Por identificar</option></select></div>
+<p class="s" id="d-n" aria-live="polite"></p>
+<div id="l-discos" class="muro"></div><button id="b-mas" type="button">Ver más</button>
+</div>
+<div id="s-cromos"></div>
+<div id="s-digital"></div>
+<div id="s-baldas"><p class="s" id="es-n"></p><div id="estante"></div></div>
+<div id="s-faltan"><p class="s" id="huecos">Los discos más escuchados de tus artistas que no están en tu lista. Cambia cada pocos días.</p><div id="l-huecos" class="muro"></div></div>
+<details class="bloque"><summary>Gustos, copias y datos</summary><p id="cop-n"></p><div class="row"><button id="b-gustos" type="button">Mis gustos</button><button id="b-copia" type="button">Llevar mis datos</button><button id="b-trae" type="button">Traer mis datos</button><button id="b-avisa" type="button" hidden></button><button id="b-tope" type="button" hidden></button></div><p class="s" id="d-mb"></p></details>
+</section>
+
+<section id="v-planes" class="ancho" hidden>
+<div class="titular"><h1>Planes</h1><div class="segmento" id="c-modo"><button type="button" data-modo="lista">Lista</button><button type="button" data-modo="mapa">Mapa</button></div></div><div class="chips" id="c-cuando" role="group" aria-label="Cuándo"></div><div class="chips" id="c-planes" role="group" aria-label="Filtrar planes"></div><div id="pl-mapa" hidden><div class="mapa"><canvas id="mapa" aria-label="Mapa de planes"></canvas><div class="m-bt"><button type="button" class="ico" id="m-mas" aria-label="Acercar"><svg><use href="#i-masz"/></svg></button><button type="button" class="ico" id="m-men" aria-label="Alejar"><svg><use href="#i-menosz"/></svg></button><button type="button" class="ico" id="m-casa" aria-label="Ir a San Juan"><svg><use href="#i-casa"/></svg></button></div><span class="m-at">© OpenStreetMap, OpenMapTiles, OpenFreeMap</span></div><p class="s" id="m-pie"></p><p class="s" id="m-n"></p><div id="m-s"></div></div><div id="l-planes"></div><p class="s bloque" id="pl-act"></p>
+</section>
+
+<section id="v-reto" class="ancho" hidden>
+<div class="titular"><h1>Jugar</h1><button type="button" id="b-comparte" hidden>Compartir</button><p class="s" id="d-ra"><b id="m-racha">0</b> <span id="m-dias">días seguidos</span>, media <b id="m-media">–</b>. Un día de descanso por semana no la rompe.</p></div><h2 class="j-h">De pensar</h2><div id="l-logica" class="l-ju"></div><h2 class="j-h">Con tus discos</h2><div id="l-retos" class="l-ju"></div>
+<div class="bloque"><h2>Cosas que han salido</h2><div id="l-cosas" class="vitrina"></div></div>
+</section>
+
+<section id="v-radio" hidden>
+<div class="r-g"><canvas id="globo" aria-label="Globo terráqueo con emisoras de radio. Arrastra para girarlo."></canvas><i id="r-aro" hidden></i></div>
+<div class="r-pie"><div class="r-tx"><h1 id="r-n">Radio</h1><p id="r-p"></p><p class="s" id="r-h"></p></div>
+<div class="row"><button type="button" class="main" id="r-para"><svg><use href="#i-suena"/></svg>Escuchar</button><button type="button" id="r-bus"><svg><use href="#i-lupa"/></svg>Buscar</button><button type="button" class="ico" id="r-fav" aria-pressed="false" aria-label="Guardar emisora" disabled><svg><use href="#i-cora"/></svg></button><label class="r-dor"><svg><use href="#i-luna"/></svg><select id="r-dor" aria-label="Apagar sola"><option value="0">Dormir</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">1 hora</option></select></label></div><div class="row r-otros"><button type="button" id="r-sol"><svg><use href="#i-sol"/></svg>Donde amanece</button><button type="button" id="r-azar"><svg><use href="#i-otro"/></svg>Al azar</button><button type="button" id="r-casa"><svg><use href="#i-casa"/></svg>Aquí</button></div><div class="chips" id="r-favs" hidden></div></div>
+</section>
+
+<section id="v-prac" class="ancho" hidden>
+<h1>Radar de prácticas</h1><p class="s" id="pr-act"></p><div id="l-prac"></div>
+<div class="bloque" id="ferias" hidden><h2>Ferias y eventos de empleo</h2><div id="l-ferias"></div></div>
+<details class="bloque"><summary>Mirar a mano en otras webs</summary><div id="l-fuentes"></div></details>
+<details><summary>Estado de las fuentes</summary><p class="s">Si una web cambia o se cae, aquí se ve cuál. El resto sigue funcionando.</p><div id="l-estado" class="dos"></div></details>
+</section>
+</main>
+
+<nav aria-label="Secciones">
+<a href="#hoy"><svg><use href="#i-hoy"/></svg>Hoy</a><a href="#prensa"><svg><use href="#i-prensa"/></svg>Prensa</a><a href="#planes"><svg><use href="#i-planes"/></svg>Planes</a><a href="#discos"><svg><use href="#i-discos"/></svg>Discos</a><a href="#reto"><svg><use href="#i-reto"/></svg>Jugar</a><a href="#radio"><svg><use href="#i-radio"/></svg>Radio</a><a href="#practicas" class="solo-an"><svg><use href="#i-prac"/></svg>Prácticas</a>
+</nav>
+<div id="sonando" hidden><button type="button" id="so-v"></button><button type="button" class="ico" id="so-x" aria-label="Parar"><svg><use href="#i-para"/></svg></button></div>
+<dialog id="inm" aria-label="Pantalla completa"><button type="button" class="ico" id="in-x" aria-label="Cerrar"><svg><use href="#i-no"/></svg></button><div id="in-c"></div></dialog>
+<dialog id="dlg" aria-label="Detalle"></dialog>
+<div id="aviso" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

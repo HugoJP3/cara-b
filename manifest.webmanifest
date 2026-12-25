@@ -1,0 +1,97 @@
+{
+ "name": "Cara B",
+ "short_name": "Cara B",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b1030",
+ "theme_color": "#0b1030",
+ "icons": [
+  {
+   "src": "icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Estudiar por caras",
+   "short_name": "Estudiar",
+   "url": "./#mesa",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Jugar",
+   "url": "./#reto",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Radio del mundo",
+   "url": "./#radio",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Planes",
+   "url": "./#planes",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "id": "./",
+ "description": "Tus discos, planes, prensa, radio y juegos del día. Todo se guarda en tu dispositivo.",
+ "launch_handler": {
+  "client_mode": [
+   "navigate-existing",
+   "auto"
+  ]
+ },
+ "share_target": {
+  "action": "./compartir",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "title": "t",
+   "text": "x",
+   "url": "u",
+   "files": [
+    {
+     "name": "f",
+     "accept": [
+      "application/json",
+      "text/plain",
+      "application/octet-stream",
+      ".json",
+      ".txt"
+     ]
+    }
+   ]
+  }
+ }
+}

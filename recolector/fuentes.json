@@ -1,0 +1,295 @@
+{
+ "centros": {
+  "San Juan": {
+   "n": "San Juan de Alicante",
+   "g": [
+    38.4014,
+    -0.4366
+   ],
+   "r": 12
+  },
+  "San Vicente": {
+   "n": "San Vicente del Raspeig",
+   "g": [
+    38.3964,
+    -0.5255
+   ],
+   "r": 12
+  },
+  "Alicante": {
+   "n": "Alicante",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "r": 25
+  },
+  "Provincia": {
+   "n": "provincia de Alicante",
+   "g": [
+    38.4783,
+    -0.5686
+   ],
+   "r": 95
+  },
+  "Valencia": {
+   "n": "Valencia",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "r": 60
+  },
+  "Madrid": {
+   "n": "Madrid",
+   "g": [
+    40.4168,
+    -3.7038
+   ],
+   "r": 60
+  }
+ },
+ "zonas": {
+  "San Juan": [
+   "sant joan d'alacant",
+   "sant joan de alacant",
+   "san juan de alicante",
+   "sant joan alacant",
+   "auditorio antonio gil",
+   "sala euterpe",
+   "torre ansaldo",
+   "nou nazareth",
+   "plaza maisonnave",
+   "casa de cultura de sant joan"
+  ],
+  "San Vicente": [
+   "san vicente del raspeig",
+   "sant vicent del raspeig",
+   "sala the one",
+   "halo club"
+  ],
+  "Provincia": [
+   "elche",
+   "elx",
+   "elda",
+   "petrer",
+   "villena",
+   "torrevieja",
+   "orihuela",
+   "benidorm",
+   "altea",
+   "denia",
+   "javea",
+   "alcoy",
+   "alcoi",
+   "ibi",
+   "villajoyosa",
+   "novelda",
+   "aspe",
+   "el campello",
+   "mutxamel",
+   "calpe",
+   "santa pola",
+   "nucia",
+   "benijofar",
+   "guardamar",
+   "pilar de la horadada",
+   "cocentaina",
+   "crevillente",
+   "finestrat",
+   "busot",
+   "jijona",
+   "xixona",
+   "onil",
+   "ondara",
+   "pego",
+   "teulada",
+   "moraira",
+   "benissa",
+   "rojales",
+   "almoradi"
+  ],
+  "Alicante": [
+   "alicante",
+   "alacant"
+  ],
+  "Valencia": [
+   "valencia"
+  ],
+  "Madrid": [
+   "madrid"
+  ]
+ },
+ "interes": "inform[aá]tic|software|\\bdatos\\b|\\bIA\\b|inteligencia artificial|rob[oó]tica|\\bADE\\b|\\bI2ADE\\b|administraci[oó]n y direcci[oó]n|econom[ií]a|multimedia|sabadell|simulaci[oó]n empresarial",
+ "planes": [
+  {
+   "n": "Agenda de Alicante",
+   "tipo": "agenda_alicante",
+   "u": "https://www.alicante.es/agenda.xml",
+   "web": "https://www.alicante.es/es/agenda",
+   "fuera": "asesor[ií]a|podcast|inscripci"
+  },
+  {
+   "n": "Taquilla de Sant Joan",
+   "tipo": "tarjetas",
+   "zona": "San Juan",
+   "u": "https://venta.enterticket.es/client-events.php?id=4460&theme=dark&color=888888",
+   "web": "https://santjoanentradas.es/",
+   "corte": "<div[^>]*class=[\"']tarjeta-evento\\b",
+   "enlace": "buy/"
+  },
+  {
+   "n": "La Ganzúa",
+   "tipo": "jsonld",
+   "zona": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/alicante",
+   "pasar": "/conciertos/alicante-pagina-\\d+$",
+   "relleno": [
+    "21:00",
+    "17:00"
+   ]
+  },
+  {
+   "n": "Venta Oficial",
+   "tipo": "jsonld",
+   "zona": "Alicante",
+   "u": "https://ventaoficial.es/conciertos/alicante/",
+   "seguir": "ventaoficial\\.es/c/",
+   "max": 100
+  },
+  {
+   "n": "Songkick Alicante",
+   "tipo": "jsonld",
+   "zona": "Alicante",
+   "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}",
+   "paginas": 2
+  },
+  {
+   "n": "El Muelle Live",
+   "tipo": "tarjetas",
+   "zona": "Alicante",
+   "lugar": "El Muelle Live",
+   "u": "https://www.elmuellelive.com/agenda/",
+   "corte": "<div[^>]*class=[\"']jet-listing-grid__item\\b",
+   "enlace": "elmuellelive\\.com/evento/"
+  },
+  {
+   "n": "Songkick Madrid",
+   "tipo": "jsonld",
+   "zona": "Madrid",
+   "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}",
+   "paginas": 5
+  },
+  {
+   "n": "Venta Oficial Valencia",
+   "tipo": "jsonld",
+   "zona": "Valencia",
+   "u": "https://ventaoficial.es/conciertos/valencia/",
+   "seguir": "ventaoficial\\.es/c/",
+   "max": 60
+  }
+ ],
+ "practicas": [
+  {
+   "n": "Unidad de Prácticas de la UA",
+   "tipo": "ua_rss",
+   "u": "https://sa.ua.es/es/practicas-empresa/unidad-de-practicas.rss",
+   "web": "https://sa.ua.es/es/practicas-empresa/"
+  },
+  {
+   "n": "GIPE",
+   "tipo": "gipe",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas"
+  },
+  {
+   "n": "Convocatorias de la UA",
+   "tipo": "ua",
+   "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  }
+ ],
+ "ferias": [
+  {
+   "n": "Distrito Digital",
+   "tipo": "ferias",
+   "u": "https://distritodigitalcv.es/feed/",
+   "web": "https://distritodigitalcv.es/"
+  }
+ ],
+ "noticias": [
+  {
+   "n": "El País",
+   "tipo": "noticias",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+   "web": "https://elpais.com/"
+  },
+  {
+   "n": "elDiario.es",
+   "tipo": "noticias",
+   "u": "https://www.eldiario.es/rss",
+   "web": "https://www.eldiario.es/"
+  },
+  {
+   "n": "El Mundo",
+   "tipo": "noticias",
+   "u": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+   "web": "https://www.elmundo.es/"
+  },
+  {
+   "n": "La Vanguardia",
+   "tipo": "noticias",
+   "u": "https://www.lavanguardia.com/rss/home.xml",
+   "web": "https://www.lavanguardia.com/"
+  },
+  {
+   "n": "El Español",
+   "tipo": "noticias",
+   "u": "https://www.elespanol.com/rss",
+   "web": "https://www.elespanol.com/"
+  },
+  {
+   "n": "elEconomista.es",
+   "tipo": "portada",
+   "u": "https://www.eleconomista.es/"
+  },
+  {
+   "n": "Cinco Días",
+   "tipo": "noticias",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
+   "web": "https://cincodias.elpais.com/"
+  }
+ ],
+ "buenas": [
+  {
+   "n": "Good News Network (en inglés)",
+   "tipo": "noticias",
+   "u": "https://www.goodnewsnetwork.org/feed/",
+   "web": "https://www.goodnewsnetwork.org/"
+  }
+ ],
+ "enlaces_practicas": [
+  {
+   "t": "Tablón de prácticas del GIPE",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas"
+  },
+  {
+   "t": "Unidad de Prácticas de la UA",
+   "u": "https://sa.ua.es/es/practicas-empresa/"
+  },
+  {
+   "t": "Convocatorias del Vicerrectorado de Estudiantes",
+   "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  },
+  {
+   "t": "Prácticas de Informática en la Politécnica",
+   "u": "https://eps.ua.es/es/ingenieria-informatica/practicas-en-empresa.html"
+  }
+ ],
+ "ciencia": [
+  {
+   "n": "El País Ciencia",
+   "tipo": "noticias",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+   "web": "https://elpais.com/ciencia/"
+  }
+ ]
+}

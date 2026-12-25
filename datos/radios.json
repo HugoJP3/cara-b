@@ -1,0 +1,9005 @@
+{
+ "act": "2026-12-24T15:41",
+ "l": [
+  [
+   "Classic Vinyl HD",
+   "https://icecast.walmradio.com:8443/classic",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "1930, 1940",
+   3735
+  ],
+  [
+   "Christmas FM Non-stop!",
+   "https://xmas-node1.zip.wf/live.aac",
+   66.5,
+   25.73,
+   "FI",
+   "Sondrio",
+   "advent, canti natalizi",
+   2750
+  ],
+  [
+   "Radio Armisa",
+   "https://onair.armisa.it/listen/armisa/radio.mp3",
+   46.33,
+   10.24,
+   "IT",
+   "Sondrio",
+   "1980s, 1990s",
+   1885
+  ],
+  [
+   "RMC Info Talk Sport",
+   "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
+   47.28,
+   3.16,
+   "FR",
+   "",
+   "sports news",
+   1560
+  ],
+  [
+   "Nostalgie HQ",
+   "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+   48.85,
+   2.26,
+   "FR",
+   "",
+   "",
+   1477
+  ],
+  [
+   "Deutschlandfunk | DLF | MP3 128k",
+   "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   1197
+  ],
+  [
+   "Nrj Hits",
+   "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
+   47.94,
+   2.99,
+   "FR",
+   "",
+   "hits",
+   1038
+  ],
+  [
+   "# RdMix Classic Rock 70s 80s 90s",
+   "https://cast1.torontocast.com:4610/stream",
+   43.64,
+   -79.39,
+   "CA",
+   "Ontario",
+   "1960s, 1970s",
+   831
+  ],
+  [
+   "1LIVE",
+   "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+   50.94,
+   6.96,
+   "DE",
+   "Nordrhein-Westfalen",
+   "ard, pop",
+   830
+  ],
+  [
+   "CAPITAL - The UK's No.1 Hit Music Station",
+   "https://media-ssl.musicradio.com/CapitalUK",
+   51.51,
+   -0.13,
+   "GB",
+   "England",
+   "capital, capital fm",
+   824
+  ],
+  [
+   "Radio Regenbogen Christmas Hits",
+   "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
+   49.5,
+   8.5,
+   "DE",
+   "Baden-Württemberg",
+   "christmas, christmas music",
+   823
+  ],
+  [
+   "ORF Hitradio Ö3 | HQ",
+   "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   48.18,
+   16.29,
+   "AT",
+   "Wien",
+   "orf, pop",
+   794
+  ],
+  [
+   "Christmas Vinyl HD",
+   "https://icecast.walmradio.com:8443/christmas",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "christian, christmas",
+   792
+  ],
+  [
+   "SomaFM Groove Salad (128k MP3)",
+   "https://ice2.somafm.com/groovesalad-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, chillout",
+   743
+  ],
+  [
+   "Pulse 102.7 FM (The Hits)",
+   "https://a10.asurahosting.com:7100/radio.mp3",
+   40.52,
+   -74.44,
+   "US",
+   "New Jersey",
+   "club dance electronic house trance, ",
+   635
+  ],
+  [
+   "Retro-Ko Radio",
+   "https://radio.retroko.com/listen/retroko/radio.mp3",
+   35.71,
+   139.67,
+   "JP",
+   "Tokyo",
+   "electronic",
+   550
+  ],
+  [
+   "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Chart",
+   "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts",
+   50.9,
+   6.98,
+   "DE",
+   "",
+   "#charts, 1990s",
+   500
+  ],
+  [
+   "Power FM",
+   "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
+   41.02,
+   28.93,
+   "TR",
+   "İstanbul",
+   "hits, pop",
+   491
+  ],
+  [
+   "Radio 10",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10.mp3?dist=radio10_web&amp;ttag=talpa_consent:0&amp;gdpr=1&amp;gdpr_consent=CPR8CQMPR8CRCADABCNLB7CgAAAAAEJAAAAAAAAMEgKgAVAAuACAAGQARAAmgBPADEAH4AQAAjABXADvAIQARYAjgBOwCsgIpAXmAwQAsJAJAAqACAAGQARAAmABPAHeARwBeY6AWABUAEAAMgAiABMACeAGIAd4BFgCOALzHAAwALgCuAIQUgFgAVABAADIAIgATAAngBiAHeARYAjgC8ygAIAC4BOyQAEAC5KAMAEQAJgAYgB3gEcAXmQgCABMADEAO8AjgYACAK4VADACYARwBeYyAGAEwAjgC8w.YAAAAAAAA4AA",
+   52.22,
+   5.16,
+   "NL",
+   "",
+   "",
+   489
+  ],
+  [
+   "SomaFM Christmas Lounge 256k",
+   "https://ice6.somafm.com/christmas-256-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "chillout, christmas",
+   473
+  ],
+  [
+   "WALM 2 HD",
+   "https://icecast.walmradio.com:8443/walm2",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "choral, christian",
+   471
+  ],
+  [
+   "Free FM Top 100 India",
+   "https://stream.zeno.fm/a5h7vfret68uv",
+   28.63,
+   77.37,
+   "IN",
+   "Delhi",
+   "#freefm, #top100",
+   438
+  ],
+  [
+   "Retro Rádió",
+   "https://icast.connectmedia.hu/5001/live.mp3",
+   47.49,
+   19.03,
+   "HU",
+   "Budapest",
+   "1980s, 1990s",
+   421
+  ],
+  [
+   "Classic Vinyl HD Opus",
+   "https://icecast.walmradio.com:8443/classic_opus",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "1930, 1940",
+   418
+  ],
+  [
+   "Deutschlandfunk | DLF | AAC 192k",
+   "https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   416
+  ],
+  [
+   "KEXP",
+   "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   47.62,
+   -122.36,
+   "US",
+   "Washington",
+   "afrobeats, alternative",
+   413
+  ],
+  [
+   "OM Kalthom",
+   "https://stream.zeno.fm/zsgrfxg71s8uv",
+   30.04,
+   31.24,
+   "EG",
+   "",
+   "arabic, classics",
+   400
+  ],
+  [
+   "FM4 | ORF | HQ",
+   "https://orf-live.ors-shoutcast.at/fm4-q2a",
+   48.18,
+   16.29,
+   "AT",
+   "Wien",
+   "alternative mainstream, electronic",
+   398
+  ],
+  [
+   "# 70s 80s 90s RdMix Network",
+   "https://cast1.torontocast.com:1830/stream",
+   43.63,
+   -79.4,
+   "CA",
+   "Ontario",
+   "192kbps, 1970s",
+   389
+  ],
+  [
+   "Chillwave Radio",
+   "https://radio.rklab.co.in/stream.mp3",
+   19.09,
+   73.0,
+   "IN",
+   "",
+   "calm, chillout",
+   387
+  ],
+  [
+   "Chillhouse Live",
+   "https://stream.chillhouse-live.com/live",
+   51.48,
+   13.12,
+   "DE",
+   "Sachsen",
+   "24/7, background music",
+   384
+  ],
+  [
+   "WDR4",
+   "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+   50.93,
+   6.97,
+   "DE",
+   "Nordrhein-Westfalen",
+   "oldies",
+   377
+  ],
+  [
+   "# 100 GREATEST HEAVY METAL",
+   "https://cast1.torontocast.com:4660/stream",
+   43.63,
+   -79.38,
+   "CA",
+   "Ontario",
+   "1960s, 1970s",
+   372
+  ],
+  [
+   "TRT FM",
+   "https://trt.radyotvonline.net/trtfm",
+   39.89,
+   32.86,
+   "TR",
+   "",
+   "",
+   362
+  ],
+  [
+   "KISS - The Best Vibes & Energy",
+   "https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858",
+   51.51,
+   -0.13,
+   "GB",
+   "England",
+   "dab, dance",
+   355
+  ],
+  [
+   "Intense Radio - We love Dance 256K",
+   "https://secure.live-streams.nl/main",
+   52.0,
+   4.16,
+   "NL",
+   "Burgenland",
+   "clubhouse, dance",
+   351
+  ],
+  [
+   "IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smoot",
+   "https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26",
+   51.14,
+   6.81,
+   "DE",
+   "Nordrhein-Westfalen",
+   "ambient, balearic",
+   327
+  ],
+  [
+   "RFI-Chinese",
+   "https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3",
+   48.7,
+   2.59,
+   "FR",
+   "",
+   "",
+   316
+  ],
+  [
+   "Sertaneja 106.7",
+   "https://sc4s.cdn.upx.com:8067/stream",
+   -21.18,
+   -47.81,
+   "BR",
+   "São Paulo",
+   "country, sertanejo",
+   312
+  ],
+  [
+   "80 Hits Brasil",
+   "https://stm5.painelcast.com:7662/stream",
+   -15.75,
+   -47.8,
+   "BR",
+   "Distrito Federal",
+   "1980s, mpb",
+   294
+  ],
+  [
+   "Radio Udaan",
+   "https://stream.radioudaan.com/listen/radio_udaan/radio.mp3",
+   28.68,
+   77.18,
+   "IN",
+   "Delhi",
+   "bollywood, culture",
+   290
+  ],
+  [
+   "Вести FM (AAC)",
+   "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps",
+   55.79,
+   37.58,
+   "RU",
+   "Moskva",
+   "news, talk",
+   289
+  ],
+  [
+   "__80 EXITOS",
+   "https://80sexitos.stream.laut.fm/80sexitos",
+   40.41,
+   -3.7,
+   "ES",
+   "Madrid, Comunidad de",
+   "1970s, 1980s",
+   285
+  ],
+  [
+   "- 0 N - Christmas on Radio",
+   "https://0n-christmas.radionetz.de/0n-christmas.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christmas, holiday",
+   280
+  ],
+  [
+   "SOUND UP STATION NFRS",
+   "https://stream2.rcast.net/70945",
+   34.64,
+   135.5,
+   "JP",
+   "Osaka",
+   "indie, jpop",
+   274
+  ],
+  [
+   "-- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House,",
+   "https://breakz-high.rautemusik.fm/?ref=rb-djclubcharts0326",
+   48.13,
+   11.65,
+   "DE",
+   "Bayern",
+   "charts, chillout",
+   272
+  ],
+  [
+   "Deutschlandfunk | DLF | OPUS 24k",
+   "https://st01.sslstream.dlf.de/dlf/01/low/opus/stream.opus?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   269
+  ],
+  [
+   "Kiss FM España",
+   "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
+   40.43,
+   -3.82,
+   "ES",
+   "",
+   "1980s, 1990s",
+   262
+  ],
+  [
+   "90S DANCE by Mix: Dance de los 90",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   261
+  ],
+  [
+   "ORF Hitradio Ö3",
+   "https://ors-sn03.ors-shoutcast.at/oe3-q1a",
+   48.18,
+   16.29,
+   "AT",
+   "Wien",
+   "orf, pop",
+   260
+  ],
+  [
+   "PLANET ROCK: Where Rock Lives",
+   "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
+   51.51,
+   -0.13,
+   "GB",
+   "England",
+   "bauer radio, classic rock",
+   255
+  ],
+  [
+   "Bapakku FM",
+   "https://servidor30-2.brlogic.com:7048/live",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   251
+  ],
+  [
+   "_DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, D",
+   "https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio",
+   51.12,
+   8.85,
+   "DE",
+   "Nordrhein-Westfalen",
+   "#mashup, bass",
+   234
+  ],
+  [
+   "RAC1 +1",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
+   41.39,
+   2.15,
+   "ES",
+   "Catalunya [Cataluña]",
+   "cultural, live sports",
+   233
+  ],
+  [
+   "La 100 - 99.9 FM - Grupo Clarín - Buenos Aires, Argentina",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3",
+   -34.6,
+   -58.44,
+   "AR",
+   "Buenos Aires",
+   "99.9 fm, argentina",
+   232
+  ],
+  [
+   "Rádio Studio Flashback",
+   "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA",
+   -16.37,
+   -46.91,
+   "BR",
+   "Minas Gerais",
+   "1970s, 1980s",
+   229
+  ],
+  [
+   "SomaFM Secret Agent (128k MP3)",
+   "https://ice6.somafm.com/secretagent-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "1960s, ambient",
+   228
+  ],
+  [
+   "Kiss FM Ukrainian",
+   "https://online.kissfm.ua/KissFM_Ukr",
+   50.48,
+   30.49,
+   "UA",
+   "",
+   "dance",
+   227
+  ],
+  [
+   "Deutschlandfunk Kultur | DLF | MP3 128k",
+   "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   227
+  ],
+  [
+   "Chaine 1 القناة الأولى",
+   "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+   36.77,
+   3.04,
+   "DZ",
+   "",
+   "local, music",
+   226
+  ],
+  [
+   "Fairuz فيروز",
+   "https://stream.zeno.fm/xkhnk4vee18uv",
+   33.89,
+   35.5,
+   "LB",
+   "",
+   "arabic, classics",
+   220
+  ],
+  [
+   "# RdMix DJSET 70s 80s 90s",
+   "https://cast1.torontocast.com:4560/stream",
+   43.64,
+   -79.38,
+   "CA",
+   "Ontario",
+   "1970s, 1980s",
+   220
+  ],
+  [
+   "West Coast – G-Funk & Hip-Hop",
+   "https://r.bgp.rodeo/listen/west_coast/radio.mp3",
+   34.05,
+   -118.24,
+   "US",
+   "California",
+   "90s hip hop, g-funk",
+   213
+  ],
+  [
+   "Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR",
+   "https://stream.zeno.fm/ivdufrl7q0quv",
+   33.79,
+   -7.42,
+   "MA",
+   "",
+   "french rap, hip hop",
+   212
+  ],
+  [
+   "AFO Radio English",
+   "https://stream.rcs.revma.com/8150ezy4bshvv",
+   3.14,
+   101.69,
+   "MY",
+   "",
+   "",
+   212
+  ],
+  [
+   "80s Drive",
+   "https://samcloud.spacial.com/api/listen?sid=111415&m=sc&rid=293634&t=ssl?&80sradio128mp3stereo44",
+   42.36,
+   -83.0,
+   "US",
+   "Michigan",
+   "1980, 1980s",
+   205
+  ],
+  [
+   "- DJ & CLUB CHARTS ---> Club Classics, Festival-Hits, Remixe",
+   "https://breakz-2012-high.rautemusik.fm/?ref=rb-djclubcharts",
+   48.14,
+   11.57,
+   "DE",
+   "Bayern",
+   "#bewirbdich!, #mashup",
+   203
+  ],
+  [
+   "SomaFM Indie Pop Rocks! (128k AAC)",
+   "https://ice6.somafm.com/indiepop-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "indie, indie pop",
+   202
+  ],
+  [
+   "Комсомольская правда",
+   "https://kpradio.hostingradio.ru:8000/64",
+   55.81,
+   37.59,
+   "RU",
+   "Moskva",
+   "news, talk",
+   202
+  ],
+  [
+   "SumerFm Iraq",
+   "https://l3.itworkscdn.net/itwaudio/9012/stream",
+   33.31,
+   44.39,
+   "IQ",
+   "Baghdād",
+   "arabic music, iraq",
+   200
+  ],
+  [
+   "KEXP: The greatest radio station in the galaxy",
+   "https://kexp.streamguys1.com/kexp160.aac",
+   47.62,
+   -122.35,
+   "US",
+   "Washington",
+   "electronic, experimental",
+   200
+  ],
+  [
+   "A MISSISSIPPI BLUES",
+   "https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391",
+   43.83,
+   -79.17,
+   "CA",
+   "",
+   "blues, bluesrock",
+   199
+  ],
+  [
+   "Caracol Radio (Bogotá) - 100.9 FM / 810 AM - HJGL / HJCY - P",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac",
+   4.65,
+   -74.08,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "100.9 fm, 810 am",
+   194
+  ],
+  [
+   "ROCK EN ESPAÑOL: Rock de México, España y Argentina",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR20_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1980s, 1990s",
+   194
+  ],
+  [
+   "- NEUERSCHEINUNGEN - Radio Charts - DJ Charts - Club Charts ",
+   "https://breakz-high.rautemusik.fm/?ref=rb-neuerscheinungen",
+   50.9,
+   6.99,
+   "DE",
+   "Nordrhein-Westfalen",
+   "chillout, club",
+   190
+  ],
+  [
+   "Хіт FM",
+   "https://online.hitfm.ua/HitFM_HD",
+   50.46,
+   30.52,
+   "UA",
+   "",
+   "320kbps, pop",
+   190
+  ],
+  [
+   "El Bahdja - الجزائر العاصمة",
+   "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3",
+   36.75,
+   3.07,
+   "DZ",
+   "",
+   "local, music",
+   189
+  ],
+  [
+   "Damar Türk FM",
+   "https://live.radyositesihazir.com:10997/stream.nsv",
+   38.96,
+   35.24,
+   "TR",
+   "",
+   "rest-europe, tr",
+   189
+  ],
+  [
+   "#CLUB CHARTS -> TOP 100 || IMMER AKTUELL || DJ CHARTS || HOU",
+   "https://radio.breakz.fm/?ref=club2-71",
+   48.13,
+   11.58,
+   "DE",
+   "Bayern",
+   "24/7, ambient",
+   189
+  ],
+  [
+   "Hindi Retro Hits Radio",
+   "https://stream-006.zeno.fm/v2zfmxef798uv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   186
+  ],
+  [
+   "SomaFM Space Station Soma (128k AAC)",
+   "https://ice4.somafm.com/spacestation-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, electronica",
+   184
+  ],
+  [
+   "BR - The Classic Rock",
+   "https://stream.zeno.fm/nbq1aq62gd0uv",
+   -16.37,
+   -46.9,
+   "BR",
+   "Minas Gerais",
+   "classic rock, hard rock",
+   184
+  ],
+  [
+   "Mettaswara Koplo",
+   "https://mettaswara.com:8700//koplo",
+   -6.2,
+   106.82,
+   "ID",
+   "Jakarta Raya",
+   "koplo",
+   180
+  ],
+  [
+   "Radio Paradise Rock Mix FLAC",
+   "https://stream.radioparadise.com/rock-flac",
+   40.79,
+   -124.18,
+   "US",
+   "California",
+   "alternative, california",
+   179
+  ],
+  [
+   "Radio Bellissima Christmas",
+   "https://puma.streemlion.com:1340/stream",
+   43.63,
+   -79.39,
+   "CA",
+   "Ontario",
+   "christmas, christmas music",
+   178
+  ],
+  [
+   "Radio Orient",
+   "https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3",
+   48.83,
+   2.24,
+   "FR",
+   "",
+   "arabic music, islam",
+   172
+  ],
+  [
+   "JFSR - Jazz Funk Soul Radio",
+   "https://s2.radio.co/s22ae5a8a6/listen",
+   55.1,
+   -2.94,
+   "GB",
+   "",
+   "funk, jazz",
+   169
+  ],
+  [
+   "Hum FM 106.2",
+   "https://server.mediacast4u.stream/8002/stream",
+   24.8,
+   67.07,
+   "PK",
+   "Sindh",
+   "bollywood",
+   168
+  ],
+  [
+   "SomaFM Underground 80s (128k MP3)",
+   "https://ice6.somafm.com/u80s-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "1980s, new wave",
+   164
+  ],
+  [
+   "Sky News Australia Radio",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWSAAC.aac",
+   -33.94,
+   151.03,
+   "AU",
+   "New South Wales",
+   "conservative, discussion",
+   164
+  ],
+  [
+   "Classic FM Christmas",
+   "https://media-ssl.musicradio.com/ClassicFMXmasMP3",
+   51.51,
+   -0.13,
+   "GB",
+   "England",
+   "christmas, classical",
+   163
+  ],
+  [
+   "101.RU - Дискотека СССР",
+   "https://pub0201.101.ru/stream/pro/aac/64/144",
+   55.65,
+   37.53,
+   "RU",
+   "Moskva",
+   "nostalgia, retro",
+   163
+  ],
+  [
+   "Mix Megapol 104,3",
+   "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
+   59.33,
+   18.02,
+   "SE",
+   "Stockholms län [SE-01]",
+   "pop",
+   163
+  ],
+  [
+   "Radio Plus Agadir FM 92.4",
+   "https://stream-158.zeno.fm/bqdbb6hd0neuv",
+   30.42,
+   -9.58,
+   "MA",
+   "",
+   "",
+   162
+  ],
+  [
+   "Swachh Radio Navi Mumbai",
+   "https://stream.zeno.fm/4dycn4hmffhvv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   162
+  ],
+  [
+   "- 0 N - Chillout on Radio",
+   "https://0n-chillout.radionetz.de/0n-chillout.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "ambient, chillout",
+   160
+  ],
+  [
+   "yojosuknam Radio",
+   "https://stream.yojosuknam.com/live.mp3",
+   37.74,
+   127.03,
+   "KR",
+   "Gyeonggi-do",
+   "24/7, gugak",
+   160
+  ],
+  [
+   "Radio Republika",
+   "https://ssl-1.radiotvrepublika.pl:12698/stream",
+   52.23,
+   21.01,
+   "PL",
+   "",
+   "news, news talk",
+   160
+  ],
+  [
+   "LA MEJOR FM 92.7 (Querétaro) - 92.7 FM - XHXE-FM - Grupo Mul",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHXEAAC.aac",
+   20.6,
+   -100.39,
+   "MX",
+   "Querétaro",
+   "92.7 fm, américa",
+   157
+  ],
+  [
+   "*Christmas* MOVIE HITS (Christmas Movie Soundtracks, Christm",
+   "https://0nlineradio.radioho.st/0r-christmas-movie-hits/mp3-192?ref=radiobrowser",
+   51.23,
+   6.74,
+   "DE",
+   "Nordrhein-Westfalen",
+   "christian, christian contemporary",
+   155
+  ],
+  [
+   "Radio ZET Chilli",
+   "https://ch.cdn.eurozet.pl/chi-net.mp3",
+   50.29,
+   18.62,
+   "PL",
+   "",
+   "",
+   154
+  ],
+  [
+   "Jil FM",
+   "https://webradio1.tda.dz:8001/Jeunesse_64K.mp3",
+   36.74,
+   3.0,
+   "DZ",
+   "",
+   "local radio",
+   154
+  ],
+  [
+   "bigFM Deutschland",
+   "https://stream.bigfm.de/deutschland/mp3-128/radio-browser",
+   48.77,
+   9.17,
+   "DE",
+   "Baden-Württemberg",
+   "charts, hip hop",
+   154
+  ],
+  [
+   "LOVE 972",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   154
+  ],
+  [
+   "Dance FM",
+   "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
+   44.4,
+   26.11,
+   "RO",
+   "",
+   "",
+   152
+  ],
+  [
+   "Rmf Fm Polska",
+   "https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48",
+   52.13,
+   21.12,
+   "PL",
+   "Mazowieckie",
+   "",
+   150
+  ],
+  [
+   "Arab Mix 256",
+   "https://stream.zeno.fm/wvqgc9kb1d0uv",
+   17.21,
+   29.53,
+   "EG",
+   "Al Qāhirah",
+   "classic hits, hits",
+   148
+  ],
+  [
+   "AFO Radio Chinese",
+   "https://stream.rcs.revma.com/7x3gv2y4bshvv",
+   3.15,
+   101.7,
+   "MY",
+   "",
+   "",
+   147
+  ],
+  [
+   "Outlaw – Country Music Radio",
+   "https://r.bgp.rodeo/listen/outlaw/radio.mp3",
+   32.76,
+   -97.33,
+   "US",
+   "Texas",
+   "alt-country, americana",
+   146
+  ],
+  [
+   "# RdMix Italo Disco 80s",
+   "https://cast1.torontocast.com:2130/stream",
+   43.64,
+   -79.4,
+   "CA",
+   "Ontario",
+   "1980, 1980s",
+   145
+  ],
+  [
+   "Deutschlandfunk Nova | DLF | AAC 192k",
+   "https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   141
+  ],
+  [
+   "93.5 Top Radio FM",
+   "https://a10.asurahosting.com:8250/radio.mp3",
+   13.73,
+   100.51,
+   "TH",
+   "Krung Thep Maha Nakhon",
+   "oldies",
+   140
+  ],
+  [
+   "80s 90s Super Pop Hits",
+   "https://s4.myradiostream.com:7344/listen.mp3?",
+   -32.98,
+   146.43,
+   "AU",
+   "New South Wales",
+   "1980s, 1990s",
+   139
+  ],
+  [
+   "SVBC TTD Radio",
+   "https://radio.mslivecdn.com:6278/stream",
+   13.63,
+   79.42,
+   "IN",
+   "Andhra Pradesh",
+   "bhakti, devotional",
+   138
+  ],
+  [
+   "100% ACID JAZZ",
+   "https://mpc1.mediacp.eu:8356/stream",
+   43.86,
+   -79.65,
+   "CA",
+   "Ontario",
+   "acid, acid jazz",
+   137
+  ],
+  [
+   "Radio Liban Libre",
+   "https://edge.mixlr.com/channel/qtqeb",
+   33.96,
+   35.61,
+   "LB",
+   "",
+   "arabic music, general",
+   137
+  ],
+  [
+   "Rádio JB FM 99.9",
+   "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401",
+   -22.56,
+   -42.65,
+   "BR",
+   "Rio de Janeiro",
+   "adulta, flashback",
+   136
+  ],
+  [
+   "0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Natu",
+   "https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26",
+   52.49,
+   13.28,
+   "DE",
+   "Berlin",
+   "ambient, background",
+   135
+  ],
+  [
+   "Radyo Karadeniz",
+   "https://radyomar.80.yayin.com.tr/;",
+   41.19,
+   40.99,
+   "TR",
+   "Rize",
+   "",
+   134
+  ],
+  [
+   "- 0 N - Smooth Jazz on Radio",
+   "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "chillout, easy listening",
+   134
+  ],
+  [
+   "- 1 A - Weihnachten von 1A Radio",
+   "https://1a-weihnachten.radionetz.de/1a-weihnachten.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christliche musik, discofox",
+   133
+  ],
+  [
+   "Chaine 3 القناة الثالثة",
+   "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
+   36.78,
+   3.06,
+   "DZ",
+   "",
+   "local, music",
+   132
+  ],
+  [
+   "Radio 24",
+   "https://s7.everestcast.com:1155/stream",
+   21.37,
+   77.05,
+   "IN",
+   "Mahārāshtra",
+   "bollywood, bollywood music",
+   131
+  ],
+  [
+   "Jazz24",
+   "https://knkx-live-a.edge.audiocdn.com/6285_256k",
+   47.24,
+   -122.46,
+   "US",
+   "Washington",
+   "",
+   129
+  ],
+  [
+   "Chili Radio Thailand",
+   "https://stream.chiliradio.app/chiliclassics",
+   18.74,
+   98.94,
+   "TH",
+   "Chiang Mai",
+   "1970s, 1980s",
+   129
+  ],
+  [
+   "Pepper 96.6",
+   "https://stream.radiojar.com/pepper",
+   37.98,
+   23.73,
+   "GR",
+   "Attikí",
+   "easy listening, smooth",
+   126
+  ],
+  [
+   "VIRGIN RADIO UK: Rock‘n’Roll Radio From The Top Of The Tower",
+   "https://virgin.live.stream.broadcasting.news/stream",
+   51.51,
+   -0.13,
+   "GB",
+   "England",
+   "dab, digital radio",
+   125
+  ],
+  [
+   "Deep FM",
+   "https://dirxiph.amgradio.ru/DeepFM?dirxiph",
+   60.51,
+   88.03,
+   "RU",
+   "",
+   "dance",
+   125
+  ],
+  [
+   "- 0 N - 70s on Radio",
+   "https://0n-70s.radionetz.de/0n-70s.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1970s, oldies",
+   125
+  ],
+  [
+   "Pescobar Radio",
+   "https://listen.radioking.com/radio/701141/stream/766385",
+   46.77,
+   23.63,
+   "RO",
+   "Cluj",
+   "afro house, chill",
+   125
+  ],
+  [
+   "BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac",
+   -19.96,
+   -43.96,
+   "BR",
+   "Minas Gerais",
+   "funk, internacional",
+   125
+  ],
+  [
+   "New Hits Of Bollywood",
+   "https://stream-146.zeno.fm/rqqps6cbe3quv?zs=loHp_DNyRPiAxC52AL95hg",
+   19.07,
+   72.88,
+   "IN",
+   "Mahārāshtra",
+   "",
+   125
+  ],
+  [
+   "TSF Rádio Notícias",
+   "https://directo.tsf.pt/tsfdirecto.mp3",
+   38.74,
+   -9.07,
+   "PT",
+   "Lisboa",
+   "desporto, futebol",
+   124
+  ],
+  [
+   "0R - 80s ROCK || Classic Rock, Hard Rock, Pop Rock, Rock Hit",
+   "https://0nlineradio.radioho.st/0r-80s-rock?ref=radio-browser26",
+   51.21,
+   6.77,
+   "DE",
+   "Nordrhein-Westfalen",
+   "1980s, alternative rock",
+   124
+  ],
+  [
+   "News Radio (India)",
+   "https://a2.asurahosting.com:8160/radio.mp3",
+   12.94,
+   77.62,
+   "IN",
+   "Karnātaka",
+   "india news, news",
+   123
+  ],
+  [
+   "Melodic House & Techno @ Technolovers.FM (Chillout, Beach, F",
+   "https://stream.technolovers.fm/melodic-house-techno?ref=radiobrowser-2",
+   49.93,
+   8.7,
+   "DE",
+   "",
+   "#, beach",
+   122
+  ],
+  [
+   "SMOOTH JAZZ DELUXE",
+   "https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758",
+   43.31,
+   -79.23,
+   "CA",
+   "",
+   "acid jazz, canada",
+   122
+  ],
+  [
+   "BNR Nieuwsradio",
+   "https://stream.bnr.nl/bnr_mp3_128_20",
+   52.35,
+   4.92,
+   "NL",
+   "",
+   "business, news",
+   122
+  ],
+  [
+   "Rádio FM O Dia 99.7 FM",
+   "https://wz7.servidoresbrasil.com:8274/stream",
+   -21.49,
+   -42.98,
+   "BR",
+   "Rio de Janeiro",
+   "popular, samba pagode",
+   122
+  ],
+  [
+   "Deutschlandfunk | DLF | AAC 48k",
+   "https://st01.sslstream.dlf.de/dlf/01/low/aac/stream.aac?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   118
+  ],
+  [
+   "Hawa Dijlah Radio",
+   "https://listen.radioking.com/radio/96766/stream/136030",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "iq, iraq",
+   118
+  ],
+  [
+   "MIX OCHENTAS: New Wave, Glam y Rock de los 80s",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR13_s01AAC.aac",
+   19.44,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1980s, 80s rock",
+   117
+  ],
+  [
+   "Oye Radio",
+   "https://stream.oye.radio/listen/oye_radio/radio.mp3",
+   -27.47,
+   153.03,
+   "AU",
+   "Queensland",
+   "australia, bhajan",
+   117
+  ],
+  [
+   "Alseraj Radio Islam",
+   "https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1",
+   32.6,
+   44.02,
+   "IQ",
+   "Karbalā’",
+   "alseraj, iraq",
+   117
+  ],
+  [
+   "Greatest Hits Radio",
+   "https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
+   52.28,
+   -1.71,
+   "GB",
+   "England",
+   "",
+   117
+  ],
+  [
+   "988 FM",
+   "https://28103.live.streamtheworld.com/988_FMAAC.aac",
+   3.13,
+   101.64,
+   "MY",
+   "Wilayah Persekutuan Kuala Lump",
+   "",
+   116
+  ],
+  [
+   "My Kampus Radio",
+   "https://usa10.fastcast4u.com/voicespl",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   116
+  ],
+  [
+   "Jovem Pan FM - Florianópolis - SC",
+   "https://live.paineldj.com.br/proxy/jfloripa?mp=/stream",
+   -27.59,
+   -48.53,
+   "BR",
+   "Santa Catarina",
+   "chr, contemporary hits radio",
+   114
+  ],
+  [
+   "SOFT JAZZ: Sax, piano, guitarra y voz: cool jazz",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR22_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   113
+  ],
+  [
+   "Radio Masti",
+   "https://stream.zeno.fm/88thk459f0hvv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   112
+  ],
+  [
+   "- 0 N - 90s on Radio",
+   "https://0n-90s.radionetz.de/0n-90s.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1990s, dance",
+   112
+  ],
+  [
+   "SomaFM Heavyweight Reggae (256k MP3)",
+   "https://ice6.somafm.com/reggae-256-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "reggae, rocksteady",
+   112
+  ],
+  [
+   "Radio Masrawy - مصراوي",
+   "https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3%2F%3Bstream.mp3",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   112
+  ],
+  [
+   "RadioPlay Colinde",
+   "https://colinde.radioplay.ro/mp3",
+   46.77,
+   23.59,
+   "RO",
+   "Cluj",
+   "colinde",
+   111
+  ],
+  [
+   "Azadi Fm",
+   "https://amed.ozelip.com/8040/;",
+   37.32,
+   40.73,
+   "TR",
+   "",
+   "",
+   110
+  ],
+  [
+   "Citi FM",
+   "https://citi973fm.radioca.st/index.html:80/;stream.mp3",
+   6.59,
+   -1.41,
+   "GH",
+   "Greater Accra",
+   "business, entertainment",
+   110
+  ],
+  [
+   "FM4 | ORF",
+   "https://orf-live.ors-shoutcast.at/fm4-q1a",
+   48.18,
+   16.29,
+   "AT",
+   "Wien",
+   "alternative mainstream, electronic",
+   109
+  ],
+  [
+   "Nogoum Cairo FM",
+   "https://stream.zeno.fm/z803g250uchvv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   109
+  ],
+  [
+   "Звезда",
+   "https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128",
+   55.75,
+   37.61,
+   "RU",
+   "Moskva",
+   "news, russian",
+   109
+  ],
+  [
+   "Al araby",
+   "https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio",
+   25.39,
+   51.52,
+   "QA",
+   "Ad Dawḩah",
+   "news, news talk",
+   108
+  ],
+  [
+   "Radio City 91.1 Chennai",
+   "https://listen.openstream.co/4426/audio",
+   13.07,
+   80.25,
+   "IN",
+   "Tamil Nādu",
+   "chennai, fm",
+   108
+  ],
+  [
+   "Best Pro Electronic",
+   "https://az1.sednastream.com/radio/8150/Live?1582297952",
+   41.32,
+   19.81,
+   "AL",
+   "Tiranë",
+   "electronic, tech house",
+   107
+  ],
+  [
+   "Mellow Bangla",
+   "https://radio.mellowbangla.com/stream",
+   23.75,
+   90.38,
+   "BD",
+   "",
+   "bangla, bangla fm",
+   107
+  ],
+  [
+   "Deutschlandfunk Kultur | DLF | AAC 192k",
+   "https://st02.sslstream.dlf.de/dlf/02/high/aac/stream.aac?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   106
+  ],
+  [
+   "Klubrádió 95,3",
+   "https://a7.asurahosting.com:8160/radio.mp3",
+   47.49,
+   19.06,
+   "HU",
+   "Budapest",
+   "news",
+   106
+  ],
+  [
+   "VOX FM Polska",
+   "https://ic2.smcdn.pl/3990-1.mp3",
+   52.24,
+   21.03,
+   "PL",
+   "",
+   "",
+   105
+  ],
+  [
+   "Lattemiele",
+   "https://sr15.inmystream.it:8000/stream",
+   45.47,
+   9.17,
+   "IT",
+   "",
+   "musica italiana",
+   103
+  ],
+  [
+   "SmoothJazz.com.pl",
+   "https://bcast.vigormultimedia.com:48888/sjcompl320mp3",
+   54.47,
+   17.03,
+   "PL",
+   "Pomorskie",
+   "smooth jazz",
+   102
+  ],
+  [
+   "Flaix FM",
+   "https://stream.flaixfm.cat/icecast",
+   41.39,
+   2.16,
+   "ES",
+   "",
+   "dance, house",
+   102
+  ],
+  [
+   "NATURE RADIO SLEEP",
+   "https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3",
+   41.82,
+   12.93,
+   "IT",
+   "",
+   "ambient, bird",
+   102
+  ],
+  [
+   "Kiss FM 100",
+   "https://atunwadigital.streamguys1.com/kiss100fm",
+   -1.29,
+   36.82,
+   "KE",
+   "",
+   "rap hiphop rnb",
+   102
+  ],
+  [
+   "Rire et Chansons Canulars",
+   "https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS&origine=mytuner",
+   48.85,
+   2.35,
+   "FR",
+   "",
+   "comedy",
+   101
+  ],
+  [
+   "Energy 2000",
+   "https://free.rcast.net/73238",
+   38.46,
+   27.1,
+   "TR",
+   "İzmir",
+   "1980s, 1990s",
+   101
+  ],
+  [
+   "City HipHop R&B",
+   "https://play.global.audio/cityrabhi.aac",
+   42.7,
+   23.32,
+   "BG",
+   "Sofia (stolitsa)",
+   "hiphop r&b",
+   101
+  ],
+  [
+   "Intamixx 80s 90s Radio UK",
+   "https://radio.intamixx.uk:8443/radio2",
+   51.18,
+   -0.31,
+   "GB",
+   "England",
+   "1980s, 1990s",
+   101
+  ],
+  [
+   "Funk the Planet",
+   "https://streaming.live365.com/a01484",
+   34.43,
+   -119.65,
+   "US",
+   "California",
+   "classic hip hop, contemporary r&b",
+   101
+  ],
+  [
+   "538 Radio",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3",
+   52.22,
+   5.18,
+   "NL",
+   "",
+   "",
+   101
+  ],
+  [
+   "SomaFM Left Coast 70s (320k MP3)",
+   "https://ice4.somafm.com/seventies-320-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "easy listening, mellow album rock",
+   100
+  ],
+  [
+   "Radio Digital Malayali",
+   "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
+   11.29,
+   76.24,
+   "IN",
+   "Kerala",
+   "bollywood, hindi",
+   99
+  ],
+  [
+   "RadioTEDU Jazz FLAC",
+   "https://stream.radiotedu.com/cazz-flac",
+   39.93,
+   32.86,
+   "TR",
+   "Ankara",
+   "ankara, flac",
+   99
+  ],
+  [
+   "SmoothJazz.com 128k mp3",
+   "https://smoothjazz.cdnstream1.com/2585_128.mp3",
+   36.6,
+   -121.88,
+   "US",
+   "California",
+   "monterey, smooth jazz",
+   99
+  ],
+  [
+   "Mix2MaxFm",
+   "https://cast3.my-control-panel.com/proxy/mix2maxfm/live",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   99
+  ],
+  [
+   "0R - 90s || 90s Pop, 90s Hits, Eurodance, Hip Hop, R&B, Grun",
+   "https://0nlineradio.radioho.st/0r-90s?ref=radio-browser26",
+   52.56,
+   13.47,
+   "DE",
+   "Nordrhein-Westfalen",
+   "1990s, 1990s pop music",
+   99
+  ],
+  [
+   "j pop tunner",
+   "https://stream3.svrdedicado.org/8064/stream",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   99
+  ],
+  [
+   "Absolute Radio 80s",
+   "https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
+   51.48,
+   0.1,
+   "GB",
+   "England",
+   "1980s",
+   98
+  ],
+  [
+   "Radio Bruno - Made in Italy",
+   "https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio",
+   42.41,
+   12.96,
+   "IT",
+   "",
+   "italian pop",
+   98
+  ],
+  [
+   "Radio Mirchi Lucknow",
+   "https://stream-284.surfernetwork.com/wgaznsmt92quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Z2F6bnNtdDkycXV2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJMTkRwYXZ3OVR1eXhLc2NGbllucG9RIiwiaWF0IjoxNzg0MTkxMjUyLCJleHAiOjE3ODQxOTEzMTJ9.DRVDJc3m4PiAGfCN-9SiCsWcbLpZjtfIxcfUyv68_G4",
+   22.94,
+   82.62,
+   "IN",
+   "",
+   "",
+   98
+  ],
+  [
+   "Darusalam Radio",
+   "https://streams.radio.co/s0975ec186/listen",
+   33.28,
+   44.37,
+   "IQ",
+   "Baghdād",
+   "darusalam, islamic",
+   97
+  ],
+  [
+   "__TECHNO__ by rautemusik.fm",
+   "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser",
+   50.46,
+   8.26,
+   "DE",
+   "Nordrhein-Westfalen",
+   "ambient techno, deep techno",
+   97
+  ],
+  [
+   "70 80",
+   "https://onair18.xdevel.com/proxy/7080it?mp=/stream",
+   45.6,
+   8.91,
+   "IT",
+   "Lombardia",
+   "1970s, 1980s",
+   97
+  ],
+  [
+   "Metal Zone Radio",
+   "https://srv8.ipstm.net:32224/stream",
+   -23.16,
+   -46.75,
+   "BR",
+   "São Paulo",
+   "black metal, death metal",
+   97
+  ],
+  [
+   "Новое Радио",
+   "https://stream.newradio.md/stream",
+   47.41,
+   28.37,
+   "MD",
+   "",
+   "eastern-europe, md",
+   96
+  ],
+  [
+   "Çağrı FM Diyarbakır",
+   "https://anadolu.liderhost.com.tr/8002/stream?/;stream.mp3",
+   37.91,
+   40.18,
+   "TR",
+   "",
+   "",
+   95
+  ],
+  [
+   "101.6 VERTHI Global - Seoul English News & Indie",
+   "https://radio.verthi.me/stream/en-news.aac",
+   37.57,
+   126.98,
+   "KR",
+   "Seoul-teukbyeolsi",
+   "asia, citypop",
+   95
+  ],
+  [
+   "Funky Radio",
+   "https://funkyradio.streamingmedia.it/play.mp3",
+   45.47,
+   9.2,
+   "IT",
+   "Milano",
+   "funky",
+   94
+  ],
+  [
+   "Europa FM",
+   "https://astreaming.edi.ro:8443/EuropaFM_aac",
+   44.43,
+   26.16,
+   "RO",
+   "",
+   "",
+   94
+  ],
+  [
+   "Newstalk Ireland",
+   "https://edge.audioxi.com/NT",
+   52.98,
+   -7.49,
+   "IE",
+   "",
+   "news",
+   94
+  ],
+  [
+   "Radio Maharani",
+   "https://streamasiacdn.atc-labs.com/radiomaharani.aac",
+   28.39,
+   77.31,
+   "IN",
+   "Haryāna",
+   "added by shivam, hindi",
+   94
+  ],
+  [
+   "Quran Radio راديو القرآن - Abdulbasit Abdulsamad - عبدالباسط",
+   "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "islam, quran",
+   93
+  ],
+  [
+   "Radio BOB - Nu Metal (mp3 192)",
+   "https://streams.radiobob.de/numetal/mp3-192/",
+   51.32,
+   9.49,
+   "DE",
+   "",
+   "metal, nu metal",
+   93
+  ],
+  [
+   "106.5 Kiss FM",
+   "https://online.kissfm.ua/KissFM_HD",
+   50.48,
+   30.48,
+   "UA",
+   "Kyiv",
+   "dance, electronic",
+   92
+  ],
+  [
+   "Delta FM",
+   "https://stream.rcs.revma.com/k02rmq48kxcwv",
+   -6.28,
+   106.8,
+   "ID",
+   "Jakarta Raya",
+   "hits",
+   92
+  ],
+  [
+   "Coran القرآن الكريم",
+   "https://webradio1.tda.dz:8001/Coran_64K.mp3",
+   36.72,
+   3.09,
+   "DZ",
+   "",
+   "coran, news",
+   92
+  ],
+  [
+   "Moon Mission",
+   "https://uk5.internet-radio.com/proxy/mmr?mp=/stream",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   92
+  ],
+  [
+   "Radio Veronica",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA",
+   52.3,
+   5.16,
+   "NL",
+   "",
+   "greatest hits, pop rock",
+   91
+  ],
+  [
+   "Soloviev FM",
+   "https://solovievfm.hostingradio.ru/solovievfm32.aacp",
+   55.75,
+   37.62,
+   "RU",
+   "Moskva",
+   "adult, analysis",
+   91
+  ],
+  [
+   "Static – 90s & 2000s Alt Rock",
+   "https://r.bgp.rodeo/listen/static/radio.mp3",
+   47.61,
+   -122.33,
+   "US",
+   "Washington",
+   "2000s, 90s alternative",
+   91
+  ],
+  [
+   "Algérie Internationale الجزائر الدولية",
+   "https://webradio3.tda.dz:8001/Internationale_64K.mp3",
+   36.77,
+   3.06,
+   "DZ",
+   "",
+   "international, local radio",
+   91
+  ],
+  [
+   "NRK P3",
+   "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h",
+   59.91,
+   10.74,
+   "NO",
+   "",
+   "",
+   90
+  ],
+  [
+   "Hayat FM",
+   "https://dc1.serverse.com/proxy/kjxwtpdt/stream",
+   32.0,
+   35.88,
+   "JO",
+   "",
+   "civil, hashemite",
+   90
+  ],
+  [
+   "# TOP 40 DEEJAY CHARTS – CLUB CHARTS NONSTOP - DANCE & DJ MI",
+   "https://breakz-high.rautemusik.fm/?ref=26T40",
+   51.09,
+   6.9,
+   "DE",
+   "",
+   "### top 40 club ###, #dj",
+   90
+  ],
+  [
+   "Radio Transdutor - Underground Electronic Music",
+   "https://server28.srvsh.com.br:9138/",
+   -23.24,
+   -45.98,
+   "BR",
+   "São Paulo",
+   "2000´s vibe, 90s influences",
+   89
+  ],
+  [
+   "Bollywood Gold Revivals",
+   "https://stream.zenolive.com/0xsvm1nr7a5tv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   89
+  ],
+  [
+   "- 0 N - Weihnachten on Radio",
+   "https://0n-weihnachten.radionetz.de/0n-weihnachten.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christliche musik, discofox",
+   89
+  ],
+  [
+   "Cadena SER - Ràdio Barcelona",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
+   41.39,
+   2.17,
+   "ES",
+   "Barcelona [Barcelona]",
+   "entertainment, news",
+   89
+  ],
+  [
+   "Cadena SER Sevilla",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SEVILLA.mp3",
+   37.39,
+   -6.0,
+   "ES",
+   "Sevilla",
+   "local news, news",
+   88
+  ],
+  [
+   "Christmas Vinyl HD Opus",
+   "https://icecast.walmradio.com:8443/christmas_opus",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "christian, christmas",
+   87
+  ],
+  [
+   "CAPITAL 958",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   87
+  ],
+  [
+   "Booty Bay Pirate Radio",
+   "https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3",
+   52.35,
+   4.9,
+   "US",
+   "",
+   "country, electronic",
+   86
+  ],
+  [
+   "Radio Party - Kanał Główny",
+   "https://s2.radioparty.pl:8015/stream?nocache=4171",
+   52.12,
+   20.68,
+   "PL",
+   "",
+   "electronic, party",
+   86
+  ],
+  [
+   "Radio Plus",
+   "https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02",
+   52.24,
+   21.02,
+   "PL",
+   "",
+   "",
+   86
+  ],
+  [
+   "Radio Farda",
+   "https://stream.radiojar.com/cp13r2cpn3quv",
+   22.19,
+   46.41,
+   "UM",
+   "",
+   "",
+   85
+  ],
+  [
+   "RIX FM 106,7",
+   "https://fm01-ice.stream.khz.se/fm01_mp3",
+   59.31,
+   18.06,
+   "SE",
+   "Stockholms län [SE-01]",
+   "pop",
+   85
+  ],
+  [
+   "80s Zoom",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM03AAC226_SC.mp3",
+   51.53,
+   -0.12,
+   "GB",
+   "England",
+   "128 kbit/s, 192kbps",
+   85
+  ],
+  [
+   "LOVETIMES - Romantic Music Hits",
+   "https://c15.radioboss.fm:8152/stream",
+   -23.56,
+   -46.63,
+   "BR",
+   "São Paulo",
+   "adult contemporary, ballads",
+   85
+  ],
+  [
+   "Club Hits 2000s",
+   "https://radio.retrolan.party:8000/radio.mp3",
+   56.3,
+   44.06,
+   "RU",
+   "",
+   "beachclub, club dance",
+   85
+  ],
+  [
+   "Süper FM 99.9",
+   "https://yayin.superfmradyo.com.tr/superfm/stream",
+   37.23,
+   39.77,
+   "TR",
+   "Şanlıurfa",
+   "",
+   85
+  ],
+  [
+   "Afrobeats Gospel Radio",
+   "https://a6.asurahosting.com:8880/radio.mp3",
+   5.03,
+   7.93,
+   "NG",
+   "Akwa Ibom",
+   "african, afro-gospel",
+   84
+  ],
+  [
+   "SENSUAL LOUNGE RADIO",
+   "https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069",
+   43.69,
+   -79.42,
+   "CA",
+   "",
+   "ambient, ambient lounge",
+   84
+  ],
+  [
+   "Gaza Radio 106.3 FM",
+   "https://c2.radioboss.fm:8961/stream",
+   31.51,
+   34.45,
+   "PS",
+   "Gaza",
+   "arabic, news",
+   84
+  ],
+  [
+   "Lounge FM",
+   "https://cast.mediaonline.net.ua/loungefm320",
+   50.17,
+   30.5,
+   "UA",
+   "Kyiv",
+   "chillout, lounge",
+   84
+  ],
+  [
+   "Fun Rádio Vianoce",
+   "https://stream.funradio.sk:8000/xmas128.mp3",
+   48.13,
+   17.11,
+   "SK",
+   "",
+   "christmas, christmas music",
+   84
+  ],
+  [
+   "Radioacktiva (Bogotá) - 97.9 FM - HJJK - PRISA Radio - Bogot",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac",
+   4.66,
+   -74.09,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "97.9 fm, bogotá",
+   84
+  ],
+  [
+   "Вести ФМ",
+   "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_64kbps",
+   54.11,
+   38.14,
+   "RU",
+   "",
+   "",
+   84
+  ],
+  [
+   "Schwarzwaldradio",
+   "https://edge85.streamonkey.net/fho-schwarzwaldradiolive/stream/mp3?aggregator=smk-m3u-mp3",
+   18.81,
+   -38.92,
+   "DE",
+   "Baden-Württemberg",
+   "1960s, 1970s",
+   84
+  ],
+  [
+   "Radio Jamaica 94 FM",
+   "https://stream.zeno.fm/ebqnzkvyv9duv",
+   18.0,
+   -76.8,
+   "JM",
+   "Kingston",
+   "caribbean music, local music",
+   84
+  ],
+  [
+   "BKK.FM",
+   "https://rsas.bkk.fm/radio",
+   13.69,
+   100.61,
+   "TH",
+   "Krung Thep Maha Nakhon",
+   "alternative, alternative rock",
+   83
+  ],
+  [
+   "- TOP 100 - DJ Charts - / - REMIX DEEJAY RADIO - CLUB RADIO ",
+   "https://radio2.breakz.fm/?ref=rb-gpt-t100",
+   52.49,
+   13.47,
+   "DE",
+   "Berlin",
+   "#top100, - dj charts",
+   83
+  ],
+  [
+   "Irie FM",
+   "https://stream.iriefm.net:8008/stream",
+   16.89,
+   -76.89,
+   "JM",
+   "Kingston",
+   "reggae, talk show",
+   83
+  ],
+  [
+   "Oran وهران",
+   "https://webradio2.tda.dz:8001/Oran_64K.mp3",
+   35.7,
+   -0.64,
+   "DZ",
+   "",
+   "local, music",
+   82
+  ],
+  [
+   "Relax FM Smooth Jazz",
+   "https://pub0201.101.ru/stream/trust/mp3/128/31?",
+   55.7,
+   37.62,
+   "RU",
+   "",
+   "jazz, smooth jazz",
+   82
+  ],
+  [
+   "Radio Manele Vechi",
+   "https://mars.streamerr.co/radiomanelevechi",
+   43.96,
+   26.6,
+   "RO",
+   "Mureș",
+   "manele, manele si petrecere",
+   82
+  ],
+  [
+   "HITZ | Malaysia's #1 Hit Music Station - All the hitz, all t",
+   "https://stream.rcs.revma.com/488kt4sbv4uvv",
+   3.03,
+   101.7,
+   "MY",
+   "",
+   "",
+   81
+  ],
+  [
+   "Zitouna Zitouna FM",
+   "https://radio.radiotunisienne.tn/radiozaitouna",
+   35.01,
+   9.71,
+   "TN",
+   "",
+   "coran, religion",
+   81
+  ],
+  [
+   "Deutschlandfunk Nova | DLF | MP3 128k",
+   "https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   81
+  ],
+  [
+   "Radio Foorti",
+   "https://radiofoorti.fm/api/stream",
+   23.68,
+   90.42,
+   "BD",
+   "Dhaka",
+   "pop",
+   81
+  ],
+  [
+   "Armin van Buuren (Record)",
+   "https://radiorecord.hostingradio.ru/armin96.aacp",
+   55.72,
+   37.55,
+   "RU",
+   "Moskva",
+   "club dance electronic house trance, ",
+   81
+  ],
+  [
+   "Radio Sei",
+   "https://icecast.ithost.it/radiosei.ogg",
+   41.92,
+   12.48,
+   "IT",
+   "",
+   "calcio, lazio",
+   81
+  ],
+  [
+   "Radio Plus Mauritius",
+   "https://stream.radioplus.mu:8000/radio.mp3",
+   -20.17,
+   57.5,
+   "MU",
+   "",
+   "music, news",
+   80
+  ],
+  [
+   "1000 Christmas",
+   "https://ais-edge147-dal03.cdnstream.com/2553_128.mp3",
+   37.27,
+   -120.31,
+   "US",
+   "California",
+   "christian, christmas",
+   79
+  ],
+  [
+   "#TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ ",
+   "https://breakz-high.rautemusik.fm/stream.mp3?ref=DJCHARTSRB",
+   49.99,
+   8.64,
+   "DE",
+   "",
+   "#80, #top200",
+   79
+  ],
+  [
+   "Kerstradio.nl",
+   "https://mediacp.audiostreamen.nl:8168/stream",
+   52.2,
+   5.41,
+   "NL",
+   "",
+   "",
+   78
+  ],
+  [
+   "BBC Pashto",
+   "https://stream.live.vc.bbcmedia.co.uk/bbc_pashto_radio",
+   33.94,
+   67.71,
+   "AF",
+   "",
+   "af, afghanistan",
+   78
+  ],
+  [
+   "SWR dasding",
+   "https://liveradio.swr.de/d9zadj3/dasding/",
+   48.76,
+   8.24,
+   "DE",
+   "Baden-Württemberg",
+   "ard, pop",
+   78
+  ],
+  [
+   "Nogoum FM Mix",
+   "https://stream.zeno.fm/0ms1g2tgr18uv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   78
+  ],
+  [
+   "SomaFM Groove Salad (128k AAC)",
+   "https://ice6.somafm.com/groovesalad-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, chillout",
+   78
+  ],
+  [
+   "Indie X FM",
+   "https://kathy.torontocast.com:2695/stream",
+   34.06,
+   -118.26,
+   "US",
+   "California",
+   "alternative rock, alternative wave",
+   78
+  ],
+  [
+   "Radio Mirchi Bay Area",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SFO_HIN_PSTAAC.aac",
+   37.33,
+   -121.91,
+   "US",
+   "",
+   "bollywood, hindi",
+   77
+  ],
+  [
+   "Technolovers ELECTRO HOUSE",
+   "https://stream.technolovers.fm/electro-house?ref=radiobrowser",
+   51.24,
+   7.24,
+   "DE",
+   "Nordrhein-Westfalen",
+   "club dance, dance",
+   77
+  ],
+  [
+   "Radio Campursari Yogyakarta",
+   "https://a8.siar.us/listen/campursari/stream",
+   -7.92,
+   110.33,
+   "ID",
+   "Yogyakarta",
+   "",
+   77
+  ],
+  [
+   "Petőfi Rádió",
+   "https://mr-stream.connectmedia.hu/4738/mr2.mp3",
+   47.49,
+   19.05,
+   "HU",
+   "",
+   "",
+   76
+  ],
+  [
+   "Lounge.FM - 100% Austria",
+   "https://s35.derstream.net/100austria.mp3",
+   48.2,
+   16.36,
+   "AT",
+   "Wien",
+   "downtempo, easy listening",
+   76
+  ],
+  [
+   "Energy Bern (NRJ)",
+   "https://energybern.ice.infomaniak.ch/energybern-high.mp3",
+   46.95,
+   7.45,
+   "CH",
+   "Berne",
+   "mainstream, news",
+   76
+  ],
+  [
+   "SomaFM Department Store Christmas",
+   "https://ice2.somafm.com/deptstore-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "christmas",
+   76
+  ],
+  [
+   "Radio España",
+   "https://stream.zeno.fm/7ywx2u45vv8uv",
+   40.38,
+   -3.7,
+   "ES",
+   "Madrid",
+   "información, information",
+   76
+  ],
+  [
+   "M Radio Giải Trí Việt Nam",
+   "https://stream-37.zeno.fm/4q7y9hvkp2zuv",
+   14.06,
+   108.28,
+   "VN",
+   "",
+   "rest-asia, vietnam",
+   76
+  ],
+  [
+   "Rock FM 96.9",
+   "https://az10.yesstreaming.net:8060/radio.mp3",
+   37.97,
+   23.73,
+   "GR",
+   "",
+   "alternative rock, classic rock",
+   76
+  ],
+  [
+   "Radio Rebelde 1180 AM",
+   "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/kHKL7tWd",
+   23.11,
+   -82.38,
+   "CU",
+   "La Habana",
+   "1180 am, 5025 khz",
+   76
+  ],
+  [
+   "SWR1 BW neu (2021.12) 128k mp3",
+   "https://liveradio.swr.de/sw282p3/swr1bw/play.mp3",
+   48.78,
+   9.17,
+   "DE",
+   "Baden-Württemberg",
+   "all",
+   76
+  ],
+  [
+   "KAN Gimel כאן גימל",
+   "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3",
+   32.16,
+   35.03,
+   "IL",
+   "",
+   "",
+   76
+  ],
+  [
+   "Народное Радио",
+   "https://live.novoeradio.by:444/live/narodnoeradio_aac128/icecast.audio",
+   53.91,
+   27.54,
+   "BY",
+   "Gorod Minsk",
+   "pop",
+   75
+  ],
+  [
+   "Iran Radio English",
+   "https://live.iranradio.ir:8000/live-en.mp3",
+   35.68,
+   51.39,
+   "IR",
+   "Tehrān",
+   "iranian music, islam",
+   75
+  ],
+  [
+   "SomaFM Drone Zone (128k MP3)",
+   "https://ice6.somafm.com/dronezone-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, atmospheric",
+   75
+  ],
+  [
+   "0R - BACH - CLASSICAL || Classical, Baroque, Orchestra, Pian",
+   "https://0nlineradio.radioho.st/0r-bach?ref=radio-browser26",
+   50.92,
+   7.01,
+   "DE",
+   "Nordrhein-Westfalen",
+   "bach, chamber",
+   75
+  ],
+  [
+   "AFN 360 Tokyo",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   75
+  ],
+  [
+   "M80 Rádio – Ballads",
+   "https://stream-icy.bauermedia.pt/m80ballads.aac",
+   38.71,
+   -9.14,
+   "PT",
+   "Lisboa",
+   "1970s, 1980s",
+   74
+  ],
+  [
+   "Talk Radio",
+   "https://talk.live.stream.broadcasting.news/stream-mp3",
+   51.5,
+   -0.11,
+   "GB",
+   "London, City of",
+   "news, talk",
+   74
+  ],
+  [
+   "RADIO UNAM (FM): Experiencia Sonora",
+   "https://tv.radiohosting.online:9484/stream",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "96.1 fm, américa",
+   74
+  ],
+  [
+   "Suara Soneta",
+   "https://a2.siar.us//listen//suarasoneta//radio.mp3",
+   -8.22,
+   114.37,
+   "ID",
+   "Jawa Timur",
+   "dangdut, melayu",
+   74
+  ],
+  [
+   "98.4 베르디 뉴스 - VERTHI News Seoul",
+   "https://radio.verthi.me/stream/kr-news.aac",
+   37.57,
+   126.98,
+   "KR",
+   "Seoul-teukbyeolsi",
+   "briefing, economy",
+   74
+  ],
+  [
+   "SomaFM DEF CON Radio (128k AAC)",
+   "https://ice6.somafm.com/defcon-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, chill",
+   74
+  ],
+  [
+   "0R - 80s || 80s Pop, 80s Hits, Synthpop, New Wave, Dance, Di",
+   "https://0nlineradio.radioho.st/0r-80s?ref=radio-browser26",
+   51.15,
+   6.71,
+   "DE",
+   "Nordrhein-Westfalen",
+   "1980s, classic hits",
+   74
+  ],
+  [
+   "Colombia Salsa Dura",
+   "https://play10.tikast.com/proxy/colsalsadura?mp=/stream",
+   5.05,
+   -75.51,
+   "CO",
+   "Caldas",
+   "bomba, fania",
+   73
+  ],
+  [
+   "Deutschlandfunk | DLF | AAC 96k",
+   "https://st01.sslstream.dlf.de/dlf/01/mid/aac/stream.aac?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   73
+  ],
+  [
+   "Hawaha Betary - راديو هواها بيطري",
+   "https://s44.myradiostream.com/9204/listen.mp3",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   73
+  ],
+  [
+   "ORF Radio Oberösterreich | HQ",
+   "https://orf-live.ors-shoutcast.at/ooe-q2a",
+   48.3,
+   14.3,
+   "AT",
+   "Oberösterreich",
+   "orf",
+   73
+  ],
+  [
+   "Urbano 106 - 105.9 FM - San José, Costa Rica",
+   "https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1",
+   9.93,
+   -84.08,
+   "CR",
+   "San José",
+   "105.9 fm, américa",
+   73
+  ],
+  [
+   "Radyo İlahi",
+   "https://anadolu.liderhost.com.tr:10994/;",
+   41.12,
+   28.81,
+   "TR",
+   "İstanbul",
+   "islami",
+   73
+  ],
+  [
+   "Pew Hits Desi",
+   "https://pewhits.duckdns.org/stream/pewhitsdesi",
+   19.07,
+   72.86,
+   "IN",
+   "Mahārāshtra",
+   "bollywood",
+   73
+  ],
+  [
+   "Radio Exitosa",
+   "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561",
+   -6.77,
+   -79.84,
+   "PE",
+   "Lima",
+   "news, noticias",
+   72
+  ],
+  [
+   "Cumbia Total (iHeart Radio) - Online - ACIR Online / iHeart ",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR40_S01AAC.aac",
+   19.44,
+   -99.14,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   72
+  ],
+  [
+   "Al-bilad Radio/Yaqoubi",
+   "https://streamer.radio.co/sb38bf6e66/listen",
+   33.3,
+   44.4,
+   "IQ",
+   "Baghdād",
+   "al-bilad radio, baghdad",
+   72
+  ],
+  [
+   "Galgalatz",
+   "https://glzwizzlv.bynetcdn.com/glglz_mp3?awCollectionId=misc&awEpisodeId=glglz",
+   31.97,
+   34.8,
+   "IL",
+   "",
+   "",
+   71
+  ],
+  [
+   "Chaine 2 القناة الثانية",
+   "https://webradio2.tda.dz:8001/Chaine2_64K.mp3",
+   36.78,
+   3.05,
+   "DZ",
+   "",
+   "local, music",
+   71
+  ],
+  [
+   "Babylon FM",
+   "https://eu7.fastcast4u.com/proxy/babylonarabia?mp=%2F1",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "iq, iraq",
+   71
+  ],
+  [
+   "Radio ROCKS Kyiv 103.6FM HD",
+   "https://online.radioroks.ua/RadioROKS_HD",
+   50.48,
+   30.48,
+   "UA",
+   "Kyiv",
+   "classic rock, heavy metal",
+   71
+  ],
+  [
+   "Radio of Russia - Moscow",
+   "https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps",
+   55.75,
+   37.62,
+   "RU",
+   "Moskva",
+   "news talk",
+   71
+  ],
+  [
+   "Quran Radio راديو القرآن - Muhammad Al-Minshawi محمد صديق ال",
+   "https://radio.mp3islam.com/listen/minshawi/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "islam, islamic",
+   71
+  ],
+  [
+   "WARNA 942",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   71
+  ],
+  [
+   "FG Classics",
+   "https://stream.rcs.revma.com/wknqhm4yuchvv?CAID=202605180046506038991434",
+   48.86,
+   2.36,
+   "FR",
+   "",
+   "dance, house",
+   70
+  ],
+  [
+   "HARMAN BEASTS",
+   "https://stream.zeno.fm/jmi0hwxrgmauv",
+   20.68,
+   78.04,
+   "IN",
+   "",
+   "hindi bollywood",
+   70
+  ],
+  [
+   "SomaFM Metal Detector (128k AAC)",
+   "https://ice4.somafm.com/metal-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "black metal, doom metal",
+   70
+  ],
+  [
+   "HEY RADYO",
+   "https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128",
+   38.41,
+   27.15,
+   "TR",
+   "İzmir",
+   "turkish music, turkish pop",
+   70
+  ],
+  [
+   "RAC105",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC105.mp3",
+   41.39,
+   2.15,
+   "ES",
+   "Catalunya [Cataluña]",
+   "pop",
+   70
+  ],
+  [
+   "Radio Nagpur Live",
+   "https://a6.asurahosting.com:8360/radio.mp3",
+   21.15,
+   79.08,
+   "IN",
+   "Mahārāshtra",
+   "nagpur",
+   70
+  ],
+  [
+   "Radio Sholawat",
+   "https://stream.zeno.fm/us5bsznu3rptv",
+   -7.43,
+   112.7,
+   "ID",
+   "Jawa Timur",
+   "religious, sholawat",
+   70
+  ],
+  [
+   "Olímpica Stereo(Bogotá)",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac",
+   4.66,
+   -74.08,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "",
+   70
+  ],
+  [
+   "Kurdistan24",
+   "https://streams.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf?referer=onlinetingfm",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "",
+   70
+  ],
+  [
+   "Canal Sur Radio Andalucía",
+   "https://rtva-live-radio.flumotion.com/rtva/csr.mp3",
+   37.41,
+   -6.0,
+   "ES",
+   "Andalucía",
+   "local news, talk",
+   70
+  ],
+  [
+   "Radio Annur",
+   "https://listen.radioannurmainj.my/proxy/radioannur/stream",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   70
+  ],
+  [
+   "Ethio FM 107.8",
+   "https://stream.zeno.fm/72y045deqeruv",
+   9.02,
+   38.78,
+   "ET",
+   "",
+   "public radio",
+   69
+  ],
+  [
+   "Radio Sehara",
+   "https://cast.name.ba:8000/;",
+   43.86,
+   18.41,
+   "BA",
+   "Federacija Bosne i Hercegovine",
+   "bosnia, folk",
+   69
+  ],
+  [
+   "RADIO DIMENSIONE RELAX",
+   "https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3",
+   41.77,
+   12.43,
+   "IT",
+   "",
+   "ambient, ambient and relaxation musi",
+   69
+  ],
+  [
+   "WALM - Old Time Radio Opus",
+   "https://icecast.walmradio.com:8443/otr_opus",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "78, 78-rpm",
+   68
+  ],
+  [
+   "Maura ✨ ( AR )",
+   "https://stream.zeno.fm/fpasc3up26ptv",
+   24.21,
+   46.58,
+   "SA",
+   "Ar Riyāḑ",
+   "arab music, egyptian songs",
+   68
+  ],
+  [
+   "Radio Paradise Main Mix 320k AAC",
+   "https://stream.radioparadise.com/ti-main-320",
+   40.79,
+   -124.18,
+   "US",
+   "California",
+   "california, eclectic",
+   68
+  ],
+  [
+   "RedFlow",
+   "https://stream.fixupcare.com/live.mp3",
+   21.17,
+   72.96,
+   "IN",
+   "Gujarāt",
+   "jazz, pop",
+   68
+  ],
+  [
+   "Los 40 classic",
+   "https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3",
+   40.41,
+   -3.7,
+   "ES",
+   "Madrid",
+   "classic hits",
+   68
+  ],
+  [
+   "M Radio 105.5 FM",
+   "https://usa13.fastcast4u.com/proxy/mradio02?mp=%2F1",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "iq, iraq",
+   68
+  ],
+  [
+   "Klassik Radio Movie",
+   "https://live.streams.klassikradio.de/klassikradio-movie",
+   48.35,
+   10.89,
+   "DE",
+   "",
+   "movie soundtracks, soundtracks",
+   68
+  ],
+  [
+   "Nogoum Mix 320",
+   "https://stream.zeno.fm/cqd6hz68m98uv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   68
+  ],
+  [
+   "tabeb radio| راديو طبيب",
+   "https://stream.zeno.fm/z6exeh5qc0hvv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   68
+  ],
+  [
+   "UNIVERSAL Ciudad de México - 88.1 FM - XHRED-FM - Grupo Radi",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "88.1, 88.1 fm",
+   68
+  ],
+  [
+   "HPR1: Traditional Classic Country",
+   "https://us2.maindigitalstream.com/ssl/7713",
+   36.65,
+   -93.22,
+   "US",
+   "",
+   "country",
+   68
+  ],
+  [
+   "WAMU American University Radio",
+   "https://wamu.cdnstream1.com/wamu.mp3",
+   38.94,
+   -77.09,
+   "US",
+   "District of Columbia",
+   "news, public",
+   67
+  ],
+  [
+   "104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul",
+   "https://radio.verthi.me/stream/kr-music.aac",
+   37.57,
+   126.98,
+   "KR",
+   "Seoul-teukbyeolsi",
+   "acoustic, chill",
+   67
+  ],
+  [
+   "YleX",
+   "https://icecast.live.yle.fi/radio/YleX/icecast.audio",
+   59.95,
+   24.91,
+   "FI",
+   "",
+   "pop",
+   67
+  ],
+  [
+   "Nordic Chillout Radio",
+   "https://play.radioking.io/nordic-chillout-radio/736489",
+   56.81,
+   24.16,
+   "LV",
+   "Rīga",
+   "chillout, downtempo",
+   66
+  ],
+  [
+   "Dhaka FM",
+   "https://play.dhakafm904.com/;",
+   23.71,
+   90.11,
+   "BD",
+   "Dhaka",
+   "hit, pop",
+   66
+  ],
+  [
+   "HearMe - Classic Hard Rock",
+   "https://radio.hearme.fm:8250/stream",
+   53.54,
+   -1.05,
+   "GB",
+   "",
+   "classic hard rock",
+   66
+  ],
+  [
+   "WREK Atlanta 91.1",
+   "https://streaming.wrek.org/main/320kb.mp3",
+   33.78,
+   -84.4,
+   "US",
+   "Georgia",
+   "variety",
+   66
+  ],
+  [
+   "El Fonógrafo, Música las 24 horas (elfonografo.mx) - Online ",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AM_SC",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "ciudad de mexico, ciudad de méxico",
+   66
+  ],
+  [
+   "Aivox",
+   "https://usa14.fastcast4u.com/proxy/aivox?mp=/1",
+   24.88,
+   78.16,
+   "IN",
+   "Delhi",
+   "bollywood, hindi bollywood",
+   66
+  ],
+  [
+   "Constantine قسنطينة",
+   "https://webradio3.tda.dz:8001/Constantine_64K.mp3",
+   36.36,
+   6.61,
+   "DZ",
+   "",
+   "local, music",
+   66
+  ],
+  [
+   "Tizi Ouzou تيزي وزو",
+   "https://webradio2.tda.dz:8001/TiziOuzou_64K.mp3",
+   36.71,
+   4.05,
+   "DZ",
+   "",
+   "local, music",
+   65
+  ],
+  [
+   "neverland",
+   "https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY",
+   -36.38,
+   -61.7,
+   "AR",
+   "",
+   "anime, anime radio",
+   65
+  ],
+  [
+   "SWR Aktuell",
+   "https://liveradio.swr.de/sw282p3/swraktuell/play.aac",
+   48.79,
+   9.2,
+   "DE",
+   "",
+   "info",
+   65
+  ],
+  [
+   "RTS 92.5 RSI",
+   "https://10gb1.acangroup.org:8000/rsi",
+   14.71,
+   -17.46,
+   "SN",
+   "",
+   "",
+   65
+  ],
+  [
+   "Rock Antenne Bayern",
+   "https://stream.rockantenne.bayern/rockantenne-bayern/stream/mp3",
+   48.22,
+   11.67,
+   "DE",
+   "Bayern",
+   "heavy metal, rock",
+   65
+  ],
+  [
+   "Almunir Radio – Tripoli",
+   "https://live.munir.ly/proxy/almunirtip/stream",
+   32.89,
+   13.18,
+   "LY",
+   "",
+   "quran, religious",
+   65
+  ],
+  [
+   "A f R o 505 / By _MX2",
+   "https://stream.zeno.fm/7wozjkc8x0vvv",
+   24.5,
+   46.69,
+   "SA",
+   "Ar Riyāḑ",
+   "الموسيقى العربية, طرب",
+   65
+  ],
+  [
+   "Annaba عنابة",
+   "https://webradio1.tda.dz:8001/Annaba_64K.mp3",
+   36.88,
+   7.74,
+   "DZ",
+   "Annaba",
+   "local radio, news",
+   65
+  ],
+  [
+   "Radio Mast Marathi",
+   "https://stream.zeno.fm/8fqvoovoiwtuv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   64
+  ],
+  [
+   "Radio Paradise Serenity - FLAC",
+   "https://audio-geo.radioparadise.com/chan/42/x/4254/4/b/4254-0.flac?ngsw-bypass=true",
+   37.91,
+   -99.01,
+   "US",
+   "",
+   "ambiant, concentration",
+   64
+  ],
+  [
+   "Radio 24",
+   "https://stream.streambase.ch/radio24/mp3-192/direct/",
+   47.37,
+   8.54,
+   "CH",
+   "Zürich",
+   "classic rock, easy listening",
+   64
+  ],
+  [
+   "Absolut Relax",
+   "https://edge19.live-sm.absolutradio.de/absolut-relax/stream/aacp",
+   48.25,
+   11.64,
+   "DE",
+   "",
+   "relax",
+   63
+  ],
+  [
+   "Radio Marca Madrid",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
+   40.42,
+   -3.69,
+   "ES",
+   "Madrid",
+   "sports",
+   63
+  ],
+  [
+   "Sooriyan Fm Sri Lanka",
+   "https://radio.lotustechnologieslk.net:8006/",
+   6.93,
+   79.84,
+   "LK",
+   "Colombo",
+   "jazz, news",
+   63
+  ],
+  [
+   "Shakthi Fm",
+   "https://mbc.thestreamtech.com:8086/stream",
+   6.88,
+   79.92,
+   "LK",
+   "Colombo",
+   "local news, music",
+   63
+  ],
+  [
+   "Mettaswara Dangdut",
+   "https://mettaswara.com:8700/d4d",
+   -6.58,
+   106.93,
+   "ID",
+   "",
+   "",
+   63
+  ],
+  [
+   "## CLUB CHARTS - TOP 100 CLUB CHARTS - DJ CHARTS - CLUBBING ",
+   "https://breakz-2012-high.rautemusik.fm/?ref=rb-clubcharts26",
+   52.52,
+   13.35,
+   "DE",
+   "Berlin",
+   "#, #edm",
+   63
+  ],
+  [
+   "ROKit Radio : British Comedy 1",
+   "https://streaming04.liveboxstream.uk/proxy/roksta14/stream",
+   51.51,
+   -0.12,
+   "GB",
+   "England",
+   "comedy, old time radio",
+   62
+  ],
+  [
+   "Breaking Bass Air",
+   "https://aircast.breaking-bass.ru:8443/air",
+   48.49,
+   135.1,
+   "RU",
+   "Habarovskij kraj",
+   "atmospheric, darkstep",
+   62
+  ],
+  [
+   "- 0 N - 60s on Radio",
+   "https://0n-60s.radionetz.de/0n-60s.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1960s, funk",
+   62
+  ],
+  [
+   "NPO Radio 1",
+   "https://icecast.omroep.nl/radio1-sb-aac",
+   52.24,
+   5.17,
+   "NL",
+   "Noord-Holland",
+   "international news, interviews",
+   62
+  ],
+  [
+   "Homeboyz Radio",
+   "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   62
+  ],
+  [
+   "KJazz 88.1 HD2 The Bebop Channel",
+   "https://streaming.live365.com/a45189_2",
+   37.81,
+   -122.29,
+   "US",
+   "California",
+   "bebop, jazz",
+   62
+  ],
+  [
+   "Radio Red Phuket",
+   "https://stream.chiliradio.app/radiored",
+   7.54,
+   99.06,
+   "TH",
+   "Phuket",
+   "afro-pop, dance",
+   62
+  ],
+  [
+   "JOE Christmas",
+   "https://audio-streaming.joe.be/joe-christmas.aac",
+   50.93,
+   5.34,
+   "BE",
+   "Limburg",
+   "hits, kerstliedjes",
+   61
+  ],
+  [
+   "Radio MPSepang",
+   "https://listen.radioking.com/radio/668203/stream/732199",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   61
+  ],
+  [
+   "ISEKOI Radio | Chill Zone",
+   "https://public.isekoi-radio.com/listen/chill/radio.mp3",
+   50.63,
+   3.07,
+   "FR",
+   "Aveyron",
+   "chill, chillout",
+   61
+  ],
+  [
+   "1st Greek Jazz FLAC Radio AAC+",
+   "https://stream.newageradio.gr/listen/jazz/radio.aac",
+   38.06,
+   23.74,
+   "GR",
+   "Attikí",
+   "blues, classic jazz",
+   60
+  ],
+  [
+   "La salsa cubana",
+   "https://stream.zeno.fm/uf2r0d5ny39uv",
+   26.59,
+   -81.63,
+   "CU",
+   "",
+   "reggeton",
+   60
+  ],
+  [
+   "Exclusively Pink Floyd - HITS",
+   "https://streaming.exclusive.radio/er-app/pinkfloydhits/icecast.audio",
+   25.06,
+   55.21,
+   "AE",
+   "Dubayy",
+   "progressive rock",
+   60
+  ],
+  [
+   "_MX2✨",
+   "https://stream.zeno.fm/66gp9qukxaquv",
+   24.69,
+   46.71,
+   "SA",
+   "Ar Riyāḑ",
+   "classic, foreign languages",
+   60
+  ],
+  [
+   "Zaman FM زمان",
+   "https://webradio2.tda.dz:8001/Zamen_64K.mp3",
+   36.78,
+   3.05,
+   "DZ",
+   "",
+   "local, music",
+   60
+  ],
+  [
+   "Radio Gachsaran",
+   "https://radio.gachsaran.org/gach",
+   30.15,
+   53.61,
+   "IR",
+   "Kohgīlūyeh va Bowyer Aḩmad",
+   "",
+   60
+  ],
+  [
+   "عظمها وافي و غاربها طويل",
+   "https://stream.zeno.fm/9i7dabxxfwsuv",
+   24.56,
+   46.71,
+   "SA",
+   "Ar Riyāḑ",
+   "arabic songs",
+   59
+  ],
+  [
+   "Positividade FM",
+   "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC",
+   -22.97,
+   -43.37,
+   "BR",
+   "Rio de Janeiro",
+   "adult contemporary, música pop",
+   59
+  ],
+  [
+   "Radio Slovensko",
+   "https://icecast.stv.livebox.sk/slovensko_128.mp3",
+   48.15,
+   17.11,
+   "SK",
+   "",
+   "",
+   59
+  ],
+  [
+   "Parzink",
+   "https://a1.asurahosting.com/listen/parzink/radio.mp3",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "iq, iraq",
+   59
+  ],
+  [
+   "Radio Sotak",
+   "https://radio.radiosotak.com/sotak_128",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   59
+  ],
+  [
+   "AURAL RADIO KERALA",
+   "https://live.auralradiokerala.in/auralradio/mp3",
+   10.68,
+   76.14,
+   "IN",
+   "Kerala",
+   "hits, jass",
+   59
+  ],
+  [
+   "Sputnik Arabic",
+   "https://icecast-rian.cdnvideo.ru/voicearb",
+   55.75,
+   37.64,
+   "RU",
+   "",
+   "",
+   58
+  ],
+  [
+   "Rádio Melodia 97.5 FM",
+   "https://26573.live.streamtheworld.com/MELODIAFMAAC.aac?1771864900231",
+   -22.56,
+   -42.63,
+   "BR",
+   "Rio de Janeiro",
+   "gospel",
+   58
+  ],
+  [
+   "Radio Aktual",
+   "https://live.radio.si/Aktual",
+   46.24,
+   15.27,
+   "SI",
+   "",
+   "balkan, bosnian",
+   58
+  ],
+  [
+   "Radio S Narodni",
+   "https://stream.radios.rs:9016/;*.mp3",
+   44.8,
+   20.45,
+   "RS",
+   "",
+   "",
+   58
+  ],
+  [
+   "Christmas Weihnachten",
+   "https://christmasweihnachten.stream.laut.fm/christmasweihnachten",
+   51.17,
+   10.45,
+   "DE",
+   "",
+   "",
+   58
+  ],
+  [
+   "SmoothJazz.com 64k aac+",
+   "https://smoothjazz.cdnstream1.com/2585_64.aac",
+   36.6,
+   -121.88,
+   "US",
+   "California",
+   "monterey, smooth jazz",
+   58
+  ],
+  [
+   "Radio Bielsko",
+   "https://stream.rcs.revma.com/062uq3z3kwzuv",
+   49.83,
+   19.05,
+   "PL",
+   "",
+   "dance, local news",
+   58
+  ],
+  [
+   "Ibiza X Radio",
+   "https://stream.radiojar.com/p1f2vpv37reuv",
+   38.92,
+   1.38,
+   "ES",
+   "",
+   "dance, dance anthems",
+   58
+  ],
+  [
+   "Wonder 80's Flashback",
+   "https://80.streeemer.com/listen/80s/radio.aac",
+   19.45,
+   -99.15,
+   "MX",
+   "Ciudad de México",
+   "1980s, 80s en español",
+   58
+  ],
+  [
+   "Kiss FM Poland",
+   "https://streaming.g-news.pl:8090/kissfm",
+   52.23,
+   21.01,
+   "PL",
+   "",
+   "dance, hits",
+   57
+  ],
+  [
+   "Heart FM Turkiye",
+   "https://live.heartfm.com.tr/listen/heart_fm/128.aac",
+   39.9,
+   32.87,
+   "TR",
+   "Ankara",
+   "",
+   57
+  ],
+  [
+   "Radio Złote Przeboje Wrocław",
+   "https://radiostream.pl/tuba9-1.mp3",
+   51.11,
+   17.03,
+   "PL",
+   "",
+   "classic hits, classic rock",
+   57
+  ],
+  [
+   "HardBestFM-Hardcore",
+   "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
+   21.93,
+   110.85,
+   "CN",
+   "",
+   "hardcore, hardstyle",
+   57
+  ],
+  [
+   "egoFM Bayern",
+   "https://cast.egofm.de/egofm.mp3?ar-distributor=radio-browser",
+   48.18,
+   11.59,
+   "DE",
+   "Bayern",
+   "alternativer radiosender, munich",
+   57
+  ],
+  [
+   "Nogoum Mix 256",
+   "https://stream.zeno.fm/qb1zvsykm98uv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   57
+  ],
+  [
+   "ThobelaFM",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac",
+   -23.87,
+   29.43,
+   "ZA",
+   "",
+   "",
+   57
+  ],
+  [
+   "SomaFM Deep Space One (128k MP3)",
+   "https://ice4.somafm.com/deepspaceone-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, electronic",
+   57
+  ],
+  [
+   "P4 Norge (AAC HQ)",
+   "https://p4.p4groupaudio.com/P04_AH",
+   61.12,
+   10.46,
+   "NO",
+   "Innlandet",
+   "hits, news",
+   56
+  ],
+  [
+   "LOS40 Colombia",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac",
+   4.66,
+   -74.08,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "bogotá, colombia",
+   56
+  ],
+  [
+   "Jeddah",
+   "https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/cee738f00_WithoutLoveWhatsLife_.mp3",
+   21.49,
+   39.19,
+   "SA",
+   "",
+   "others, pop.rock.jazz",
+   56
+  ],
+  [
+   "Vanilla",
+   "https://play.global.audio/vanillahi.aac",
+   42.7,
+   23.32,
+   "BG",
+   "Sofia (stolitsa)",
+   "chill out",
+   56
+  ],
+  [
+   "Radio Paradise Mellow Mix FLAC",
+   "https://stream.radioparadise.com/mellow-flac",
+   40.79,
+   -124.18,
+   "US",
+   "California",
+   "alternative, california",
+   56
+  ],
+  [
+   "Outlaw Country Radio",
+   "https://usa17.fastcast4u.com/proxy/kievradio?mp=%2F1",
+   38.91,
+   -77.04,
+   "US",
+   "Washington",
+   "country, united states",
+   56
+  ],
+  [
+   "Quran Radio راديو القرآن - Kuwait الكويت",
+   "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "egypt, islam",
+   56
+  ],
+  [
+   "asmaaxx/ʙʏ _MX2",
+   "https://stream.zeno.fm/nkukhjz4vgtuv",
+   24.68,
+   46.72,
+   "SA",
+   "Ar Riyāḑ",
+   "classic country, classic soul",
+   56
+  ],
+  [
+   "93.5 jamshedpur",
+   "https://stream-281.surfernetwork.com/9phrkb1e3v8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cGhya2IxZTN2OHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJIc2hqLVN5dVJoMm5ZZ0Fvbi1Fbm13IiwiaWF0IjoxNzkzMTE2MDcxLCJleHAiOjE3OTMxMTYxMzF9.NyLqCeI1zRJzbG5WcSSBHDNUC07p0mSR-O9hsmopGUk",
+   22.79,
+   86.17,
+   "IN",
+   "Jhārkhand",
+   "high energy, rock",
+   56
+  ],
+  [
+   "CHRISTMAS PIANO by Epic Piano",
+   "https://stream.epic-piano.com/christmas-piano?ref=radiobrowser",
+   50.91,
+   8.26,
+   "DE",
+   "",
+   "christian, christmas",
+   56
+  ],
+  [
+   "Ain FM",
+   "https://radio.ainfm.site/ainfm",
+   31.95,
+   35.94,
+   "JO",
+   "Al ‘A̅şimah",
+   "",
+   55
+  ],
+  [
+   "Radio Gyansthali 89.6 FM",
+   "https://streamasiacdn.atc-labs.com/gyansthali.aac",
+   27.13,
+   81.96,
+   "IN",
+   "Uttar Pradesh",
+   "added by shivam, bollywood",
+   55
+  ],
+  [
+   "Muziekknallers",
+   "https://server-28.stream-server.nl/stream/RadioHitgolficeCast",
+   69.16,
+   93.28,
+   "NE",
+   "",
+   "1980s, piratenhits",
+   55
+  ],
+  [
+   "NRJ",
+   "https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
+   60.17,
+   24.94,
+   "FI",
+   "Uusimaa",
+   "pop",
+   55
+  ],
+  [
+   "GOLD 905",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   55
+  ],
+  [
+   "Arab Mix Drama 256",
+   "https://stream.zeno.fm/opiql9xeo7etv",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   55
+  ],
+  [
+   "江苏经典流行音乐广播",
+   "https://lhttp.qtfm.cn/live/4938/64k.mp3",
+   32.04,
+   118.78,
+   "CN",
+   "Jiangsu Sheng",
+   "chinese pop",
+   55
+  ],
+  [
+   "Pure Ibiza Radio",
+   "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio",
+   38.91,
+   1.42,
+   "ES",
+   "Illes Balears [Islas Baleares]",
+   "dance, electronic music",
+   55
+  ],
+  [
+   "Nrk P1 Stor-Oslo",
+   "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_mp3_h",
+   59.91,
+   10.81,
+   "NO",
+   "Oslo",
+   "",
+   55
+  ],
+  [
+   "راديو الشيخ محمد المقرمي إذاعة (هندسة القلوب)",
+   "https://s1.reliastream.com/proxy/almaqrami?mp=/stream",
+   13.14,
+   44.0,
+   "YE",
+   "",
+   "",
+   55
+  ],
+  [
+   "Love 92.1",
+   "https://stream.zeno.fm/skbas6cdawctv",
+   40.75,
+   -73.99,
+   "US",
+   "New York",
+   "britney spears, classic hits",
+   54
+  ],
+  [
+   "Classical California KDFC AAC",
+   "https://15233.live.streamtheworld.com/KDFCFMAAC96_SC",
+   37.78,
+   -122.42,
+   "US",
+   "California",
+   "classical, opera",
+   54
+  ],
+  [
+   "106.3 fm.az",
+   "https://audiostr.atv.az/106.3fm",
+   40.38,
+   49.81,
+   "AZ",
+   "Bakı",
+   "folk, national",
+   54
+  ],
+  [
+   "80s 90s Absolute Hits",
+   "https://live.streamthe.world/absolutehits",
+   40.37,
+   -3.68,
+   "ES",
+   "Madrid",
+   "1980s, 1990s",
+   54
+  ],
+  [
+   "New Life Radio",
+   "https://s2.radio.co/sd3c7f8539/listen",
+   33.22,
+   43.68,
+   "IQ",
+   "",
+   "iq, iraq",
+   54
+  ],
+  [
+   "Almunir Radio – Benghazi",
+   "https://live.munir.ly/proxy/almunir/stream",
+   32.08,
+   20.06,
+   "LY",
+   "Banghāzī",
+   "quran, religious",
+   54
+  ],
+  [
+   "Antenne Niedersachsen",
+   "https://stream.antenne.com/antenne-nds/mp3-192",
+   52.12,
+   10.3,
+   "DE",
+   "Niedersachsen",
+   "pop",
+   54
+  ],
+  [
+   "Nostalgie Belgique",
+   "https://stream.rcs.revma.com/5gd04cwptg0uv",
+   50.86,
+   4.41,
+   "BE",
+   "",
+   "64kbps, aac",
+   54
+  ],
+  [
+   "Radio Classique (France)",
+   "https://str0.creacast.com/classique1",
+   48.85,
+   2.34,
+   "FR",
+   "",
+   "",
+   54
+  ],
+  [
+   "Remember the music FM 96.6",
+   "https://eu1.lhdserver.es:9041/stream",
+   39.63,
+   -0.6,
+   "ES",
+   "Valencia",
+   "1980s, 1990s",
+   54
+  ],
+  [
+   "SomaFM PopTron (128k MP3)",
+   "https://ice6.somafm.com/poptron-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "electropop, indie",
+   54
+  ],
+  [
+   "Isai FM Tamil",
+   "https://stream.tamilocean.com/isailive/",
+   9.68,
+   80.04,
+   "LK",
+   "",
+   "",
+   54
+  ],
+  [
+   "Marmaris Yacht Marin FM",
+   "https://radio.guventechnology.com:7003//stream/radyomarin",
+   36.82,
+   28.31,
+   "TR",
+   "Muğla",
+   "99.0 fm, jazz",
+   53
+  ],
+  [
+   "SomaFM Left Coast 70s (128k MP3)",
+   "https://ice6.somafm.com/seventies-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "easy listening, mellow album rock",
+   53
+  ],
+  [
+   "RadyoDurak",
+   "https://yayin.radyodurak.com:8016/stream",
+   37.85,
+   27.84,
+   "TR",
+   "Aydın",
+   "arabesk fantazi",
+   53
+  ],
+  [
+   "Radio Soft",
+   "https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3",
+   56.26,
+   9.5,
+   "DK",
+   "",
+   "denmark, dk",
+   53
+  ],
+  [
+   "NRJ Russia",
+   "https://srv02.gpmradio.ru:8443/stream/air/aac/64/99",
+   55.75,
+   37.62,
+   "RU",
+   "Moskva",
+   "",
+   53
+  ],
+  [
+   "Radio Maisha",
+   "https://radiomaisha-atunwadigital.streamguys1.com/radiomaisha",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   53
+  ],
+  [
+   "Romantic Radio",
+   "https://radio-romantic.ro/stream",
+   44.43,
+   26.1,
+   "RO",
+   "București",
+   "golden oldies, music",
+   53
+  ],
+  [
+   "Raadio Elmar",
+   "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmar.aac",
+   59.43,
+   24.76,
+   "EE",
+   "",
+   "",
+   53
+  ],
+  [
+   "Metro 95.1",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3",
+   -34.61,
+   -58.43,
+   "AR",
+   "Buenos Aires",
+   "95.1, 95.1 fm",
+   53
+  ],
+  [
+   "Tok FM",
+   "https://radiostream.pl/tuba10-2.mp3",
+   52.13,
+   21.05,
+   "PL",
+   "",
+   "",
+   53
+  ],
+  [
+   "Relax FM Instrumental",
+   "https://pub0201.101.ru/stream/pro/aac/64/28?",
+   55.75,
+   37.62,
+   "RU",
+   "",
+   "instrumental",
+   53
+  ],
+  [
+   "freefm.lk - Korea South Sinhala Radio",
+   "https://stream.zeno.fm/tghzpiblktzvv",
+   35.91,
+   127.77,
+   "KR",
+   "",
+   "far-east, kr",
+   53
+  ],
+  [
+   "Radio Bakwas",
+   "https://stream.zeno.fm/9htu0k0vsuquv",
+   30.38,
+   69.35,
+   "PK",
+   "",
+   "pakistan, pk",
+   53
+  ],
+  [
+   "ICPRM RADIO Japan",
+   "https://stream.zenolive.com/ens1rg7dk1duv",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   53
+  ],
+  [
+   "Classical King FM - Evergreen Channel",
+   "https://classicalking.streamguys1.com/evergreen-aac-128k",
+   47.62,
+   -122.35,
+   "US",
+   "",
+   "classical, classical music",
+   52
+  ],
+  [
+   "Radio Canela Pichincha",
+   "https://canelaradio.makrodigital.com:9280/stream",
+   -0.21,
+   -78.5,
+   "EC",
+   "Pichincha",
+   "",
+   52
+  ],
+  [
+   "101.5 Kiss FM",
+   "https://stream.zeno.fm/q0si4olfobwvv",
+   40.77,
+   -73.98,
+   "US",
+   "New York",
+   "",
+   52
+  ],
+  [
+   "AMOR SOLO POP: Pop y baladas en español",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR03_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   52
+  ],
+  [
+   "Sveriges Radio P4 Stockholm",
+   "https://edge1.sr.se/p4sth-aac-320",
+   59.35,
+   18.1,
+   "SE",
+   "",
+   "",
+   52
+  ],
+  [
+   "Radio Disney (Argentina) - 94.3 FM - LRL301 - Ciudad de Buen",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac",
+   -34.61,
+   -58.44,
+   "AR",
+   "Buenos Aires",
+   "94.3 fm, américa",
+   52
+  ],
+  [
+   "Karadenizim FM 101.9",
+   "https://karadenizimfm.kesintisizyayin.com/9990/stream",
+   40.19,
+   29.06,
+   "TR",
+   "Bursa",
+   "black sea, folk",
+   52
+  ],
+  [
+   "Lyca Radio 90s",
+   "https://listen-lycaradio.sharp-stream.com/lyca_radio_90s.mp3",
+   51.5,
+   -0.02,
+   "GB",
+   "England",
+   "1990s, asian",
+   52
+  ],
+  [
+   "CLASS 95",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   52
+  ],
+  [
+   "Remix S-DJ",
+   "https://stream.zeno.fm/pdeizhgrtrstv",
+   24.63,
+   46.71,
+   "SA",
+   "Ar Riyāḑ",
+   "arab, english",
+   52
+  ],
+  [
+   "Radio S3 Južni",
+   "https://stream.radios.rs:9038/;*.mp3",
+   44.39,
+   20.77,
+   "RS",
+   "",
+   "",
+   52
+  ],
+  [
+   "Radio Jovem Pan 99.1 FM Belo Horizonte",
+   "https://8062.brasilstream.com.br//stream?origem=jovem_pan_site",
+   -19.94,
+   -43.96,
+   "BR",
+   "Minas Gerais",
+   "1990s, pop",
+   52
+  ],
+  [
+   "Govend radyo",
+   "https://stream-56.zeno.fm/xzzu8kynq2zuv?zs=nZP7ZCRXQPOpDFenayr0bQ",
+   37.3,
+   40.74,
+   "TR",
+   "",
+   "",
+   52
+  ],
+  [
+   "۞ إذاعة القرآن ۞",
+   "https://tijaniyyah.asuscomm.com:8000/stream/2/",
+   12.86,
+   30.22,
+   "SD",
+   "",
+   "africa, sd",
+   52
+  ],
+  [
+   "Karadut Fm",
+   "https://yayin5.radyohizmeti.com/9982/stream",
+   41.14,
+   29.14,
+   "TR",
+   "",
+   "islamic، classical",
+   52
+  ],
+  [
+   "Radio La Belle Aventure",
+   "https://flux.radiolabelleaventure.com/listen/radio_la_belle_aventure/radio.mp3",
+   48.11,
+   -1.71,
+   "FR",
+   "",
+   "chanson française, eclectic",
+   52
+  ],
+  [
+   "СИБИРСКАЯ СТАНЦИЯ 2.0",
+   "https://sibstation2.ru/listen/%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_2.0/radio.mp3",
+   53.76,
+   87.14,
+   "RU",
+   "Kemerovskaja oblast'",
+   "ambient, black metal",
+   52
+  ],
+  [
+   "103.5 KISS FM - WKSC-FM Chicago",
+   "https://stream.revma.ihrhls.com/zc849",
+   41.89,
+   -87.62,
+   "US",
+   "Illinois",
+   "pop, top 40",
+   51
+  ],
+  [
+   "COPE Granada-Sta.Fe",
+   "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3",
+   37.17,
+   -3.6,
+   "ES",
+   "",
+   "actualidad, cope",
+   51
+  ],
+  [
+   "Radio Exterior de España",
+   "https://dispatcher.rndfnk.com/crtve/rneree/main/mp3/high",
+   39.98,
+   -3.44,
+   "ES",
+   "",
+   "international news, news",
+   51
+  ],
+  [
+   "てんしのはしご発信局",
+   "https://listen.radioking.com/radio/552224/stream/611507",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   51
+  ],
+  [
+   "Happy Hardcore",
+   "https://audio-edge-3mayu.fra.h.radiomast.io/73055724-1141-41e2-a69b-24a6ca96c8e7",
+   51.48,
+   -0.32,
+   "GB",
+   "",
+   "dj mixes, electronic",
+   51
+  ],
+  [
+   "RelaxRO",
+   "https://stream.zeno.fm/ubbhw7w46mhuv",
+   46.18,
+   21.32,
+   "RO",
+   "",
+   "dance, pop",
+   51
+  ],
+  [
+   "101.ru Modern Talking",
+   "https://srv01.gpmradio.ru/stream/pro/aac/64/115",
+   55.75,
+   37.63,
+   "RU",
+   "Moskva",
+   "",
+   51
+  ],
+  [
+   "Christian Power Praise Dot Net",
+   "https://listen.christianrock.net/stream/13/",
+   37.21,
+   -93.29,
+   "US",
+   "Missouri",
+   "christian, christianpowerpraise.net",
+   51
+  ],
+  [
+   "P7 Klem (AAC HQ)",
+   "https://p7.p4groupaudio.com/P07_AH",
+   61.12,
+   10.46,
+   "NO",
+   "Innlandet",
+   "1980s, 1990s",
+   51
+  ],
+  [
+   "R212 radio",
+   "https://listen.radioking.com/radio/330070/stream/390475",
+   34.02,
+   -6.83,
+   "MA",
+   "",
+   "",
+   51
+  ],
+  [
+   "Mareb Radio",
+   "https://radio.al7eah.net/8034/stream",
+   15.55,
+   48.52,
+   "YE",
+   "",
+   "middle-east, ye",
+   51
+  ],
+  [
+   "Russian Lounge",
+   "https://muzdolet.com/radio.mp3",
+   55.79,
+   37.61,
+   "RU",
+   "",
+   "chillout, downtempo",
+   51
+  ],
+  [
+   "SomaFM Lush (128k MP3)",
+   "https://ice6.somafm.com/lush-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "electronic, femalevocals",
+   50
+  ],
+  [
+   "101.4 HATAY TEMPO FM",
+   "https://sslyayin.netyayin.net:1215/stream",
+   36.1,
+   36.11,
+   "TR",
+   "Hatay",
+   "anadolu rock, folk",
+   50
+  ],
+  [
+   "FIP Metal",
+   "https://icecast.radiofrance.fr/fipmetal-hifi.aac?id=radiofrance",
+   48.85,
+   2.28,
+   "FR",
+   "",
+   "hard rock, metal",
+   50
+  ],
+  [
+   "Arabella Christmas",
+   "https://edge01.streams.arabella.at/arabella-christmas",
+   48.19,
+   16.39,
+   "AT",
+   "",
+   "christmas",
+   50
+  ],
+  [
+   "- 0 N - Smooth Jazz on Radio",
+   "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "chillout, easy listening",
+   50
+  ],
+  [
+   "Salsa Latina",
+   "https://play10.tikast.com/proxy/zsalsalatina?mp=/stream",
+   6.2,
+   -75.39,
+   "CO",
+   "",
+   "big-band, latin jazz",
+   50
+  ],
+  [
+   "Vintageradio.ch",
+   "https://vintageradio.ice.infomaniak.ch/vintageradio-high.mp3",
+   47.37,
+   8.54,
+   "CH",
+   "",
+   "",
+   50
+  ],
+  [
+   "Sucesso FM 88,3",
+   "https://servidor36.brlogic.com:8300/live?1696916321806",
+   -22.28,
+   -42.53,
+   "BR",
+   "Rio de Janeiro",
+   "brasil, funk",
+   50
+  ],
+  [
+   "WDR 2",
+   "https://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3",
+   51.17,
+   10.45,
+   "DE",
+   "",
+   "de, germany",
+   50
+  ],
+  [
+   "Egonair",
+   "https://radio.socialgenix.com/8004/stream",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   50
+  ],
+  [
+   "Ouro Verde FM Easy 105.5",
+   "https://8522.brasilstream.com.br/stream",
+   -25.43,
+   -49.24,
+   "BR",
+   "Paraná",
+   "brasil, brazilian music",
+   50
+  ],
+  [
+   "88.9 NOTICIAS: Información Que Sirve",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "88.9 fm, 88.9 noticias",
+   50
+  ],
+  [
+   "Star FM Maximum Rock | Nürnberg",
+   "https://stream.starfm.de/nbg/mp3-192/iradio",
+   49.45,
+   11.07,
+   "DE",
+   "Bayern",
+   "rock",
+   50
+  ],
+  [
+   "- 0 N - 2000s on Radio",
+   "https://0n-2000s.radionetz.de/0n-2000s.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "2000s, dance",
+   50
+  ],
+  [
+   "Radio Indigo 91.9 FM in Panaji/Bangalore",
+   "https://a5.asurahosting.com:8600/radio.mp3",
+   12.6,
+   77.17,
+   "IN",
+   "Karnātaka",
+   "hip hop, smooth",
+   50
+  ],
+  [
+   "Movie Soundtracks Hits Radio @ 1.fm",
+   "https://strm112.1.fm/moviesoundtracks_mobile_mp3",
+   41.02,
+   -103.0,
+   "US",
+   "",
+   "ost, soundtrack",
+   50
+  ],
+  [
+   "Cap Radio Maroc",
+   "https://listen.radioking.com/radio/710810/stream/776360",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   49
+  ],
+  [
+   "Quran Radio راديو القرآن - Abdulrahman Alsudais - عبدالرحمن ",
+   "https://radio.mp3islam.com/listen/sudais/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "abdulrahman, alsudais",
+   49
+  ],
+  [
+   "24Dubstep.pl || DropZone Radio",
+   "https://stream.24dubstep.pl/radio/8000/mp3_normal",
+   54.57,
+   18.4,
+   "PL",
+   "Pomorskie",
+   "dnb, drill",
+   49
+  ],
+  [
+   "LG LA GRANDE 95.5 (León) - 95.5 FM - XHELG-FM - Promomedios ",
+   "https://stream.zeno.fm/9ty3tty0ra0uv",
+   21.12,
+   -101.68,
+   "MX",
+   "Guanajuato",
+   "95.5 fm, américa",
+   49
+  ],
+  [
+   "101.ru Музыка и песни из советских фильмов",
+   "https://pub0102.101.ru:8443/stream/personal/aacp/64/661332?",
+   55.73,
+   37.68,
+   "RU",
+   "Moskva",
+   "",
+   49
+  ],
+  [
+   "100.9 Play FM",
+   "https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio",
+   -33.43,
+   -70.63,
+   "CL",
+   "",
+   "hits, pop",
+   49
+  ],
+  [
+   "Radio Impuls -Cluj Napoca 101,5 FM",
+   "https://live.radio-impuls.ro/stream",
+   46.77,
+   23.59,
+   "RO",
+   "",
+   "hits",
+   49
+  ],
+  [
+   "70 80 Hits HQ",
+   "https://nr8.newradio.it:19574/stream",
+   45.43,
+   9.17,
+   "IT",
+   "Milano",
+   "pop music",
+   49
+  ],
+  [
+   "Bejaïa بجاية",
+   "https://webradio1.tda.dz:8001/Bejaia_64K.mp3",
+   36.75,
+   5.07,
+   "DZ",
+   "Béjaïa",
+   "local, music",
+   49
+  ],
+  [
+   "ZipFM",
+   "https://stream2.zipfm.lt/zipfm128.mp3",
+   55.31,
+   24.18,
+   "LT",
+   "",
+   "",
+   48
+  ],
+  [
+   "Radio Relax",
+   "https://online.radiorelax.ua/RadioRelax",
+   50.48,
+   30.48,
+   "UA",
+   "",
+   "easy listening",
+   48
+  ],
+  [
+   "Good fm Thailand",
+   "https://a.hostpleng.cloud/8062/live.mp3",
+   15.87,
+   100.99,
+   "TH",
+   "",
+   "rest-asia, th",
+   48
+  ],
+  [
+   "Mera FM 107.4",
+   "https://samaakhi107-itelservices.radioca.st/stream",
+   33.66,
+   73.09,
+   "PK",
+   "",
+   "",
+   48
+  ],
+  [
+   "Deutschlandfunk | DLF | OPUS 64k",
+   "https://st01.sslstream.dlf.de/dlf/01/high/opus/stream.opus?aggregator=web",
+   52.48,
+   13.33,
+   "DE",
+   "Berlin",
+   "culture, information",
+   48
+  ],
+  [
+   "Kiss FM 92.5",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_ADP.aac",
+   -23.55,
+   -46.63,
+   "BR",
+   "São Paulo",
+   "alternative rock, classic rock",
+   48
+  ],
+  [
+   "# PartyHits - Dein Musikmix aus Ballermann, Apres Ski, Wiesn",
+   "https://partyhits-high.rautemusik.fm/?ref=radio-browser-ph2",
+   50.94,
+   6.94,
+   "DE",
+   "Nordrhein-Westfalen",
+   "\"bob\", #",
+   47
+  ],
+  [
+   "Palmera Blanca radio - Daystream",
+   "https://daystream.palmerablanca.com/daystream-128.mp3",
+   43.08,
+   77.08,
+   "KZ",
+   "Almaty",
+   "chill, chillout",
+   47
+  ],
+  [
+   "Radio Hamburg",
+   "https://frontend.streamonkey.net/rhh-1036?",
+   53.56,
+   10.0,
+   "DE",
+   "Hamburg",
+   "",
+   47
+  ],
+  [
+   "#1 RdMix Love Songs",
+   "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
+   43.65,
+   -79.42,
+   "CA",
+   "Ontario",
+   "1970s, 1980s",
+   47
+  ],
+  [
+   "Radio Liban",
+   "https://media2.streambrothers.com:2020/stream/8194",
+   33.89,
+   35.49,
+   "LB",
+   "",
+   "arabic music, info",
+   47
+  ],
+  [
+   "Ahadu Radio",
+   "https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0",
+   9.37,
+   38.67,
+   "ET",
+   "",
+   "",
+   47
+  ],
+  [
+   "NPO Radio 1",
+   "https://icecast.omroep.nl/radio1-bb-aac",
+   52.22,
+   5.17,
+   "NL",
+   "",
+   "",
+   47
+  ],
+  [
+   "Setif سطيف",
+   "https://webradio3.tda.dz:8001/Setif_64K.mp3",
+   36.19,
+   5.41,
+   "DZ",
+   "",
+   "local, music",
+   46
+  ],
+  [
+   "SkyRadio Non-Stop",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac",
+   52.22,
+   5.14,
+   "NL",
+   "",
+   "",
+   46
+  ],
+  [
+   "Новое радио - MegaMix",
+   "https://live.novoeradio.by:444/live/novoeradio_megamix_aac128/icecast.audio",
+   53.9,
+   27.55,
+   "BY",
+   "Gorod Minsk",
+   "dance, hits",
+   46
+  ],
+  [
+   "Antena Zagreb",
+   "https://audio.social3.hr/listen/antena_aac/radio",
+   45.81,
+   15.98,
+   "HR",
+   "",
+   "",
+   46
+  ],
+  [
+   "LAS LLEGADORAS de Radio Felicidad: Baladas románticas de los",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR19_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1960s, 1970s",
+   46
+  ],
+  [
+   "103.5 KISSFM Boise",
+   "https://live.amperwave.net/direct/townsquare-ksasfmaac-ibc3",
+   43.6,
+   -116.19,
+   "US",
+   "Idaho",
+   "boise, commercial",
+   46
+  ],
+  [
+   "Radio Mango",
+   "https://downloads.manoramaonline.com/Audios/Radiomango/Main-jingle.mp3",
+   9.98,
+   76.27,
+   "IN",
+   "",
+   "",
+   45
+  ],
+  [
+   "Radio Gong Würzburg",
+   "https://gong.info/gonglivemp3",
+   50.06,
+   9.98,
+   "DE",
+   "Bayern",
+   "modern rock",
+   45
+  ],
+  [
+   "Bandit Metal",
+   "https://wr03-ice.stream.khz.se/wr03_mp3",
+   57.72,
+   11.99,
+   "SE",
+   "",
+   "death metal, hard rock",
+   45
+  ],
+  [
+   "Radio Futurs Medias",
+   "https://stream.zenolive.com/kuk0syz5puquv",
+   14.5,
+   -14.45,
+   "SN",
+   "",
+   "africa, senegal",
+   45
+  ],
+  [
+   "- 0 N - Lounge on Radio",
+   "https://0n-lounge.radionetz.de/0n-lounge.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "ambient, chillout",
+   45
+  ],
+  [
+   "Blues Radio UK",
+   "https://blues-radio-uk-3f77be5c.radiocult.fm/stream",
+   50.62,
+   -3.98,
+   "GB",
+   "Devon",
+   "blues, country",
+   45
+  ],
+  [
+   "- 1 A - Christmas on Radio",
+   "https://1a-christmas.radionetz.de/1a-christmas.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christmas, holiday",
+   45
+  ],
+  [
+   "SR1",
+   "https://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3",
+   49.24,
+   6.98,
+   "DE",
+   "Saarland",
+   "",
+   45
+  ],
+  [
+   "Radio Motown",
+   "https://broadcast.miami/proxy/motown?mp=/stream/;",
+   25.78,
+   -80.28,
+   "US",
+   "Florida",
+   "disco, funk",
+   45
+  ],
+  [
+   "Evropa 2 - Actve",
+   "https://ice.actve.net/fm-evropa2-128",
+   50.07,
+   14.43,
+   "CZ",
+   "",
+   "pop",
+   45
+  ],
+  [
+   "Suno Sharda - 90.8FM",
+   "https://streamasiacdn.atc-labs.com/shardaradio.aac",
+   28.47,
+   77.55,
+   "IN",
+   "Uttar Pradesh",
+   "added by shivam, hindi",
+   45
+  ],
+  [
+   "Radio Paradise World/Etc Mix 320k AAC",
+   "https://stream.radioparadise.com/world-etc-320",
+   40.79,
+   -124.18,
+   "US",
+   "California",
+   "california, eclectic",
+   45
+  ],
+  [
+   "Antena Xmas",
+   "https://audio.social3.hr/listen/antena_rock/radio.mp3",
+   45.81,
+   15.98,
+   "HR",
+   "",
+   "",
+   45
+  ],
+  [
+   "Hitradio Ö3",
+   "https://orf-live.ors-shoutcast.at/oe3-q1a",
+   47.52,
+   14.55,
+   "AT",
+   "",
+   "at, austria",
+   45
+  ],
+  [
+   "Kiss 100 Kenya",
+   "https://kiss100fm-atunwadigital.streamguys1.com/kiss100fm",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   45
+  ],
+  [
+   "Radyo Mars",
+   "https://yayin.radyomadyo.com:9400/stream",
+   40.89,
+   29.19,
+   "TR",
+   "İstanbul",
+   "",
+   45
+  ],
+  [
+   "STAR FM 107,1",
+   "https://fm05-ice.stream.khz.se/fm05_aac",
+   59.31,
+   18.06,
+   "SE",
+   "Stockholms län [SE-01]",
+   "pop",
+   45
+  ],
+  [
+   "Quran Radio راديو القرآن - Saud Al-Shuraim سعود الشريم",
+   "https://radio.mp3islam.com/listen/alshuraim/radio.mp3",
+   29.35,
+   47.96,
+   "KW",
+   "Al ‘Āşimah",
+   "kuwait, kuwait الكويت",
+   45
+  ],
+  [
+   "- 0 N - Greatest Hits on Radio",
+   "https://0n-greatesthits.radionetz.de/0n-greatesthits.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1980s, 1990s",
+   45
+  ],
+  [
+   "Radio plus",
+   "https://hosting.studioradiomedia.fr:3040/stream",
+   33.59,
+   -7.61,
+   "MA",
+   "Casablanca",
+   "generalist, morocco",
+   45
+  ],
+  [
+   "Planeta Reggae",
+   "https://stream3.svrdedicado.org:8302/stream",
+   -22.92,
+   -43.21,
+   "BR",
+   "Rio de Janeiro",
+   "",
+   45
+  ],
+  [
+   "Bushwick Radio",
+   "https://streaming.live365.com/a62613",
+   40.69,
+   -73.92,
+   "US",
+   "New York",
+   "brooklyn, dembow",
+   45
+  ],
+  [
+   "50's Science Fiction KOTR",
+   "https://stream.kf7k.com/listen/scifi/radio.mp3",
+   40.27,
+   -111.71,
+   "US",
+   "",
+   "old time radio, otr",
+   45
+  ],
+  [
+   "delta radio DER BESTE ROCKPOP RELOADED",
+   "https://streams.deltaradio.de/delta-poprock/mp3-192/streams.deltaradio.de/",
+   53.55,
+   10.02,
+   "DE",
+   "Hamburg",
+   "rock pop",
+   44
+  ],
+  [
+   "Eurodance 90's Best",
+   "https://stream.zeno.fm/pdgmg8eu8k0uv",
+   -14.23,
+   -51.93,
+   "BR",
+   "",
+   "br, brazil",
+   44
+  ],
+  [
+   "Technolovers DEEP HOUSE",
+   "https://stream.technolovers.fm/deep-house?ref=radiobrowser",
+   50.68,
+   8.61,
+   "DE",
+   "Nordrhein-Westfalen",
+   "deep house, electro house",
+   44
+  ],
+  [
+   "Gn Radio - Algeria",
+   "https://a11.asurahosting.com:7360/algeria.mp3",
+   28.03,
+   1.66,
+   "DZ",
+   "",
+   "africa, algeria",
+   44
+  ],
+  [
+   "ARDAN RADIO",
+   "https://stream.rcs.revma.com/ugpyzu9n5k3vv",
+   -6.89,
+   107.6,
+   "ID",
+   "",
+   "pop",
+   44
+  ],
+  [
+   "Arabesk Vadisi",
+   "https://arabeskv.80.yayin.com.tr/",
+   38.96,
+   35.24,
+   "TR",
+   "",
+   "rest-europe, tr",
+   44
+  ],
+  [
+   "Danubius",
+   "https://stream.danubiusradio.hu/danubius_320k",
+   47.51,
+   19.05,
+   "HU",
+   "",
+   "",
+   44
+  ],
+  [
+   "Açık Kıyı | Open Shore",
+   "https://a2.asurahosting.com:6130/radio.mp3",
+   36.62,
+   29.12,
+   "TR",
+   "Muğla",
+   "aegean, ambient",
+   44
+  ],
+  [
+   "Tamil Catholic Radio தமிழ் கத்தோலிக்க வானொலி",
+   "https://listen.radioking.com/radio/224683/stream/268186",
+   13.05,
+   80.27,
+   "IN",
+   "Tamil Nādu",
+   "catholic, catholic radio",
+   44
+  ],
+  [
+   "Radio Paradise Main Mix FLAC+Meta",
+   "https://stream.radioparadise.com/flacm",
+   40.79,
+   -124.18,
+   "US",
+   "California",
+   "california, eclectic",
+   44
+  ],
+  [
+   "NRG Radio",
+   "https://uksouth.streaming.broadcast.radio/nrg",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   44
+  ],
+  [
+   "80 Hits Barcelona",
+   "https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a",
+   41.39,
+   2.16,
+   "ES",
+   "Barcelona [Barcelona]",
+   "1970s, 1980s",
+   44
+  ],
+  [
+   "J-side Radio Chill",
+   "https://stream.zeno.fm/gh0tatii7kitv",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   44
+  ],
+  [
+   "RMF Classic Rock",
+   "https://rs201-krk.rmfstream.pl/rmf_classic_rock",
+   50.06,
+   19.94,
+   "PL",
+   "Małopolskie",
+   "classic rock, hard rock",
+   44
+  ],
+  [
+   "Groovy Radio - 60's and 70's Oldies",
+   "https://r1.comcities.com/proxy/emogddug/stream",
+   39.97,
+   -82.97,
+   "US",
+   "Ohio",
+   "1960s, 1970s",
+   43
+  ],
+  [
+   "Zip FM 103 FM",
+   "https://stream.zeno.fm/c0ytcn43vxquv",
+   18.01,
+   -76.8,
+   "JM",
+   "Kingston",
+   "alternative, dance",
+   43
+  ],
+  [
+   "Radio Zürisee",
+   "https://mp3.radio.ch/radiozuerisee256k",
+   47.23,
+   8.82,
+   "CH",
+   "Sankt Gallen",
+   "classic hits, classic rock",
+   43
+  ],
+  [
+   "Bhakti Sangeet",
+   "https://stream.zeno.fm/ut3kgm1vsa0uv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   43
+  ],
+  [
+   "Digital Hits FM",
+   "https://dhits.frilab.com:8443/dhits",
+   41.38,
+   2.18,
+   "ES",
+   "",
+   "dance, remember",
+   43
+  ],
+  [
+   "Mix Bogota",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_BOGOTAAAC.aac",
+   2.03,
+   -72.77,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "bachata, champeta",
+   43
+  ],
+  [
+   "Love Radio",
+   "https://c22.radioboss.fm:18077/stream",
+   38.86,
+   71.28,
+   "TJ",
+   "",
+   "rest-asia, tajikistan",
+   43
+  ],
+  [
+   "Rádio Antena 1 - São Paulo (94.7 FM)",
+   "https://hd-antena1.crossradio.com.br/stream/2;",
+   -23.58,
+   -46.7,
+   "BR",
+   "São Paulo",
+   "adult contemporary, pop",
+   42
+  ],
+  [
+   "91.3 Alfa (CDMX) - 91.3 FM - XHFAJ-FM - Grupo Radio Centro -",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "91.3 fm, alfa",
+   42
+  ],
+  [
+   "Tlemcen تلمسان",
+   "https://webradio1.tda.dz:8001/Tlemcen_64K.mp3",
+   34.88,
+   -1.32,
+   "DZ",
+   "",
+   "local, music",
+   42
+  ],
+  [
+   "LOS40 Madrid (93.9FM)",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MADRID.mp3",
+   40.42,
+   -3.7,
+   "ES",
+   "Madrid",
+   "pop",
+   42
+  ],
+  [
+   "Radio Mauritanie",
+   "https://ec6.yesstreaming.net:2760/stream",
+   21.01,
+   -10.94,
+   "MR",
+   "",
+   "africa, mauritania",
+   42
+  ],
+  [
+   "CHILLOUT PIANO by Epic Piano",
+   "https://stream.epic-piano.com/chillout-piano?ref=radiobrowser",
+   50.24,
+   7.91,
+   "DE",
+   "Nordrhein-Westfalen",
+   "chillout, chillout radio",
+   42
+  ],
+  [
+   "Salsa Pal Mundo",
+   "https://usa18.fastcast4u.com/proxy/hrodri02?mp=/1",
+   18.45,
+   -66.71,
+   "PR",
+   "Arecibo",
+   "salsa",
+   42
+  ],
+  [
+   "Super Manele",
+   "https://stream.zeno.fm/w8461rwck5zuv",
+   44.57,
+   27.39,
+   "RO",
+   "",
+   "manele",
+   42
+  ],
+  [
+   "Kiss FM Deep (HD)",
+   "https://online.kissfm.ua/KissFM_Deep_HD",
+   50.45,
+   30.52,
+   "UA",
+   "Kyiv",
+   "deep, deep house",
+   42
+  ],
+  [
+   "Alternatif radio jakarta",
+   "https://void.idserverhost.com/8016/stream",
+   -7.07,
+   108.44,
+   "ID",
+   "Jakarta Raya",
+   "easy listning, jazz",
+   42
+  ],
+  [
+   "SomaFM Fluid (128k MP3)",
+   "https://ice4.somafm.com/fluid-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "chilled trap, future soul",
+   42
+  ],
+  [
+   "Afrofusion Gospel Radio",
+   "https://a10.asurahosting.com:7120/radio.mp3",
+   4.99,
+   7.78,
+   "NG",
+   "Akwa Ibom",
+   "afrobeats, afrofusion",
+   42
+  ],
+  [
+   "Radio Cumbia 90s",
+   "https://emiteradio.com/proxy/cumbia90s?mp=/stream",
+   -16.49,
+   -68.14,
+   "BO",
+   "La Paz",
+   "1990s, bailable",
+   42
+  ],
+  [
+   "Radio Raheem",
+   "https://radioraheem.out.airtime.pro/radioraheem_a",
+   45.47,
+   9.17,
+   "IT",
+   "Milano",
+   "ambient, balearic",
+   42
+  ],
+  [
+   "MACCFM.my",
+   "https://listen.radioking.com/radio/560261/stream/619850",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   42
+  ],
+  [
+   "Softlife Afrofusion Radio",
+   "https://a10.asurahosting.com:7540/radio.mp3",
+   5.03,
+   7.92,
+   "NG",
+   "Akwa Ibom",
+   "afro r&b, afrobeats",
+   42
+  ],
+  [
+   "011.FM - Golden Oldies",
+   "https://listen.011fm.com/stream14",
+   40.71,
+   -74.01,
+   "US",
+   "New York",
+   "new york, ny",
+   42
+  ],
+  [
+   "BluesWave Radio",
+   "https://blueswave.radio:8100/hifiblues",
+   38.0,
+   23.71,
+   "GR",
+   "Attikí",
+   "electric blues",
+   42
+  ],
+  [
+   "Pro FM -stația Cluj Napoca 99,8 FM",
+   "https://radioendirect.net/stream/125928",
+   46.77,
+   23.59,
+   "RO",
+   "",
+   "local radio, pop",
+   41
+  ],
+  [
+   "radio yan plus",
+   "https://stream.zeno.fm/7nqu31p6xg0uv",
+   30.56,
+   -9.48,
+   "MA",
+   "",
+   "al amazighia en direct, music arabe",
+   41
+  ],
+  [
+   "987",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/987FM_PREM.aac",
+   1.3,
+   103.79,
+   "SG",
+   "",
+   "melisten",
+   41
+  ],
+  [
+   "REDfm",
+   "https://22273.live.streamtheworld.com/RED_FMAAC.aac",
+   1.55,
+   110.34,
+   "MY",
+   "Sarawak",
+   "adult contemporary, classic hits",
+   41
+  ],
+  [
+   "ROKit Radio Science Fiction",
+   "https://streaming05.liveboxstream.uk/proxy/roksta12/stream",
+   51.51,
+   -0.12,
+   "GB",
+   "England",
+   "action, drama",
+   41
+  ],
+  [
+   "Radio Gold Ukraine",
+   "https://online.radioplayer.ua/RadioGold",
+   50.42,
+   30.51,
+   "UA",
+   "",
+   "",
+   41
+  ],
+  [
+   "Wa3 Radio وع",
+   "https://stream.wa3.live/wa3.mp3",
+   33.89,
+   35.5,
+   "LB",
+   "Bayrūt",
+   "ambient, arabic",
+   41
+  ],
+  [
+   "Rádio Rock",
+   "https://stream.bauermedia.sk/rock-hi.mp3?aw_0_req.gdpr=false",
+   48.14,
+   17.11,
+   "SK",
+   "",
+   "",
+   41
+  ],
+  [
+   "M80 Rádio – Portugal",
+   "https://stream-icy.bauermedia.pt/m80nacional.aac",
+   38.71,
+   -9.15,
+   "PT",
+   "Lisboa",
+   "portuguese music, portuguese pop",
+   41
+  ],
+  [
+   "101.ru Michael Jackson",
+   "https://srv01.gpmradio.ru/stream/pro/aac/64/52",
+   55.69,
+   37.35,
+   "RU",
+   "Moskva",
+   "discography",
+   41
+  ],
+  [
+   "LAS IMPRESCINDIBLES de Radio Felicidad: Baladas clásicas de ",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_s01AAC.aac",
+   19.44,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1970s, 1980s",
+   41
+  ],
+  [
+   "Ambiance FM",
+   "https://stream.zeno.fm/0rehsamc9xxtv",
+   35.42,
+   11.0,
+   "TN",
+   "Mahdia",
+   "arabic, jazz",
+   41
+  ],
+  [
+   "FM ADDIS 97-1",
+   "https://stream.zeno.fm/rb6wbrap7yzuv",
+   8.96,
+   38.77,
+   "ET",
+   "",
+   "public radio",
+   41
+  ],
+  [
+   "Radio Bhumi",
+   "https://stream-156.zeno.fm/be5bqmk1k18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZTVicW1rMWsxOHV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjB1c0x1ZURGVEhTR0EwSDE1N2VBVmciLCJpYXQiOjE3MzU0NTM5MjQsImV4cCI6MTczNTQ1Mzk4NH0.vjlgqsHzQRt-_2T0LIHscJkAVHXd8hYV8Z6NDvvEWYk",
+   23.77,
+   90.4,
+   "BD",
+   "",
+   "bangla, bangla fm",
+   41
+  ],
+  [
+   "Adroit Jazz Underground",
+   "https://icecast.walmradio.com:8443/jazz",
+   40.75,
+   -73.98,
+   "US",
+   "New York",
+   "avant-garde, bebop",
+   41
+  ],
+  [
+   "Qmusic Nonstop",
+   "https://stream.qmusic.nl/nonstop/aachigh",
+   52.13,
+   5.29,
+   "NL",
+   "",
+   "netherlands, nl",
+   41
+  ],
+  [
+   "0R - DINNER LOUNGE || Lounge, Chill, Jazz, Soft Music, Acous",
+   "https://0nlineradio.radioho.st/lounge-dinner-lounge?ref=radio-browser26",
+   50.06,
+   8.68,
+   "DE",
+   "Rheinland-Pfalz",
+   "ambient, chillout+lounge",
+   41
+  ],
+  [
+   "102.7 KIIS-FM",
+   "https://stream.revma.ihrhls.com/zc185",
+   34.05,
+   -118.24,
+   "US",
+   "California",
+   "pop, top 40",
+   41
+  ],
+  [
+   "La Poderosa (Ciudad Juárez) - 107.5 FM - XHNZ-FM - Radiorama",
+   "https://stream.zeno.fm/96vgk4yv538uv",
+   31.71,
+   -106.45,
+   "MX",
+   "Chihuahua",
+   "107.5 fm, banda",
+   41
+  ],
+  [
+   "Frisky Classics",
+   "https://stream.classics.friskyradio.com/classics_mp3_high",
+   40.73,
+   -74.08,
+   "US",
+   "New York",
+   "electronic, house",
+   40
+  ],
+  [
+   "Radio 47",
+   "https://streaming.shoutcast.com/radio-47",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   40
+  ],
+  [
+   "إذاعة القرآن الكريم",
+   "https://live.atyaf.co/listen/shabab/stream",
+   31.77,
+   35.21,
+   "PS",
+   "",
+   "القرآن الكريم والبرامج الإيمانية",
+   40
+  ],
+  [
+   "İmbat FM",
+   "https://radyo.medyahost.com.tr/8034/stream",
+   38.67,
+   26.78,
+   "TR",
+   "",
+   "",
+   40
+  ],
+  [
+   "Remember Vip Techno",
+   "https://stream-153.zeno.fm/xilwjn4t17qvv",
+   39.0,
+   -1.86,
+   "ES",
+   "Albacete",
+   "dark techno, deep techno",
+   40
+  ],
+  [
+   "HASHTAG RADIO MOROCCO",
+   "https://listen.radioking.com/radio/592426/stream/653230",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   40
+  ],
+  [
+   "70's 80's 90's Riw Vintage Channel",
+   "https://stream.laut.fm/70s-80s-90s-riw-vintage-channel",
+   47.66,
+   9.18,
+   "DE",
+   "Baden-Württemberg",
+   "128 kbit/s, 128 kbps",
+   40
+  ],
+  [
+   "Hero Radio (Sudan)",
+   "https://a2.asurahosting.com:6790/sudan.mp3",
+   12.86,
+   30.22,
+   "SD",
+   "",
+   "africa, sd",
+   40
+  ],
+  [
+   "Antenna Web Il Cairo",
+   "https://tinyurl.com/AntennaWebIlCairo",
+   26.82,
+   30.8,
+   "EG",
+   "",
+   "eg, egypt",
+   40
+  ],
+  [
+   "Radio Jagriti 90.4 FM",
+   "https://stream.zeno.fm/kgdue4hmffhvv",
+   24.3,
+   85.94,
+   "IN",
+   "Jhārkhand",
+   "",
+   40
+  ],
+  [
+   "Deutschlandfunk",
+   "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3",
+   51.17,
+   10.45,
+   "DE",
+   "",
+   "de, germany",
+   40
+  ],
+  [
+   "Frequence 3 Gold FLAC",
+   "https://frequence3.net-radio.fr/frequence3gold.flac",
+   48.85,
+   2.34,
+   "FR",
+   "",
+   "80s, 90s",
+   40
+  ],
+  [
+   "Душевное радио",
+   "https://stream2.datacenter.by/dushevnoe",
+   53.9,
+   27.57,
+   "BY",
+   "Gorod Minsk",
+   "",
+   40
+  ],
+  [
+   "AfriRádio",
+   "https://cast4.asurahosting.com/proxy/afriradi/stream",
+   -8.83,
+   13.23,
+   "AO",
+   "",
+   "",
+   40
+  ],
+  [
+   "94.5 The Buzz Houston's Rock and Alternative",
+   "https://stream.revma.ihrhls.com/zc2281",
+   29.58,
+   -95.51,
+   "US",
+   "Texas",
+   "alternative, rock",
+   40
+  ],
+  [
+   "0R - BEETHOVEN - CLASSICAL || Classical, Orchestra, Symphony",
+   "https://0nlineradio.radioho.st/0r-beethoven?ref=radio-browser26",
+   50.95,
+   6.86,
+   "DE",
+   "Nordrhein-Westfalen",
+   "beethoven, chamber",
+   40
+  ],
+  [
+   "إذاعة صوت المقاومة",
+   "https://stream.zeno.fm/b67qheuk54zuv",
+   15.55,
+   48.52,
+   "YE",
+   "",
+   "middle-east, ye",
+   40
+  ],
+  [
+   "Antenna Web Tokyo",
+   "https://tinyurl.com/Antenna-Web-Tokyo",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   40
+  ],
+  [
+   "NRJ Sante",
+   "https://listen.radioking.com/radio/597841/stream/658903",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   40
+  ],
+  [
+   "Yarmouk University FM",
+   "https://yufm.yu.edu.jo/broadwave.mp3",
+   32.07,
+   36.1,
+   "JO",
+   "",
+   "",
+   39
+  ],
+  [
+   "24/7 Deep Sleep Music Relaxing",
+   "https://stream.zeno.fm/30drqrdsyc9uv",
+   -23.44,
+   -58.44,
+   "PY",
+   "",
+   "paraguay, py",
+   39
+  ],
+  [
+   "98 ROCK",
+   "https://stream.revma.ihrhls.com/zc697",
+   27.95,
+   -82.46,
+   "US",
+   "Florida",
+   "rock, tampa bay's rock station & buc",
+   39
+  ],
+  [
+   "NiUS",
+   "https://nius--di--nacs-ais-lgc--0a--cdn.cast.addradio.de/nius/live/mp3/high",
+   52.53,
+   13.35,
+   "DE",
+   "Berlin",
+   "1980s, 1990s",
+   39
+  ],
+  [
+   "La 100 Clásicos - Disco Retro Clásicos",
+   "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?",
+   -34.65,
+   -58.43,
+   "AR",
+   "Ciudad Autónoma de Buenos Aire",
+   "dance, disco hits",
+   39
+  ],
+  [
+   "106.5 Mix (CDMX) - 106.5 FM - XHDFM-FM - Grupo ACIR - Ciudad",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDFMFMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1980s, 1990s",
+   39
+  ],
+  [
+   "Hits 1 Maroc",
+   "https://player.maroc.hits1radio.com/",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   39
+  ],
+  [
+   "- 1 A - Christmas on Radio",
+   "https://1a-christmas.radionetz.de/1a-christmas.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christmas, holiday",
+   39
+  ],
+  [
+   "NRJ Belgique",
+   "https://stream.rcs.revma.com/xh00fwuptg0uv",
+   50.86,
+   4.41,
+   "BE",
+   "",
+   "contemporary hits radio, dance",
+   39
+  ],
+  [
+   "RADIO AGUERRIDO 96.9 (Álvaro Obregón) - 96.9 FM - XHSCCU-FM ",
+   "https://sseg.us/proxy/guadalu1?mp=/stream",
+   19.82,
+   -101.04,
+   "MX",
+   "Michoacán de Ocampo",
+   "96.9 fm, américa",
+   39
+  ],
+  [
+   "Звезда 95.6 FM",
+   "https://radio.mediacdn.ru/radio/zvezda/zvezda_96",
+   55.82,
+   37.64,
+   "RU",
+   "Moskva",
+   "32 kbps, aac",
+   39
+  ],
+  [
+   "Радио Дача",
+   "https://stream.gakku.kz:8443/dacha",
+   48.02,
+   66.92,
+   "KZ",
+   "",
+   "kazakhstan, kz",
+   39
+  ],
+  [
+   "สบายดี เรดิโอ",
+   "https://radio9.plathong.net/7264/stream.mp3",
+   15.87,
+   100.99,
+   "TH",
+   "",
+   "rest-asia, th",
+   39
+  ],
+  [
+   "Retro FM Moldova",
+   "https://efir.retrofm.md:8000/retro",
+   47.01,
+   28.86,
+   "MD",
+   "Chișinău",
+   "retro",
+   39
+  ],
+  [
+   "M80 Rádio – 60s",
+   "https://stream-icy.bauermedia.pt/m8060.aac",
+   38.63,
+   -9.11,
+   "PT",
+   "Lisboa",
+   "1960s, 1970s",
+   39
+  ],
+  [
+   "Le Bon Mix HiFi Flac 1411 Kbps",
+   "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio",
+   43.61,
+   1.44,
+   "FR",
+   "Occitanie",
+   "eclectic, electro",
+   39
+  ],
+  [
+   "13x_/BY _MX2",
+   "https://stream.zeno.fm/rduelmumm6buv",
+   24.58,
+   46.7,
+   "SA",
+   "Ar Riyāḑ",
+   "arab",
+   39
+  ],
+  [
+   "Heart 70's",
+   "https://media-ssl.musicradio.com/Heart70sMP3",
+   51.52,
+   -0.09,
+   "GB",
+   "",
+   "1970s",
+   38
+  ],
+  [
+   "LA Z 107.3 (CDMX) - 107.3 FM - XEQR-FM - Grupo Radio Centro ",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "107.3 fm, américa",
+   38
+  ],
+  [
+   "TripHop Beats - Downtempo.Radio",
+   "https://live.triphop.radio/",
+   43.65,
+   -79.38,
+   "CA",
+   "Ontario",
+   "chillout, downtempo",
+   38
+  ],
+  [
+   "ORF Radio Salzburg HQ",
+   "https://orf-live.ors-shoutcast.at/sbg-q2a",
+   47.79,
+   13.05,
+   "AT",
+   "Salzburg",
+   "orf",
+   38
+  ],
+  [
+   "Radio Nador",
+   "https://stream.zeno.fm/cfuk22ssv4zuv",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   38
+  ],
+  [
+   "- 0 N - 80s on Radio",
+   "https://0n-80s.radionetz.de/0n-80s.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1980s, oldies",
+   38
+  ],
+  [
+   "Radio Intercontinental - Madrid",
+   "https://cast5.servcast.net/proxy/inter/stream",
+   40.42,
+   -3.7,
+   "ES",
+   "Madrid",
+   "news, noticias",
+   38
+  ],
+  [
+   "Power 98.7",
+   "https://edge.iono.fm/xice/65_medium.aac",
+   -26.15,
+   28.06,
+   "ZA",
+   "",
+   "news, news talk",
+   38
+  ],
+  [
+   "Djinni Radio",
+   "https://stream.radiojar.com/x80daa284bkvv",
+   34.8,
+   39.0,
+   "SY",
+   "",
+   "middle-east, sy",
+   38
+  ],
+  [
+   "Scorch Radio 101.1FM",
+   "https://stream.velalabs.co/scorch",
+   10.67,
+   -61.53,
+   "TT",
+   "",
+   "soca, various",
+   38
+  ],
+  [
+   "Radio Misk",
+   "https://live.misk.art/stream",
+   36.84,
+   10.21,
+   "TN",
+   "",
+   "",
+   38
+  ],
+  [
+   "HardBestFM",
+   "https://fm.hardbest.cn/listen/hardstyle/radio.mp3",
+   21.93,
+   110.85,
+   "CN",
+   "",
+   "hardcore, hardstyle",
+   38
+  ],
+  [
+   "Rajshahi FM",
+   "https://stream.zeno.fm/nxfshdayjrdvv",
+   24.37,
+   88.59,
+   "BD",
+   "Rajshahi",
+   "bangla, bangla fm",
+   38
+  ],
+  [
+   "Piatã FM",
+   "https://streaming.livespanel.com:9430/stream",
+   -13.0,
+   -38.47,
+   "BR",
+   "Bahia",
+   "axé, local music",
+   38
+  ],
+  [
+   "Rádio Koleda",
+   "https://ice3.radia.cz/koleda_64.aac",
+   50.07,
+   14.42,
+   "CZ",
+   "",
+   "christmas music",
+   37
+  ],
+  [
+   "Hitradio antenne 1",
+   "https://konsolelabs.streamabc.net/94-a1stg-mp3-192-7580453",
+   48.78,
+   9.21,
+   "DE",
+   "Baden-Württemberg",
+   "hits, pop",
+   37
+  ],
+  [
+   "WDR 2 Rhein und Ruhr -- (https)",
+   "https://wdr-wdr2-rheinruhr.icecastssl.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3",
+   51.36,
+   6.73,
+   "DE",
+   "Nordrhein-Westfalen",
+   "ard, music",
+   37
+  ],
+  [
+   "EthiOldies",
+   "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
+   9.35,
+   39.08,
+   "ET",
+   "",
+   "",
+   37
+  ],
+  [
+   "Rádio Forró Brega",
+   "https://stream.zeno.fm/38zc8xggntzuv",
+   -3.92,
+   -38.6,
+   "BR",
+   "Ceará",
+   "folclore, regional",
+   37
+  ],
+  [
+   "La Radio 104.7 FM. Resistencia Chaco. Julio Wajcman",
+   "https://server.laradio.online/proxy/laradio1047",
+   -27.45,
+   -58.99,
+   "AR",
+   "Chaco",
+   "julio wajcman, la radio 104.7",
+   37
+  ],
+  [
+   "WYML 99.9",
+   "https://seahorse.juststreamwith.us:8000/stream",
+   42.25,
+   -88.29,
+   "US",
+   "Illinois",
+   "90s dance, adult alternative",
+   37
+  ],
+  [
+   "Midwest Radio [MP3]",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIO.mp3",
+   53.76,
+   -8.77,
+   "IE",
+   "Mayo",
+   "",
+   37
+  ],
+  [
+   "987FM",
+   "https://22393.live.streamtheworld.com/987FM_PREM.aac",
+   1.3,
+   103.86,
+   "SG",
+   "",
+   "music, news",
+   37
+  ],
+  [
+   "SWR3",
+   "https://liveradio.swr.de/sw331ch/swr3/play.aac",
+   48.75,
+   8.23,
+   "DE",
+   "",
+   "pop, rock",
+   37
+  ],
+  [
+   "Love Radio",
+   "https://stream.gakku.kz:8443/love128.mp3",
+   48.02,
+   66.92,
+   "KZ",
+   "",
+   "kazakhstan, kz",
+   37
+  ],
+  [
+   "Radio Dalmacija",
+   "https://shoutcast.pondi.hr:9000/;stream/1",
+   43.51,
+   16.44,
+   "HR",
+   "Splitsko-dalmatinska županija",
+   "",
+   37
+  ],
+  [
+   "Z 92 (Miami) - 92.3 FM - WCMQ-FM - Spanish Broadcasting Syst",
+   "https://liveaudio.lamusica.com/MIA_WCMQ_icy",
+   25.78,
+   -80.19,
+   "US",
+   "Florida",
+   "92.3 fm, entretenimiento",
+   37
+  ],
+  [
+   "La FM Plus 96.9 - Medellín",
+   "https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d",
+   6.24,
+   -75.58,
+   "CO",
+   "Antioquia",
+   "1980s, 1990s",
+   36
+  ],
+  [
+   "Rai Radio 1",
+   "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S16355530/Q4zh3NTu28Rx/icecast",
+   41.9,
+   12.49,
+   "IT",
+   "",
+   "",
+   36
+  ],
+  [
+   "COPE A CORUÑA",
+   "https://wecast-bl01.flumotion.com/copesedes/lacoruna.mp3",
+   43.37,
+   -8.4,
+   "ES",
+   "A Coruña [La Coruña]",
+   "",
+   36
+  ],
+  [
+   "METAL XMAS",
+   "https://metal-xmas.stream.laut.fm/metal-xmas?aw_0_req.userConsentV2=",
+   50.47,
+   10.02,
+   "DE",
+   "",
+   "",
+   36
+  ],
+  [
+   "SBS PopAsia",
+   "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web",
+   -33.82,
+   151.19,
+   "AU",
+   "New South Wales",
+   "c-pop, cantonese",
+   36
+  ],
+  [
+   "Sandakan FM",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC",
+   4.21,
+   101.98,
+   "MY",
+   "",
+   "malaysia, my",
+   36
+  ],
+  [
+   "Eurodance 90's",
+   "https://listen1.myradio24.com/5967",
+   38.84,
+   54.59,
+   "RU",
+   "",
+   "",
+   36
+  ],
+  [
+   "Radio Club 80: Retro",
+   "https://stream.radioclub80.cl:8022/retro80.flac",
+   -33.6,
+   -70.75,
+   "CL",
+   "",
+   "",
+   36
+  ],
+  [
+   "Советская эстрада",
+   "https://evcast.mediacp.eu:2070/stream",
+   55.68,
+   37.68,
+   "RU",
+   "Moskva",
+   "oldies, oldies 50's/60's",
+   36
+  ],
+  [
+   "Вести FM (AAC)",
+   "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_64kbps",
+   55.79,
+   37.58,
+   "RU",
+   "Moskva",
+   "news, talk",
+   36
+  ],
+  [
+   "Antenna Web San'a'",
+   "https://tinyurl.com/Antenna-Web-Sanaa",
+   15.55,
+   48.52,
+   "YE",
+   "",
+   "middle-east, ye",
+   36
+  ],
+  [
+   "HitMix90's",
+   "https://wr19-ice.stream.khz.se/wr19_mp3",
+   59.32,
+   18.07,
+   "SE",
+   "",
+   "",
+   36
+  ],
+  [
+   "Radio Audio",
+   "https://stream.zeno.fm/fvrx47wpg0quv",
+   27.7,
+   85.33,
+   "NP",
+   "Bagmati",
+   "entertainment, music",
+   36
+  ],
+  [
+   "Pretoria FM",
+   "https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F",
+   -25.75,
+   28.22,
+   "ZA",
+   "",
+   "",
+   36
+  ],
+  [
+   "Radio Cumbia Mix",
+   "https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio",
+   -12.09,
+   -77.03,
+   "PE",
+   "",
+   "corridos cumbia 70 80 varios, cumbia",
+   36
+  ],
+  [
+   "Klubrádió",
+   "https://hu-stream03.klubradio.hu:8443/bpstream",
+   47.51,
+   19.08,
+   "HU",
+   "",
+   "commercial, local news",
+   36
+  ],
+  [
+   "iMix Radio",
+   "https://stream.zeno.fm/sbmi7cx5z8buv",
+   13.88,
+   121.1,
+   "PH",
+   "",
+   "dance, disco",
+   36
+  ],
+  [
+   "Radio Mokashefeh",
+   "https://s2.radio.co/sbe3f44c5d/listen",
+   32.43,
+   53.69,
+   "IR",
+   "",
+   "ir, iran",
+   36
+  ],
+  [
+   "radio SAW-Weihnachten",
+   "https://stream.radiosaw.de/saw-weihnachten/mp3-192/radio-browser/",
+   52.1,
+   11.59,
+   "DE",
+   "Sachsen-Anhalt",
+   "christmas, christmas music",
+   36
+  ],
+  [
+   "Country Christmas Radio",
+   "https://stream.zeno.fm/w5nv6v1yhc9uv",
+   56.13,
+   -106.35,
+   "CA",
+   "",
+   "canada, canadian",
+   36
+  ],
+  [
+   "Радио МИР",
+   "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
+   55.74,
+   37.59,
+   "RU",
+   "Moskva",
+   "music, wapmahka",
+   36
+  ],
+  [
+   "101.7 Your Love FM",
+   "https://radio.1017yourlovefm.com/listen/sanibpwersa/radio.mp3",
+   14.57,
+   121.0,
+   "PH",
+   "National Capital Region",
+   "",
+   36
+  ],
+  [
+   "40 Principales Colombia",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/%20LOS40_COLOMBIA.mp3",
+   4.14,
+   -74.88,
+   "CO",
+   "",
+   "pop, reggaeton",
+   36
+  ],
+  [
+   "TDI BEZ REKLAMA",
+   "https://streaming.tdiradio.com/tdiradiobezreklama.mp3",
+   44.78,
+   20.47,
+   "RS",
+   "",
+   "hits, oldies",
+   36
+  ],
+  [
+   "Radio 7 Moscow",
+   "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
+   55.64,
+   37.63,
+   "RU",
+   "",
+   "hits, russian hits",
+   36
+  ],
+  [
+   "Talksport 2",
+   "https://talksport.live.stream.broadcasting.news/stream2",
+   51.37,
+   -0.29,
+   "GB",
+   "England",
+   "sports talk",
+   36
+  ],
+  [
+   "RPR1. Weihnachtslieder",
+   "https://stream.rpr1.de/weihnachten/mp3-128/radiobrowser",
+   49.48,
+   8.42,
+   "DE",
+   "Rheinland-Pfalz",
+   "christmas, weihnachten",
+   36
+  ],
+  [
+   "Hír FM",
+   "https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw",
+   47.49,
+   19.07,
+   "HU",
+   "",
+   "",
+   35
+  ],
+  [
+   "80s80s BAYERN",
+   "https://regiocast.streamabc.net/regc-80s80sby-mp3-192-9748144?sABC=6o2poqp0%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1798094272",
+   49.15,
+   11.27,
+   "DE",
+   "",
+   "1980s",
+   35
+  ],
+  [
+   "THE PARTY — Denver Internet Radio",
+   "https://servidor36-1.brlogic.com:7182/live",
+   39.9,
+   -105.01,
+   "US",
+   "Colorado",
+   "1970s, 1980s",
+   35
+  ],
+  [
+   "Radio 32",
+   "https://stream.streambase.ch/radio32/mp3-192/chmedia-today-web",
+   47.2,
+   7.54,
+   "CH",
+   "Solothurn",
+   "local news, news",
+   35
+  ],
+  [
+   "EL FONÓGRAFO - 690 AM - XEN-AM - Grupo Radio Centro - Ciudad",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC.aac",
+   19.44,
+   -99.14,
+   "MX",
+   "Ciudad de México",
+   "690 am, 80s en español",
+   35
+  ],
+  [
+   "95.3 Amor (CDMX) - 95.3 FM - XHSH-FM - Grupo ACIR - Ciudad d",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSHFMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "95.3 fm, acir",
+   35
+  ],
+  [
+   "ICI 100% Chansons françaises",
+   "https://icecast.radiofrance.fr/fbchansonfrancaise-hifi.aac",
+   48.85,
+   2.28,
+   "FR",
+   "",
+   "french songs from the 60s to the pre",
+   35
+  ],
+  [
+   "92.3 Fiesta Mexicana (GDL) - 92.3 FM - XHBIO-FM - Grupo Prom",
+   "https://stream.promomedios.com:8002/stream",
+   20.67,
+   -103.34,
+   "MX",
+   "Jalisco",
+   "92.3 fm, américa",
+   35
+  ],
+  [
+   "Arman Music ارمان موزیک",
+   "https://stream.zeno.fm/jbjlkm14fevvv",
+   33.94,
+   67.71,
+   "AF",
+   "",
+   "af, afghanistan",
+   35
+  ],
+  [
+   "Lounge FM Terrace",
+   "https://cast.mediaonline.net.ua/terrace320",
+   50.45,
+   30.51,
+   "UA",
+   "Kyiv",
+   "lounge, relax",
+   35
+  ],
+  [
+   "POP FM 80er",
+   "https://live-bauerdk.sharp-stream.com//popfm80.mp3",
+   55.69,
+   12.56,
+   "DK",
+   "Hovedstaden",
+   "1980s",
+   35
+  ],
+  [
+   "Coast to Coast AM (Art Bell) - DOPEBEAT",
+   "https://radio.dopebeat.xyz/C2C",
+   34.05,
+   -118.24,
+   "US",
+   "California",
+   "talk radio paranormal conspiracy",
+   35
+  ],
+  [
+   "Capitalk 100.4FM Harare",
+   "https://edge.iono.fm/xice/162_medium.aac",
+   -17.86,
+   31.05,
+   "ZW",
+   "Harare",
+   "african music",
+   35
+  ],
+  [
+   "CANDISEWU FM KLATEN",
+   "https://i.klikhost.com:9614/stream",
+   -7.71,
+   110.6,
+   "ID",
+   "Jawa Tengah",
+   "pop",
+   35
+  ],
+  [
+   "Radios 100FM רדיוס",
+   "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio",
+   32.11,
+   34.97,
+   "IL",
+   "",
+   "",
+   35
+  ],
+  [
+   "Radio Haifa רדיו חיפה",
+   "https://1075.livecdn.biz/radiohaifa",
+   32.65,
+   35.04,
+   "IL",
+   "",
+   "",
+   35
+  ],
+  [
+   "Melody Vintage Radio",
+   "https://stream.rcs.revma.com/5a05fstup42vv",
+   48.77,
+   2.38,
+   "FR",
+   "",
+   "",
+   35
+  ],
+  [
+   "1.FM - Amsterdam Trance",
+   "https://strm112.1.fm/atr_mobile_mp3",
+   48.38,
+   31.17,
+   "UA",
+   "",
+   "eastern-europe, ua",
+   35
+  ],
+  [
+   "Kiss FM Digital SD",
+   "https://online.kissfm.ua/KissFM_Digital",
+   50.48,
+   30.48,
+   "UA",
+   "Kyiv",
+   "dance",
+   35
+  ],
+  [
+   "Rádió Comedy",
+   "https://a7.asurahosting.com/listen/radio_comedy/radio.mp3",
+   47.47,
+   19.06,
+   "HU",
+   "",
+   "comedy, comedy radio",
+   35
+  ],
+  [
+   "Classic Hits - Éxitos que no pasan de moda",
+   "https://stream-151.zeno.fm/7st5b8derm0uv?",
+   -38.73,
+   -62.26,
+   "AR",
+   "Buenos Aires",
+   "1970s, 1980s",
+   35
+  ],
+  [
+   "*CLUB CHARTS TOP 100 || IMMER AKTUELL || DJ CHARTS || HOUSE,",
+   "https://breakz-2012-high.rautemusik.fm/?ref=N1CLUBBING26",
+   48.13,
+   11.58,
+   "DE",
+   "Bayern",
+   "#, ambient",
+   35
+  ],
+  [
+   "Mekke Fm",
+   "https://radyodinle.cansuyufm.com/17175/stream;",
+   41.19,
+   29.16,
+   "TR",
+   "",
+   "islamic، classical",
+   35
+  ],
+  [
+   "Générations 90",
+   "https://generations-90.ice.infomaniak.ch/generations-90.aac",
+   46.99,
+   2.11,
+   "FR",
+   "",
+   "1990s, france",
+   35
+  ],
+  [
+   "PunkRockRadio.ca",
+   "https://stream.radio.co/s904013bb1/listen",
+   45.55,
+   -73.57,
+   "CA",
+   "Quebec",
+   "post-punk, punk",
+   35
+  ],
+  [
+   "MonteCarlo Chill-Lounge",
+   "https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp",
+   55.79,
+   37.5,
+   "RU",
+   "Moskva",
+   "chillout, house",
+   34
+  ],
+  [
+   "Pop Radio 21",
+   "https://listen.radioking.com/radio/318317/stream/365846",
+   11.56,
+   104.93,
+   "KH",
+   "",
+   "asian, folk",
+   34
+  ],
+  [
+   "101.9 ROCK",
+   "https://rogers-hls.leanstream.co/rogers/nor1019.stream/icy?environment=tunein&args=tunein_01",
+   46.32,
+   -79.46,
+   "CA",
+   "",
+   "rock",
+   34
+  ],
+  [
+   "Illizi اليزي",
+   "https://webradio2.tda.dz:8001/Illizi_64K.mp3",
+   26.51,
+   8.48,
+   "DZ",
+   "",
+   "local, music",
+   34
+  ],
+  [
+   "Radio Disney Ecuador 93.7 FM Guayaquil - Salinas",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GYAAC.aac",
+   -2.19,
+   -79.88,
+   "EC",
+   "Guayas",
+   "disney, ecuador",
+   34
+  ],
+  [
+   "Capital Fm Kenya",
+   "https://capitalfm-atunwadigital.streamguys1.com/capitalfm",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   34
+  ],
+  [
+   "Radio Dresden - Weihnachtsradio",
+   "https://web.radio.radiodresden.de/radiodresden-weihnachten/stream/mp3",
+   51.05,
+   13.74,
+   "DE",
+   "Sachsen",
+   "christmas",
+   34
+  ],
+  [
+   "AUSTRIA FIRST – Österreichs Patriotenradio",
+   "https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q",
+   48.21,
+   16.37,
+   "AT",
+   "",
+   "conservative talk, news",
+   34
+  ],
+  [
+   "DnB&EDM",
+   "https://edmdnb.com:448/radio/8000/radio.mp3",
+   51.3,
+   10.12,
+   "US",
+   "New York",
+   "chillstep, dnb",
+   34
+  ],
+  [
+   "denge cudi",
+   "https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u",
+   37.03,
+   41.27,
+   "SY",
+   "",
+   "",
+   34
+  ],
+  [
+   "Radio Arabella München",
+   "https://edge12.stream.radioarabella.de/radioarabella-muenchen?aggregator=RDs24_live_radioarabella_de-stream-aac",
+   48.14,
+   11.56,
+   "DE",
+   "Bayern",
+   "classic rock, pop",
+   34
+  ],
+  [
+   "LOS40 Chile",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac",
+   -33.44,
+   -70.65,
+   "CL",
+   "Región Metropolitana de Santia",
+   "américa, chile",
+   34
+  ],
+  [
+   "WRadio Colombia",
+   "https://27403.live.streamtheworld.com/WRADIOAAC.aac?csegid=2000&dist=wradio_co-web-playperm-live_str_play&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=a073ee70-7fed-4b4c-80d2-7a4d57fe52f6",
+   5.9,
+   -74.88,
+   "CO",
+   "Distrito Capital de Bogotá",
+   "baladas, clasicos",
+   34
+  ],
+  [
+   "Top Bachata Radio",
+   "https://radio.dominiserver.com/proxy/topbachata?mp=/stream",
+   18.48,
+   -69.96,
+   "DO",
+   "Santo Domingo",
+   "",
+   34
+  ],
+  [
+   "Badrock Hard & Heavy",
+   "https://streams.badrockradio.net/hard-heavy",
+   42.7,
+   23.32,
+   "BG",
+   "",
+   "death metal, heavy metal",
+   34
+  ],
+  [
+   "ABBAradio.com",
+   "https://stream.radio.co/s0489f8245/listen",
+   52.38,
+   4.92,
+   "NL",
+   "Noord-Holland",
+   "1970s, 1980s",
+   34
+  ],
+  [
+   "Energy München",
+   "https://edge07.streamonkey.net/energy-muenchen",
+   48.14,
+   11.58,
+   "DE",
+   "Bayern",
+   "pop, rap",
+   34
+  ],
+  [
+   "- 0 N - Christmas on Radio",
+   "https://0n-christmas.radionetz.de/0n-christmas.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christmas, holiday",
+   34
+  ],
+  [
+   "EmaarFM",
+   "https://stream.zeno.fm/4luag56o066uv",
+   34.8,
+   39.0,
+   "SY",
+   "",
+   "middle-east, sy",
+   34
+  ],
+  [
+   "Quran Radio راديو القرآن - Yasser AlDosari - ياسر الدوسري",
+   "https://radio.mp3islam.com/listen/yaser/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "kuwait الكويت, quran",
+   34
+  ],
+  [
+   "* Meme dans les orties *",
+   "https://radio.sk8ter.org:8443/stream",
+   48.87,
+   2.38,
+   "FR",
+   "",
+   "electronic",
+   34
+  ],
+  [
+   "Clubmix",
+   "https://stream.zeno.fm/vztn8ux96zhvv",
+   13.88,
+   121.1,
+   "PH",
+   "",
+   "club, dance",
+   34
+  ],
+  [
+   "Madhur Sangeet",
+   "https://stream.zeno.fm/8kqd6dp18vzuv",
+   20.59,
+   78.96,
+   "IN",
+   "",
+   "in, india",
+   34
+  ],
+  [
+   "Radio Luanda",
+   "https://paineldj5.com.br:20089/stream",
+   -8.83,
+   13.24,
+   "AO",
+   "Luanda",
+   "",
+   34
+  ],
+  [
+   "Oldie Antenne Weihnachten",
+   "https://stream.oldie-antenne.de/oldie-antenne-event/stream/mp3",
+   53.55,
+   10.0,
+   "DE",
+   "Hamburg",
+   "weihnacht, x-mas",
+   34
+  ],
+  [
+   "Nuevaolera",
+   "https://stream.zeno.fm/4q99spjike0uv",
+   -12.06,
+   -77.04,
+   "PE",
+   "",
+   "1960s, baladas en español",
+   34
+  ],
+  [
+   "Südtirol 1",
+   "https://stream.suedtirol1.it/live/aac-64/app/",
+   46.49,
+   11.37,
+   "IT",
+   "Bolzano",
+   "",
+   34
+  ],
+  [
+   "Topradio TopRetroArena",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac",
+   51.05,
+   3.72,
+   "BE",
+   "",
+   "1990s, dance",
+   34
+  ],
+  [
+   "ソウルAIラジオ (Seoul AI Radio Japanese)",
+   "https://audio.kimkj.com/radio/ja.mp3",
+   37.57,
+   126.98,
+   "KR",
+   "Seoul-teukbyeolsi",
+   "ai, artificial intelligence",
+   34
+  ],
+  [
+   "hr4 Mittelhessen",
+   "https://dispatcher.rndfnk.com/hr/hr4/mittelhessen/high",
+   50.58,
+   8.67,
+   "DE",
+   "Hessen",
+   "oldies, schlager",
+   34
+  ],
+  [
+   "Culture",
+   "https://webradio3.tda.dz:8001/Culture_64K.mp3",
+   36.78,
+   3.04,
+   "DZ",
+   "",
+   "culture, music",
+   34
+  ],
+  [
+   "Radio Manggarai 88",
+   "https://radiomanggarai88.online/listen/rm88/radio.mp3",
+   -8.62,
+   120.46,
+   "ID",
+   "Nusa Tenggara Timur",
+   "1980s, 1990s",
+   33
+  ],
+  [
+   "Amsterdam Funk Channel (AFC)",
+   "https://stream.afc.fm/",
+   52.35,
+   4.83,
+   "NL",
+   "Noord-Holland",
+   "dutch, funk",
+   33
+  ],
+  [
+   "Radio Baidoa 89.5 FM",
+   "https://stream-175.surfernetwork.com/yxsfn746kg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eHNmbjc0NmtnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJQeWZaeGFwR1FWR0FDX0hxbFJLaWVRIiwiaWF0IjoxNzg4MTAyOTYwLCJleHAiOjE3ODgxMDMwMjB9._YM_xfAQTKIpG857boiVsWdUI1II_jUevptsGOnJXYY",
+   3.12,
+   43.65,
+   "SO",
+   "",
+   "",
+   33
+  ],
+  [
+   "Flamenco Barcelona",
+   "https://stream.zeno.fm/ya41fhze22quv",
+   41.38,
+   2.17,
+   "ES",
+   "Catalunya [Cataluña]",
+   "flamenco, latino",
+   33
+  ],
+  [
+   "Radio Hamburg",
+   "https://rhh.streamabc.net/rhh-rhhlive-mp3-192-9338172?sABC=6o2p1657%230%23soo71r37401s1n60986p08s65oo2s915%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1798051415",
+   53.55,
+   9.94,
+   "DE",
+   "Hamburg",
+   "",
+   33
+  ],
+  [
+   "BANDA 93.3 (MTY) - 93.3 FM - XHQQ-FM - Grupo Radio Centro - ",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQQ_FMAAC.aac",
+   25.68,
+   -100.32,
+   "MX",
+   "Nuevo León",
+   "93.3 fm, banda",
+   33
+  ],
+  [
+   "hr3 Nordhessen",
+   "https://dispatcher.rndfnk.com/hr/hr3/nordhessen/high",
+   51.32,
+   9.49,
+   "DE",
+   "Hessen",
+   "pop",
+   33
+  ],
+  [
+   "ROKit Radio : British Comedy 2",
+   "https://streaming05.liveboxstream.uk/proxy/jondreas/stream",
+   51.51,
+   -0.12,
+   "GB",
+   "England",
+   "comedy, old time radio",
+   33
+  ],
+  [
+   "RIM",
+   "https://streaming.rimradio.ma/live",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   33
+  ],
+  [
+   "RMN-Radio Maroc News",
+   "https://stream.zeno.fm/nefhp3q9fc9uv",
+   31.79,
+   -7.09,
+   "MA",
+   "",
+   "africa, ma",
+   33
+  ],
+  [
+   "rbb 24 INFORADIO ( mp3 - mid )",
+   "https://dispatcher.rndfnk.com/rbb/inforadio/live/mp3/mid",
+   52.51,
+   13.28,
+   "DE",
+   "",
+   "",
+   33
+  ],
+  [
+   "Radio Eska 2 Kultowe Polskie",
+   "https://waw.ic.smcdn.pl/6040-1.aac",
+   51.04,
+   16.99,
+   "PL",
+   "Dolnośląskie",
+   "disco polo, polish",
+   33
+  ],
+  [
+   "AI REVIVAL Radio",
+   "https://stream.airevival.eu/radio.mp3",
+   49.83,
+   18.28,
+   "CZ",
+   "",
+   "1980s, 1990s",
+   33
+  ],
+  [
+   "101.ru Italo Disco",
+   "https://srv01.gpmradio.ru/stream/pro/aac/64/161",
+   55.74,
+   37.64,
+   "RU",
+   "Moskva",
+   "dance, euro disco",
+   33
+  ],
+  [
+   "- 0 N - Indie on Radio",
+   "https://0n-indie.radionetz.de/0n-indie.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "alternative, electro",
+   33
+  ],
+  [
+   "Christmasradio24",
+   "https://stream.laut.fm/christmasradio24",
+   50.65,
+   11.36,
+   "DE",
+   "Thüringen",
+   "christmas, christmas charts",
+   33
+  ],
+  [
+   "ROCK FM Germany",
+   "https://stream.regenbogen2.de/dab/mp3-128/radiobrowser",
+   49.5,
+   8.5,
+   "DE",
+   "Baden-Württemberg",
+   "",
+   33
+  ],
+  [
+   "0nlineradio COUNTRY",
+   "https://stream.0nlineradio.com/country?ref=radiobrowser",
+   50.51,
+   8.26,
+   "DE",
+   "Nordrhein-Westfalen",
+   "alternative country, classic country",
+   33
+  ],
+  [
+   "The Rock - NZ's #1 rock radio station",
+   "https://digitalstreams.mediaworks.nz/rock_net_icy",
+   -36.88,
+   174.77,
+   "NZ",
+   "Auckland",
+   "alternative rock, classic rock",
+   33
+  ],
+  [
+   "Cadena SER - Radio Vigo",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
+   42.24,
+   -8.72,
+   "ES",
+   "",
+   "local talk, news talk",
+   33
+  ],
+  [
+   "Ahalia FM",
+   "https://cast1.my-control-panel.com/proxy/ahaliafm/stream",
+   10.79,
+   76.83,
+   "IN",
+   "Kerala",
+   "fm radio kerala, malayalam fm",
+   33
+  ],
+  [
+   "SomaFM Groove Salad Classic (128k MP3)",
+   "https://ice6.somafm.com/gsclassic-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "ambient, downtempo",
+   33
+  ],
+  [
+   "House FM",
+   "https://uksoutha.streaming.broadcast.radio:19920/housefm",
+   51.49,
+   -0.13,
+   "GB",
+   "England",
+   "deep house, house",
+   33
+  ],
+  [
+   "Новое радио - Fresh",
+   "https://live.novoeradio.by:444/live/novoeradio_fresh_aac128/icecast.audio",
+   53.9,
+   27.55,
+   "BY",
+   "Gorod Minsk",
+   "dance, fresh",
+   33
+  ],
+  [
+   "RNE - Radio Nacional de España",
+   "https://dispatcher.rndfnk.com/crtve/rne1/mad/mp3/high",
+   40.38,
+   -3.7,
+   "ES",
+   "",
+   "",
+   33
+  ],
+  [
+   "Alpha MPB",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac",
+   -23.55,
+   -46.63,
+   "BR",
+   "São Paulo",
+   "brazilian music, mpb",
+   33
+  ],
+  [
+   "Rain & Thunderstorms Sounds",
+   "https://boxradio-edge-00.streamafrica.net/rain?",
+   51.77,
+   -0.09,
+   "GB",
+   "",
+   "ambient and relaxation music, rain",
+   32
+  ],
+  [
+   "Egesa FM",
+   "https://egesafm-atunwadigital.streamguys1.com/egesafm",
+   -0.02,
+   37.91,
+   "KE",
+   "",
+   "africa, ke",
+   32
+  ],
+  [
+   "Gozadera FM (Almería)",
+   "https://azura.abcorp.es/listen/gozadera-almeria/almeria",
+   36.84,
+   -2.45,
+   "ES",
+   "Almería",
+   "comercial, dembow",
+   32
+  ],
+  [
+   "Bangladesh Betar",
+   "https://stream.zeno.fm/8sn7cac604zuv",
+   23.68,
+   90.36,
+   "BD",
+   "",
+   "bangladesh, bd",
+   32
+  ],
+  [
+   "สถานีวิทยุจังหวัดทหารบกลพบุรี AM 1197 KHz. Stereo",
+   "https://mdr13.ddns.net/radio/am1197",
+   14.8,
+   100.64,
+   "TH",
+   "Lop Buri",
+   "country, local radio",
+   32
+  ],
+  [
+   "Lounge FM Acoustic",
+   "https://cast.mediaonline.net.ua/acoustic320",
+   50.45,
+   30.53,
+   "UA",
+   "Kyiv",
+   "acoustic, lounge",
+   32
+  ],
+  [
+   "PIANO LANDSCAPES: Música instrumental para relajarte",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR23_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   32
+  ],
+  [
+   "Q Music België",
+   "https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/aac",
+   50.65,
+   4.56,
+   "BE",
+   "",
+   "",
+   32
+  ],
+  [
+   "La Mejor Monterrey - 92.5 FM - XHSRO-FM - MVS Radio - Monter",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSROFM_SC",
+   25.69,
+   -100.32,
+   "MX",
+   "Nuevo León",
+   "92.5, 92.5 fm",
+   32
+  ],
+  [
+   "NRK Nyheter",
+   "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h",
+   63.45,
+   10.38,
+   "NO",
+   "",
+   "news",
+   32
+  ],
+  [
+   "CBC Radio One - Toronto, ON (MP3 stream)",
+   "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC",
+   43.64,
+   -79.39,
+   "CA",
+   "Ontario",
+   "features, news",
+   32
+  ],
+  [
+   "fsr:: fullspectrumradio.com :: dnb.dubstep.bass",
+   "https://fullspectrumradio.com/listen",
+   43.65,
+   -79.38,
+   "CA",
+   "Ontario",
+   "drum and bass",
+   32
+  ],
+  [
+   "Mj Play FM",
+   "https://mjplay.empirecraft.lv/stream",
+   50.75,
+   25.32,
+   "UA",
+   "",
+   "country, gaming",
+   32
+  ],
+  [
+   "Colombia Urbana",
+   "https://play10.tikast.com/proxy/colurbana?mp=/stream",
+   5.05,
+   -75.51,
+   "CO",
+   "Caldas",
+   "hip hop, metadata",
+   32
+  ],
+  [
+   "Mix FM - Porto Alegre",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.aac",
+   -29.89,
+   -51.15,
+   "BR",
+   "Rio Grande do Sul",
+   "jovem, pop-rock",
+   32
+  ],
+  [
+   "Radioactiva 99.7 FM",
+   "https://stream.zeno.fm/6n7fp9t2pceuv/",
+   15.5,
+   -88.04,
+   "HN",
+   "Cortés",
+   "91.1 fm, 99.7 fm",
+   32
+  ],
+  [
+   "BCC Country Network",
+   "https://stream.rcs.revma.com/k6q5h6yy2tzuv",
+   23.7,
+   120.96,
+   "TW",
+   "",
+   "far-east, taiwan",
+   32
+  ],
+  [
+   "Blida البليدة",
+   "https://webradio3.tda.dz:8001/Blida_64K.mp3",
+   36.48,
+   2.82,
+   "DZ",
+   "Blida",
+   "local, music",
+   32
+  ],
+  [
+   "K96 Country",
+   "https://live.amperwave.net/manifest/elyrialorrain-wkfmfmaac-ibc1",
+   40.39,
+   -82.76,
+   "US",
+   "Ohio",
+   "country, oh",
+   31
+  ],
+  [
+   "Radio JKKNIU",
+   "https://stream.zeno.fm/risgdzpf1cxtv",
+   24.58,
+   90.37,
+   "BD",
+   "Dhaka",
+   "bollywood, campus radio",
+   31
+  ],
+  [
+   "Μάχη FM",
+   "https://maxhfm.streams.gr/ic/maxhfm/stream",
+   37.91,
+   23.69,
+   "GR",
+   "Attikí",
+   "",
+   31
+  ],
+  [
+   "TRÍOS Y BOLEROS de Radio Felicidad: Clásicos de los 50s y 60",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR17_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1950s, 1960s",
+   31
+  ],
+  [
+   "ShripadRadio",
+   "https://custom-azura1.asurahosting.com/listen/shripadradio/radio.mp3",
+   17.33,
+   76.41,
+   "IN",
+   "Mahārāshtra",
+   "",
+   31
+  ],
+  [
+   "Kronehit Hardstyle",
+   "https://kronehit.streamabc.net/50-fschannel2-aac-128-1016557",
+   48.21,
+   16.37,
+   "AT",
+   "Wien",
+   "edm, hardstyle",
+   31
+  ],
+  [
+   "SomaFM The Trip (128k AAC)",
+   "https://ice2.somafm.com/thetrip-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "house, progressive",
+   31
+  ],
+  [
+   "- 0 N - Gothic on Radio",
+   "https://0n-gothic.radionetz.de/0n-gothic.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "darkwave, ebm",
+   31
+  ],
+  [
+   "Radio Record - Rap Classics",
+   "https://radiorecord.hostingradio.ru/rapclassics96.aacp",
+   59.86,
+   30.24,
+   "RU",
+   "",
+   "rap classics",
+   31
+  ],
+  [
+   "CFIQ 640 \"Global News Radio\" Toronto, ON",
+   "https://corus.leanstream.co/CFIQAM-MP3",
+   43.67,
+   -79.38,
+   "CA",
+   "Ontario",
+   "news, talk radio",
+   31
+  ],
+  [
+   "Hits Radio UK",
+   "https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
+   53.83,
+   -2.35,
+   "GB",
+   "England",
+   "",
+   31
+  ],
+  [
+   "Lyca Radio Punjabi",
+   "https://listen-lycaradio.sharp-stream.com/lyca_radio_punjabi.mp3",
+   51.5,
+   -0.02,
+   "GB",
+   "England",
+   "asian, bhangra",
+   31
+  ],
+  [
+   "Lyca Gold 1035",
+   "https://listen-lycaradio.sharp-stream.com/1035.mp3?",
+   51.5,
+   -0.02,
+   "GB",
+   "England",
+   "asian, bollywood",
+   31
+  ],
+  [
+   "CVCradio-online",
+   "https://stream.zeno.fm/2ajykhn6m8hvv",
+   22.34,
+   -80.27,
+   "CU",
+   "Cienfuegos",
+   "alternative, radio online",
+   31
+  ],
+  [
+   "ВАШЕ РАДИО",
+   "https://live.zhanafm.kz:8443/vasheradio",
+   49.81,
+   73.11,
+   "KZ",
+   "Karagandinskaja oblast'",
+   "dance, pop dance",
+   31
+  ],
+  [
+   "- 0 N - Chillout on Radio",
+   "https://0n-chillout.radionetz.de/0n-chillout.mp3",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "ambient, chillout",
+   31
+  ],
+  [
+   "88.1 Universal (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Cen",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac",
+   19.43,
+   -99.14,
+   "MX",
+   "Ciudad de México",
+   "88.1 fm, adult contemporary",
+   31
+  ],
+  [
+   "0R - BEACH CLUB LOUNGE || Lounge, Chill, Deep House, Baleari",
+   "https://0nlineradio.radioho.st/lounge-beach-club-lounge?ref=radio-browser26",
+   52.49,
+   13.39,
+   "DE",
+   "Berlin",
+   "beachclub, chillout",
+   31
+  ],
+  [
+   "Mix Megapol 104,3",
+   "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_aacp",
+   59.33,
+   18.02,
+   "SE",
+   "Stockholms län [SE-01]",
+   "pop",
+   31
+  ],
+  [
+   "Quran in Vietnamese",
+   "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3",
+   14.06,
+   108.28,
+   "VN",
+   "",
+   "rest-asia, vietnam",
+   31
+  ],
+  [
+   "Quran Radio راديو القرآن - Ali Alhuthaifi - علي الحذيفي",
+   "https://radio.mp3islam.com/listen/alhuthaifi/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "ali alhuthaifi, egypt",
+   31
+  ],
+  [
+   "LOS40 Sevilla",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_SEVILLA.mp3",
+   37.39,
+   -6.0,
+   "ES",
+   "Sevilla",
+   "exitos, hits",
+   31
+  ],
+  [
+   "Lav Radio",
+   "https://eu.stream4cast.com/proxy/lavradio/stream",
+   40.18,
+   44.51,
+   "AM",
+   "",
+   "armenian",
+   31
+  ],
+  [
+   "PAS FM Jakarta",
+   "https://i.klikhost.com/8266/stream",
+   -6.16,
+   106.82,
+   "ID",
+   "Jakarta Raya",
+   "business, finance",
+   31
+  ],
+  [
+   "ambient.fm",
+   "https://ambient.fm/live/",
+   38.07,
+   -117.23,
+   "US",
+   "Nevada",
+   "ambient, ambient and relaxation musi",
+   31
+  ],
+  [
+   "EL FONÓGRAFO: Música las 24 Horas",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AMAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "américa, balada pop",
+   30
+  ],
+  [
+   "Alfa Radio 107.9 FM",
+   "https://stream.sb.by/alpha",
+   53.9,
+   27.56,
+   "BY",
+   "Gorod Minsk",
+   "",
+   30
+  ],
+  [
+   "True Life in God Radio Japanese",
+   "https://stream.tligradio.org/listen/japanese/radio.mp3",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "far-east, japan",
+   30
+  ],
+  [
+   "Võmba FM",
+   "https://c4.radioboss.fm:18123/stream",
+   60.15,
+   24.88,
+   "EE",
+   "",
+   "1990s, pop",
+   30
+  ],
+  [
+   "NRK P2 aac_h",
+   "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h",
+   63.45,
+   10.38,
+   "NO",
+   "",
+   "",
+   30
+  ],
+  [
+   "SomaFM Beat Blender (128k MP3)",
+   "https://ice6.somafm.com/beatblender-128-mp3",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "chillout, deep house",
+   30
+  ],
+  [
+   "Radio 1550, La Radio Joven. Huancayo. 88.9 FM.",
+   "https://streaming.virtugo.digital:8002/stream",
+   -12.07,
+   -75.21,
+   "PE",
+   "Hunin",
+   "alternative, cumbia",
+   30
+  ],
+  [
+   "EL ROCKÓDROMO de Radio Felicidad: Rock and Roll de los 50s y",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR15_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "1950s, 1960s",
+   30
+  ],
+  [
+   "011.fm – House of Hair",
+   "https://listen.011fm.com/stream16",
+   41.84,
+   -87.63,
+   "US",
+   "Illinois",
+   "80s hard rock, hair metal",
+   30
+  ],
+  [
+   "Xmas Radio",
+   "https://stream.tbmp.nl:8000/xmasradiohigh.mp3",
+   52.39,
+   4.64,
+   "NL",
+   "",
+   "holiday music (nov-dec), seasonal/ho",
+   30
+  ],
+  [
+   "WDR 1 LIVE",
+   "https://addrad.io/4WRP7j",
+   51.17,
+   10.45,
+   "DE",
+   "",
+   "de, germany",
+   30
+  ],
+  [
+   "Rádio Cidade Maracaju 104.3 FM",
+   "https://servidor33-5.brlogic.com:7078/live",
+   -21.65,
+   -55.16,
+   "BR",
+   "Mato Grosso do Sul",
+   "chamame, ecletic",
+   30
+  ],
+  [
+   "Radio Ranchito (Morelia) - 102.5 FM - XHRPA-FM - Grupo ULTRA",
+   "https://ranchito.b-cdn.net/stream",
+   19.7,
+   -101.19,
+   "MX",
+   "Michoacán de Ocampo",
+   "102.5, 102.5 fm",
+   30
+  ],
+  [
+   "La Nueva Unica",
+   "https://streamingecuador.net:8035/stream",
+   -0.39,
+   -79.45,
+   "EC",
+   "",
+   "",
+   30
+  ],
+  [
+   "Ethiopian Orthodox Church Mezmur",
+   "https://stream.zeno.fm/pfaho9uockwuv",
+   8.99,
+   38.79,
+   "ET",
+   "Addis Ababa",
+   "orthodox, religious",
+   30
+  ],
+  [
+   "Radio Kledu",
+   "https://stream.zeno.fm/f38bxpt3v2quv",
+   12.65,
+   -8.0,
+   "ML",
+   "",
+   "african, bamako",
+   30
+  ],
+  [
+   "TRT Haber Radyo",
+   "https://trt.radyotvonline.net/trthaber",
+   39.89,
+   32.86,
+   "TR",
+   "",
+   "",
+   30
+  ],
+  [
+   "60 70 80 By Radio Gioventù",
+   "https://nr2.newradio.it/proxy/caabbate?mp=%2Fstream",
+   41.87,
+   12.57,
+   "IT",
+   "",
+   "it, italy",
+   30
+  ],
+  [
+   "Бизнес FM — Business Fm (Moscow)",
+   "https://bfm.hostingradio.ru/bfm256.mp3?radiostatistica=bfmru",
+   55.79,
+   37.59,
+   "RU",
+   "Moskva",
+   "news",
+   30
+  ],
+  [
+   "PA BAILAR: Banda y grupera para la fiesta",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR08_s01AAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, américa",
+   30
+  ],
+  [
+   "Radio Fragly",
+   "https://c40.radioboss.fm:8092/stream",
+   50.45,
+   30.52,
+   "UA",
+   "Kyiv",
+   "1960s, 1970s",
+   30
+  ],
+  [
+   "Hits 1 Ibiza",
+   "https://hits1spain-audiomediaradio.radioca.st/hits1mallorca",
+   38.93,
+   1.43,
+   "ES",
+   "Illes Balears [Islas Baleares]",
+   "dance, dj",
+   30
+  ],
+  [
+   "80er90er Megamix",
+   "https://web.radio.antennevorarlberg.at/mm-80er90ermegamix",
+   47.68,
+   14.72,
+   "AT",
+   "",
+   "extraviel, pop.",
+   30
+  ],
+  [
+   "Radion Veronica Top 1000 AllerTijden",
+   "https://28973.live.streamtheworld.com/WEB06_AAC.aac",
+   51.81,
+   4.66,
+   "NL",
+   "",
+   "",
+   30
+  ],
+  [
+   "Antenna Web Havana",
+   "https://cuba.radioantennaweb.com/havana",
+   21.52,
+   -77.78,
+   "CU",
+   "",
+   "central-america, cu",
+   30
+  ],
+  [
+   "FIESTA MEXICANA 92.9 (Salvatierra) - 92.9 FM - XHFAC-FM - Ra",
+   "https://stream.zeno.fm/ys3uakk6dkhvv",
+   20.21,
+   -100.88,
+   "MX",
+   "Guanajuato",
+   "92.9 fm, entretenimiento",
+   29
+  ],
+  [
+   "YLE Radio Suomi Hämeenlinna",
+   "https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio",
+   61.0,
+   24.47,
+   "FI",
+   "",
+   "",
+   29
+  ],
+  [
+   "Tranquila Manele România",
+   "https://live.radiotranquila.net:8032/stream",
+   44.17,
+   28.64,
+   "RO",
+   "",
+   "manele",
+   29
+  ],
+  [
+   "Radio Nova",
+   "https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac",
+   42.67,
+   23.3,
+   "BG",
+   "Sofia (stolitsa)",
+   "",
+   29
+  ],
+  [
+   "CLASSY NetRadio",
+   "https://streaming.classynetradio.com:8000/classySD",
+   -7.26,
+   112.79,
+   "ID",
+   "Jawa Timur",
+   "adult contemporary, easy listening",
+   29
+  ],
+  [
+   "Radio 100 - Premium",
+   "https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac",
+   56.26,
+   9.5,
+   "DK",
+   "",
+   "denmark, dk",
+   29
+  ],
+  [
+   "102.5 WDVE",
+   "https://stream.revma.ihrhls.com/zc2017",
+   40.35,
+   -80.12,
+   "US",
+   "Pennsylvania",
+   "classic rock, nfl",
+   29
+  ],
+  [
+   "Power Pop Rock Radio",
+   "https://cheetah.streemlion.com:3430/stream",
+   43.84,
+   -79.33,
+   "CA",
+   "Ontario",
+   "classic rock, pop",
+   29
+  ],
+  [
+   "RMF Classic",
+   "https://rs9-krk2.rmfstream.pl/rmf_classic",
+   50.07,
+   19.93,
+   "PL",
+   "",
+   "",
+   29
+  ],
+  [
+   "Baladas del Recuerdo",
+   "https://stream-165.zeno.fm/g7vk70rqr68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnN3ZrNzBycXI2OHV2IiwiaG9zdCI6InN0cmVhbS0xNjUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRjREZrSkpzUmZHMGVuUGxaRzRxQUEiLCJpYXQiOjE3NTk3NjYwNzEsImV4cCI6MTc1OTc2NjEzMX0.pAurlXoSheL8O5TAQ3",
+   18.49,
+   -99.08,
+   "MX",
+   "Morelos",
+   "",
+   29
+  ],
+  [
+   "ORF Radio Kärnten HQ",
+   "https://orf-live.ors-shoutcast.at/ktn-q2a",
+   46.62,
+   14.3,
+   "AT",
+   "Kärnten",
+   "orf",
+   29
+  ],
+  [
+   "La Mega 97.9",
+   "https://liveaudio.lamusica.com/NY_WSKQ_icy?source=TuneIn&bundle=tunein.com&lat=36.3933&long=-97.9158",
+   40.76,
+   -73.99,
+   "US",
+   "",
+   "",
+   29
+  ],
+  [
+   "NOAA Weather Radio - Dallas, Texas (KEC56)",
+   "https://wxradio.org/TX-Dallas-KEC56",
+   32.78,
+   -96.79,
+   "US",
+   "Texas",
+   "local weather",
+   29
+  ],
+  [
+   "AMOR EN CONCIERTO: Éxitos en vivo en español",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR39_s01AAC.aac",
+   19.44,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   29
+  ],
+  [
+   "Radio Mali Infos",
+   "https://stream.zeno.fm/0t2nbk252k8uv",
+   17.57,
+   -4.0,
+   "ML",
+   "",
+   "africa, mali",
+   29
+  ],
+  [
+   "Awam Fm 94 Khushab",
+   "https://server.mediacast4u.stream/8010/stream",
+   30.38,
+   69.35,
+   "PK",
+   "",
+   "pakistan, pk",
+   29
+  ],
+  [
+   "105.7 Reactor (CDMX) - 105.7 FM - XHOF-FM - IMER - Ciudad de",
+   "https://securestreams7.autopo.st/?uri=http://184.164.75.138:8002/stream",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "105.7 fm, alternative rock",
+   29
+  ],
+  [
+   "Casa dos Caipiras",
+   "https://8758.brasilstream.com.br/stream",
+   -23.08,
+   -48.37,
+   "BR",
+   "São Paulo",
+   "caipira, moda de viola",
+   29
+  ],
+  [
+   "Fitness Music (iHeart Radio) - Online - ACIR Online / iHeart",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR32_s01AAC.aac",
+   19.43,
+   -99.14,
+   "MX",
+   "Ciudad de México",
+   "acir, acir online",
+   29
+  ],
+  [
+   "After Hours – Melodic House & DnB",
+   "https://r.bgp.rodeo/listen/after_hours/radio.mp3",
+   52.37,
+   4.9,
+   "NL",
+   "",
+   "dance, deep house",
+   29
+  ],
+  [
+   "Power 106 (KPWR FM)",
+   "https://14943.live.streamtheworld.com/KPWRAAC.aac",
+   34.16,
+   -118.33,
+   "US",
+   "California",
+   "hip-hop, rnb",
+   29
+  ],
+  [
+   "Radio Corazón Chile",
+   "https://24503.live.streamtheworld.com/CORAZON_SC",
+   -33.59,
+   -70.59,
+   "CL",
+   "Región Metropolitana de Santia",
+   "musica popular",
+   29
+  ],
+  [
+   "0nlineradio AMERICAN CHRISTMAS",
+   "https://stream.0nlineradio.com/us-christmas?ref=radiobrowser",
+   51.13,
+   7.56,
+   "DE",
+   "Nordrhein-Westfalen",
+   "americana, ballads",
+   29
+  ],
+  [
+   "Radio Sangwari",
+   "https://servidor19.brlogic.com:7002/live",
+   21.23,
+   81.68,
+   "IN",
+   "Chhattīsgarh",
+   "culturer, folk",
+   29
+  ],
+  [
+   "Kontrafunk (Mobil)",
+   "https://icecast.multhielemedia.de/listen/kontrafunk/mobil",
+   47.67,
+   8.99,
+   "CH",
+   "Thurgau",
+   "news, opinion",
+   29
+  ],
+  [
+   "Rádio Aparecida 104.3 FM",
+   "https://aparecida.jmvstream.com/stream?1771934151722",
+   -23.82,
+   -47.94,
+   "BR",
+   "São Paulo",
+   "católica, christian music",
+   29
+  ],
+  [
+   "90.7 WFUV",
+   "https://onair.wfuv.org/onair-aacplus",
+   40.86,
+   -73.88,
+   "US",
+   "New York",
+   "adult album alternative, adult conte",
+   29
+  ],
+  [
+   "Útvarp Saga",
+   "https://stream.utvarpsaga.is/Hljodver",
+   64.14,
+   -21.9,
+   "IS",
+   "",
+   "news talk, talk & speech",
+   29
+  ],
+  [
+   "senshiphop",
+   "https://sensihiphop.radioca.st/stream",
+   34.03,
+   -118.32,
+   "US",
+   "California",
+   "hip hop, oldschool",
+   29
+  ],
+  [
+   "Radyo Gökçeada",
+   "https://radyo.yayin.com.tr:6179/;",
+   40.2,
+   25.92,
+   "TR",
+   "Çanakkale",
+   "1990s, aor / slow rock / soft rock (",
+   29
+  ],
+  [
+   "Colombia Crossover",
+   "https://radio35.virtualtronics.com/proxy/colombiacrossover?mp=/;",
+   5.05,
+   -75.5,
+   "CO",
+   "Caldas",
+   "bachata, caribe",
+   29
+  ],
+  [
+   "- 1 A - Weihnachten von 1A Radio",
+   "https://1a-weihnachten.radionetz.de/1a-weihnachten.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "christliche musik, discofox",
+   29
+  ],
+  [
+   "Radio María de la Caridad",
+   "https://usa6.fastcast4u.com/proxy/aserranog/stream",
+   20.03,
+   -75.83,
+   "CU",
+   "Guantánamo",
+   "catholic radio, christian-gospel",
+   29
+  ],
+  [
+   "Bandit Ballads",
+   "https://wr21-ice.stream.khz.se/wr21_aac",
+   59.35,
+   17.93,
+   "SE",
+   "",
+   "ballads, rock",
+   28
+  ],
+  [
+   "Gamla Favoritter",
+   "https://wr09-ice.stream.khz.se/wr09_mp3",
+   59.28,
+   18.04,
+   "SE",
+   "",
+   "",
+   28
+  ],
+  [
+   "ROCK FM: 103.9",
+   "https://icast.connectmedia.hu/5301/live.mp3/",
+   47.5,
+   19.03,
+   "HU",
+   "Budapest",
+   "rock",
+   28
+  ],
+  [
+   "92.9 La KeBuena (CDMX) - 92.9 FM - XEQ-FM - Radiópolis - Ciu",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENAAAC.aac",
+   19.43,
+   -99.13,
+   "MX",
+   "Ciudad de México",
+   "92.9 fm, américa",
+   28
+  ],
+  [
+   "Ibiza - Deep House",
+   "https://radio2.vip-radios.fm:18027/stream-128kmp3-IbizaDeep",
+   39.67,
+   2.7,
+   "ES",
+   "Illes Balears [Islas Baleares]",
+   "electronic dance music",
+   28
+  ],
+  [
+   "Afrobeats Jazz Radio",
+   "https://radio.nitro-server.uk/listen/frobeatsazzadio/radio.mp3",
+   35.97,
+   -78.91,
+   "US",
+   "North Carolina",
+   "african, afrobeats",
+   28
+  ],
+  [
+   "Amsterdam Funk Channel",
+   "https://live.afc.fm/",
+   52.37,
+   4.9,
+   "NL",
+   "Noord-Holland",
+   "1980s, 1990s",
+   28
+  ],
+  [
+   "Power FM",
+   "https://stream-04.surfernetwork.com/q2bkey2937zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxMmJrZXkyOTM3enV2IiwiaG9zdCI6InN0cmVhbS0wNC5zdXJmZXJuZXR3b3JrLmNvbSIsInJ0dGwiOjUsImp0aSI6Ijd3Q0JSdW1sUzZTck1TcEdaWFY2ZUEiLCJpYXQiOjE3OTU2NDExNDAsImV4cCI6MTc5NTY0MTIwMH0.v2fNEAP2YLgIWT3Lng0bfOPaXeHmEEnqLhJK5rtSkMc",
+   15.52,
+   -88.03,
+   "HN",
+   "Cortés",
+   "",
+   28
+  ],
+  [
+   "Relizane غليزان",
+   "https://webradio1.tda.dz:8001/Relizan_64K.mp3",
+   35.74,
+   0.55,
+   "DZ",
+   "",
+   "local, music",
+   28
+  ],
+  [
+   "VIOLA VIVA CAIPIRA",
+   "https://centova.euroti.com.br:20055/stream",
+   -18.93,
+   -48.24,
+   "BR",
+   "Minas Gerais",
+   "caipira",
+   28
+  ],
+  [
+   "hr3 Südhessen",
+   "https://dispatcher.rndfnk.com/hr/hr3/suedhessen/high",
+   49.88,
+   8.65,
+   "DE",
+   "Hessen",
+   "pop",
+   28
+  ],
+  [
+   "LA TAPATIA 103.5 (GDL) - 103.5 FM - XHRX-FM - Radiorama de O",
+   "https://stream.zeno.fm/urxmpmn1qa0uv",
+   20.67,
+   -103.34,
+   "MX",
+   "Jalisco",
+   "103.5 fm, américa",
+   28
+  ],
+  [
+   "Media FM Classic",
+   "https://icecast.livetv.az/mediafm",
+   40.37,
+   49.8,
+   "AZ",
+   "Bakı",
+   "classical",
+   28
+  ],
+  [
+   "0nlineradio HÄNDEL",
+   "https://stream.0nlineradio.com/haendel?ref=radiobrowser",
+   50.91,
+   8.61,
+   "DE",
+   "Nordrhein-Westfalen",
+   "classic, classic jazz",
+   28
+  ],
+  [
+   "Radio Gigante Bolivia",
+   "https://cloudstream2032.conectarhosting.com:7311/;",
+   -16.5,
+   -68.14,
+   "BO",
+   "La Paz",
+   "cumbia, folklore",
+   28
+  ],
+  [
+   "Quran Radio راديو القرآن - Mishary Alafasy - مشاري العفاسي",
+   "https://radio.mp3islam.com/listen/mishary/radio.mp3",
+   29.35,
+   47.97,
+   "KW",
+   "Al ‘Āşimah",
+   "egypt, islam",
+   28
+  ],
+  [
+   "Wa3 Radio وع - Arabica",
+   "https://stream.wa3.live/arabica.mp3",
+   33.89,
+   35.5,
+   "LB",
+   "Bayrūt",
+   "arabic, arabic music",
+   28
+  ],
+  [
+   "+La Fogonera (Matehuala) - Online - www.radiolafogonera.com ",
+   "https://fogonera.b-cdn.net/stream",
+   23.65,
+   -100.64,
+   "MX",
+   "San Luis Potosí",
+   "américa, bolero",
+   28
+  ],
+  [
+   "Disco 54",
+   "https://wr15-ice.stream.khz.se/wr15_mp3",
+   59.33,
+   18.08,
+   "SE",
+   "",
+   "disco, i like radio",
+   28
+  ],
+  [
+   "KISS (UK)",
+   "https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850",
+   51.53,
+   -0.14,
+   "GB",
+   "",
+   "dance, hip hop",
+   28
+  ],
+  [
+   "Supreme Master TV",
+   "https://radio.suprememastertv.com/128K",
+   25.21,
+   121.63,
+   "TW",
+   "Taipei",
+   "animal, art",
+   28
+  ],
+  [
+   "Мелодія FM Disco",
+   "https://tavr.tvstitch.com/MelodiaFM_Disco",
+   50.47,
+   30.48,
+   "UA",
+   "",
+   "disco, music",
+   28
+  ],
+  [
+   "- 0 N - Classic Rock on Radio",
+   "https://0n-classicrock.radionetz.de/0n-classicrock.aac",
+   50.31,
+   11.92,
+   "DE",
+   "Bayern",
+   "1980s, 1990s",
+   28
+  ],
+  [
+   "Radio Balkan Romania",
+   "https://live.radiobalkan.ro:8102/stream",
+   44.44,
+   26.1,
+   "RO",
+   "",
+   "dance, mix",
+   28
+  ],
+  [
+   "Muscat FM",
+   "https://stream.aiir.com/r9fyk1khuywtv",
+   21.47,
+   55.98,
+   "OM",
+   "",
+   "middle-east, om",
+   28
+  ],
+  [
+   "Classic Rock 105.9",
+   "https://stream.rcs.revma.com/pp8zgf8xu7uvv",
+   41.13,
+   -98.27,
+   "US",
+   "Nebraska",
+   "classic rock, ne",
+   28
+  ],
+  [
+   "LA MAGNÍFICA 95.5 (Puebla) - 95.5 FM - XHZT-FM - Tribuna Com",
+   "https://stream.zeno.fm/zskjbd7n200tv",
+   19.05,
+   -98.2,
+   "MX",
+   "Puebla",
+   "95.5 fm, américa",
+   28
+  ],
+  [
+   "Radio OldHit",
+   "https://oldhit.org:8000/",
+   55.75,
+   37.62,
+   "RU",
+   "Moskovskaja oblast'",
+   "1980s, 1990s",
+   28
+  ],
+  [
+   "Radio Breslev",
+   "https://stream.radiobreslev.co.il/live",
+   31.05,
+   34.85,
+   "IL",
+   "",
+   "il, israel",
+   28
+  ],
+  [
+   "Cadena Ser Madrid Sur",
+   "https://25453.live.streamtheworld.com/SER_MAS_MADRID_SC",
+   40.28,
+   -3.79,
+   "ES",
+   "",
+   "deportes, noticias",
+   28
+  ],
+  [
+   "80s 90s Dance Radio",
+   "https://stream.zeno.fm/9vqrmoduiistv",
+   48.67,
+   19.7,
+   "SK",
+   "",
+   "central-europe, sk",
+   28
+  ],
+  [
+   "Nostalgia",
+   "https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
+   60.17,
+   24.94,
+   "FI",
+   "Uusimaa",
+   "nostalgia",
+   28
+  ],
+  [
+   "Rage Music Philippines",
+   "https://stream.zeno.fm/yu9dryfs7x8uv.mp3",
+   13.85,
+   120.95,
+   "PH",
+   "",
+   "hip hop, rap",
+   28
+  ],
+  [
+   "SomaFM Lush (128k AAC)",
+   "https://ice4.somafm.com/lush-128-aac",
+   37.81,
+   -121.29,
+   "US",
+   "California",
+   "electronic, femalevocals",
+   28
+  ],
+  [
+   "la chismosa",
+   "https://sp.dattavolt.com/8052/stream",
+   -2.79,
+   -78.85,
+   "EC",
+   "Azuay",
+   "1980s, reguetón",
+   28
+  ],
+  [
+   "FM Kahoku",
+   "https://radio.kahoku.net:8443/",
+   36.2,
+   138.25,
+   "JP",
+   "",
+   "",
+   28
+  ],
+  [
+   "AB Radio Humor",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR_128.mp3",
+   49.82,
+   15.47,
+   "CZ",
+   "",
+   "central-europe, cz",
+   28
+  ]
+ ]
+}

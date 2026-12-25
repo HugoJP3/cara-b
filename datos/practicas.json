@@ -1,0 +1,84 @@
+{
+ "act": "2026-12-25T10:01",
+ "items": [
+  {
+   "id": "ua-convocatoria-de-ayudas-fundacion-banc-sabadell-para-realizar",
+   "t": "Convocatoria de ayudas Fundación Banc Sabadell para realizar prácticas en el Centro de Competencias Tecnológico CCTA",
+   "e": "Universidad de Alicante",
+   "pub": "2026-12-18",
+   "x": "Si estás interesado o interesada en las prácticas que ofrece el CCTA del Banco Sabadell para el curso 2026-27, el plazo de inscripción estará abierto entre el 18 de diciembre 2026 y el 29 de enero de 2027. Más información en la página de la convocatoria",
+   "u": "https://sa.ua.es/es/practicas-empresa/practicas-en-la-ua/convocatorias/ccta-banco-sabadell/convocatoria-practicas-en-el-ccta-banco-sabadell-2026-27.html",
+   "s": "Unidad de Prácticas de la UA",
+   "lim": "2027-01-29"
+  },
+  {
+   "id": "gipe-16160",
+   "t": "Estudiante Grado Marketing, ADE o titulaciones afines.",
+   "e": "Federica Flavia Cataldo",
+   "l": "Alicante",
+   "pub": "2026-12-17",
+   "x": "Referencia 16160",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16160",
+   "s": "GIPE"
+  },
+  {
+   "id": "gipe-16159",
+   "t": "Estudiante Grado GAP, ADE, DADE, Recursos Humanos y RRLL, Derecho",
+   "e": "Ayuntamiento De El Campello",
+   "l": "El Campello",
+   "pub": "2026-12-17",
+   "x": "Referencia 16159",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16159",
+   "s": "GIPE"
+  },
+  {
+   "id": "gipe-16110",
+   "t": "Estudiante Grado TADE, ADE, Marketing",
+   "e": "Alannia Resorts S.L.U",
+   "l": "Alicante, Dpto Revenue",
+   "pub": "2026-11-20",
+   "x": "Referencia 16110",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16110",
+   "s": "GIPE"
+  },
+  {
+   "id": "gipe-16107",
+   "t": "Estudiante Grado Administración y Dirección de Empresas",
+   "e": "Ibercaja",
+   "l": "Alicante, Elche",
+   "pub": "2026-11-19",
+   "x": "Referencia 16107",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16107",
+   "s": "GIPE"
+  },
+  {
+   "id": "gipe-16099",
+   "t": "Estudiante Grado ADE, Máster en Tributación",
+   "e": "Ag Asesoría",
+   "l": "Aspe",
+   "pub": "2026-11-16",
+   "x": "Referencia 16099",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16099",
+   "s": "GIPE"
+  }
+ ],
+ "ferias": [],
+ "fuentes": [
+  {
+   "t": "Tablón de prácticas del GIPE",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas"
+  },
+  {
+   "t": "Unidad de Prácticas de la UA",
+   "u": "https://sa.ua.es/es/practicas-empresa/"
+  },
+  {
+   "t": "Convocatorias del Vicerrectorado de Estudiantes",
+   "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  },
+  {
+   "t": "Prácticas de Informática en la Politécnica",
+   "u": "https://eps.ua.es/es/ingenieria-informatica/practicas-en-empresa.html"
+  }
+ ]
+}
