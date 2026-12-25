@@ -1,24 +1,25 @@
 {
- "act": "2026-12-25T10:24",
+ "act": "2026-12-25T11:02",
  "titulares": [
   {
    "medios": [
     {
      "m": "El País",
-     "t": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-     "u": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/4LNLCKICOBHITKVMOBT3IHJ5VI.jpg?auth=0221e0660c3fb7087b052d979da1d251531e3810a14d4b6b91a0a101b91d137e"
+     "t": "Feijóo y sus barones cierran filas con el discurso del Rey",
+     "u": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/YQNHFDWC5JJWTOXMXYTTGQ2QKI.jpg?auth=51958802d08c8846f5fef41d271bbed4fa533f2a40cbe4215f95aa5cd8c1ee5a"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Feijóo y los barones del PP respaldan el discurso del Rey frente a las críticas de la izquierda y el independentismo",
+     "u": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981810341087_150x0.jpg"
     },
     {
      "m": "El Español",
-     "t": "\"Cuba no tiene petróleo\": Trump rebaja la amenaza militar sobre la isla y evita comprometerse a tutelar su transición política",
-     "u": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432384.jpg?p=w:150/h:110&h=8jxYIFHJ"
-    },
-    {
-     "m": "elEconomista.es",
-     "t": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSFQ1TGNtbXB5UmxGRGdmaUo4SlZCX2NFOWRLazRjdXpVZUtPdXZXNnpXbVhZNWJONEpzdzhrenhZSUlRcjFjcmwyNHRReEhVUDFBdjAwRDF6ZjhEYUZTd1hERFJOVG1wclpNWUw5VXJyVmlYVk0zSzVSS2g2TUpIaEYxVW5HUEYyYUx2RWdTdHpZR1l3Xzdrc2xVYVpvaTlRVlFnZ21ld0s0bHp3bHF3amtIN0dyX1dtTkRjTUZ6azhtYU51TS01WVo2X0dZTU9ZZmdXaGNPbV9pYU4zbEdyZDZSUnNnQQ?oc=5"
+     "t": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
+     "u": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432425.jpg?p=g:fp:0.52:0.32/w:150/h:110&h=xxKC_YkA"
     }
    ]
   },
@@ -58,15 +59,15 @@
    "medios": [
     {
      "m": "El País",
-     "t": "Feijóo y sus barones cierran filas con el discurso del Rey",
-     "u": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/YQNHFDWC5JJWTOXMXYTTGQ2QKI.jpg?auth=51958802d08c8846f5fef41d271bbed4fa533f2a40cbe4215f95aa5cd8c1ee5a"
+     "t": "El discurso de Navidad de Felipe VI en ocho claves",
+     "u": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/JHRFXEB3JZFWXPR64PM5A6E3II.jpg?auth=58fb2210fac2e5978593d9cb18adeb8cfaad3bb9012fd0c8a989ea277ccbb9b0"
     },
     {
-     "m": "El Mundo",
-     "t": "Feijóo y los barones del PP respaldan el discurso del Rey frente a las críticas de la izquierda y el independentismo",
-     "u": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981810341087_150x0.jpg"
+     "m": "La Vanguardia",
+     "t": "El PP aplaude el discurso de Felipe VI, que vuelve a recibir el rechazo de la izquierda",
+     "u": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     }
    ]
   }
@@ -113,7 +114,7 @@
     "t": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
     "u": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
     "x": "Felipe VI recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones",
-    "i": "https://imagenes.elpais.com/resizer/v2/FPLRPVPO3RMDZH4Y7IJVWJUQIQ.jpg?auth=885b78fa1e6a902ea0ea37df205091704da284a8e6d6ec7ddf06561760ac166e"
+    "i": "https://imagenes.elpais.com/resizer/v2/UM4I3AQPO5AHTIZ6UFLBQXHDSE.jpg?auth=46184ea214a320373ee1602561d09a62c15f67dc9e0b89585d8c2a8099f26192"
    },
    {
     "t": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
@@ -134,16 +135,16 @@
     "i": "https://imagenes.elpais.com/resizer/v2/E7KGGME35RGZ7HJKIQFLFORQPA.jpg?auth=63d176796f372e0ed3b13c1534dbcc479ff569f0a38c2c5e038e6ece42dbda63"
    },
    {
-    "t": "Por qué decidí invitar en Nochebuena a una desconocida de 90 años",
-    "u": "https://elpais.com/espana/madrid/2026-12-25/por-que-decidi-invitar-en-nochebuena-a-una-desconocida-de-90-anos.html",
-    "x": "Jesús Ángel Pindado recibió una llamada inesperada tres días antes del 24 de diciembre que se convirtió en una invitación navideña a María, una mujer que no tenía a nadie con quien pasar las fiestas",
-    "i": "https://imagenes.elpais.com/resizer/v2/LQZV7EGXHJFF3NCXZXIZKGZYFY.CR2?auth=9209d7fda1959af52d880af1c536582f633c66a076db4fcc2d1c66e9e36854d4"
-   },
-   {
     "t": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
     "u": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
     "x": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las",
     "i": "https://imagenes.elpais.com/resizer/v2/GS7HLTBAPBACFPLAGJDN5XSOUE.jpg?auth=d6879ce82ba278873897ec5d6cb248560231b1871b8f387765ac886e07c44885"
+   },
+   {
+    "t": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
+    "u": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
+    "x": "Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias",
+    "i": "https://imagenes.elpais.com/resizer/v2/CGU4CYIE3JG2TM7CGZK4S7ND3M.tif?auth=e220fb5b4bfd7e8c4f09e89f5986ab69c62b5341b143dca20433f22aa1626d9c"
    }
   ],
   "elDiario.es": [
@@ -152,6 +153,12 @@
     "u": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
     "x": "Felipe VI recuerda las \"tragedias ferroviarias de Adamuz y Urda\" o el \"asalto masivo\" a Ceuta, sin mencionar a Marruecos, mientras alerta de la \"sensación de deterioro del Estado del bienestar\", de la",
     "i": "https://static.eldiario.es/clip/7c1ecf16-8a31-43d6-8bc4-b525743d62b7_16-9-discover-aspect-ratio_default_0_x450y18.jpg"
+   },
+   {
+    "t": "El PP celebra el mensaje del rey pero obvia lo referente a la inmigración y el PSOE lamenta que no hable de violencia machista",
+    "u": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+    "x": "La izquierda critica el uso que hace el rey del cuadro 'El abrazo' de Juan Genovés y lamenta que sea \"equidistante\" sobre quién genera la polarización y olvida El rey reclama “proteger los derechos bá",
+    "i": "https://static.eldiario.es/clip/16dd307b-e4e9-4b17-a56a-b08b00f14f1c_16-9-discover-aspect-ratio_default_0_x1030y377.jpg"
    },
    {
     "t": "El abrazo para unos, la expulsión para otros",
@@ -212,12 +219,6 @@
     "u": "https://www.eldiario.es/desalambre/navidad-raso-migrantes-atrapados-ceuta_1_13758869.html",
     "x": "La ciudad autónoma vive con normalidad la Nochebuena, salvo por los cientos de migrantes y menores en situación de calle desde hace meses Jesús de Nazaret nació en un pesebre y poco después sus padres",
     "i": "https://static.eldiario.es/clip/23872f3c-48cf-4524-82e7-86e1aa74d0d8_16-9-discover-aspect-ratio_default_0_x1224y443.jpg"
-   },
-   {
-    "t": "El ‘angry bird’ y el oso herido: Trump y Putin pueden ser más peligrosos que nunca",
-    "u": "https://www.eldiario.es/internacional/theguardian/angry-bird-oso-herido-trump-putin-peligrosos_129_13757422.html",
-    "x": "Dos autócratas de piel fina, ambos cada vez más impredecibles: es la receta perfecta para un mundo caótico en el que cualquier paso en falso podría significar una guerra mundial ¿Pretende Rusia atacar",
-    "i": "https://static.eldiario.es/clip/e16adbf9-094b-4eab-8a54-ef477c9002cc_16-9-discover-aspect-ratio_default_0_x451y159.jpg"
    }
   ],
   "El Mundo": [
@@ -317,7 +318,7 @@
     "t": "El PP aplaude el discurso de Felipe VI, que vuelve a recibir el rechazo de la izquierda",
     "u": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
     "x": "El Rey abogó por “el respeto y la concordia” ante el nuevo ciclo político en su mensaje navideño a los españoles",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d876ac2a51.jpeg"
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
     "t": "El PP y Vox impulsan un recorte de las subvenciones a los grupos del Congreso",
@@ -376,6 +377,12 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432399.jpg?p=w:150/h:110&h=fUrL27j_"
    },
    {
+    "t": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
+    "u": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
+    "x": "El PSOE guarda silencio salvo la ministra de Igualdad, mientras que ERC y Frente Amplio cargan con dureza contra Felipe VI. Más información: El Rey pide que no se 'normalice el enfrentamiento' tras el",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432425.jpg?p=g:fp:0.52:0.32/w:150/h:110&h=xxKC_YkA"
+   },
+   {
     "t": "Dos mensajes del Rey para una España que arranca de nuevo",
     "u": "https://www.elespanol.com/opinion/20261224/mensajes-rey-espana-arranca-nuevo/1003744507265_12.html",
     "x": "",
@@ -388,9 +395,15 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432385.jpg?p=w:150/h:110&h=m4k67ThL"
    },
    {
+    "t": "Belarra, Mínguez, Fanjul y otros 134 diputados que no volverán al Congreso y podrán cobrar hasta 80.808 € por su cese",
+    "u": "https://www.elespanol.com/reportajes/20261224/belarra-minguez-fanjul-diputados-no-volveran-congreso-podran-cobrar-eur-cese/1003744504547_0.html",
+    "x": "La finalización de la Diputación Permanente permite solicitar liquidaciones económicas o cuantiosas retribuciones ministeriales. Para ello, los exdiputados y/o exministros no deben incurrir en distint",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430803.png?p=w:150/h:110&h=r59VuqC-"
+   },
+   {
     "t": "La amarga Navidad en Ceuta: migrantes en campamentos y pisos patera y militares sin vacaciones obligados a patrullar",
     "u": "https://www.elespanol.com/reportajes/20261224/amarga-navidad-ceuta-migrantes-campamentos-pisos-patera-militares-sin-vacaciones-obligados-patrullar/1003744505889_0.html",
-    "x": "Más de 3.500 inmigrantes continúan en los campamentos temporales y alrededor de 11.000 inmigrantes continúan ocultos en la ciudad fuera de los recursos habilitados por el Estado, según cálculos de la ",
+    "x": "Más de 3.500 personas continúan en los campamentos temporales y alrededor de 11.000 se encuentran ocultos en la ciudad fuera de los recursos habilitados por el Estado, según cálculos de la ciudad autó",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432276.jpg?p=w:150/h:110&h=Ewu-_KxK"
    },
    {
@@ -398,12 +411,6 @@
     "u": "https://www.elespanol.com/reportajes/20261224/quejas-marroquies-nuevas-trabas-entrar-ceuta-logica-exigir-eur-hotel/1003744502012_0.html",
     "x": "Ciudadanos del país vecino denuncian que se les impide cruzar el Tarajal pese a disponer de un visado Schengen en vigor. Más información: Vivas cifra ahora en 150.000 los asaltantes de Ceuta recogiend",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11358295.jpg?p=w:150/h:110&h=NHn6TGHg"
-   },
-   {
-    "t": "Belarra, Mínguez, Fanjul y otros 134 diputados que no volverán al Congreso y podrán cobrar hasta 80.808 € por su cese",
-    "u": "https://www.elespanol.com/reportajes/20261224/belarra-minguez-fanjul-diputados-no-volveran-congreso-podran-cobrar-eur-cese/1003744504547_0.html",
-    "x": "La finalización de la Diputación Permanente permite solicitar liquidaciones económicas o cuantiosas retribuciones ministeriales. Para ello, los exdiputados y/o exministros no deben incurrir en distint",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430803.png?p=w:150/h:110&h=r59VuqC-"
    },
    {
     "t": "El PSOE respalda en Navarra la final de 'bertsolaris' que exalta a presos de ETA: su organizadora recibe 2 M de dinero público",
@@ -434,15 +441,19 @@
     "u": "https://www.elespanol.com/deportes/baloncesto/20261224/real-madrid-pierde-campazzo-clasico-barca-domingo-sufre-fractura-costilla/1003744507222_0.html",
     "x": "Un nuevo contratiempo para el club blanco, porque el base argentino se une a las bajas de Usman Garuba, Gabriel Deck, Olivier Sarr y Timothé Luwawu-Cabarrot. Más información: La NBA Europa perfila los",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432381.jpg?p=w:150/h:110&h=2ueV4xQC"
-   },
-   {
-    "t": "Los médicos de Ceuta son los que menos cobran por las guardias en Navidad: un 42% menos que la media nacional",
-    "u": "https://www.elespanol.com/invertia/observatorios/sanidad/20261224/medicos-ceuta-cobran-guardias-navidad-media-nacional/1003744506317_0.html",
-    "x": "A ellos se suman los de Melilla, Castilla y León y Extremadura. En cambio, Cataluña y Baleares lideran el ránking. Más información : El Gobierno da luz verde al decreto MIR: cuatro guardias al mes, jo",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432170.jpg?p=w:150/h:110&h=4hNgKAjU"
    }
   ],
   "elEconomista.es": [
+   {
+    "t": "Tu inteligencia artificial ya puede quedar con la de tus amigos, ¿podrá guardar tus secretos?",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVA3WVNyTkd4a3JPRUFEU1BZenFaTG1uNkRPTGE3TUdzY09wMnBYZGJmbmRFX25MbWl3UW5NanY5dTVBRHI5U3gyZFJfcUdhLWJYa2pFUzNkVFI2X0laeGltdGRjWTFNc2JQX0hnYXZ3NndVcWowQ2hCNldHcWotODQ5UkxoNzhSMWo2QXRCZWtZU01PYy1HNEU5WVdzM2wwLUNSQmlTOWx5Vlk4dzdOZW12aE16SVZFMzZpblkyOENNd1F0ay1iMF9mV0ZrYnptcmF2SHpiakkzYmxpMmplajFGOUpmb3hGVnJNS1RqSQ?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMFZ2T3E3TXhlREVXUDVIelQ2azdKX2t3RmhHODMyZmF1Rzd3Nk1vLWRRZDFaQ3p3dURCdkFCQ01kc3dSMmtvVi1jMzJOUHNQQ2YwRDVYQXRxSEpmSGZtbTItRGJOb2xVaHoxcnFORkhqcFJCYmxoMmQ0RlB4UUFYVF9VeGV2VGxTZk5kQjdzVk03a0x4ekV2SEhVZFg3NVUwRGJqbmo4NDBRZUJ3WWJ1M0tMbmp6TTAwNmRYdHdaN1JVbHZxQmctS00yQjBXN2JWUEl5UmdxU2pVTGVrSWNmb3JNMnpkRWJTT29zVVdvbUJZZzgzbTFaWGNXbnUzMHp6MDdxQWhUcDV4cHVU0gH3AUFVX3lxTE5QUHBieFc4QVdjQVVtWjdlcXZFRFhlZXc5VjRsMTB0Ylo5Nlh4VGt6RVR1ZDdFXzh6ME5zWE9aZlU0N3ZzRmoxRHVhTzdVbGtiRGR5ZjhFc281ZmRsRmtjZ3FhN1kydUJJLVBsRkZCTmtQR3FSazR5eXV0eWY1OWR4WVBsVmZnbzNNN0pHdTlfbmVoc1VhMVNNeFpKUHVpeUpyNTRNYVVXMnBjRW1zUkQxVk96N0RkdmY5V3dfMENGcGJJalA4R2dIcFhWOFFiX0JEaFNzdmYybmZ4MmExUDJiZHpjVTZ3TWx1MnVSMnFFLVpSZXNuUE0?oc=5",
+    "x": ""
+   },
    {
     "t": "Los inversores del 'jeque espía' salen también del banco de criptomonedas de Trump",
     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQODJFWTlCTlFrWDRzSDhJd1g0dTNNRFNWTmVSOFNmMGcwM2Z6b1JReWJtd1E2TExMaEVXY0tySG9UUFFwZ1paTTYwRW83RzdmS1RETmllclZUaVRnWEdpTkRNZDBnMno1SWt1Y2cyTXVlWk94TF9FeklMYkNhdVV1NFZTYmhpN0dZMkNlQ2h2U0FKVEZibHpMVnd6Yy14VVNXLUpzTTN2Q1JWUXB2ZEdzX0MtRFktR0VIS3I0R2dNRFRyVUg3Q3pQRmQycHJKVjk4X3lfd05qbG43M3pSQy13ekZsbzlFeTZXQmxSUkJzdXbSAdsBQVVfeXFMT1ZWeWtfSzhwWUh0VFV0Ny03OGxIRWJwM2o0b1pqWGdYTG93WVc0Zzd4bHlnVUl3S3BnbFJ6UXBPZGdLVlVEaGE4N1QzS2JXWGF0QVdaU0JBOFByNnAxSUd2dTUwS0E0U3pZVWRhS0c3Z0ZlVDRfNmplTDNWU19teDloaExwa0JuWnhXbGxxRUdIZWw2Z1FMR01oQm5LendlUzdqMDQyWmNvSlRaSUpJSFQ3S2RRUmhGRzB4Y1RUaWwwWVMtT19xOWstUkFmS19fU2g4Um81N2JHRzlR?oc=5",
@@ -492,23 +503,14 @@
     "t": "La Justicia reconoce a las renovables el derecho a indemnización por la electricidad desperdiciada",
     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMUxKWktXUng2T2toWUs4NXRkY2N4eE42SE0zcWFxWnp6OURybGVVZ2FVejhVM0xJdkk1amRBUlpRTFZYcElMbVczVG9rb3VKc01mUFMwVkpTSzVXUGFxbmVITEdySG40c3JfYUMwdlFYQ29WZ3NKNlRxWEp1bVFqN1AwcVBLekdqa3lMdUtMTFZoejdBMzAyUEhWZVVaYnNfWmpEdVJYRElGX3RGVTI3WWc0VlpwcGlBWGtYbEdZMVprTlR6QVo2UXN6WmtoU3JFMTRYMXJILXVHcWVJX0QtRWxlZ2xZRlNLUWJZRVRUUmlpWlRPVUHSAeABQVVfeXFMT3JwZ29kV1BsczFrOENaVG9zT1RTLXJmQzhpbjUwbmR4Tnc5MGdxd2MwR2pFb2l1YlRrd0FqVlBpNWc5eE5YekszQmtwVkUwb2d2MHZ1Wlh0dmRXZGIyTFV1OFRnNEIwMEd5VldlLWtSTUdNQWZDSWMzSW44aDdxejBqbGdranRUUkpaYjk3WDB1N0hHeDBzYmJ0U3BXbkZqMGF1QmRZbE9jZlVTbEZnbGp6cUZuLTJjNVhERXdUTTl3Nkl1NE5rcEJwX2prZGRWOVV2WUxkcldmVERMRmpqU1Q?oc=5",
     "x": ""
-   },
-   {
-    "t": "Portada Resultados de la Busqueda Noticias",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2RJZ1QzOGI3bzI5dXlYeVlTcXdLdkZseS1Nc3cxcTZkdVUzbmdIZGgtakFLMFlaazViVHAxa0xHR2FsN3U3REdqQnVlOWhjT0dab1NrYWFEajlSLUY0MFBHMmF1YzVWVWg0OENMUHhTTEM2LTBXR2lWVmhCdmdKMW9vVXFBbDR0OUhhNExnTTBoeEN0RS1LTjQzZVR6ekhXSDU2eHAtQ0dzMlVfR1E?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Felipe VI dice que es \"preocupante la sensación de deterioro del Estado de bienestar\" y pide \"sosiego en la inmigración\"",
-    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEdVVTNkTFhJdXltOUpudUY1WmFvZ01EdThBMFpuSG1UWVI4QTFwdU1NTmxVa0doTE5GS05tdXhJX0FWYVpDekVUT081amhmWG45VEVVeWVWelFBWDR4MXRVWXJOLUdFbnBXbER2eTNOUHFhYWREMHNnQ0FxT0J4NFVZdE5fWW9RYXI0Y2NCQ3gtTzBCVEl3X2FhZEx2UUtXZDBKbmxmWW9odUJJa2lnY3NhR1FCYWVxVzhwQmVJcHR5ZFl6cm5SYTBTTndWX2R1eUptR2dWUXllV01FMFdhNzdxQVROcDhOeHpjQkpXTWdHY3RwY1l1c21TQmlJODhMS0HSAewBQVVfeXFMUEJ1dkhLVmdld3FsNUNVQXFFbV9tdFktY0F2dTBYVF8xeVhKaDUwRDNWcmcwT2xmZnp3MFJ6M2twMzJZVFM0bHNrZUo4Zk9xa3BsT2Q3ZXBaaEJLS3FMUHRmTXlWM3ljQUczN2dvbW5KU215RjVIWFlXOFJrb1lGTWdYc21QakQ4bkdfeXltbTBKMmROWXFfbGVCNDZjcm5sUE51QnhXNTdZTHp0YjRmMDh1c1BZTXR2Sm5lU2UybGt3cnV0VTk2QTBEb2tXQUJaMmJtT3JKUTVXSU1oU2QtcDRKVWhPak5aOGticnQ?oc=5",
-    "x": ""
    }
   ],
   "Cinco Días": [
    {
     "t": "2027, el año de la verdad para las inversiones en IA",
     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html",
-    "x": "El riesgo de burbuja de valoración se disipa a medida que caen las cotizaciones de las tecnológicas. Las dudas se centran en la financiación y en la rentabilidad que ofrece la inteligencia artificial "
+    "x": "El riesgo de burbuja de valoración se disipa a medida que caen las cotizaciones de las tecnológicas. Las dudas se centran en la financiación y en la rentabilidad que ofrece la inteligencia artificial ",
+    "i": "https://imagenes.elpais.com/resizer/v2/PUE6ZPTFQFKEPCIMAVAZUZOKYM.jpg?auth=7b5761f755d70d83a0130c8d665252b3f9bd39a0004c22329c1a306317804db9"
    },
    {
     "t": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
