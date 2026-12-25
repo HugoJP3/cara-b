@@ -54,7 +54,6 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Los grupos por significado («miran al cielo», «saben a algo») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`) |
 | Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
 | El disco de tu año | Temperatura, lluvia y sol de cada día desde 1940, de Open-Meteo (ERA5) |
-| Estudiar por caras | Un temporizador en el propio móvil. El mar que suena sigue la altura y el ritmo de las olas de ese momento |
 | La azotea | Imágenes hechas de antemano con Blender, una por cada luz del día (`escena/`). El sol, la luna y las nubes se colocan según el momento |
 | El disco que no existe | Cadenas de Markov con las letras de tus títulos |
 | Terremotos, estación espacial, foto y artículos del día | USGS, wheretheiss.at, Wikimedia y Wikipedia |

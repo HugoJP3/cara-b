@@ -23,17 +23,6 @@
  ],
  "shortcuts": [
   {
-   "name": "Estudiar por caras",
-   "short_name": "Estudiar",
-   "url": "./#mesa",
-   "icons": [
-    {
-     "src": "icono-192.png",
-     "sizes": "192x192"
-    }
-   ]
-  },
-  {
    "name": "Jugar",
    "url": "./#reto",
    "icons": [

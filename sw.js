@@ -1,7 +1,7 @@
 // Guarda la app entera para que abra al instante y sin conexión. Se renueva sola cuando cambia este archivo.
-const V='cara-b-10',PORT='portadas-2',ENT='entrada';
+const V='cara-b-11',PORT='portadas-2',ENT='entrada';
 const BASE=['./','index.html','app.js','estilos.css','manifest.webmanifest','icono-192.png','icono-512.png','insignia.png',
- ...['base','cielo','sonido','camara','escena','radio','gl','mapa','maqueta','cromos','juegos','logica','logica-gen','parte','sorpresa','pasa','descubre','ano','mesa','cartel','novedades'].map(f=>`js/${f}.js`),'lib/earcut.js','lib/qr.js',
+ ...['base','cielo','sonido','camara','escena','radio','gl','mapa','maqueta','cromos','juegos','logica','logica-gen','parte','sorpresa','pasa','descubre','ano','cartel','novedades'].map(f=>`js/${f}.js`),'lib/earcut.js','lib/qr.js',
  'fijo/cielo.json','fijo/temas.json','fijo/palabras.txt','fijo/tierra.webp','escena/pc.webp',
  ...['noche','umbral','oro1','dia','tarde','oro2'].flatMap(l=>['fondo','mesa','disco','brazo','brazo0','eje','sombra','sombra0'].map(k=>`escena/${l}-${k}.webp`)),
  ...['anybody','figtree-400','figtree-600','literata-400','literata-700','jost-400','jost-600','vt323'].map(f=>`fuentes/${f}.woff2`)];

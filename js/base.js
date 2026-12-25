@@ -23,26 +23,29 @@ export const ANIMO={Cualquiera:null,Tranquilo:['CL','JZ','CA'],Viaje:['PR','EL']
 export const PAL={RC:['#e4371b','#ffd023','#1d0d26'],PR:['#1b3fae','#ff7ab0','#120733'],HM:['#8d0f1c','#f4f0ea','#140509'],PK:['#e6176f','#f7ff3c','#17051a'],RE:['#c7281d','#ffb01f','#2a0b10'],PO:['#ff5f9a','#fff1c9','#6c1260'],SF:['#b8480f','#ffd58a','#32100c'],JZ:['#0d5e7a','#ffd7a8','#06202c'],CL:['#5a2a82','#f3d9ff','#1e0a30'],CA:['#8a4b20','#ffe3b0','#2a1408'],EL:['#4a1fd1','#3cf0ff','#12053f'],HH:['#3a3a46','#ff9d1c','#101016'],FL:['#a3122e','#ffc2a1','#2c0410'],MU:['#c2410c','#7de8d2','#33110a'],BS:['#1f2a55','#ffcf5c','#0a0e22'],VA:['#6b3b8f','#ffb3c8','#210f30']};
 
 /* ---------- Almacén grande (IndexedDB): lo leído de internet, para no bloquear la página al guardarlo ---------- */
-const bd=new Promise(ok=>{try{const q=indexedDB.open('cara-b',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>ok(q.result);q.onerror=q.onblocked=()=>ok(null);setTimeout(ok,2500,null)}catch{ok(null)}});
+/* Si el móvil va lento y tarda en abrirse, se espera: darlo por vacío haría perder lo ya leído. */
+const bd=new Promise(ok=>{try{const q=indexedDB.open('cara-b',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}catch{ok(null)}});
 export const alm={async get(k,d){const b=await bd;if(!b)return ls.get(k,d);return new Promise(ok=>{try{const q=b.transaction('k').objectStore('k').get(k);q.onsuccess=()=>ok(q.result??d);q.onerror=()=>ok(d)}catch{ok(d)}})},
  async set(k,v){const b=await bd;if(!b)return ls.set(k,v);return new Promise(ok=>{try{const t=b.transaction('k','readwrite');t.objectStore('k').put(v,k);t.oncomplete=()=>ok(true);t.onerror=t.onabort=()=>ok(false)}catch{ok(false)}})}};
 /* Guardar sin prisa: como mucho cada cinco segundos, en un hueco libre, y siempre al salir de la app. */
-const debe=new Map;let tG=0;const vacia=()=>{clearTimeout(tG);tG=0;for(const[k,f]of debe)alm.set(k,f());debe.clear()};
+const debe=new Map;let tG=0;const cargado=new Set,vacia=()=>{clearTimeout(tG);tG=0;for(const[k,f]of debe)if(cargado.has(k)){alm.set(k,f());debe.delete(k)}};
 export const luego=(k,f)=>{debe.set(k,f);tG||=setTimeout(()=>(self.requestIdleCallback||(f=>f()))(vacia,{timeout:3000}),5000)};
 addEventListener('visibilitychange',()=>document.hidden&&vacia());addEventListener('pagehide',vacia);
-/* Lo que antes iba a localStorage se muda la primera vez. */
-const muda=async(k,d)=>{const v=ls.get(k,null);if(v){if(await alm.set(k,v)&&await bd)localStorage.removeItem('cb-'+k);return v}return alm.get(k,d)};
+/* Junta lo guardado con lo que ya hay en memoria: nunca lo sustituye. */
+const plano=x=>x&&typeof x==='object'&&!Array.isArray(x),une=(o,v)=>{for(const k in v||{})if(plano(v[k])&&plano(o[k]))o[k]={...v[k],...o[k]};else o[k]??=v[k]};
+const carga=async(k,o)=>{une(o,await alm.get(k,null));const v=ls.get(k,null);if(v){une(o,v);if(await bd&&await alm.set(k,o))localStorage.removeItem('cb-'+k)}cargado.add(k);if(debe.has(k))tG||=setTimeout(vacia,1000)};
 export const rato0=f=>(self.requestIdleCallback||(f=>setTimeout(f,60)))(f,{timeout:900});
 
 /* ---------- Datos: todo vive en este dispositivo ---------- */
-export const MIAS=['escuchas','mios','cambios','notas','marcas','retos','vetos','votos','cromos','sobres','cosas','duelos','digital','dias','emisoras','caras'];
-const[_mb,_it,_tb]=await Promise.all([muda('mb',null),muda('itunes',null),alm.get('tablon',null)]);
-export const D={tablon:_tb||{},dia:ls.get('dia',{})};for(const k of MIAS)D[k]=ls.get('d-'+k,{});
+export const MIAS=['escuchas','mios','cambios','notas','marcas','retos','vetos','votos','cromos','sobres','cosas','duelos','digital','dias','emisoras'];
+export const MB={a:{},r:{},s:{},t:{}},IT={a:{},r:{}};const _tb={};
+const cargas=Promise.all([carga('mb',MB),carga('itunes',IT),carga('tablon',_tb)]);
+if(await Promise.race([cargas.then(()=>0),new Promise(r=>setTimeout(r,2500,1))]))cargas.then(()=>dispatchEvent(new Event('datos')));
+export const D={tablon:_tb,dia:ls.get('dia',{})};for(const k of MIAS)D[k]=ls.get('d-'+k,{});
 export const AJ={gustos:[],evita:[],prefiere:[],huecos:8,ancho:35,linea:true,medios:[],estilo:'cielo',...ls.get('ajustes',{})};
 /* Modo tranquilo: porque lo pides, porque lo pide el móvil o porque queda poca batería. */
 let pocaBat=false;export const calma=()=>!!AJ.calma||pocaBat||matchMedia('(prefers-reduced-motion:reduce)').matches,aquieta=()=>document.documentElement.classList.toggle('calma',calma());aquieta();
 navigator.getBattery?.().then(b=>{const f=()=>{const x=!b.charging&&b.level<=.2;if(x!==pocaBat){pocaBat=x;aquieta()}};f();b.onlevelchange=b.onchargingchange=f}).catch(()=>{});
-export const MB={a:{},r:{},s:{},t:{},..._mb},IT={a:{},r:{},..._it};
 
 /* ---------- Leer de internet: solo GET, sin cookies ---------- */
 export const lee=async(u,t=12000)=>{const c=new AbortController,r=setTimeout(()=>c.abort(),t);try{const x=await fetch(u,{signal:c.signal,credentials:'omit'});if(!x.ok)throw Error(x.status);return await x.json()}finally{clearTimeout(r)}};
