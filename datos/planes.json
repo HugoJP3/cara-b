@@ -1,5 +1,5 @@
 {
- "act": "2026-12-25T12:30",
+ "act": "2026-12-25T20:28",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -916,6 +916,22 @@
    "g": [
     38.39616,
     -0.43324
+   ]
+  },
+  {
+   "id": "en-el-escenario-me-crezco-en-valencia-2027-01-02",
+   "t": "En el escenario me crezco en Valencia",
+   "f": "2027-01-02",
+   "l": "Casapueblo Brewhouse",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/en-el-escenario-me-crezco-valencia-2-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/en-el-escenario-me-crezco-valencia-2-enero-2027-548faa75dae372e45a18757419507ef9.webp",
+   "h": "19:00",
+   "p": "desde 12 €",
+   "g": [
+    39.52817,
+    -0.41214
    ]
   },
   {
@@ -1858,6 +1874,22 @@
    "g": [
     39.47468,
     -0.38136
+   ]
+  },
+  {
+   "id": "javi-medina-en-valencia-2027-01-15",
+   "t": "Javi Medina en Valencia",
+   "f": "2027-01-15",
+   "l": "Repvblicca",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
+   "h": "22:00",
+   "p": "desde 30,25 €",
+   "g": [
+    39.47266,
+    -0.42673
    ]
   },
   {
@@ -4776,22 +4808,6 @@
    "ga": 1
   },
   {
-   "id": "parquesvr-2027-02-11",
-   "t": "Parquesvr",
-   "f": "2027-02-11",
-   "l": "Sala Moon",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/parquesvr-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/9c2f6c59770558a27dee6d118ccf4720.webp",
-   "h": "21:00",
-   "p": "desde 24,20 €",
-   "g": [
-    39.45892,
-    -0.38349
-   ]
-  },
-  {
    "id": "mujeres-la-riviera-2027-02-11",
    "t": "Mujeres @ La Riviera",
    "f": "2027-02-11",
@@ -4938,21 +4954,6 @@
     -3.70088
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/4764068/huge_avatar"
-  },
-  {
-   "id": "siempre-heroes-en-valencia-2027-02-11",
-   "t": "Siempre Héroes en Valencia",
-   "f": "2027-02-11",
-   "l": "Auditorio Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/siempre-heroes-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/siempre-heroes-valencia-febrero-2027-d6c8424d27f7a9d995e90f458462bc71.webp",
-   "h": "21:00",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
   },
   {
    "id": "carmen-113-mananas-de-euforia-en-alicante-2027-02-12",
@@ -6369,7 +6370,7 @@
    "id": "catherine-russell-2027-03-06",
    "t": "Catherine Russell",
    "f": "2027-03-06",
-   "l": "Auditori De La Nucía",
+   "l": "Auditori de la Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/catherine-russell-la-nucia-1017244",
    "s": "La Ganzúa",
@@ -6400,7 +6401,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "Vb Spaces",
+   "l": "VB Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6458,6 +6459,21 @@
    "h": "20:00"
   },
   {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.37489,
+    -0.45557
+   ]
+  },
+  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6471,21 +6487,6 @@
    "g": [
     38.38991,
     -0.51202
-   ]
-  },
-  {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.37489,
-    -0.45557
    ]
   },
   {
@@ -7208,7 +7209,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza de Toros de Alicante",
+   "l": "Plaza De Toros De Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",

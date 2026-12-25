@@ -1,19 +1,47 @@
 {
- "act": "2026-12-25T12:30",
+ "act": "2026-12-25T20:28",
  "titulares": [
   {
    "medios": [
     {
      "m": "El País",
-     "t": "Feijóo y sus barones cierran filas con el discurso del Rey",
+     "t": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+     "u": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/RPHUGF5K45LIHCI4T7E6CCMCIM.jpg?auth=567cdabdc4668857b38ae0127f4f5643540cb8d4da68861646d2e864fd1808ae"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Finlandia recibe el respaldo de la UE y la OTAN tras señalar como \"probable\" misil ruso el objeto derribado esta semana",
+     "u": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
+     "i": "https://static.eldiario.es/clip/ddcde2d6-56d2-421b-a4f1-cd07fa29efde_16-9-discover-aspect-ratio_default_0_x1018y590.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
+     "u": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091_150x0.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "La OTAN reforzará sus defensas tras la violación del espacio aéreo de Finlandia por un misil “muy probablemente” ruso",
+     "u": "https://www.lavanguardia.com/internacional/20261225/11716996/otan-reforzara-defensas-violacion-espacio-aereo-finlandia-misil-probablemente-ruso.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2e5f30cb2ea.jpeg"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "El PP y el PSOE cierran filas con el discurso del Rey",
      "u": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
      "i": "https://imagenes.elpais.com/resizer/v2/6FNGZ426WVFCHGARUZDKXOQ4TA.jpg?auth=81295ea3dde8039f8a1a18a67ba8b2ed7d1a7e59fc9bd1da41f2e8e917e8fcac"
     },
     {
-     "m": "El Mundo",
-     "t": "La izquierda se revuelve ante el mensaje de reconciliación de Felipe VI, y Feijóo y los barones del PP lo respaldan: \"Un alegato inapelable\"",
-     "u": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981810341087_150x0.jpg"
+     "m": "La Vanguardia",
+     "t": "El PP y el PSOE aplauden el discurso del Rey",
+     "u": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     },
     {
      "m": "El Español",
@@ -27,15 +55,21 @@
    "medios": [
     {
      "m": "El País",
-     "t": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-     "u": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/G3BZO57AMRHO7NOVKKE5ZPM6RI.jpg?auth=94abf148d6de1fc90036591308d7685b5456c7da0b1c8fd8cd33d35dd20cf879"
+     "t": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+     "u": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/X7RY5XDJFNB45MX4Y2YLUPMKFA.jpg?auth=2d35e632452deae20a97cf93d8e4b9bd1e59d11c04e113b79deca5eb5bcc7225"
     },
     {
-     "m": "La Vanguardia",
-     "t": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
-     "u": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+     "m": "El Mundo",
+     "t": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+     "u": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+     "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+    },
+    {
+     "m": "El Español",
+     "t": "León XIV pide un \"despertar de las conciencias\" en Navidad ante el sufrimiento de los niños en Ucrania, Gaza o Sudán",
+     "u": "https://www.elespanol.com/mundo/europa/20261225/leon-xiv-pide-despertar-conciencias-navidad-sufrimiento-ninos-ucrania-gaza-sudan/1003744507391_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432502.jpg?p=g:fp:0.5:0.17/w:150/h:110&h=HIjoUfcC"
     }
    ]
   },
@@ -43,31 +77,21 @@
    "medios": [
     {
      "m": "El País",
-     "t": "El discurso de Navidad de Felipe VI en ocho claves",
-     "u": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/JHRFXEB3JZFWXPR64PM5A6E3II.jpg?auth=58fb2210fac2e5978593d9cb18adeb8cfaad3bb9012fd0c8a989ea277ccbb9b0"
+     "t": "El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado",
+     "u": "https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/A5AVXRG7RZGBPDJX77DEOFYAHQ.jpg?auth=4d7742fe77862d80521d99f8c2d827ec742d76f818141d5a0333ece459376b24"
     },
     {
-     "m": "La Vanguardia",
-     "t": "El PP aplaude el discurso de Felipe VI, que vuelve a recibir el rechazo de la izquierda",
-     "u": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
-     "u": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
+     "m": "elDiario.es",
+     "t": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+     "u": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+     "i": "https://static.eldiario.es/clip/4a7dc4c8-5752-4ae7-bb22-168a21304b35_16-9-discover-aspect-ratio_default_0_x1266y295.jpg"
     },
     {
-     "m": "Cinco Días",
-     "t": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
-     "u": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
+     "m": "El Español",
+     "t": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigado en el 'caso Begoña' por tráfico de influencias",
+     "u": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/10467638.jpg?p=w:150/h:110&h=Hnr-RDeT"
     }
    ]
   }
@@ -75,34 +99,10 @@
  "portadas": {
   "El País": [
    {
-    "t": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-    "u": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
-    "x": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
-    "i": "https://imagenes.elpais.com/resizer/v2/K76B3F27T5AG5GHOX47BSPF4GQ.JPG?auth=6edfbea455127f6506c572b231bd04a305619dc1a54b08bbfb1f2e5e49b7be81"
-   },
-   {
-    "t": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-    "u": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html",
-    "x": "Texto completo del mensaje pronunciado por el Rey desde el Palacio Real de Madrid",
-    "i": "https://imagenes.elpais.com/resizer/v2/G3BZO57AMRHO7NOVKKE5ZPM6RI.jpg?auth=94abf148d6de1fc90036591308d7685b5456c7da0b1c8fd8cd33d35dd20cf879"
-   },
-   {
-    "t": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
-    "u": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html",
-    "x": "La Casa del Rey elige diferentes planos para dinamizar un tradicional mensaje y conectar con las generaciones más jóvenes",
-    "i": "https://imagenes.elpais.com/resizer/v2/ZH3ZHUSANJECDP2PJZRTLO3BGY.jpg?auth=8e0176d62552c0cfa4c1c7998c28afa7527df54343e250cc8139b2583b9af2d2"
-   },
-   {
-    "t": "Feijóo y sus barones cierran filas con el discurso del Rey",
+    "t": "El PP y el PSOE cierran filas con el discurso del Rey",
     "u": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-    "x": "Las izquierdas cargan contra la “falsa equidistancia” de Felipe VI y acusan al monarca de funcionar como “altavoz” de los postulados de la ultraderecha",
+    "x": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia",
     "i": "https://imagenes.elpais.com/resizer/v2/6FNGZ426WVFCHGARUZDKXOQ4TA.jpg?auth=81295ea3dde8039f8a1a18a67ba8b2ed7d1a7e59fc9bd1da41f2e8e917e8fcac"
-   },
-   {
-    "t": "El discurso de Navidad de Felipe VI en ocho claves",
-    "u": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html",
-    "x": "El Rey destaca la idea de caminar juntos para seguir adelante con un país próspero, democrático y sin enfrentamientos",
-    "i": "https://imagenes.elpais.com/resizer/v2/JHRFXEB3JZFWXPR64PM5A6E3II.jpg?auth=58fb2210fac2e5978593d9cb18adeb8cfaad3bb9012fd0c8a989ea277ccbb9b0"
    },
    {
     "t": "Espíritu de equipo",
@@ -111,10 +111,28 @@
     "i": "https://imagenes.elpais.com/resizer/v2/T7HPITRS6BG2LOGTSW4HMA3W5I.jpg?auth=5007a6d85d325571328d6e150dd663ad53437eed55bfea9dcd9bb967dc250f5a"
    },
    {
-    "t": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
-    "u": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
-    "x": "Felipe VI recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones",
-    "i": "https://imagenes.elpais.com/resizer/v2/UM4I3AQPO5AHTIZ6UFLBQXHDSE.jpg?auth=46184ea214a320373ee1602561d09a62c15f67dc9e0b89585d8c2a8099f26192"
+    "t": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+    "u": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+    "x": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
+    "i": "https://imagenes.elpais.com/resizer/v2/K76B3F27T5AG5GHOX47BSPF4GQ.JPG?auth=6edfbea455127f6506c572b231bd04a305619dc1a54b08bbfb1f2e5e49b7be81"
+   },
+   {
+    "t": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
+    "u": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html",
+    "x": "La Casa del Rey elige diferentes planos para dinamizar un tradicional mensaje y conectar con las generaciones más jóvenes",
+    "i": "https://imagenes.elpais.com/resizer/v2/ZH3ZHUSANJECDP2PJZRTLO3BGY.jpg?auth=8e0176d62552c0cfa4c1c7998c28afa7527df54343e250cc8139b2583b9af2d2"
+   },
+   {
+    "t": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+    "u": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+    "x": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+    "i": "https://imagenes.elpais.com/resizer/v2/X7RY5XDJFNB45MX4Y2YLUPMKFA.jpg?auth=2d35e632452deae20a97cf93d8e4b9bd1e59d11c04e113b79deca5eb5bcc7225"
+   },
+   {
+    "t": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
+    "u": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html",
+    "x": "Un nuevo requerimiento, al que ha tenido acceso EL PAÍS, llegó a los centros educativos el martes para que sus profesores, sobre todo de Segundo de Bachillerato, evalúen a sus alumnos: “Es obligarme a",
+    "i": "https://imagenes.elpais.com/resizer/v2/2ROMW5VFJJNKZLP7BDJS3457GM.jpg?auth=8d97d50b85c0ebda199f0964d1a3670fa66aa727cb8a171c361c2fb2e0e98b76"
    },
    {
     "t": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
@@ -141,17 +159,23 @@
     "i": "https://imagenes.elpais.com/resizer/v2/OJKN3PPCXJBQDAL2XIJBB5TN7A.jpg?auth=9e35096e2354bb5d4df75488562992094f36239b59a664e96e907ed113c5c674"
    },
    {
-    "t": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
-    "u": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
-    "x": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las",
-    "i": "https://imagenes.elpais.com/resizer/v2/GS7HLTBAPBACFPLAGJDN5XSOUE.jpg?auth=d6879ce82ba278873897ec5d6cb248560231b1871b8f387765ac886e07c44885"
+    "t": "Hallado un asentamiento romano fortificado en una sierra de Granada",
+    "u": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html",
+    "x": "El recinto amurallado estuvo habitado entre los siglos V y X hasta que Abderramán II desplazó su población a la alcazaba de Huéscar",
+    "i": "https://imagenes.elpais.com/resizer/v2/BSLRL3SMDBCQFPOCSCQQAODVFU.png?auth=9b36fb24bd53fb86717b788c4eb3ed6a57066f8f9c2a7c0f8602f939c733c896"
+   },
+   {
+    "t": "El prodigio secreto",
+    "u": "https://elpais.com/opinion/2026-12-25/el-prodigio-secreto.html",
+    "x": "La natividad puede suceder ahora, en el mismo presente convulso de los titulares y los noticiarios, por ejemplo en Gaza",
+    "i": "https://imagenes.elpais.com/resizer/v2/4NJ77OIB5ZCEDIVZ7NZOMN5LOQ.jpg?auth=f4de6deae5df6b2677e7e43f0e02cff008d435595c1ab615d100efc88bff52f0"
    }
   ],
   "elDiario.es": [
    {
     "t": "El PP celebra el mensaje del rey pero obvia lo referente a la inmigración y el PSOE lamenta que no hable de violencia machista",
     "u": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
-    "x": "La izquierda critica el uso que hace el rey del cuadro 'El abrazo' de Juan Genovés y lamenta que sea \"equidistante\" sobre quién genera la polarización y olvida El rey reclama “proteger los derechos bá",
+    "x": "La izquierda critica el uso que hace el rey del cuadro 'El abrazo' de Juan Genovés y lamenta que sea \"equidistante\" sobre quién genera la polarización El rey reclama “proteger los derechos básicos de ",
     "i": "https://static.eldiario.es/clip/16dd307b-e4e9-4b17-a56a-b08b00f14f1c_16-9-discover-aspect-ratio_default_0_x1030y377.jpg"
    },
    {
@@ -161,16 +185,34 @@
     "i": "https://static.eldiario.es/clip/7c1ecf16-8a31-43d6-8bc4-b525743d62b7_16-9-discover-aspect-ratio_default_0_x450y18.jpg"
    },
    {
+    "t": "Ocho años de cohabitación pacífica entre la Moncloa y la Zarzuela con algunos sobresaltos",
+    "u": "https://www.eldiario.es/politica/ocho-anos-cohabitacion-pacifica-moncloa-zarzuela-sobresaltos_1_13758044.html",
+    "x": "El Gobierno de Pedro Sánchez protegió a Felipe VI de la corrupción de Juan Carlos I pero chocó con el rey por las fotos con periodistas hostiles al Ejecutivo, y por la gestión de crisis como la dana d",
+    "i": "https://static.eldiario.es/clip/d192ad5f-4fbb-4b6e-8206-49e129eee1b2_16-9-discover-aspect-ratio_default_0_x988y446.jpg"
+   },
+   {
+    "t": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras sobre Urda y Adamuz",
+    "u": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
+    "x": "El partido de Santiago Abascal sólo se pronuncia sobre las palabras que el rey dedicó a los familiares de las víctimas El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensi",
+    "i": "https://static.eldiario.es/clip/fdb7142f-3135-4d7d-b095-84ed1f5918eb_16-9-discover-aspect-ratio_default_0_x977y252.jpg"
+   },
+   {
+    "t": "El PNV dice que al rey se le olvida la necesidad de \"reconocer el derecho a decidir de naciones como Euskadi\"",
+    "u": "https://www.eldiario.es/euskadi/pnv-dice-rey-le-olvida-necesidad-reconocer-derecho-decidir-naciones-euskadi_1_13759002.html",
+    "x": "La portavoz Maribel Vaquero cree que reivindicar ese derecho es ahora más importante en \"este clima de amenaza de imponer la uniformidad\" en nombre de la unidad y la convivencia La portavoz del PNV en",
+    "i": "https://static.eldiario.es/clip/49b5d0c9-36ca-4aec-88ef-2f557ec808b0_16-9-discover-aspect-ratio_default_0_x1150y544.jpg"
+   },
+   {
     "t": "El abrazo para unos, la expulsión para otros",
     "u": "https://www.eldiario.es/opinion/zona-critica/abrazo-expulsion_129_13758382.html",
     "x": "La dignidad no es un adorno retórico para envolver en terciopelo institucional un relevo político que puede suponer un retroceso brutal en derechos. Si, como dice Felipe VI, tenemos “una conciencia ní",
     "i": "https://static.eldiario.es/clip/9b722231-b385-42f3-8b96-dc9ec4e7a308_16-9-discover-aspect-ratio_default_0_x1270y155.jpg"
    },
    {
-    "t": "Ocho años de cohabitación pacífica entre la Moncloa y la Zarzuela con algunos sobresaltos",
-    "u": "https://www.eldiario.es/politica/ocho-anos-cohabitacion-pacifica-moncloa-zarzuela-sobresaltos_1_13758044.html",
-    "x": "El Gobierno de Pedro Sánchez protegió a Felipe VI de la corrupción de Juan Carlos I pero chocó con el rey por las fotos con periodistas hostiles al Ejecutivo, y por la gestión de crisis como la dana d",
-    "i": "https://static.eldiario.es/clip/d192ad5f-4fbb-4b6e-8206-49e129eee1b2_16-9-discover-aspect-ratio_default_0_x988y446.jpg"
+    "t": "'El abrazo', el cuadro por el que Juan Genovés estuvo preso y que ahora reivindican el rey y la derecha",
+    "u": "https://www.eldiario.es/cultura/abrazo-cuadro-juan-genoves-estuvo-preso-ahora-reivindican-rey-derecha_1_13759062.html",
+    "x": "Una reciente biografía del pintor explicó el proceso por el que pasó por culpa de esta pintura para honrar la amnistía a los presos políticos y acabó convirtiéndose en símbolo de la lucha por la democ",
+    "i": "https://static.eldiario.es/clip/59c3edcb-a9a4-45e3-85ae-7a56945c21b0_16-9-discover-aspect-ratio_default_1116281.jpg"
    },
    {
     "t": "El rey, contra la 'remigración'",
@@ -179,59 +221,35 @@
     "i": "https://static.eldiario.es/clip/9126b7f7-727d-4792-bdab-ac9669723aed_16-9-discover-aspect-ratio_default_0_x832y208.jpg"
    },
    {
-    "t": "La escuela de Maréchal-Le Pen en Madrid para formar élites de extrema derecha recoge sus frutos con Vox",
-    "u": "https://www.eldiario.es/sociedad/escuela-marechal-le-pen-madrid-formar-elites-extrema-derecha-recoge-frutos-vox_1_13753416.html",
-    "x": "El director del Instituto Superior de Sociología, Economía y Política (ISSEP) en España felicita públicamente a una veintena de diputados y senadores del partido de Abascal elegidos tras el 29N que so",
-    "i": "https://static.eldiario.es/clip/0a50ae2a-2c62-4235-93ef-e9df42112019_16-9-discover-aspect-ratio_default_0_x1008y436.jpg"
-   },
-   {
-    "t": "Vox reduce en Aragón el programa de infancia migrante e hipoteca el futuro de los menores a las puertas de los 18 años",
-    "u": "https://www.eldiario.es/aragon/politica/vox-reduce-aragon-programa-infancia-migrante-e-hipoteca-futuro-menores-puertas-18-anos_1_13757011.html",
-    "x": "El Departamento de Alejandro Nolasco no renovó el programa pese a contar con informes favorables de las tres provincias, según una de las educadoras afectadas. El Colegio de Educadores Sociales denunc",
-    "i": "https://static.eldiario.es/clip/cbaed8a1-0fe6-4d56-81c7-1316795d8b46_16-9-discover-aspect-ratio_default_0_x552y176.jpg"
-   },
-   {
-    "t": "Mazón disparó la publicidad institucional para los medios que lo defendieron durante la crisis de la dana",
-    "u": "https://www.eldiario.es/comunitat-valenciana/politica/mazon-disparo-publicidad-institucional-medios-defendieron-durante-crisis-dana_1_13757134.html",
-    "x": "El expresidente de la Generalitat incrementó el gasto en propaganda en 2025 hasta los 18 millones de euros y optó por regar a los medios conservadores y castigar a las cabeceras críticas Hemeroteca - ",
-    "i": "https://static.eldiario.es/clip/79aedbec-1feb-44bd-8f12-ee4517cbbb36_16-9-discover-aspect-ratio_default_1129001.jpg"
-   },
-   {
-    "t": "Diario de un experimento: ¿es posible no gastar más de 300 euros en Navidad sin convertirse en el Grinch?",
-    "u": "https://www.eldiario.es/era/diario-experimento-posible-no-gastar-300-euros-navidad-convertirse-grinch_1_13758245.html",
-    "x": "Mi lucha personal por evitar el descalabro financiero tradicional en estas fechas derivado del consumismo y el poder de las luces Guía para responder si la conversación se tensa en Nochebuena: “La bue",
-    "i": "https://static.eldiario.es/clip/2a2e7430-67f1-400e-9a01-a7f03a78422b_16-9-discover-aspect-ratio_default_0_x400y500.jpg"
-   },
-   {
-    "t": "No hay navidades sin 'Bingo Cuñao': combate los bulos y los topicazos con humor estas fiestas",
-    "u": "https://www.eldiario.es/rastreador/no-hay-navidades-bingo-cunao-combate-bulos-topicazos-humor-fiestas_132_13740869.html",
-    "x": "Que el humor no se pierda entre gambas y queso: enfréntante a los topicazos de tu 'cuñao' de referencia y trata de hacer línea y bingo con los topicazos de este año. Han sido unos meses calentitos, as",
-    "i": "https://static.eldiario.es/clip/f053ffc4-9284-4ed4-b5af-b36a83a0397d_16-9-discover-aspect-ratio_default_0_x702y443.jpg"
-   },
-   {
-    "t": "De la Navidad cristiana al tardeo: Murcia celebra la Nochebuena sin que suene un solo villancico",
-    "u": "https://www.eldiario.es/murcia/sociedad/navidad-cristiana-tardeo-murcia-celebra-nochebuena-suene-villancico_1_13758602.html",
-    "x": "El rumor es un runrún de altavoces que suenan como un motor gripado que no dan certeza musical alguna: muchísimo menos se intuye, ni de lejos, algo parecido a los peces en el río El PP matiza su anunc",
-    "i": "https://static.eldiario.es/clip/efa0ace1-2f4e-40ca-a392-cb0ba269db7d_16-9-discover-aspect-ratio_default_0_x948y857.jpg"
+    "t": "Finlandia recibe el respaldo de la UE y la OTAN tras señalar como \"probable\" misil ruso el objeto derribado esta semana",
+    "u": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
+    "x": "La Comisión Europea tilda la situación de \"preocupante\" y junto con el Consejo Europeo y la alianza atlántica muestran su \"solidaridad\" al Gobierno del país La Fuerza Aérea finlandesa confirma que el ",
+    "i": "https://static.eldiario.es/clip/ddcde2d6-56d2-421b-a4f1-cd07fa29efde_16-9-discover-aspect-ratio_default_0_x1018y590.jpg"
    },
    {
     "t": "El ‘angry bird’ y el oso herido: Trump y Putin pueden ser más peligrosos que nunca",
     "u": "https://www.eldiario.es/internacional/theguardian/angry-bird-oso-herido-trump-putin-peligrosos_129_13757422.html",
     "x": "Dos autócratas de piel fina, ambos cada vez más impredecibles: es la receta perfecta para un mundo caótico en el que cualquier paso en falso podría significar una guerra mundial ¿Pretende Rusia atacar",
     "i": "https://static.eldiario.es/clip/e16adbf9-094b-4eab-8a54-ef477c9002cc_16-9-discover-aspect-ratio_default_0_x451y159.jpg"
+   },
+   {
+    "t": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+    "u": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+    "x": "Zelenski aseguró que los rusos han infringido la tregua a lo largo de la línea de contacto, aunque sin lanzar ataques a gran escala Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad ",
+    "i": "https://static.eldiario.es/clip/7557a5ba-e9c7-4cdb-96eb-2cf57d8f4461_16-9-discover-aspect-ratio_default_0_x1491y483.jpg"
+   },
+   {
+    "t": "La escuela de Maréchal-Le Pen en Madrid para formar élites de extrema derecha recoge sus frutos con Vox",
+    "u": "https://www.eldiario.es/sociedad/escuela-marechal-le-pen-madrid-formar-elites-extrema-derecha-recoge-frutos-vox_1_13753416.html",
+    "x": "El director del Instituto Superior de Sociología, Economía y Política (ISSEP) en España felicita públicamente a una veintena de diputados y senadores del partido de Abascal elegidos tras el 29N que so",
+    "i": "https://static.eldiario.es/clip/0a50ae2a-2c62-4235-93ef-e9df42112019_16-9-discover-aspect-ratio_default_0_x1008y436.jpg"
    }
   ],
   "El Mundo": [
    {
-    "t": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
-    "u": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
-    "x": "El Monarca afirma que \"conviene superar las divisiones\" y apela al \"pacto de convivencia\" que nos dio \"el espíritu de la Constitución\" Leer",
-    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
-   },
-   {
-    "t": "La izquierda se revuelve ante el mensaje de reconciliación de Felipe VI, y Feijóo y los barones del PP lo respaldan: \"Un alegato inapelable\"",
+    "t": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI",
     "u": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
-    "x": "La presidenta del Congreso, Cayetana Álvarez de Toledo, y varios presidentes autonómicos del PP también han puesto en valor las palabras del rey. En el lado contrario, ERC, Frente Amplio y BNG han exp",
+    "x": "Los miembros del Ejecutivo saliente no se pronuncian, salvo la ministra de Igualdad, que critica al Rey en redes. Vox rompe de forma testimonial dos años de silencio sin recoger los llamamientos Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981810341087_150x0.jpg"
    },
    {
@@ -241,99 +259,99 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981215161201_150x0.jpg"
    },
    {
-    "t": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
-    "u": "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html",
-    "x": "EL MUNDO entra en la prisión de Fuchu, donde cientos de ancianos cumplen condena. Hay internos con demencia y enfermos terminales. La crisis demográfica de Japón, el país más envejecido del mundo, ha ",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966539173436_150x0.jpg"
+    "t": "Las navidades de la Familia Real: entre Zarzuela y Abu Dabi",
+    "u": "https://www.elmundo.es/espana/2026/12/25/6b2eaf3ce9cf4a80368b456f.html",
+    "x": "Los Borbón Ortiz mantienen la tradición de cenar con Doña Sofía Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982218334665_150x0.jpg"
    },
    {
-    "t": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
-    "u": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html",
-    "x": "El propietario adquirió un inmueble en 2022 para alquilarlo y complementar su pensión: \"Mi única esperanza es que Feijóo sea fiel a su promesa electoral de articular leyes de desalojos\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981087873494_150x0.jpg"
+    "t": "Las casas a las que no llega Papá Noel y ya esperan a los Reyes Magos: \"Hemos decidido no participar de la mentira\"",
+    "u": "https://www.elmundo.es/papel/historias/2026/12/25/6b2e46befdddff771e8b4584.html",
+    "x": "Aunque la decisión de regalar en Navidad crece, aún hay familias españolas que se niegan a celebrar Papa Noel y mantienen la tradición del 6 de enero Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981948036887_150x0.jpg"
+   },
+   {
+    "t": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
+    "u": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+    "x": "El presidente Stubb considera \"muy probable\" el origen ruso del proyectil, que llevaba explosivos, aunque descarta por ahora indicios de un ataque deliberado Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091_150x0.jpg"
+   },
+   {
+    "t": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
+    "u": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
+    "x": "Según CCOO, afecta a más de 45.000 trabajadores en toda España y se dirige contra las principales plataformas del mercado digital, como Glovo, Just Eat y Uber Eats Leer",
+    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+   },
+   {
+    "t": "Nina Schick, fanática aceleracionista de la IA: \"Hemos industrializado la inteligencia y 2027 será el último año normal de la humanidad\"",
+    "u": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/25/6b257769e4d4d803738b458b.html",
+    "x": "Sostiene que la IA ya se fabrica y se distribuye igual que la electricidad, que la UE se ha quedado fuera de la pelea y que, si quiere pintar algo, tiene que empezar por cambiar su política energética",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976181130572.jpg"
    },
    {
     "t": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
     "u": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
     "x": "El líder de ERC, Oriol Junqueras, acusa a Cayetana Álvarez de Toledo de tener una \"obsesión\" contra el catalán Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981896472696_150x0.jpg"
+    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
    },
    {
-    "t": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
-    "u": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
-    "x": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981876984200.jpg"
+    "t": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+    "u": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+    "x": "En su mensaje ante miles de fieles presentes en la Plaza de San Pedro, atribuyó al \"sueño de la razón y de la responsabilidad\" las tantas tragedias que afligen al mundo. Leer",
+    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
    },
    {
     "t": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
     "u": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
-    "x": "En el próximo año arrastra el 'shock' de los precios energéticos y el resto de costes seguirán en aumento, aunque a un menor ritmo Leer",
+    "x": "El próximo año arrastra el 'shock' de los precios energéticos y el resto de costes seguirán en aumento, aunque a un menor ritmo Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980551257681.jpg"
    },
    {
-    "t": "El regreso de Elizabeth Holmes: del fraude de Theranos al fenómeno del año que podría hacer historia en los Oscar",
-    "u": "https://www.elmundo.es/economia/dinero-inversion/2026/12/24/6b2ce7b0e85ecec77a8b4570.html",
-    "x": "El documental 'You Can See Everything', rodado durante las semanas previas a su ingreso en prisión, se ha convertido en un fenómeno de taquilla y ha devuelto a la actualidad su caso Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981054279939_150x0.jpg"
+    "t": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%",
+    "u": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html",
+    "x": "El único accidente de tráfico de gravedad se ha producido en Guardarrama Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981983953334.jpg"
    },
    {
-    "t": "La búsqueda de la primera medalla olímpica de Andorra: \"Quedé noveno y me recibieron como cuando el Madrid gana la Liga\"",
-    "u": "https://www.elmundo.es/deportes/juegos-olimpicos/2026/12/23/6b2806a3e4d4d8b97f8b457a.html",
-    "x": "El país de los Pirineos sueña con el podio de la esquiadora Gina del Rio y de la piragüista Mònica Doria. En 1988 el ciclista Emili Pérez fue noveno: \"Me recibieron como campeón\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977852668661_150x0.jpg"
-   },
-   {
-    "t": "Marc Márquez, adiós en lo más alto: su respeto a la visión doble y los consejos de Pedrosa",
-    "u": "https://www.elmundo.es/deportes/motociclismo/2026/12/23/6b2ac05afc6c8301628b4581.html",
-    "x": "El piloto ilerdense anunció su retirada por sorpresa tras conquistar su décimo título, octavo en MotoGP. Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979726551297_150x0.jpg"
-   },
-   {
-    "t": "Encuentran a un niño de 4 años con pijama y sin zapatos solo en Navidad en Mijas (Málaga)",
-    "u": "https://www.elmundo.es/andalucia/2026/12/25/6b2e4c4fe85ece78488b4583.html",
-    "x": "Tras numerosas gestiones, la Guardia Civil ha localizado a las 10:00 horas, cuatro horas después del hallazgo, a la madre del menor e instruirá diligencias para esclarecer lo ocurrido Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981962254702.jpg"
+    "t": "Mi cuidador es un robot: en la residencia japonesa donde las máquinas ayudan a los ancianos",
+    "u": "https://www.elmundo.es/internacional/2026/12/25/6af2eefee9cf4a7e7b8b456f.html",
+    "x": "En un país donde tres de cada 10 habitantes superan los 65 años, una residencia de Tokio utiliza robots, sensores inteligentes y brazos robóticos para hacer frente a la escasez de cuidadores Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943054340672_150x0.jpg"
    }
   ],
   "La Vanguardia": [
    {
-    "t": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
-    "u": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
-    "x": "Felipe VI apela a la “concordia sin renunciar al debate de ideas” ante el cambio de Gobierno",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d52dac3fc7.jpeg"
+    "t": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
+    "u": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html",
+    "x": "Solo este mes se han conocido hasta 14 brechas de seguridad en grandes empresas españolas",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/11/28/692a079912300.r_d.1920-1280-1169.jpeg"
    },
    {
-    "t": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
-    "u": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html",
-    "x": "La histórica visita a Ceuta y Melilla marca el año de la Corona",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d4f70698b2.jpeg"
+    "t": "El Papa da la voz de alarma sobre la IA en la misa de Navidad",
+    "u": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+    "x": "León XIV asegura que la raíz de las guerras es el “desprecio de la persona y la negación de su dignidad”",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2e4684b4890.jpeg"
    },
    {
-    "t": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
-    "u": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html",
-    "x": "El monarca apela al respeto y la concordia sin renunciar al debate de ideas",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+    "t": "Trump asegura que Estados Unidos decidirá si interviene en Cuba “en las próximas semanas”",
+    "u": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html",
+    "x": "El presidente de Estados Unidos vuelve a abrir la opción militar un día después de que la enfriara porque la isla caribeña “no tiene petróleo” y una operación sería menos rentable que la realizada en ",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e8e7686246.r_d.2025-2056-815.jpeg"
    },
    {
-    "t": "El PP aplaude el discurso de Felipe VI, que vuelve a recibir el rechazo de la izquierda",
+    "t": "La OTAN reforzará sus defensas tras la violación del espacio aéreo de Finlandia por un misil “muy probablemente” ruso",
+    "u": "https://www.lavanguardia.com/internacional/20261225/11716996/otan-reforzara-defensas-violacion-espacio-aereo-finlandia-misil-probablemente-ruso.html",
+    "x": "El presidente finlandés advierte de que “el riesgo de una escalada no deliberada” es real",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2e5f30cb2ea.jpeg"
+   },
+   {
+    "t": "El PP y el PSOE aplauden el discurso del Rey",
     "u": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
     "x": "El Rey abogó por “el respeto y la concordia” ante el nuevo ciclo político en su mensaje navideño a los españoles",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "El PP y Vox impulsan un recorte de las subvenciones a los grupos del Congreso",
-    "u": "https://www.lavanguardia.com/politica/20261225/11716771/pp-vox-impulsan-recorte-subvenciones-grupos-congreso.html",
-    "x": "La reforma busca más proporcionalidad y perjudicaría a los partidos pequeños",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d713c3405a.jpeg"
-   },
-   {
-    "t": "El PSOE decidirá la fecha para el relevo de Sánchez tras la investidura de Feijóo",
-    "u": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html",
-    "x": "Los partidarios de acelerar plazos no tiran la toalla, aunque su margen se estrecha",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d70a5dc786.r_d.3030-2406-748.jpeg"
-   },
-   {
-    "t": "Detenidos los autores del mayor atraco a un banco en España con un botín de 800.000 euros",
+    "t": "A prisión los autores del mayor atraco a un banco en España con un botín de 800.000 euros",
     "u": "https://www.lavanguardia.com/local/barcelona/20261225/11716655/detenidos-robar-mayor-botin-atraco-banco-espana.html",
     "x": "Los Mossos d’Esquadra arrestaron el miércoles a los dos sospechosos, por la tarde realizaron registros y recuperaron más de medio millón de euros, además de varias armas de fuego y otras simuladas",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d236350bbb.jpeg"
@@ -345,16 +363,16 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d7434b8735.jpeg"
    },
    {
-    "t": "El Papa da la voz de alarma sobre la IA en la misa de Navidad",
-    "u": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
-    "x": "León XIV asegura que la raíz de las guerras es el “desprecio de la persona y la negación de su dignidad”",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e44a6a2e62.r_d.1625-941-1461.jpeg"
-   },
-   {
     "t": "El descontrolado brote de ébola en Congo navega hacia la superpoblada Kinshasa",
     "u": "https://www.lavanguardia.com/internacional/20261225/11716525/ebola-navega-kinshasa.html",
     "x": "Crece el miedo de que el brote llegue por el río Congo a la capital, de 17 millones de habitantes",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d0467c4e8a.jpeg"
+   },
+   {
+    "t": "Los hijos de Flick: el éxito de dar oportunidades en un Barça cada vez más competitivo",
+    "u": "https://www.lavanguardia.com/deportes/20261225/11716708/hijos-flick-exito-dar-oportunidades-barca-vez-mas-competitivo.html",
+    "x": "El alemán ha hecho debutar a 17 jugadores de las categorías inferiores",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d3b313a51d.r_d.3960-1746-748.jpeg"
    },
    {
     "t": "Cómo hablar (de todo) sin pelearse en la mesa de Navidad",
@@ -367,20 +385,26 @@
     "u": "https://www.lavanguardia.com/vida/20261225/11714941/acoges-despedidas-duras-historias-acogida-bebes.html",
     "x": "La primera (38 años) está además en lista de espera para adoptar; la segunda (69) ya no acoge después de dos décadas haciéndolo",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a6ea18d605.jpeg"
+   },
+   {
+    "t": "El jefe de la IA consulta a un caballo: “Suena disparatado, pero es eficaz”",
+    "u": "https://www.lavanguardia.com/vida/20261225/11716061/jefe-anthropic-dario-amodei-inteligencia-artificial-ia.html",
+    "x": "",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1abbaf88743.r_d.1252-1551-0.jpeg"
    }
   ],
   "El Español": [
+   {
+    "t": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
+    "u": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
+    "x": "El PSOE ha valorado la llamada del monarca a la tolerancia, mientras que ERC y Frente Amplio han cargado con dureza contra Felipe VI. Más información: El Rey pide que no se 'normalice el enfrentamient",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432425.jpg?p=g:fp:0.52:0.32/w:150/h:110&h=xxKC_YkA"
+   },
    {
     "t": "El Rey pide que no se 'normalice el enfrentamiento' tras el 29-N: 'Los jóvenes no os merecéis un país enfadado y dividido'",
     "u": "https://www.elespanol.com/espana/20261224/rey-pide-no-normalice-enfrentamiento-jovenes-mereceis-pais-enfadado-dividido/1003744507155_0.html",
     "x": "Felipe VI apela al cuadro de 'El abrazo', icono de la Transición, para pedir un \"pacto de convivencia\" que consiste \"en contar los unos con los otros\". Subraya \"la sensación de deterioro del Estado de",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432399.jpg?p=w:150/h:110&h=fUrL27j_"
-   },
-   {
-    "t": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
-    "u": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
-    "x": "El PSOE guarda silencio salvo la ministra de Igualdad, mientras que ERC y Frente Amplio cargan con dureza contra Felipe VI. Más información: El Rey pide que no se 'normalice el enfrentamiento' tras el",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432425.jpg?p=g:fp:0.52:0.32/w:150/h:110&h=xxKC_YkA"
    },
    {
     "t": "La Corona que sostiene a una España invertebrada",
@@ -407,22 +431,22 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432385.jpg?p=w:150/h:110&h=m4k67ThL"
    },
    {
+    "t": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigado en el 'caso Begoña' por tráfico de influencias",
+    "u": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html",
+    "x": "El magistrado Carlos Valle, que sustituye a Peinado, decreta el sobreseimiento al no hallar indicios de delito en los contratos públicos adjudicados a sus empresas. Más información: Peinado abre nueva",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/10467638.jpg?p=w:150/h:110&h=Hnr-RDeT"
+   },
+   {
+    "t": "León XIV pide un \"despertar de las conciencias\" en Navidad ante el sufrimiento de los niños en Ucrania, Gaza o Sudán",
+    "u": "https://www.elespanol.com/mundo/europa/20261225/leon-xiv-pide-despertar-conciencias-navidad-sufrimiento-ninos-ucrania-gaza-sudan/1003744507391_0.html",
+    "x": "Durante la bendición 'Urbi et Orbi', ha condenado el egoísmo y la \"sed de ganancias\" en su tradicional mensaje navideño. Más información: El Papa hace una dura crítica a Netanyahu en su primera misa d",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432502.jpg?p=g:fp:0.5:0.17/w:150/h:110&h=HIjoUfcC"
+   },
+   {
     "t": "Belarra, Mínguez, Fanjul y otros 134 diputados que no volverán al Congreso y podrán cobrar hasta 80.808 € por su cese",
     "u": "https://www.elespanol.com/reportajes/20261224/belarra-minguez-fanjul-diputados-no-volveran-congreso-podran-cobrar-eur-cese/1003744504547_0.html",
     "x": "La finalización de la Diputación Permanente permite solicitar liquidaciones económicas o cuantiosas retribuciones ministeriales. Para ello, los exdiputados y/o exministros no deben incurrir en distint",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430803.png?p=w:150/h:110&h=r59VuqC-"
-   },
-   {
-    "t": "La amarga Navidad en Ceuta: migrantes en campamentos y pisos patera y militares sin vacaciones obligados a patrullar",
-    "u": "https://www.elespanol.com/reportajes/20261224/amarga-navidad-ceuta-migrantes-campamentos-pisos-patera-militares-sin-vacaciones-obligados-patrullar/1003744505889_0.html",
-    "x": "Más de 3.500 personas continúan en los campamentos temporales y alrededor de 11.000 se encuentran ocultos en la ciudad fuera de los recursos habilitados por el Estado, según cálculos de la ciudad autó",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432276.jpg?p=w:150/h:110&h=Ewu-_KxK"
-   },
-   {
-    "t": "Las quejas de los marroquíes por las nuevas trabas para entrar en Ceuta: \"¿Qué lógica tiene exigir 1.000 € y hotel?\"",
-    "u": "https://www.elespanol.com/reportajes/20261224/quejas-marroquies-nuevas-trabas-entrar-ceuta-logica-exigir-eur-hotel/1003744502012_0.html",
-    "x": "Ciudadanos del país vecino denuncian que se les impide cruzar el Tarajal pese a disponer de un visado Schengen en vigor. Más información: Vivas cifra ahora en 150.000 los asaltantes de Ceuta recogiend",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11358295.jpg?p=w:150/h:110&h=NHn6TGHg"
    },
    {
     "t": "El PSOE respalda en Navarra la final de 'bertsolaris' que exalta a presos de ETA: su organizadora recibe 2 M de dinero público",
@@ -431,77 +455,77 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432230.jpg?p=w:150/h:110&h=vSvqJ3ck"
    },
    {
-    "t": "Las Siete Magníficas ya no son rentables en bolsa: sólo Apple, Amazon y Meta cerrarán 2026 en verde y Nvidia se deja un 27%",
-    "u": "https://www.elespanol.com/invertia/mercados/20261224/magnificas-no-rentables-bolsa-solo-apple-amazon-meta-cerraran-verde-nvidia-deja/1003744505379_0.html",
-    "x": "Por primera vez desde la popularización del término que las engloba, no consiguen dar apenas rendimiento medio en su conjunto. En 2023, de media, estas tecnológicas subieron un 111%. Más información: ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11431268.jpg?p=w:150/h:110&h=uX0Lrote"
+    "t": "Finlandia derriba en su territorio un misil de crucero ruso pero descarta por ahora que sea un ataque deliberado",
+    "u": "https://www.elespanol.com/mundo/europa/20261225/finlandia-derriba-misil-crucero-probablemente-ruso-descarta-ahora-ataque-deliberado/1003744507409_0.html",
+    "x": "El presidente Alexander Stubb pide explicaciones a Moscú tras neutralizar el artefacto mientras la OTAN y la UE cierran filas con el país nórdico. Más información: Dos cazas F-18 de Finlandia derriban",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432537.avif?p=w:150/h:110&h=smI8KD5n"
    },
    {
-    "t": "Radiografía de cómo viajan los españoles: turismo nacional, por ocio y con un gasto de 68 euros al día",
-    "u": "https://www.elespanol.com/invertia/empresas/turismo/20261224/radiografia-viajan-espanoles-turismo-nacional-ocio-gasto-euros-dia/1003744502107_0.html",
-    "x": "La estancia media se elevó a 6,6 noches por viaje. Más información: Ryanair aterrizará en Bilbao y abrirá 39 rutas en España para el verano de 2027 tras el freno a la subida de tasas de Aena",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432142.jpg?p=w:150/h:110&h=Xjztimtr"
+    "t": "Ikea sufre un ciberataque que expone los datos personales de miles de compradores",
+    "u": "https://www.elespanol.com/invertia/empresas/distribucion/20261225/ikea-sufre-ciberataque-expone-datos-personales-miles-compradores/1003744507446_0.html",
+    "x": "Un fallo en un proveedor externo ha afectado a clientes que opinaron sobre productos y ha puesto al descubierto sus nombres, correos y datos de pedidos. Más información: El CEO de Microsoft advierte q",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432518.jpg?p=w:150/h:110&h=K0E55-UO"
    }
   ],
   "elEconomista.es": [
    {
-    "t": "Italia recula con su plan que prohibía pagar el sueldo de las mujeres en cuentas compartidas para proteger su independencia",
-    "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQUFCS2NBcnpWZE0xUzNqX3M5bXp2MVVMb25Nb05FQ0lrT3IySEg4cGpmbXdyZ2NONVZsMUVlQm1zT1p0SGlsMi1zamFYZmhlckpla1JLX0hxdlQ1cF9uZmhjbF9LeXR2ZGhxREJfNEE1ZnlobGxBaUNYMnAxblEwczVNVUxYOW1ZS0pvdWVVZktOT3lONmZ6SjZocWU0QnhLTldLU3huZUg0WmRxY2ppSkF0MzB6bXkzb1Q4QUdreUhuZ1Y5a1NfYUY1bTJSMmRYT1RMLV95b2Y2RDlBTzhmdDY3RWViQW5Zbm40TjJncURCaDVxV0N0NTNiSFN1NGVsQWRoa1VoWkFVQXJGV1luczlSVE8ydC1P?oc=5",
+    "t": "Facua exige reformar la normativa europea para obligar a las empresas a comunicar las brechas de seguridad en un plazo máximo de 72 horas",
+    "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUdXM0h1MXdnVVNlZXFwdTVqQ0djbTh6MUhnVGZPMktsMFZ5QkFSd2JwS0FOUG1UeUgzYXpKWXlQUXo2djg5eTlvNHB3bE9RbjZ1UXYwOWRibVVCOFp4WUZqZExzUkZ1R2kyR24wTU9GMzVNUWUxOXZCSFJaZG1GTkZ4bmNVZFNoVUJSdjh1eHluellYdVBmQk1zOWFuc1hGRjVwVnpON0JIaHhMZkFXRTNlWGRTQlA0MjV1RlBjMF8wemE3RTVxMlFEQ1BuRkM2bHZPV2c2OFRUZVlDQUw5MEZRMWNkYW1GN21ZOTFlUFV5dHA5RmNZekZrWFBYWmlQYjV6MGdsMDNfMWxGU0txekF6Q3VDeGk0QldudVZXMHc2MGEybWVLQ0VWX09VQQ?oc=5",
     "x": ""
    },
    {
-    "t": "Luis Alfonso de Borbón, pendiente de Margarita Vargas a su salida del hospital",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQnk0dWdtdktxNGgwTXpES1c5Zm14RU8zeHJTM2tjcWo3RmhIZFVRTFNHTlVuLU5ERksyR25Fb1FiNS1rNDhWc1ZvUTlONEV0OGtONUk2YnlxVUg2U2JycXhxbnluT3F6NVVhWXRrUlNQaXUwTzV6MGl2X0VPb1VYQW5rRW1jZmFnY1R5b0NBdTg2YUdHTFg2NGlvR2trLTRJbXlLaTZ3VkJWREFYN0hDNFVFaGFMUi1PRFlRaHpuTWJ0S3U5WUwyeWw4dkpudjlYVnlvTFlPdDlvNDVmNlFMUWZtSGNSU3JHVEhlTGw4MNIB2gFBVV95cUxNSkZlUXhBMVd6dzkyYXdia3k3dTl4NjljRllRYWtLUXN1YnFkNThJaWJELXc2UnZTd1p6SHFaNGJodlBLeUxxeWN1YXRQR2llZGVaZkdBZ3g5Nk1hZGtKODRvczJmX2RwLXlVUUhSM1BuMVpwRnhGLWs5Z1lwUzhmQV9tVjd4QTVkWUNFS2VwZ3E0TUtZcTRMa3pWYWNmV3F1dG9EM05vdWJ1VzNpZHc1WWxQYjRVTjdIb0p5US1nSl9XODNpWUdNd1NNM1ZpVHptR3dLUjhVSVotUQ?oc=5",
+    "t": "Científicos del MIT logran transformar residuos plásticos en nutrientes y fabrican barritas de proteínas comestibles",
+    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWkJOTHdkTXAxNUlyRmt0LWNRVUpleXpBQTVweUlaeDZBVVlwNnRhQS02TmtDX3h5UlBRRjNfTjhqZWN6UE9ual9hNmNlVW5iSXc5TmQzcGhrZXU3MzJrMVJJcmF2R0szUGxoaXlaNlRid1JzYjBDTXp6V0xlRnpnc2kzaVVPZG52SUw0eG9SWTAxT092dUtCd2ZVVEhNcVlkN1R2SGxSQ0Y3SEpSZE9Odlc3UE56Q1Z6blRldDV2aVhyMmJMZDJyMk1IbkluNjdjZU9FbUpBSW5vVEdmUWhLZ080RGZ6THdRZk9ybERfZ0FveGlfa0tpVGtLRng5YVI1NURvMHVtUWI2alBtMW5RYnBB0gH8AUFVX3lxTE4yQjc1anpuMXlGdV9kU2tDeDdBMUVIRlBEX2V6aENFamIwTzZyV3pKeER2R3JYajFvZnpEU3h6N1NZX1dqOWdDRXdNYjNxUl8wWUpfRkJPazYyRUZGMV8yTWJPNWUxaFhpTVVvYVV2TzdVU3pVSksxREUzODdpZWlGdzk2TFpoVXhwREJ0ZHdLWWgyQWl3Z0puMS1UTl9FMU03VnhLUFdKRkpUczN4R3lTb2ZYUlB6Qkxqd0xjN04tS3JHeTF2ZW45R2t1ZXlhX2lzemg0Vmx1dURicl94YlJQSWUzek1OWi0yeXdzTTA1UkczS0NuT3h1SmxjUQ?oc=5",
     "x": ""
    },
    {
-    "t": "Los hitos científicos de 2026: IA y Problemas del Milenio, viaje a la Luna, eclipse, BepiColombo, Voyager 1, Gaia o Starship",
-    "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdmh2al9iYXh2R2VtOU9aUk1tMXlBY1dMenVLcExTSDRYSWJLWE5SdXgwdU56RjBsTE9yNDM3MGdtSHFVSFVUSVV1ZEd0N0FmNEMzNUNjU01OcGVfZGVNRzNqTFh0YzluMWM3VmpmOUMyeER2NDZQZDk5TjlzbFc1R1FQMzM0dmpzc3ZFTnZCQk82RWcyUHp2Rk9jaGJTME5iZnl5ZjBwNE5EX3dnbEZRZTg0akVoZzFHMFJydHFSRlVDWENUMVdub2VVUDBzbGNJektPRHd1angtdjlyZmlXcWM1WjdLRGNMUi1DR2VlMTJqTWxxcTRpSWFYUDlIcTlmN0prOFpoZTVaUnNFaldRd0Jid1PSAf8BQVVfeXFMTVBpNjNXSDhoSVR1Z1NsVnJ4LTZtWGlKZjI0MDBUYXIzVFZwdjMwY1VDRGMxcUZ0dUJmeXkwejhCd0gyZDM1QzFNNGVtalAwanVESlp1bnpSdzZnQWh4T3h5SUJ0aG1nZDBqdXFqNVlqU2dPbFRKdFRBX2I2NWtreVdwanNYSUw3aE5WYkpXeE00MlJVTTgzOXZydVdzckVNbUN3TW1zVDF1TlFxeV9rc1NBVFZvWjRlMFJtNEVlTjBmbG5yWWtBOTRraHJQYl9GdFgtaEY2TUJWdVNVbWc5ZGdKeUg0RmJJVTFyalFLUXpiWkdCYmRpZUhvaVVSRkw4?oc=5",
+    "t": "Los veterinarios coinciden: \"Casi todos los gatos naranjas son en realidad atigrados y eso les hace ser muy familiares\"",
+    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc2Y3SDFGVUJHY2J1TUp2ekdkWEQ3RGVaWmV6XzhkcWttdHlqYTNoWk1UQjU3RGZhVkdSSTZGWWFVZFRlek1oXy1FeHBxUWc1c0ZYclBHdEd3dlJQS2NYM3ZnZ2tkQ29MMjFtYS05TUV5bXVfNjNNaGlEYngybWR0M2g1NjZWRnk2c25fXzM2ODFvTVI1TUMxVldHZHBXenMyc185TUFTSHdicHhjUkpTbXdYM1hWWlplUHo4OHpxRjd3TnhraTctaEhQLVVlWlJDTWJvZWRFaEh6TDlhSjRUcHZfNmdpV1I4ck45NFVjNGVjMXRwTURkUUI5VGRoYXp6azBjTE9xSkR1cTZ1LUhGVnJB0gH8AUFVX3lxTE9zYVAxY3BvNkw1ZFc3Zkc0TU40eDhFZk9wMVVDY3FtbG9DYkpQdXdiQks1TGIzWGhEcGRiRXFuWVNib09OdUVNZjNKSWpGeURGSnUwYWlrWVZsNWg2QUZoTjBFU01DREhxSkxkdTRQT0g1UjlfLXJyRlBkdTFVQ1ppR2pzT055TzF4TTkxZGo2d3hranN4ZllFTDV2cEZ1c2NMV1owMlNYa3pNNHZITVN0bGhyUkJaM0hlakpEN3hrX1JqblFOVnlHZXAzNGk1anNtSGlaejlsNzFidmpqajVnNGtsN2JQS25TVFo0RzhlaDJJSVRsRXdVSDUxQQ?oc=5",
     "x": ""
    },
    {
-    "t": "Tu inteligencia artificial ya puede quedar con la de tus amigos, ¿podrá guardar tus secretos?",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaVA3WVNyTkd4a3JPRUFEU1BZenFaTG1uNkRPTGE3TUdzY09wMnBYZGJmbmRFX25MbWl3UW5NanY5dTVBRHI5U3gyZFJfcUdhLWJYa2pFUzNkVFI2X0laeGltdGRjWTFNc2JQX0hnYXZ3NndVcWowQ2hCNldHcWotODQ5UkxoNzhSMWo2QXRCZWtZU01PYy1HNEU5WVdzM2wwLUNSQmlTOWx5Vlk4dzdOZW12aE16SVZFMzZpblkyOENNd1F0ay1iMF9mV0ZrYnptcmF2SHpiakkzYmxpMmplajFGOUpmb3hGVnJNS1RqSQ?oc=5",
+    "t": "Los cardiólogos coinciden: \"Añadir 30 minutos de sauna al ejercicio reduce las concentraciones de triglicéridos circulantes y de ciertas lipoproteínas\"",
+    "u": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOY0NTcUx3RTJVZ0lXYUxlRlBtVC1UeDdtaFZabXUzYUlDcjRnb1ZpMVJyQXpTTUY5Q013UEVRdWxmUlVsdDVYb21xTmtzWlBwYTByR3p1R2FlamJWWmRZUFRyOHdob0hrOE04UWNSaUY3UWpRWWhEQ1ZFbTVrdWNOOHlfUnZud2VXSGpONERPVTBkQ2k3NG9jNzFCemU3ZDF5ekppTmhtV1ZKT1p5XzQydkZ2QVVfTm9jOE1NRGtfM01mUHFsV2RCSVphY0NGN0R4WVVTTzF2aE5pUk9odFFsaGdSLVBsZW8tbGZEM1g1NXRQYndPeFBRcEdqZnNYcTRqZHhkM01zVVJTV092WjBrSjRINFFOazREODZmVmJoMERTaVJvQ3BER0UwbjlRZ29OTkxJV3ByTUpKVkdXWTNSZUpKQmN1Zkh3V0JmMFNUd2owQdIBvAJBVV95cUxQZkJIQVppdWxITk05Z2o5eC05SldIZXo0MXBsUmdpeDFySjNrZ21OWFMyZVhGU2IzUF94aUpPRGNaX053akY4Xy1FRmhTMHJWMXk5Wml5ZnZTT2xZMzYwTEdFSjFTS3N4ZWtFLVNDLTN3cFMxdW90TVJERXNLSnZtYUE0bUVBZ3JoeGc0REJmUlV2UkpRZld0OGkyemo4UVNjTU1Gd0cxbDl2N3dwbldvVkRzbURLZXp6NFJRbE1xZFlYcHdmamtEbEtnSmlwaVJuWlRRRnF1NnJPYm1MOWMxdlBqY05FWEpVQTBOeExBNldEZGpDa1ZlRGt3anhnQWR5blZnSWUwbGZTRWt2c2hHTnE2aUUwN2hMbWJURm9sYXp6R0FseFUzYW45TWtSVkhnMW0tUTdZNGhuT1Vz?oc=5",
     "x": ""
    },
    {
-    "t": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
-    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMFZ2T3E3TXhlREVXUDVIelQ2azdKX2t3RmhHODMyZmF1Rzd3Nk1vLWRRZDFaQ3p3dURCdkFCQ01kc3dSMmtvVi1jMzJOUHNQQ2YwRDVYQXRxSEpmSGZtbTItRGJOb2xVaHoxcnFORkhqcFJCYmxoMmQ0RlB4UUFYVF9VeGV2VGxTZk5kQjdzVk03a0x4ekV2SEhVZFg3NVUwRGJqbmo4NDBRZUJ3WWJ1M0tMbmp6TTAwNmRYdHdaN1JVbHZxQmctS00yQjBXN2JWUEl5UmdxU2pVTGVrSWNmb3JNMnpkRWJTT29zVVdvbUJZZzgzbTFaWGNXbnUzMHp6MDdxQWhUcDV4cHVU0gH3AUFVX3lxTE5QUHBieFc4QVdjQVVtWjdlcXZFRFhlZXc5VjRsMTB0Ylo5Nlh4VGt6RVR1ZDdFXzh6ME5zWE9aZlU0N3ZzRmoxRHVhTzdVbGtiRGR5ZjhFc281ZmRsRmtjZ3FhN1kydUJJLVBsRkZCTmtQR3FSazR5eXV0eWY1OWR4WVBsVmZnbzNNN0pHdTlfbmVoc1VhMVNNeFpKUHVpeUpyNTRNYVVXMnBjRW1zUkQxVk96N0RkdmY5V3dfMENGcGJJalA4R2dIcFhWOFFiX0JEaFNzdmYybmZ4MmExUDJiZHpjVTZ3TWx1MnVSMnFFLVpSZXNuUE0?oc=5",
+    "t": "La AESAN ordena retirar de los supermercados españoles por contener semillas \"altamente tóxicas\" un aceite de oliva picante",
+    "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPTVh2MTFILVpuTWNaZjhXWXlyQlltZ0g4SFAtcDdMU29GUVFuNG1MUWwwbmo5bzlhcE4yRWhEVHlva2U5U1pNQzhBdHZrOE5OMEwzLTRZMFpQZ3p5ZlkzM3hVTllCWmh2UGgwX0NscDVad3laQkt4Q0Y1TkdHWUVRUzQtUF8tTjl6Y0E4YjRTRFFESFp4Ry1uS0gteGN4RlZlNHFEdWctNk1jWlNqbFJORFFYMHRDbE9uQUMtb09KWEpQRkQ2dTBrRHI0cGdMWnN3d1pqTmZ5blV0YVQ0TVpiQXAxOW5UYXpST1ZJTnh4Mmw3OC01SlVMS0RGM2M2dlIwZnc4TmlkMWh3LU9OZ1pjdkpUdjhWSnI3VXc4TGtZVzg2S1E3SVJrS3IyMEHSAZcCQVVfeXFMT25QeDJaekZkLU9vNVlIN1JOZjZCaDZwX0VJZk9PVTBERVhCTEJBc09IS2F5MThIb0hNSTY3NzBjVGdqcndEcWhhR0E5WkxCSG9YNWpPMXU5MEFtdlBjdHh6WHJoZU4tSGM4MTBzc0dxcnVsa212WjJUOWNldVF4eV9oRXR3OEdBWXJHTXhVYnhuZGlJaGhmdmkxRVhGdWV5cVFsU1JSMTJvaGNYcWNfSGlfS0oyNzY2NnR3QW01TFNBbHNIREVQMlFYV1NaQ1kxTThnU21BanE0b09oM1Z1VEVMbGtoUjNoS2xLMVY1VW9ia3MyVFZHTzJ5Zkp0MWNlNU5NUmJRZWt6VU52dDJEUC1MMkNtVlV3?oc=5",
     "x": ""
    },
    {
-    "t": "Los inversores del 'jeque espía' salen también del banco de criptomonedas de Trump",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQODJFWTlCTlFrWDRzSDhJd1g0dTNNRFNWTmVSOFNmMGcwM2Z6b1JReWJtd1E2TExMaEVXY0tySG9UUFFwZ1paTTYwRW83RzdmS1RETmllclZUaVRnWEdpTkRNZDBnMno1SWt1Y2cyTXVlWk94TF9FeklMYkNhdVV1NFZTYmhpN0dZMkNlQ2h2U0FKVEZibHpMVnd6Yy14VVNXLUpzTTN2Q1JWUXB2ZEdzX0MtRFktR0VIS3I0R2dNRFRyVUg3Q3pQRmQycHJKVjk4X3lfd05qbG43M3pSQy13ekZsbzlFeTZXQmxSUkJzdXbSAdsBQVVfeXFMT1ZWeWtfSzhwWUh0VFV0Ny03OGxIRWJwM2o0b1pqWGdYTG93WVc0Zzd4bHlnVUl3S3BnbFJ6UXBPZGdLVlVEaGE4N1QzS2JXWGF0QVdaU0JBOFByNnAxSUd2dTUwS0E0U3pZVWRhS0c3Z0ZlVDRfNmplTDNWU19teDloaExwa0JuWnhXbGxxRUdIZWw2Z1FMR01oQm5LendlUzdqMDQyWmNvSlRaSUpJSFQ3S2RRUmhGRzB4Y1RUaWwwWVMtT19xOWstUkFmS19fU2g4Um81N2JHRzlR?oc=5",
+    "t": "Los fontaneros coinciden: \"el truco de dejar un grifo goteando no busca evitar que el agua se congele, sino aliviar la presión hidrostática\"",
+    "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPUDgtSG11bjE5dnd5ZkU0UUJwbGlhX0ZzTXVUNGlWS1FNb3pEclUtUlNyOW9FeXdadHZxbmRJOGREckl1RmY2UVhlWlg0VHMyWU1yWUZYUW1rdkFaTlhYUVFPdjRxZ3RGcldjUEx4aUtUUnI3cVlTN0FMcnFaa2dGeHAzV281LWhfMUU0T3hlcVZDU01TUFprbkFDRGJyUEw2c2lLZ25mNnZGaTkxczFUMWZGMkxRY04wcGM2ZnZJOFNHcmZodTVUXzR5UURSclRyLU43T0dzbkxqMllfUDRQeWNwUF9JYTJZbFQwM0xYdGY5YU9BVUxGekFZVHhWZUh0ak44X2Zya1VvVDk5VGVadjdyWC1jSHlYa0piVGhDdm1HcTZoWGliR0twOW7SAZcCQVVfeXFMUGdJb3VLX0Z6VnVicDZMa2dUYVNYT3h2b1l3bUVIRC04eXJqQkFubkNQQkNBRFNOYnNreTZGdzRSUVY0WUptZW5SLXB2N1EwZ2d1STF3enFqNW1xaVVKenN2VjAtWW9sYU1ObVg5TUE3Mml2M3YzTEhaM1Z4bnh3MVVENU9FTFlrdlNSaEpIQWdobXltcUh1eW10alUyQV83M09qdVkxMVZ6ZF83UjF3RG0wWFBhaVFWbXBmMzFhZlZuUGJVWDFid3RLT2RIck9IdjlVNGw4eWtyelEwN0JmSUI5QjZGYVRyM2RZN0oxb0tHQTBWbHJST1hkak9vNC1wNURSOUJPWXhOY29MbHNkMlFmUzBUUVBZ?oc=5",
     "x": ""
    },
    {
-    "t": "El discurso del Rey: escenografía, guion, lenguaje y omisiones como la violencia machista",
-    "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUWZrYnlwd3VrNlN2b3pXWHNSN0luNS1hZm9lU2dlNnlpQ3lxSWhiNVZ2TUVFd2p0STdGVWM1QkFqOXpHN3piaG84X3p2VXhYbWlDcGh3N3JWOG9LWjZJTE16aHR2SXl1WlFTRl9uRDhOaDF0YUdQYUxVOWV4eXZLWkRmcURqOXY0R3VLaENrU0hVLURwZXpiUG94RUFGWjEzenR4YkVGRVV3TXlWR0pRenJKLWNhOTdFRmo3VC1kZjJOM2FmNkh2ZDNlNXhUd084S0had3VKQ1lTMVRNXzVoZkp1dW5wQzVWSHlmSVFsM1lfdm1hbHJQbHV0NzJSV2w4TUdSLVZlNV9OMXY2YnZqaTd2Mmh6SllEUXVmRThLOFh3aEZTRlZJZUJKTnk5MnZHTTRKVXk2Q0MzQXRvZnfSAagCQVVfeXFMTmVQVE1EQUl3MFZNM25qeVl2aTczd0xTQjlVRXJuRXdjbE50VGphYVVSX2U1R1BHM0tCTnVCNmFobEw1elVONHkzTlRIanROLUxMeVFWdkFDS2pLa1RlcmVidHpIenNZeVExR2xta0IyZm9mSzRUX1poUXpwNTFFSDBTZEdQWlJJMlMwWGdrd0Q5UHpmTVRWR0M5OEVoUThlTTRUMXBTZnNjbWJJWFpXdFBsRWpjTlJKVjVyZHNNYWY2dEFlNE9haEthdzVjRURYemx6QzRRVUtTdklrcVRzZjFZOVAtT3d0V25uQmppd2E3b0JWNW5OaWxvdExOdHhDZHBXbkdTbHNOSnNqd2xrbGdrTWtxaERmbnhTdlE3WHN4ek80MUpTS0Y?oc=5",
+    "t": "Los científicos coinciden: \"las personas que consumen queso curado tienen una presión arterial más baja y una proporción más saludable entre el colesterol bueno y el malo\"",
+    "u": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNdDBRQ3dHSlJkZlVfR2FZNVdrVkNPN3FmSEN4a2xEN2MybGVIZWhBYzU0dVl6NTIzV0IwWlcteW5WSnFMZ1YwZE9qdkNlemQybkItWFdhdjUzMlQzTThKNWZzU3ZiV1FDVGsyVlZqLXp4VWgwWEtNaVV4ajRkNFRKOGxWMlBfQWIxdUZIWkdNVzFaRjhUMEliM2JFMTVBa3NLSmZOSnM3Um5URUJNUUQwWVBpeDM3N1NOWTVZUXZlOVZaYk5ZRWFKLTRadGVtb3otekU4TTJYN0E1WkNmbDd1V2NTckRIMENGb2dCLWZ2c0YzenFwTC14c1JzOVIzaG5yaUZ1UHZqM3owSVM3MGRxM0FGcWJaOGpObVJXSkpUNGE3M3kwaEFjZFV5VHYzYi1GYnVPRC01QW5GMmU2R3lZdUt1NndYWXFULUJrQWxjU3VqSGhhYmFsNjVqMjFaZDVjU01JNXlBWFlXek3SAdYCQVVfeXFMTTAyRnhsUE5Dc095YTdHZ3lxUlYzY0RiRi1HRGNoaXgxVGRFVkQzT1UzaF9tTDFFUDFtQ2tMNnpXNjktNU9XN21JS2l0T05HS2FYSHVuVWNNbDJlek9ZbjdPUlNTSkJhanQ5Tk1WTUhZVGtVdzRoRnMwZWx3V2V6TVNDT2ZWQ2E3QmRLYzhOTzB4b0tJV3ZSUTdTV3d3QVh6VHVlTkh4dG85bVRRdXVVN3VGNzdWQkVRVEsyN1N0QU4yTVg3ck4tc1FiamQ5dkoxUEotXzlNWGVOTXBUVmRGTDdGZEVvQy1uRjhnSVBUbDlMaDNsSlZqZTVfemItWUdPUVBZQkdndmtOOGhMeUN4M1VlVzZTbjluZ2ZsdlRvR20xdVNEOHk4OC1QajlyLW9rSUY1Nkwzb0pWUTI5UTZudE1oSERtZ3h1cVVHZ0oyNnp0blJJSVVB?oc=5",
     "x": ""
    },
    {
-    "t": "Los 'riders' convocan su primera jornada de huelga nacional este viernes para reclamar mejoras laborales",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZHlSOXdmOEZhOHJhMGMwWXFNMDBCVXlQYnBhS3BBc1NTdXoyZ1dVc2tVRjRGaTJmNmFIelFXWmN5eTV3Z1loRHhYZlUtYXF3ZU1jcllTNTNOLTJYbklfT1B3NVk0RzBfbEVWdkgtZVBKS2RJM1R0dDhXZ0M3MTBXMDE5SXpZdmJXYzZWTWtBa3BlYWFRcnI1TlFTV3NhUGxGakZZNTdBWW1yZlVaRUw4SFBhRUQweFh2M0syR212Mm5nb0ZaR19BZ2Jwd1VRUkUyUmRIYWtiMEJNZGVKZmlGUW1oVEsyc01qVTh2cFFpc0ZHRFBoSzQ0amhIVzVDOXphTmxJ0gHuAUFVX3lxTE9lVnd6dG5SenNFUDlOZkE4REhUeTczUU5QMFdJb1RVMm5WTkVwS2lucHpIYjgxQkVsQy1DSjFDSjBoTnFIM2w1RkJLdnNubXZwaXlxdTY5aTFkWDM5anNTTy1fLXRNX2hnUlI1R0xWRmtGYlBGYlM4eVpjc0h5LXJIM1Mya0M1dG5namtIN3ZudUFKUWxoRnl0WTg0cXkzX3A5ZkFNakFIU2xVc2RDUURiWGtMWm0xQnJIRE93RVFHU25UcDI2MzJldVd0R180MjRxazNFSDBnV2ZOdUVTdTVTV3M0STdzbnNtLVhISXc?oc=5",
+    "t": "Confirmado por el ISCIII: fuerte repunte de la gripe en España con la positividad al 27,7% y aumentan los ingresos hospitalarios",
+    "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQa1ozUEpHUWVNY2NSVERib3I2V3B3dlp0aTc3dGlQUnFzLVpXclBEcXppQU1ON3lQbHdEcUw3cElKUExDZmI0ZjY2eFNJd3RGbC1NWXlKVVZ1aExDTzNTTW1KRDgzQ29BclJTbnFhaDlpamNVbXJXbUFfR3dpMmJ4NWlmRjZqZ1ppT09VVGN1TTRmUWVhVGl6VDBBODRlVkU0aWtla1RIR1pEWmdwRDRxWVMzb1RTbkU1VUZGQVVESF9MTVRteDZEMFdhRU81RDd0YklnZGRFQzl6UXp0UGFRQUNreURLeU9vVFFRNkJrM0R4REtfbFN5enRjRVBrNl9KMTZOUHpkV1BCRHgtc1NtZ2pTZlpWS2Izd3FqQVV6U20wN3hYYVpSZEZ6Y1kzUC1wMVhBLXZR0gGgAkFVX3lxTE40eEd5TDdacDlBN2JmNlk0TVpnVk14UmNpWUY1UktNTFNjT2lWU1dnaEx4OGZrTGt0RnpXTWc0OG4ydnBkWGMza2RsNFgtLWFZR2pXVzZGakJldkFScmVfNGd6RE0zY1p6MllxQUR4LUJoTHhBWHJJYXlFc004WVVVZ2l0MlkwNEh3cFpSZGxmU1E0ODFLZXZMM2ZQOUE0UzZtQm5GQ3loYlRGb1Bmc1FUU3l0YTVOS1NteUo5NnNuLVdMdmRWRWx4bmh5cUpxSHFYQnBNWlVmZUtjTnJVUURDUWdQVmdtOXl2VXhpSGE4a2ZBejFfTzJFRTJDX1NnMjVvT1oxWHBsbDk5OWNrQncwWUJQSUY0M29MYkN1ZEE3eQ?oc=5",
     "x": ""
    },
    {
-    "t": "Japón aprueba un presupuesto récord impulsado por el gasto en defensa",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMjQ0bTYzMjVsZDhtZ2FqVXpRSXk3SzBlclRWcmN5X2ptVmx3T2xrdS1IS1Z6Vi1sRlhOTHdQR3cyRkIwSi1zd2YzVUFhVDRDeUhJZUVTQXBzN1ZxQ3oxM0pNZ1M2TzZaUFppZjFqXzhPZHpTc0h0N2pMdEtMMDQ5NngwU3VXN2hwMTRncnpENDI4RWUxcnFRYnpaTFNrUWxXNzJteWJ1akEwS3BHaXBHbmtZVVAwNHNZS1B6cV96Q2RGU19lU1Q2OWxOcVZVNWZS?oc=5",
+    "t": "La Guardia Civil rescata a dos personas tras pasar más de tres horas en el agua al hundirse su barco en Roquetas de Mar",
+    "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbV9xZTVaQUtEVlU3cW43bjF3Q1JndVBxWEhtdmo2bmhIcFBHWFFha0NRVkE1UG1DWU1ONEVQR0VEVTh1djFvWktCcDFYRHFha3I2eG9mSHdMQ21Hb3kwajczYzFyblFnY0I2d29GbGhVUU1QS0R2RVFWN001SnJLMmdVdFRkSEItX2JzWmFzWWdiS05tankxb3I4NWVkY1l4UTg2ZmFCUlUwRW5DX2dPVW9DSlBHa1dNS01xZ1JOZTRCMWRiU1RBR0NjYzZtUVBOYlI2RGcwMWxTTmRjMEwtMG92VEpmY2RPcnhsX0ZRdldVSGhLRWVYSnhUSXlOdWV1X1dGRnNfSHJVNFMxcktEUGE2cm85QdIBgAJBVV95cUxPM25NelJSWEZEVXFMMGFxa1hXU2ZLOExNN3Z4WFk3dW1pSWZUbWtkU0Q3NHhwbVFCajQ4QWtidVZZNHV6RG1iTWNEZ3duVXVxUm90cDRWU29yem5DUHZYd09jdFFDMzBVOVhVS3FaenJqUy1yZXgwMHBoWC1XbjFaQW1xbUt2UzZOLVBTVjlHU1ZFRjNxYUprM1NNdUtWUlI0QmM5bkpjSzF2c0xVVDYzaEJLcmgtUkFEeWFFX2t4NjgyLVRaY2xDdUtBRXFuSWk3NWtLZEtoaTUzT1RDcWc2WnA5ZlJIQ0x6MXdKeGc5V1NWczdwT1JHejFKclFCekJ2?oc=5",
     "x": ""
    },
    {
-    "t": "Trump firmará la ley para restringir la exportación de chips avanzados de IA pese a la oposición de China",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTjFxcWx0Tlg5Wl9vSWE4bGk4Xzh6MENGOFVBaW10THpWbVZPUy1XSTZlM1ptOHBVYlJHb29NMVN0bC1lRHU2M1NwTmFuOUJFTGNaSFNIcEswR2lOLUVrZjEwVUtoeGdXU0owTUpJeUw2Z0d6b2tLdzdLb2Q3UTBDNENsd1ZvbTZVNnV6cE1iSUktWGQ2XzlTZ1psbE01RFlBd004YlBUYjV0RElLckhqRDI4SEtVSnFOU095bElTZ3U1LVNIZ3FnU3JwM1ZPa0pYVGRpSFJaYktubUNDWjdfVV9fRU9hazA3dmx3QkQzbWs1V1ZGMFlWQ2xLZHpfTWJU?oc=5",
+    "t": "Los entrenadores coinciden: Hacer pilates está muy bien, pero el mejor ejercicio para quitar las alas de murciélago es un estímulo de carga que obligue a la fibra muscular a compac",
+    "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxNTzlzc1l3eXZJRjctRERWR1NZQnRrb3FnN2NXTDJ2TlJxSTRXTE12WUJWTW9OUlU5c0JSNkduVmZrTjFSQ083aGJYcTk0eHhZR2luTnhocTNVb0V0X0xrZF9KTUh2NHFoYnowamlqS1RCaDRYRlNWOElaQUdNZ3A5T3AxME5xdmRoQ3NhU0czOHdRVERqS0pXU0t0aEdyNXpnaEhoQzduNE82cU5zd3AxV01TTk8yQjRXRnJ1TG0tbVZLcGJibHkzSFJ6ZGh1blpQcVNRdWJuSmNKcGRXamVUcnJ3a0FVOVJxR0xtem1UMHgtb3BhRHpCVWh2VHZCOEZUSHBmcWdfMk83MUEydjZKTnFOenlSV1g3d1RtNVh3QXZYazdTMnR6TXhPNkNkMHRUdHlzMHU5bS03b0dBTVJJYzU2X3FmTk1GZERSbHJYZDNQc3E5YzNHUkNHTC1DWF9IVnczcm9fcV9KN0FCVm5PZm9nSlY0TVdIRHlVdkNTRjnSAesCQVVfeXFMT01PLUZMY1pRMVF5R1k2d1ppYXNaVnJtSnItTXl6TFNKNHBSb0tQak0yWnBCVWRBNl9QcXF3OHNZZkJhRTJvRnh6UVc2OVNvb1pablg0OTFGdkJuTXEtZzg2OGsyTWVrc1NRQjhlRk1UTWhWSWYtTmdZcHVMTS1VYjFiYm92VW50TWJRbTJfamVZMEw4OFhicDdRdjJaZUlMUi1QQi1nRzJoMkNmMzBWTkJVTS1qTnJBdUExQmNzZ2R4cnl2OWdvQnRYZnR6R0ItdkFya1lTNEhxbHZVYkNscHhpNjE4ZUowZDNlQlMydTRieUNnZ1YtV2Jac3F5S0VjXzdaeDdxUjRtVXFZNFRzaXlObHhOc2t6UjdKQTlnbUxuSWN0VUNMQi14NTFjZWhLMVV0VEJfdHM0bmk5RDgtNWZFMmR5bzNBRjRrZUQyLWcyaHgyQXppN21vQjg4RFNqVWdob1NQbmhtWGtR?oc=5",
     "x": ""
    },
    {
-    "t": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSFQ1TGNtbXB5UmxGRGdmaUo4SlZCX2NFOWRLazRjdXpVZUtPdXZXNnpXbVhZNWJONEpzdzhrenhZSUlRcjFjcmwyNHRReEhVUDFBdjAwRDF6ZjhEYUZTd1hERFJOVG1wclpNWUw5VXJyVmlYVk0zSzVSS2g2TUpIaEYxVW5HUEYyYUx2RWdTdHpZR1l3Xzdrc2xVYVpvaTlRVlFnZ21ld0s0bHp3bHF3amtIN0dyX1dtTkRjTUZ6azhtYU51TS01WVo2X0dZTU9ZZmdXaGNPbV9pYU4zbEdyZDZSUnNnQQ?oc=5",
+    "t": "Los psicólogos coinciden: una persona que llora cuando está discutiendo tiene un trasfondo mucho más profundo",
+    "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQVERLYWtkd2dZMTVFSldES1lGX0I5TUJnelZrdGZ5THNkenNwUWg4WGhuNTFSWWx0SXdYSHBVWGlObjFDTDZTTUV4VkRzMzdySkROeHpQUU1UZC1aMHY2QUtuS2RPcXVTZ3hPWXZGRndNekJ6MnBieDFiWUVLZWtMaVdITUhqRVgzb0ZBQ3BLd2p2MzlwSDVLT1hwam52bERQMmVVaURubW5tUDN6REcwZ09FQ1pmMGZ1d3VvV3hBcDVjbjI1dGd5bXBGTE1INXc0NDF5QUYwc0xSVTFRRDhSYlpMZVJISy1qaEk0WlNJcDN5dTYtSm1KTFIyS2dDSkNGaUpKOWhRQ2ZhNDRaT2FxVlJXa2xhU2Q4OWxJRloxc9IBigJBVV95cUxONmh0d2U2b1JGNEg2aE95c0cycHVCQWZCZGJMMTRIT0pZRWR1N2E1b25iZHdsZkVuUHVNZ3NHMTBYbXJmQU5uZS11YjNsSE03X3hJU1pxZG5hd1E1Q1JxT0pUYlpIZmN2bndoYTdIZEViVEw1aTJyYmhYenRCalg2RHhXdzFpeEt5VFpHYVljQWdXQUdVM0tScTN6czk2TGFvRHQtYUVFREluVWl4cGhKTC0tNVRLaGNvaTRvRmpwbVdmV3IwYUc2MjhJOFE5TFJJVW13MzhKUHlBME9WbTJjdmp4ZE5mZGZvRVhnZWlmWXYtcmNoWEo4bnBueFlDaFh2QS1GTnRmdm1Tdw?oc=5",
     "x": ""
    },
    {
-    "t": "Michael Burry desafía la debilidad inmobiliaria: el gurú que anticipó la crisis de 2008 apuesta por la mayor constructora británica",
-    "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNU1WcEc3ZE5ndUxMd0RKaFFmRDdrYjNRX29PQjRPT0FPa3NJRXEwQkxraWtFeXU5S01NakdvWmVhczUyaWw2am1CblYyNzRKU3pSa1haLXlNb3VoNzNYU0F5R2Ywam1VVERsdjZveW03Tjl0aFM3c0lqa3N2TXkyNDFMc0c3ODVnaDR1cmR5S0c4SWluZkxHNTNYRlRHcHVfeUtDWm5ZbVBVVk5vUjE3YW0wT0VoUkM5UlNIdkYyVk5VWmVabWVxcGJaYkVKTUMxb0FEMEZlUmVzRmw0NnFjQ1EwZkVHeVZ1X1NsRzJMNXF3SGdXX3NPV01ZYm9YR1ozV21PV3kxczZnMzZ6amcybXBqOThYOHZmRXhJb1BvWTZ3VTk2Q2ljVGtwYWFwVTI3b0Vj0gGeAkFVX3lxTE56T1VPR08tMVdEZXozZDhnTDRrTjBiMG1xWFdDZVR1TkNpTEZVUEY0d0RJUEF5NHFkT2t4NFJ4ZXVVMXVBbk5yakhncjV1dWE3Y0VMS1NOdXJVRzg4WnY1TUlXRk15WUw3d1pfbEREWVB6azhWZmhBajNEYW5OVUdJYXVqc0l5LXVEejQ0MDZRZ0JJM2RycVBDN0tnY1JTNmRVdXFxUC1VeUFzX3c3YlVtblFIbGlqOWJVeXlKdEdnNHI3N29jcWoyMUZjMXA2TmJCeUY0VWRFS3g3NWVnbVBmX2Q1YmZYQnozNjBjV2RJNXBlTFJhWGMyX2k0OTlGeUV0cTFSczJlNmpoMjktQ1NkMkpsTUIwaG1wZFpvblE?oc=5",
+    "t": "Los veterinarios coinciden: los perros que se alegran al ver a sus dueños volver a casa no tienen un síntoma de felicidad",
+    "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTzd0dl90ZURBU25GZENteUVrUGRXT3VuMFBEMG1TbERUMi1XdEJ5VmJ6d0Z1N2l4OXpENVRYUzVuT1NqYkdpR2M2ZDNJRUhLeEx1V2dDc00wSV9lajdlZ0JqOW9wYXdBWDBnY0dJWHBKVFlQOUNxNk0yUWRTRS02S0p0WDF5Tk5mak1KU1gyQnNmTVVxWFRfcjhXRE5VZUhmU0xEWTk3Y25DZmM2c1ZPWjZ0RFhuMWFvR3M2cC1xUURYNEI1TzFUOHRMUjhjN1BuckdLVE1MaUIxbEhwZ3VlNWZ4bW5iV2xQTElWTUhDXzdVVTBQdmdLRGNuYk93MFR1a3FRTGQ5aVA5Q3IxUFE0SFlZU2FqTHUzM3fSAYQCQVVfeXFMTUNNMVc3Z1FNQlhma3lxRTJzOV9xLUw4R3IyUTN2MXJBV0ZGdTFEOGJYcGNiaHlhOVA2QXpTU2tER2Vwa1lKdkZyOEtOMi1tSlZ0clVwbDJHeHVhd1RlNFE4U29fdk9sNjhtOC1xWmNkME5UbDNUR0VTOU1vUzU5Wmo2UXFMZjE5TXZrSFpqUjZzU01teUY1NVBPbjNXUXVTa2JiUHJQZDltTFVsbmt3aWNUUGMyYmhWVkNJS19WSWFyTVpxUHhTOHptU2F0ZmJaaHVYcGw5N0ZkWGltZ3NCek04dzF1VS04MWdKd0ZMTGlaQVEzZ3NYcHlOMjZBYnhISHNmVEk?oc=5",
     "x": ""
    }
   ],
@@ -513,7 +537,13 @@
     "i": "https://imagenes.elpais.com/resizer/v2/PUE6ZPTFQFKEPCIMAVAZUZOKYM.jpg?auth=7b5761f755d70d83a0130c8d665252b3f9bd39a0004c22329c1a306317804db9"
    },
    {
-    "t": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+    "t": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+    "u": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+    "x": "Telefónica, Orange y Vodafone amplían sus catálogos más allá de los móviles como facturación alternativa ante el escaso margen de la conectividad",
+    "i": "https://imagenes.elpais.com/resizer/v2/25RIHUC525ET7HDB2F2LTAWBLM.png?auth=3830008437733e5c682a8e81a561d8f9053112a7764cc8c6b1431229be125460"
+   },
+   {
+    "t": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
     "u": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
     "x": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Book",
     "i": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
@@ -529,6 +559,12 @@
     "u": "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
     "x": "El ‘corporate raider’, reconvertido en inversor activista, de 90 años, ha perdido la mayor parte de su fortuna y lucha por mantener a flote su conglomerado empresarial",
     "i": "https://imagenes.elpais.com/resizer/v2/IVQLT5X3OJE7ZKDU4S6ODWO7Y4.jpg?auth=d3d2b4b35d38f463c7269b81126984a867e99240fd424c98451fa9509e8fd12b"
+   },
+   {
+    "t": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+    "u": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+    "x": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
+    "i": "https://imagenes.elpais.com/resizer/v2/WPF7ZM4BXFLILAN7LZ4K7PCXXM.jpg?auth=276a1856fc44c40d57427965507c0d3911a5bf02edaf22b76bc173b5e01b9ad1"
    },
    {
     "t": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
@@ -565,18 +601,6 @@
     "u": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
     "x": "Los tres diputados que demandaron al Banco de España denuncian que nueve meses después del fallo del Supremo aún no han recibido la documentación",
     "i": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936"
-   },
-   {
-    "t": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
-    "u": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
-    "x": "El futuro gobierno de Feijóo y Abascal debe despejar también qué hará con la empresa estatal de vivienda Casa 47",
-    "i": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323"
-   },
-   {
-    "t": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
-    "u": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
-    "x": "La cesta navideña sube un 6,8%, según la OCU, y los consumidores recortan invitados y ajustan compras mientras el gasto medio en las fiestas ronda los 818 euros",
-    "i": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2"
    }
   ]
  },
@@ -592,6 +616,30 @@
  "buenas": [
   {
    "m": "Good News Network (en inglés)",
+   "t": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "u": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "x": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "u": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "x": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highe"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+   "u": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "x": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting m"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+   "u": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+   "x": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who ha"
+  },
+  {
+   "m": "Good News Network (en inglés)",
    "t": "Good News in History, December 25",
    "u": "https://www.goodnewsnetwork.org/events061225/",
    "x": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. The post Good News in History, December 25 appeared first on Good New"
@@ -601,30 +649,6 @@
    "t": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
    "u": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
    "x": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which "
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-   "u": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "x": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the gradual ret"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-   "u": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-   "x": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering ki"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-   "u": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-   "x": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together un"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Good News in History, December 24",
-   "u": "https://www.goodnewsnetwork.org/events061224/",
-   "x": "58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so. While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far si"
   }
  ],
  "ciencia": [

@@ -3570,5 +3570,27 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/en-el-escenario-me-crezco-valencia-2-enero-2027/": {
+  "k": "2026-12-25",
+  "v": 2,
+  "e": [
+   {
+    "id": "en-el-escenario-me-crezco-en-valencia-2027-01-02",
+    "t": "En el escenario me crezco en Valencia",
+    "f": "2027-01-02",
+    "l": "Casapueblo Brewhouse",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/en-el-escenario-me-crezco-valencia-2-enero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/en-el-escenario-me-crezco-valencia-2-enero-2027-548faa75dae372e45a18757419507ef9.webp",
+    "h": "19:00",
+    "p": "desde 12 €",
+    "g": [
+     39.52817,
+     -0.41214
+    ]
+   }
+  ]
  }
 }
