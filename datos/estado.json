@@ -1,10 +1,10 @@
 {
- "act": "2026-12-26T17:04",
+ "act": "2026-12-26T19:24",
  "fuentes": {
   "El Mundo": {
    "grupo": "noticias",
    "ok": true,
-   "n": 24,
+   "n": 21,
    "bien": "2026-12-26",
    "u": "https://www.elmundo.es/"
   },
@@ -15,19 +15,12 @@
    "bien": "2026-12-26",
    "u": "https://elpais.com/"
   },
-  "elDiario.es": {
+  "La Vanguardia": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-26",
-   "u": "https://www.eldiario.es/"
-  },
-  "Cinco Días": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-26",
-   "u": "https://cincodias.elpais.com/"
+   "u": "https://www.lavanguardia.com/"
   },
   "El Español": {
    "grupo": "noticias",
@@ -36,12 +29,12 @@
    "bien": "2026-12-26",
    "u": "https://www.elespanol.com/"
   },
-  "La Vanguardia": {
+  "elDiario.es": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-26",
-   "u": "https://www.lavanguardia.com/"
+   "u": "https://www.eldiario.es/"
   },
   "elEconomista.es": {
    "grupo": "noticias",
@@ -49,6 +42,13 @@
    "n": 40,
    "bien": "2026-12-26",
    "u": "https://www.eleconomista.es/"
+  },
+  "Cinco Días": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-26",
+   "u": "https://cincodias.elpais.com/"
   },
   "Good News Network (en inglés)": {
    "grupo": "buenas",
@@ -64,19 +64,19 @@
    "bien": "2026-12-26",
    "u": "https://elpais.com/ciencia/"
   },
-  "Convocatorias de la UA": {
-   "grupo": "practicas",
-   "ok": true,
-   "n": 0,
-   "bien": "2026-12-26",
-   "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
-  },
   "Unidad de Prácticas de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 2,
    "bien": "2026-12-26",
    "u": "https://sa.ua.es/es/practicas-empresa/"
+  },
+  "Convocatorias de la UA": {
+   "grupo": "practicas",
+   "ok": true,
+   "n": 0,
+   "bien": "2026-12-26",
+   "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
   },
   "GIPE": {
    "grupo": "practicas",
@@ -92,26 +92,20 @@
    "bien": "2026-12-26",
    "u": "https://distritodigitalcv.es/"
   },
+  "El Muelle Live": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-26",
+   "u": "https://www.elmuellelive.com/agenda/",
+   "error": "ValueError: sin tarjetas legibles; puede haber cambiado la página"
+  },
   "Taquilla de Sant Joan": {
    "grupo": "planes",
    "ok": true,
    "n": 11,
    "bien": "2026-12-26",
    "u": "https://santjoanentradas.es/"
-  },
-  "El Muelle Live": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 7,
-   "bien": "2026-12-26",
-   "u": "https://www.elmuellelive.com/agenda/"
-  },
-  "Songkick Alicante": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 50,
-   "bien": "2026-12-26",
-   "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
   },
   "Agenda de Alicante": {
    "grupo": "planes",
@@ -120,26 +114,12 @@
    "bien": "2026-12-26",
    "u": "https://www.alicante.es/es/agenda"
   },
-  "Venta Oficial": {
+  "Songkick Alicante": {
    "grupo": "planes",
    "ok": true,
-   "n": 90,
+   "n": 50,
    "bien": "2026-12-26",
-   "u": "https://ventaoficial.es/conciertos/alicante/"
-  },
-  "La Ganzúa": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 43,
-   "bien": "2026-12-26",
-   "u": "https://www.laganzua.net/conciertos/alicante"
-  },
-  "Venta Oficial Valencia": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 60,
-   "bien": "2026-12-26",
-   "u": "https://ventaoficial.es/conciertos/valencia/"
+   "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
   },
   "Songkick Madrid": {
    "grupo": "planes",
@@ -147,6 +127,30 @@
    "n": 274,
    "bien": "2026-12-26",
    "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
+  },
+  "La Ganzúa": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-26",
+   "u": "https://www.laganzua.net/conciertos/alicante",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  "Venta Oficial": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-26",
+   "u": "https://ventaoficial.es/conciertos/alicante/",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  "Venta Oficial Valencia": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-26",
+   "u": "https://ventaoficial.es/conciertos/valencia/",
+   "error": "URLError: <urlopen error timed out>"
   }
  },
  "faltan": 0

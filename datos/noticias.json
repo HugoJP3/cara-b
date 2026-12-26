@@ -1,5 +1,5 @@
 {
- "act": "2026-12-26T17:04",
+ "act": "2026-12-26T19:24",
  "titulares": [
   {
    "medios": [
@@ -11,15 +11,49 @@
     },
     {
      "m": "El Mundo",
-     "t": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
-     "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982791362378_150x0.jpg"
+     "t": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+     "u": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983028531060_150x0.jpg"
     },
     {
      "m": "La Vanguardia",
-     "t": "Pasajeros de un crucero avistan un buque de guerra estadounidense frente a la costa de Cuba",
+     "t": "Pasajeros de un crucero avista un buque de guerra de EE.UU. frente a la costa de Cuba",
      "u": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
      "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f55b35a137.r_d.555-716-4593.jpeg"
+    },
+    {
+     "m": "El Español",
+     "t": "Trump estrecha el cerco sobre Cuba: un buque de transporte de tropas y apoyo logístico de EEUU rodea la isla",
+     "u": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432640.jpg?p=w:150/h:110&h=Oy1-z0BS"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "u": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/CLJNZ5ATXJHCPLCXWR4DNTWRFA.jpg?auth=0faf77717c8539efdbe7a9483acd4766e69d79cb9ed73f295f11a150f9da1bae"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "u": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
+     "i": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "u": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983072313714_150x0.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "u": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2021/12/09/61b2278a3d38a.jpeg"
     }
    ]
   },
@@ -48,32 +82,21 @@
   {
    "medios": [
     {
-     "m": "El País",
-     "t": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-     "u": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
+     "m": "El Mundo",
+     "t": "Lanzarote declarará la prealerta por contaminación marítima tras encallar un barco con 1.500 litros de combustible",
+     "u": "https://www.elmundo.es/espana/2026/12/26/6b2fd71be9cf4a6e398b4575.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982972841087.jpg"
     },
     {
-     "m": "Cinco Días",
-     "t": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-     "u": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-     "u": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/Y2RNKTMUGFFFBJZNL2ZN5AIDGM.jpg?auth=9e333e0fe47e36acc7297d5d9479ed6230e02287e0dbc1ad6129b5a5229a5bd8"
+     "m": "El Español",
+     "t": "Lanzarote alerta del riesgo de un barco varado con 1.500 litros de combustible: \"Habría que declarar la emergencia\"",
+     "u": "https://www.elespanol.com/espana/20261226/barco-encallado-lanzarote-litros-combustible-declarar-emergencia-contaminacion/1003744507829_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432721.avif?p=w:150/h:110&h=eCZ6ndCJ"
     },
     {
-     "m": "elDiario.es",
-     "t": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-     "u": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
-     "i": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg"
+     "m": "elEconomista.es",
+     "t": "Lanzarote declarará la prealerta por contaminación marítima tras encallar un barco con 1.500 litros de combustible",
+     "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVGJYall0OFAxSHA4SE1UU0c3Q0dFd1lEa3VVYkJOY05sOHRWUGM3dEdpaW13OG5HNjF5YXFhaVB2OTNVaURlT1NtRU5xLVp5ZVllb2NydWxiZHNwbU5kcEdpNURBX0FsYVNxWmZNMTU5eFpURjN0eE9QTkRjX1BMc21xV3prcWRhYjJkcXd5S2lIS0poTWtPdThoRXp4LTRJcWhsUU5tSFdtUGJCRkVQbnA5Y1V5WXJPQmNiVVZtenBRcnB5ZU5ITVlfSkNkbkY4dEJiUnRwR2FQN3RPY04wenNiREpnZ1RFNENNNExCdzZnYnZrNWI2R3ZDS1VIYzFSOThsT1hpUFhQS29NdnfSAfgBQVVfeXFMTlowWUZtb2lqbmhqYzVVNHhRVzVScmU4VHFmdUx3RldEYVBIcXR2UGdfRHktTURuODNoU0tyNGF4N1pzaTU3NGNfbVI4ZU0zMmJxZlhMTF9EVEl0b3F3MFlVZkphLVlEN3dFaTIxUGliYmtZWWNBeS1KcVd0ZDMwNWcwTmJnY25FWXBkLTVCTnFiRTFTbEVOSmsxdFAtZmtmcjRTb1Zqa0kxR3gxRlUyYURrOEd0U0VzLXMxOGFRZjNRN2o2V1FSMW1wYTVfQWMxQWMtZUJieGx0ZDVrUThIODF1Slcxa1g1WUw5RU1uUlplTEVyd0J3V0c?oc=5"
     }
    ]
   }
@@ -215,19 +238,25 @@
     "i": "https://static.eldiario.es/clip/96b3c2c0-48f6-41f5-8dee-d2f41fbadfe1_16-9-discover-aspect-ratio_default_0_x957y512.jpg"
    },
    {
+    "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "u": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
+    "x": "El avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que",
+    "i": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg"
+   },
+   {
     "t": "Lecciones del genocidio: cómo Israel ha destruido el sistema educativo en Gaza para acabar con la sociedad palestina",
     "u": "https://www.eldiario.es/internacional/lecciones-genocidio-israel-destruido-sistema-educativo-gaza-acabar-sociedad-palestina_129_13755980.html",
     "x": "Israel no solo priva a los niños de Gaza de la posibilidad de estudiar, sino que además perjudica la capacidad de las generaciones futuras para reconstruir la sociedad palestina, preservar su identida",
     "i": "https://static.eldiario.es/clip/106cb827-b89c-4827-9125-aef6be00504e_16-9-discover-aspect-ratio_default_1158602.jpg"
-   },
-   {
-    "t": "Tras los pasos de Barentsz, el pionero explorador polar que murió sobre el hielo buscando un mar que no existe",
-    "u": "https://www.eldiario.es/sociedad/pasos-barentsz-pionero-explorador-polar-murio-hielo-buscando-mar-no-existe_1_13712518.html",
-    "x": "Este neerlandés creía que el sol continuo del verano ártico derretía el hielo junto a los polos, dando paso a un \"mar polar abierto\" navegable si se conseguía atravesar la banquisa; fracasó dos veces ",
-    "i": "https://static.eldiario.es/clip/796e303c-4d19-4c4d-831f-9a58c745bf1c_16-9-discover-aspect-ratio_default_0_x236y401.jpg"
    }
   ],
   "El Mundo": [
+   {
+    "t": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
+    "x": "Los ejercicios militares son muy parecidos a los llevados a cabo por los marines antes de la captura de Maduro en Venezuela Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983028531060_150x0.jpg"
+   },
    {
     "t": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
     "u": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
@@ -235,40 +264,22 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982257684879_150x0.jpg"
    },
    {
-    "t": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
-    "x": "La medida comienza a las 2am del sábado 26 (las 8 de la mañana en España) y se prolongará durante 24 horas Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982503614261.jpg"
-   },
-   {
-    "t": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
-    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
-    "x": "El avistamiento se produce en medio de las crecientes tensiones entre Washington y La Habana, mientras los rumores sobre posibles ataques estadounidenses inquietan a los cubanos en vísperas de Navidad",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982791362378_150x0.jpg"
-   },
-   {
-    "t": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco: el crédito privado se dispara un 7,5%",
-    "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
-    "x": "El crédito privado está considerado uno de los mayores riesgos del sistema financiero europeo y global. A raíz de varios episodios en EEUU, el Banco de España ha puesto su lupa sobre él Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981997399991_150x0.jpg"
-   },
-   {
-    "t": "Ian McEwan, autor del mejor libro de 2026: \"La novela es nuestro mejor relato de lo que significa ser humanos\"",
-    "u": "https://www.elmundo.es/la-lectura/2026/12/26/6b28ebe3fdddffba0e8b457e.html",
-    "x": "En Lo que podemos saber (Anagrama), la novela que La Lectura ha reconocido como mejor novela internacional de 2026, el británico viaja a un futuro devastado para explorar los límites de la memoria, el",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978496826285.jpg"
-   },
-   {
-    "t": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
-    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
-    "x": "Su hijo contó que los agentes registraron la casa hace unas semanas sin encontrar nada, golpearon a su madre, enferma del corazón, se hicieron la foto con ella y la publicaron \"con orgullo, como si hu",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg"
-   },
-   {
     "t": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
     "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
     "x": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982663738264_150x0.jpg"
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983018994902_150x0.jpg"
+   },
+   {
+    "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+    "x": "El aparato volaba sin transpondedor activado ni plan de vuelo Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983072313714_150x0.jpg"
+   },
+   {
+    "t": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
+    "u": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
+    "x": "De los tres atacados, el hombre de 86 años presenta las heridas más graves. Varias patrullas de la Ertzaintza se han trasladado al lugar del suceso y han iniciado la búsqueda del sospechoso, que ha si",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2025/05/30/17485838973165_150x0.jpg"
    },
    {
     "t": "El sentimiento antiinmigración se dispara en los países nórdicos y reconfigura el mapa político",
@@ -277,28 +288,40 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964117854654_150x0.jpg"
    },
    {
-    "t": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
-    "u": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
-    "x": "Copenhague adquiere misiles y drones ofensivos de largo alcance mientras envía a todos los ciudadanos un nuevo documento en el que actualiza sus recomendaciones para las crisis por el peligro de guerr",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966558252499_150x0.jpg"
-   },
-   {
     "t": "Jorge Alayeto, preso político hispanovenezolano recién liberado: \"Jamás pensé que aguantaría tanto. Dos presos no lo hicieron y se suicidaron por la falta de humanidad\"",
     "u": "https://www.elmundo.es/internacional/2026/12/26/6b2e446be9cf4a646c8b4576.html",
     "x": "\"Horrible, horrible, horrible\". Así describe a EL MUNDO las torturas sufridas en la sede de la Dirección General de Contrainteligencia Militar Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981950736352_150x0.jpg"
    },
    {
-    "t": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar",
-    "u": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
-    "x": "Pyongyang acelera el desarrollo de una flota capaz de lanzar misiles atómicos desde las profundidades. La posible asistencia tecnológica de Rusia alimenta la preocupación de Seúl ante una nueva carrer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973993736696.jpg"
+    "t": "Denunciada una agresión con gas pimienta a una menor de origen latino en Madrid: \"Iros a vuestro puto país\"",
+    "u": "https://www.elmundo.es/madrid/2026/12/26/6b2ffe43e4d4d8fd1f8b458a.html",
+    "x": "Los hechos han ocurrido este sábado en la estación de Sol Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983072727289.jpg"
    },
    {
-    "t": "Un Boxing Day polémico por los horarios y de urgencias para el Manchester United, Arbeloa y Xabi Alonso",
-    "u": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/25/6b2a66a5e9cf4a4a568b45ab.html",
-    "x": "El United de Pochettino, el Fulham y el Chelsea Alonso llegan en situaciones límite a las jornadas navideñas. Los 'red devils', colistas por primera vez en 90 años Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979404878882_150x0.jpg"
+    "t": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
+    "u": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
+    "x": "Su hijo contó que los agentes registraron la casa hace unas semanas sin encontrar nada, golpearon a su madre, enferma del corazón, se hicieron la foto con ella y la publicaron \"con orgullo, como si hu",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg"
+   },
+   {
+    "t": "Ian McEwan, autor del mejor libro de 2026: \"La novela es nuestro mejor relato de lo que significa ser humanos\"",
+    "u": "https://www.elmundo.es/la-lectura/2026/12/26/6b28ebe3fdddffba0e8b457e.html",
+    "x": "En Lo que podemos saber (Anagrama), la novela que La Lectura ha reconocido como mejor novela internacional de 2026, el británico viaja a un futuro devastado para explorar los límites de la memoria, el",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978496826285.jpg"
+   },
+   {
+    "t": "LeBron contra LeBron, un duelo de padre e hijo para la historia de la NBA",
+    "u": "https://www.elmundo.es/deportes/baloncesto/nba/2026/12/26/6b2fbc0dfdddff9e4e8b4573.html",
+    "x": "La estrella de los Philadelphia 76ers, a punto de cumplir 42 años, se enfrentó por primera vez a su hijo Bronny en su regreso a Los Ángeles: «Es algo con lo que ni siquiera sueñas». Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982903491149_150x0.jpg"
+   },
+   {
+    "t": "Luca Hoek, la esperanza española de la natación: \"Estuve bastante cerca de competir por Francia\"",
+    "u": "https://www.elmundo.es/deportes/juegos-olimpicos/2026/12/25/6b2930d8e4d4d852158b4591.html",
+    "x": "Hijo de un holandés y una francesa, explica por qué eligió representar a España. A sus 18 años, plusmarquista mundial júnior de los 50 libre, es la gran esperanza de la natación para los Juegos de Los",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981064840347_150x0.jpg"
    }
   ],
   "La Vanguardia": [
@@ -309,22 +332,28 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2fa0853d074.jpeg"
    },
    {
-    "t": "Pasajeros de un crucero avistan un buque de guerra estadounidense frente a la costa de Cuba",
-    "u": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
-    "x": "Donald Trump justifica una posible invasión de Cuba para impedir que la isla fabrique armamento",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f55b35a137.r_d.555-716-4593.jpeg"
+    "t": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "u": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html",
+    "x": "“Los rusos vuelven a provocar a nuestra defensa aérea”, señala el ministro de Defensa polaco",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2021/12/09/61b2278a3d38a.jpeg"
    },
    {
-    "t": "Otro cuello de botella para la transformación digital: faltan electricistas y soldadores",
-    "u": "https://www.lavanguardia.com/economia/20261226/11716692/cuello-botella-centros-datos-faltan-electricistas-soldadores.html",
-    "x": "La demanda actual de estos perfiles crece a un ritmo que no se puede cubrir con trabajadores nacionales",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d33a463a41.jpeg"
+    "t": "Barcelona vive la noche de Navidad más calurosa en 113 años: 22,6 grados",
+    "u": "https://www.lavanguardia.com/local/barcelona/20261226/11717208/barcelona-vive-noche-navidad-mas-calurosa-ultimos-113-anos-22-6-c.html",
+    "x": "A las 22:24 horas del 25 de diciembre el Observatori Fabra de Barcelona tomó el registro más alto de todos los días de Navidad anotados en los últimos 113 años",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe690ad145.r_d.2067-1378-1086.jpeg"
    },
    {
-    "t": "La progresiva pérdida de legitimidad de Emmanuel Macron",
-    "u": "https://www.lavanguardia.com/internacional/20261226/11716678/progresiva-perdida-legitimidad-emmanuel-macron.html",
-    "x": "El legado del presidente francés es tan complejo que nada garantiza que su sucesor tenga la solución",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d2d70ca4ff.jpeg"
+    "t": "Descenso notable de las temperaturas este domingo",
+    "u": "https://www.lavanguardia.com/vida/20261226/11717202/descenso-notable-temperaturas-manana-domingo.html",
+    "x": "Habrá fuertes rachas de viento en varias comunidades, entre ellas Catalunya",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/01/28/6979f993cbada.jpeg"
+   },
+   {
+    "t": "Baños navideños, calor extremo y conflictos marcan las imágenes del día",
+    "u": "https://www.lavanguardia.com/fotos/20261226/11717199/banos-navidenos-calor-extremo-conflictos-marcan-imagenes-dia.html",
+    "x": "El calor inusual en Barcelona y Brasil y las protestas en Bangladesh en una jornada de contrastes.",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe01180799.r_d.2536-914-0.jpeg"
    },
    {
     "t": "El catalán y otras “turras” en el Congreso",
@@ -339,16 +368,16 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "Renault pide a los dueños de 1.100 Alpine A390 que no circulen por riesgo de incendio en el motor",
-    "u": "https://www.lavanguardia.com/vida/20261226/11717155/renault-pide-duenos-1-100-modelos-alpine-a390-circulen-riesgo-incendio-motor.html",
-    "x": "Es una remesa de 1.800 vehículos de los que 700 no están en carretera",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2fc09526f28.jpeg"
+    "t": "Pasajeros de un crucero avista un buque de guerra de EE.UU. frente a la costa de Cuba",
+    "u": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
+    "x": "Donald Trump justifica una posible invasión de Cuba para impedir que la isla fabrique armamento",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f55b35a137.r_d.555-716-4593.jpeg"
    },
    {
-    "t": "La gafa inteligente llega a España: así graban sin tu consentimiento",
-    "u": "https://www.lavanguardia.com/neo/gadgets/20261226/11715846/gafas-inteligentes-llegan-espana-grabaron-sin-consentimiento.html",
-    "x": "Antes podías ver cómo te grababan con un móvil, ahora no puedes fiarte de la gente con gafas",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2bd836c07a9.jpeg"
+    "t": "La paradoja Disney World en el corazón de la economía estadounidense",
+    "u": "https://www.lavanguardia.com/economia/20261226/11713911/paradoja-disney-world-corazon-economia-estadounidense.html",
+    "x": "El parque también ofrece una lección sobre discriminación de precios (y mucha diversión)",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2023/11/09/654ca55244508.r_d.4072-2715-0.jpeg"
    },
    {
     "t": "Cómo hacer frente a la tentación del fascismo",
@@ -357,22 +386,16 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ad03a304.jpeg"
    },
    {
-    "t": "Ayuso exige a los profesores en huelga en Madrid poner las notas antes del 12 de enero",
-    "u": "https://www.lavanguardia.com/local/madrid/20261226/11717104/ayuso-exige-profesores-huelga-poner-notas-12-enero.html",
-    "x": "La Consejería de Educación ha enviado un nuevo requerimiento a los centros públicos",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/21/6b290aa3e6ea3.jpeg"
+    "t": "La gafa inteligente llega a España: así graban sin tu consentimiento",
+    "u": "https://www.lavanguardia.com/neo/gadgets/20261226/11715846/gafas-inteligentes-llegan-espana-grabaron-sin-consentimiento.html",
+    "x": "Antes podías ver cómo te grababan con un móvil, ahora no puedes fiarte de la gente con gafas",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2bd836c07a9.jpeg"
    },
    {
-    "t": "La paradoja Disney World en el corazón de la economía estadounidense",
-    "u": "https://www.lavanguardia.com/economia/20261226/11713911/paradoja-disney-world-corazon-economia-estadounidense.html",
-    "x": "El parque también ofrece una lección sobre discriminación de precios (y mucha diversión)",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2023/11/09/654ca55244508.jpeg"
-   },
-   {
-    "t": "Loquillo y Ruslana ponen banda sonora a los reencuentros de la Navidad",
-    "u": "https://www.lavanguardia.com/vida/20261224/11716326/loquillo-ruslana-ponen-banda-sonora-reencuentros-navidad.html",
-    "x": "",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12afceb5d6e.r_d.1708-1451-0.jpeg"
+    "t": "Renault pide a los dueños de 1.100 Alpine A390 que no circulen por riesgo de incendio en el motor",
+    "u": "https://www.lavanguardia.com/vida/20261226/11717155/renault-pide-duenos-1-100-modelos-alpine-a390-circulen-riesgo-incendio-motor.html",
+    "x": "Es una remesa de 1.800 vehículos de los que 700 no están en carretera",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2fc09526f28.jpeg"
    }
   ],
   "El Español": [
@@ -401,6 +424,12 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428470.jpg?p=w:150/h:110&h=5TLpTGkp"
    },
    {
+    "t": "Trump estrecha el cerco sobre Cuba: un buque de transporte de tropas y apoyo logístico de EEUU rodea la isla",
+    "u": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+    "x": "Desde Washington han asegurado que la embarcación \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe\". La FAA ha modificado durante 24 horas las rutas de ll",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432640.jpg?p=w:150/h:110&h=Oy1-z0BS"
+   },
+   {
     "t": "Puigdemont llama a Cataluña a la \"confrontación\": jueces del Supremo ven \"preocupante\" que \"hoy la sedición sea impune\"",
     "u": "https://www.elespanol.com/espana/politica/20261226/puigdemont-llama-cataluna-confrontacion-jueces-supremo-ven-preocupante-hoy-sedicion-impune/1003744499320_0.html",
     "x": "El expresidente catalán se compromete a poner en marcha una nueva fórmula para la independencia y pide recuperar el \"espíritu combativo\". Más información: Puigdemont carga contra Cayetana Álvarez de T",
@@ -417,12 +446,6 @@
     "u": "https://www.elespanol.com/reportajes/20261226/duras-navidades-victimas-urda-adamuz-incendios-sanchez-prometio-no-dio/1003744507182_0.html",
     "x": "El próximo Gobierno heredará anticipos sin resolver de Adamuz y el plazo de solicitud de Urda todavía está abierto. Además, hay afectados pendientes por los incendios de 2025 y 2026. Más historias: La",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432481.jpg?p=w:150/h:110&h=wxUVfqy8"
-   },
-   {
-    "t": "Trump estrecha el cerco sobre Cuba: un buque de transporte de tropas y apoyo logístico de EEUU rodea la isla",
-    "u": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
-    "x": "Desde Washington han asegurado que la embarcación \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe\". Más información: Cuando un turrón cuesta un sueldo co",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432640.jpg?p=w:150/h:110&h=Oy1-z0BS"
    },
    {
     "t": "La sucesión de incendios de petroleros por el impacto de minas marítimas sacude el estrecho de Ormuz",
@@ -451,6 +474,46 @@
   ],
   "elEconomista.es": [
    {
+    "t": "Hilary Swank, madre por tercera vez a los 52 años: \"El mejor regalo de Navidad de mi vida\"",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObzdlUUttblcxaUlVMFpQUzRQd1lCdC1sQmFNcnU1NG45aVdyakxSdkZmOEZ1TjJxVVRVX2R5N1NkREVleFJZUUd5Ny03dFliQUdKRGUtbW9SV2FRclROQVRMNEtIT3NiZUZJUWF0V0hZVDZlNFJOaXR3bVhQWm1zUkExdUFDQjlXQWNyQlBaR0xmOS1RamgyTThSTDRLWFpDQWhwTFBkYl96Z1Nael9XQ19MMHRXRjc4aExwaWtMb0tMU2NZcVAwSmVnaUZNdFhobkRMSC1SRlBKbmNkQkxnazZIOEc3MjRSLUpHLVBYdE9yclox0gHfAUFVX3lxTE1XcE1pY043MTlpTjF2QVNHOWdOMVhDSmVqbFV3Z2hxM0V0OE11X25GWjFJN3RES2VRVDdPV1ZVdWxFb1VucjRlelhiTzFUTmQ0cGtTZW9HWmxOSzlPSTE1VFY5UWVMYWpZcFRIVWpDVko2eU8xa1lRM2RSTnd4QzNwb3E1ZW1mbnJDN2pXcmdiSVFIV1pHcWV3UUpzZzNCQTBPQ21jU3JFd0QyaE9QOXpsbjhGVm1telB0UzlhX2ViM3ZmRlFXMEdoakRxUFRxZXFFS3Qwd2FBVl9OYlVycW8?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Los Beckham celebran la Navidad con casi todos sus hijos, pero con la silla vacía de Brooklyn, distanciado de ellos desde hace un año",
+    "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNSjZqeE1kZ255Q3ZHNnRlS2dLUGJCQzhNMndUS1R5eVk1OE9UYldyZEVmOG4wbUtRSUhqeWMwLUxHeUN0aC1vMF9oY25oUlowVjdLUG9nZnZaVUo0eHpFZHdlTDRLN2lON0tqQXlVbnp5eXY2M0pSamtKM1Z1OVB3dXBhTzZDa2xIZDhMU09PVjktWnJPSFZBaTZaeVhyVHhxTllVblZvdnVVaGpTUk93ZE1JQUpnYXhKZ09WSFBLXzVDYUdrTkJvdjJfRGFoSEpKaG95R1VnQ3k3MGJVdk12RTVuU292ZDFpWmY5cnBWYk56QUxiMXJMQ0RqUExScV94OTd1bElnR25qYTc3eTZQM1ZRTmdmYktlcWUwOFZmMTZ4RjdoWGE2NTdrMjNmeG0xVHp0aU9n0gGgAkFVX3lxTFA2YXYteVFLQ2hUY3RoczNfT3Z0bEpNenRGVC0wNDdLVkJtVlI1LTV5WkZ2LUROWTF6ZF9ISGozX25rY0xTeTQzbnB3Q3dTcWhjODJMTElQMjduNGt5dlhiWVQtcmhMTmloSl9OQlo3MldEenRzQWtiQ2EzdTVlVHFqSE1IYXc0SUY0a1Fvdi0yX3phTjdaY1V3RC1UY0tYX21sdWQ3ZmEtSGEyUW1MU0hRMWtaSERwMS1rUnEtS0FVR0loamo3M2U4VTltZUtaOGlXcDRoUEdUNWhEY240N1RKRTR2Qmo4U2gyU2I3UExUcG5id3ltZW1wQzlfLXZLbXZLU0VKX3dPU2NmN1pDSkV1ZkE0dkt1NlpvRXctZloxdA?oc=5",
+    "x": ""
+   },
+   {
+    "t": "La hostelería y el ocio nocturno prevén colgar el cartel de completo en Fin de Año",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWHljTlRQZzhxYkdKdjZnWUsxUFFDWUJic1hQcjBuOFVWNTlnemhZbzloWDdJXzVtMW5RRXlrUkdGakNqbnFWbmUxQTdyRDgtY2hZRWkzZjNFcFRLSGRWcURjbjZpWXBfc0dFUnAyYm5DTmlMaHJPTzk5MFhjOE1PbFNjOUo2YlZaUnVGcWJvTUJid3B0S3lfeWNnY1VzakdZZURndDJ1NUZVaGVNNzdFMXRsWThQdHdLMF9iQy1FR0hhY3dIaFktaWRsWlg0NWp5cWxVdWdDWHNCWWdGakdkQmo1LUQ5V2VuRWfSAdQBQVVfeXFMTkMtbUx6S19WdHpPTEJwazJWZnJDTWxFR3Q3YUJWU0g4UjY2UXozODdLNFVXZEFuazdmVFA4S0tqSTNrbmVxMUV1aVRrQlFPNDJEZnA0WXphanZWcTV5VGVBMGpxajNsc1ltVlNRa2Y3MnMtREpLaFViUGFOakxGSTVBR2t4RUdwOHM2eTZRNThJc1dHWFU3UElmSzQyYXBKOUF3eS0tQ2JuWnJyLWFYVDlrU0hrVUMtemlrTTFqRHRTNUNRZ19jTThSd0pad25QVVFfdm8?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Los expertos en jardinería coinciden: esto es todo lo que debes saber y hacer para que la flor de Pascua dure más tiempo en Navidad",
+    "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdjRGQlVSMHpMZktYcGx6Z1hMRXIzSzBYSHVOM19HTEgzMzBmT19CMHdRRW1WekkzMkVjQVJYeGNYRk5DZ3RBSmwwV1NVWGhFWjN0TTJhSHYwa1BjM1QxU3AwZGpoVkhLdGlQRjdYREwzVnBENkdQTWZHRlRWRHRQU0VSdkJCanh1TWNwdU9CWWt5Wi1IQ3VLMzdNTTRHWF9MYTNoQjhMU1hxUFhQbU5XSVJjaXQwWjRlR2Y1RFZlYWJWOWkzWnAteGxpUkJYeUpjdHFKdzNDMjNoSk9Ha1E2WXJxeVdYYzVpYVNNRDJ6V1VPcUJxMG9CNDJWYzJPYVdQVUt2QjBwdk5WN05MN2w0TXRmQkVFTUU0X1p0UWZfN1VacmlW0gGPAkFVX3lxTE5iTjB4VXN1LUlCMmhWaVVyTFBtLXJpY2hSMkZOY0xCVlI5bUNfUnFiQmhBQUdmaXZRak03b1BGQnFPTGFrT1pIc0xnckdYZlZEYkRDTlRmN3hoTkNyd214MjZUa21aMDVJcEd6OHI2alNCd2ozV0tmS2w4MFVTejhHRm82UjZBUTFNWTVhU2dSbVUtZWN5aGd4c19kYW1VcXpseHZkNFU5OEFLTlVON3VRanlGbWpnVGR6Z2ZWeVphZy0tWS1hNGgwRk5OZkV4WGpkcXlEd0dxUlRtZl96SWFLdmwtRThhdmhrUG1lUGxjemNkSGVGcm9sTk0xSnhlTzB6Ql9nd1MtN1BWU1ZqbUE?oc=5",
+    "x": ""
+   },
+   {
+    "t": "La gallega Megasa adquiere la siderúrgica alemana Stahlwerk Thüringen por 550 millones",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNejFYdkF5S1I5d0U0Q3JfTUlHZ3RsUmNmMF9SLXlsUHJrRk9JMDVFcTl3dEc0eEplY1IzSGNEYjdKMHZEZG1tdXBtQXpBcjE2dlc4dGZQa1c0UUF1Qm56QkdJQmtLT054bWpoY1Jfek50bVdhc3NBTTE1QWxRYnVCS1J6TWx1TWxmMmhkdTZnVEZRMllSd1hNSHNESzVzcDRXMDZBU3BGNFF3aExDbE9mQUlET0tra1VxbURkNGRvMDJ3YkxKWUUxZHVfcEl1Ym9zYUVtRXd4aS03dGRxQ2Y5bV9pVERqbFRn0gHTAUFVX3lxTE1fS3dXU1FCMlNIaFgxY2dlV3JUVkExTGdhMFhKN19XV0phVTFFZkZSYlpBOVdIMzRyZ0hNdmNPbkw3OHdNS1JLcC1EVldnQm51TnBPa0lSSHJvX2o2Njc2eGdkRGdER01iNGJoV3hzLTBQS0lHNTJFbXctSFpzR1R1Z2t2cmtkUG9ET19SNDNqN2xlM0E2NTVzaFpvTngybXNOa3VVSHBfU0dTZXZlTVVXMlZEUG5OTDBfM0dtNmJYeXloMTg5eXdmNnJITVRDQVo1UkU?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Unicaja materializa su separación de los Masaveu en EDP y recibe acciones por 405 millones",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS1GSUpVMGVBY01jWWV3QWIxTTlRTjh3Mnh5eXpFQ3hFbTNEOWJyaWNjNGVUeXJTYlVYMS1QWXpMdVY5cVZjUjJMTWE3N01zZHI3WUh5eVZMWS1QZW1DbWJlSkRPWlhpM3d2NUI5MVliRlhLdThyeUZMWHh1Z0M0UGVybXN3UUQ5M2JJVi1QVl9uMm9JOWxLc2xIdHpNYXg2clJRcVFqNjRjOVFFV1k0TFdtaFlVNnVmOU1IX0N2dENnQzRtWHZHc0J4Z3A5Z0NmM09USWxtRmFJeVdsWFRqSVE2Q1h4cXFYLU1F0gHWAUFVX3lxTFBxSFRydkJybjZrMm8tamZwb0J2THVHdDhjRjdDLW1OMXRFTFY3QmdnVzVPSmEtSlliSjZPQllVOXU3TmhvNVpUVi04anJZSGwzYkRDdzFUc2pDTlFIRnlYTXRqVmQ2eHhsRlVrYzBVcTl5NXR0Rk5FNk9kME9kUm1NaVdyaVJCUEtrM0pGVFp0MkRyVXA3dUpwWGVIMm5LWGpTc0I0LURYUENFb2Fkb0p2T2gyZW1EYkJHeTctR0k3N1lhZEtOQ0FWTHJsR1BlbDBReEdYLXc?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Los hijos de Clint Eastwood viven sus primeras navidades sin el actor, fallecido hace unos días: \"El mejor padre del mundo\"",
+    "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa2NHQ25xeTdaZHNJZ1ViMTM3a09DQXBmWldyWVU0b2hwMGpHQ205V3ZMX1JPam1jeGZTSmd0UldJN0FnOWp6aDNoakZUVjJaamtlbEhsN1FDV0NLeFlrUGt4UkU4REhyU3NKb3pXRjdlY0ppbm1HbHlHM1JiOTlnRW5zTnFJTmxQMDQwSnpFWm5wNGx5QW8yNXFqZ2pGc1owNVlHNXZ4dk5nOG9LalBoTVFiRnB3NTJoZl9JZlpkQ1ROZ01xZF9hSm9pVFZmM3Zoa1FnZ3JiYVRIeFoweGYzU1d5WWg3ekh3Z1BIRENlYmpjbEdGN21JUVNGeHZ6TlBoTmlNaDdWNUFydktGcE8xQnR3XzJpSXZHMEFlY0Vla2vSAYsCQVVfeXFMTm0zUl9kM014ODNpb1VrTXQ5ajRISnhpY1RVbW9XVnRLaV82MnRremJqNWN4WHNielZUSUhVUE1KdTlvSW9EVFVWUlZadF9nOEdmTmt2c1NpelEwUm0zYWRqaWJKRWJQaVRRRmpzTGVpNmdxal80LWxuOEFqYTdubl84dUo1SDMtQWZCZl9yTGVKbEpLeG5KNFZCZ01PbTNMUF9BcWtXZzhXMmMxWVZlOHg1XzFmNWVEdVBTOF80aUhJS1kwYWVaOEZodXVrQU1ybnJ2VDM4Zm5hY0h5WTZqREFVUWx6VUwxdXp0UDE1MnB0TGkwdnVWaEhDalRQQ3Jralg4Z0FuRkFWbUxJ?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Mariana Zapién, ingeniera de alimentos: \"La espuma blanca al hervir carne no es suciedad, son proteínas y es seguro consumirla\"",
+    "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeGttRi1lNDlyVzFzVk9EdjVWVDlNOENCWWpwN004WU9IMmJnWnlrQmhMZzdvVjBKTEpQM2U5bk90dkNjVjZlSTVMYXI0ejFiVjhDc08tbXVOWHlaNFlWU05ob25OUFd1WTk0VEdJdzkzNHVPcm9nLXBZV1RPOXpqdFFHR3hOcVRlOGc0Q3V0RzBnZzMyM21KU2VPUXhyNGp0SXlQZ1JzLVJnR0FpeGpHU2I5RXBIVVJmZnVzUE43Tkd1OTRDR2NuXzJEYXZ3RnBSdnI2c2ZQR2NBU0pMbzlEbzBCcl91VlFiQ2JXeGp2U2ktd1hHSHRWcmF5QnNzbU1mWWNHWUx2WEVWRTVibmVVVVJhOWxKaGdTZjM2ZEt2Q2ZlUlR3bjB4Q00yZWoxZ9IBmAJBVV95cUxQVWtzcWU5UUlsR2VSTExDTDN3MVFJMnN4UDk4TnZLTG5La3FSOWVIbUEtQ2JHQnJrSklWN0lFQzJoa2JYcG84cW5yZFo3QU4xZUhwdjVVN0MyczBta0JISy1waFFjdjJFYzZNWTAtbDh1RlFSb3hrcFZ5bWVmMHdJRjFqdGFLQXdGalNMTjcxRVdLbGZjT0JXYzRqREJuS1JQWkpmeXZ0R21VaFlrOWJmNVNhZlBwVVJVRHJUcERaODJXX1FXUFZZYlBDMDBVN1gzbWJNeUp3Q0xJcWxySDdMVjItRTZ3ZmF0bFpYZVZtRjFXTFRNNFJfaE5pZjhYcEVNVlVUQnlBRF9LRjNTd01SWWYtUk53VmxV?oc=5",
+    "x": ""
+   },
+   {
     "t": "Aitana pasa la Nochebuena y Navidad sin Plex, pero rodeada de su familia y con muchos motivos para brindar: ¿pasarán juntos el Fin de Año?",
     "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYUlvRXVOeVRZMFB1eEZaQ21sZHk1aGJ5RGFXZmpiZktCd2hRc1MySlZnNjA3NnRLUFNFQTN2eGk5RmhNbjdKWlhVQkNhYUVyNDlCRGFhYnk5a1F6aERqVDVqaENjc2dHNTZqWGhZUkhyMjhuZ1B0UjlLTGVUOUlOZ19mTWZXMnVNWFl0ZEJHYjV5TXRPUTNlbGRaLW5KUGpRYkxRWXNUQmFxTzhYY0FFeXA5UlhaTm55OVRiR2lLT2Z3bGNIV2tVZXZnUjh2bWRobWlWczZFcFdpLVJuS3E1dmJBM2ZaSUIyNzVLRmZWSVBnYjdlZDE4bUs1cW9rU2dvWnRRbzNoUFRwTGhfLTFLTDd2bXp4TnpUSHctY1loanJSaVZpcURkdktoVVplZzhzWFVfStIBnwJBVV95cUxPU19LLWk1WEthZF9YTUlCdlZfZ1UxZFA0eV9HVjlqcHNqMjV4LVZLZGtBUkJMdmdUaDFhb3FTOTcxQ3dSYkNuOERWMXBLN2h1c1UwdkZZMHJVSEdwNmVwb09kU3IxMjZXU3VPNEU4WlJHR2g1azJJZ1dFMGx6dEFPZHduY2RtTXNFZGU0Zzd5b1ctYzZvOTNtbHgyTC1XSm5saFF5UU83RVlsN2lOQm91eEI1T3VfMXFWLXc3VWcwNU9KNld3dWY3V1N6ZEp5TXhqSGhOTUZ3RlpXa1dleVNtS0dVcnlvQWpTYWQ0NWl4VFFSSnF1M3o3djBHQ29RLWRpZ0dvd0F0TENVWEoxQ2JfOURsLVVqREduYzNEVTQ5SQ?oc=5",
     "x": ""
@@ -468,46 +531,6 @@
    {
     "t": "Entre turrones y panderos: así se han repartido los famosos las Navidades en familia, de Ana Obregón a Fran Rivera o las Campos",
     "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQNlM3LVhyNkx3NUlqXzRvR1RvRlFPN2cySDlVNXpBZk11UFV4SEV2NzV5dHN5NWRfZGl0OFplcW5YbkhyNjhoSXU2dk9KVVpoSkJCc2d1ZVliWVFVTy1LRjFOaXkybHZFWGlUdDJKZ21FZjZtS25vVTNMRXY2UzI5Q29XQ29GR2RfVmdqdnBEQm1WVGxlRVZDYjNFNVFmR1lFRTdSNXM2Q2hzQ20zOElZZUlseHNuQWpYTG5ob2lSTWxOUFVXVV9NU0ZyR0hUZl94QUFmTm55NUV5aFFxRjlvcHJJLVNFUWtxNnFZaTZ4ek1DNU5mdVdZajBGd2ZsS3JnVXdyLXNlWmtXOHVHU1dCNVNvVjhPT3owMmlQdGthSGdvMEdGbHdiUm52Wl9PT0hPT2RBRHlaaVgzUEZN0gGnAkFVX3lxTFBDaDFCV0hoZGJVc2xWZ1lWUXRVOURMenRPdmNWdlphNUNvVi0tU1o1T1dic0JhRnkweVFjRmRXb1lVbFh1eURVc2Y5Y25jTmU4eE1XOTRzdVpJem5icVQ2U0R5XzF6eGwwaUpnR1ZCWWEwU3ZEZHVOY19DMmFiVHBFU3pOOWVqTTB1V050N0hscV8yVHY2bkJyWWVQZGRueldURG15amtGZUpCS1ZRaU9OXzZ6bVg5SVFYejBIUmJWNzU4aHpmTm00VGRfNlZhbHV6TGtPS1N3bVRNLThLb1l4OHp3ckxZcDh1UXJ5LVUyeDhjUWpKOUNhNWtjVTVKVmZxdG5fb3dlQXRwTUg3ZTBhd19DQUJXeC1aRnE2ZzY2NEhtdUhOQ0E?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Repsol activa un contrato de 60 millones de dólares para sellar pozos petrolíferos en España",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamZjM09CWGtwTHNaZmpHZl9KZDlEMnhHYTRDTXY2RklDVDAwWVQxeDljNlp6eWxPYTZ5QW1tSXhQU1pfdXY2dk95Q1FvSUljSHBpTEZqM3VsVGdpMk5hZnNKMW1hM3dLbXlPaldIUzY2c2o2Wkc4NURtUXJxS0dSRDhQU2dONGZlZWJJRHJseGVHd3oxZ0RVU3pocUNnVVJONm1CSjdGYVo4N18zbTNhWjlZUmRXcmxEMnh1SlJTRkJ0WUxGTTMtZl9iS0Qxa05pd2hlY1ZIWDdpYjdHMnRTcGdJa0F4V21aUTlyNlhn0gHYAUFVX3lxTE9XTXFHd3VHTjlBUTExbVVwZGVueWllYjRwLUZKVFBxU0hNMlluYmtSRVpEVlItdklkMlVUekI5S2htbGZKdjluNHNCdmpjX3piZXQyMkRqOV85REREQjVzNFU3ck9XUzFnZGtndEIzVF9ZYl8zUGdIQXZYQWdleTFvMndJQW5WSzBlNE1nSTZBa0x4bkdfbDYxZEt5V0ZVY3ZGMUpQSUl2SUNfTzRUNGEyUWgyeEY0ZU5SNkV0YVdpbWNRa3dkTUxDdHFuM3RwYjVsWXQyczAtdw?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Condenadas cuatro personas en Huelva por intentar vender 43.000 jamones de un secadero de Monasterio no aptos para el consumo",
-    "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNeG1Wb2Q0Vkktd3NVY0pWSkxEU0RhMFRnOW5ydGc0VTI3Qzl3X1A2VU5UOS1pOEd0b0lhUWZFVnNnWjFPU2xTdGlnRzlHa09ncW1KRzhObTdOX3h1RmJDUnlKbllhblNUTHhkdjZxeTFXQUtubmhlb0g0ZnUycnE0YWZFbXpUay1DbHJaeFBZU09vNFE1TWRxaFhoQ2V2dEZ6a240WFJ2OHdTZ0NtNkZnaEFpRlZnX1M5OTUteXhpQ0k0TGxPclFUZVlJRFBKVGFuOUdIbzZuNHRPZTNkSlQ2MVBLZHRSeGlDRFFWVHoya21hczZRMFRoTXB1X2ppWFcxT1FCSENKZHd4RjNMUnFIWGtLWkJUbHRpWGxad9IBhwJBVV95cUxQQkxBSUw4bGx1WVlJSVFJZUZFN2FQTVJkY1p6clAzVE12OExBX3NnbTZ2LXVzS2l3TUtoYmM4RjFpMlZvTEs5UDFUM3NMNnREcEpCQUxEdlI0anFtNm1pRldNVVUyYWEtYTh3b29icXczV3dLUHRUdXA5X3NwazBqbjlhMGNQSERGc01XbUw4WF85OUR6Qnh3ZWhiMUV2RGlnTlZSSjZRN09qdDlqc3NXNWliNFBIMjB3bk5IMUxNb2lfM0hCZjhxVzdaZVIxY2R4ZmJqS0hzLTBaR2V0bUZVUnY1SHNKLTdmazMxYlRuTlhZMG9LSVRNdWFPYlYzNWhTLXN2WjVIRQ?oc=5",
-    "x": ""
-   },
-   {
-    "t": "El gas incrementa más del 130% su precio en 2026 con unas reservas mermadas del 55% en Europa",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXdQaG9rOVpEcldTeTN2MTIxUnFQUkNVTzFnWVBRSjZQbDhHZzlManpDOHNSWnFRWnA1QmpKQ012ZWVrOF94WS1teERrSDg4SlZpdFBFb1ZESFBWS3QyckZzdzl5UWdTZ0M3RjdCa0d3YlNaUF9JZzh1U1k2Wl9aUTllc2ctNUVzdmFXZVhCVWFSZ0lHNW5UODA5cjd3aFVPZ0FiOGpFanJWVEtMRUZ5WElJTjh6bVFUYnczTWdWZmNRWUk3MU95X2s3ekhRWmNFNGxLNllRNHc2MGdBR3A5blpILUtYdWxoc1BaS9IB1wFBVV95cUxNLTBxUDMwYnhrOXJGbmdBNXB1UVdwejVsUkhQYWNlS0liekVSb2wzdXNVSEtIb1kzLWJMWWtUaC02bm94NWJKVWo3Vy1OeUl0ZmhMUWJZRDktcXJFYnc1LTV5SjRQM1NLcHJHdXJrcG9NTnEtQV8tbzFxRmdlMGZnR25CY0VINVJKb3h5VlYtSWJsWkFteHNHQ1RuTzZBN1BCME80QXVrOU10NzB2OVB2S1VNdi04VnRPb1ZYSnVqQnNUekVPaFRLeXdVOUVzcUxkYWtCODNPNA?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Los tribunales rechazan que las empresas deduzcan las pérdidas derivadas de la venta de firmas participadas",
-    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZW1Xam01MGhobDFXc0tKeUV5ZHNvYnhQdGh6TFNtV2RlWWZOcE10TDF4RG5zQXpmT1F6WEdnU0pOVTUzY2N5OG9CekZMZl81WV9hZlZ3M2VkaVphSmdSb2dFMzk2aUFPZXBMQlFIV0NkQkc4ekZLVGhFajFTdjl6U2N3MG5Gdy1BUE1JeW51QVA3TjhTd1hwRnp6ZjhMbXZvWDFLNW9IOFNsQlRvaF84Uk5oVkhUTEdnR0lFRVpjN19MVEVib0hQT1c4RThjNmp2aEVKRF9XUmhteHF4dEd3dFU3MTE0dC1IdlE3MWFWdVlrYmhiT2YyN3AweXl5SjjSAeoBQVVfeXFMTUd0T0xlbG1qYjhrNURNdVJVYmttUUxlc2lDbHFYUk1qNTJnREtqeG9adjdpeEtkQUQ5akgwVlVMVkpWc0dicmdYSldTWURrc2E2TVRlMUdrcndEU193VzRwd3dyeXhUcFZHQzE4OXptWF9VUS1XaEFZZjhpdkZ3ZXNsMWZxSHNaNzZ4dm81cTY2VlZUNWRGTU5xaHVPNzZOVlV2ZzlENGwwT0NRM09vWWdnaV9SdFhyQTVUWU1DNDMtYXZhRmhlc3hYT0ZuRlNDUlNrY0VKSER3X3hEbERUZDlkcjh2NHdPVzN3?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Las infantas Elena y Cristina acuden juntas al teatro por Navidad para ver 'Los Miserables'",
-    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQb1U5TE5EbUR2WVlQb3VVRWhXVktwWTBLejUzSDY2QUZHQzgwOHNiS0V5c2dYQUNGQ2tvX0hCLXZHVW10RTkxU3dTTjBUeGxQbmFlY3pka3I4RkNWV09PU0I5U0E2Tms5Z3hscUlMZGN5amhvSTlnNGtEcmxma1dlZE9iSG9vLWoxdW1wZ0lsb21oZlRObThxR0p0VWRZd1Q5cTU0dEY4cmVkX01JZ2hNMmdaTkVDUUV2d3diUVNNc3lrT1hGNFhEUkZLdTN4NFh4Rm01T1BMSjdGZW8yUjVST2VFbWxPakFUQngxOElmQVBvWjNMNDZUR1BuRW5seEXSAeoBQVVfeXFMTTkwcHY5QWtINHhWNFI2b0FsSDYtUUFIN2p1YUFfMF9icktTbEY1T1pGLUQxQmZsZU9DTThBQTVlZUF5QXdvTmVMNkZXQTdMZVZSX1VWWm9kdmltZmdKd1dqRTRCN3R0X2xpT3JPV0hNSC00QlA0ajdvM3NSNHJsMDloTzdaYS1tamxZVDhVWUhfNVZ1QTdmLXBJMjFPaUpTa095S3lRajQ0cmlEcjdha0VOMjJFYmkyTUVENnd6N1JLRlpOZkVhemMzQnJwb0ZQd1Q0NFk2N0ZwVXoxaG85WVdRT21BTlBMMlZn?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Neinor Homes despide el año con un dividendo del 4% el 31 de diciembre: este lunes es el último día para entrar",
-    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQLU91YloxU29jelhZbEc2QUpiQVJabUlwZFhRakYzamszc1dmVzUxekhnLTAzWnE3d3RCWkNsam1XZHMwaHNUOGlhdEZKemJ4Wl8wV2pqdmg2dzlFb1ltaFJ6YXdfdHNYdWZiUnZVNVBjRWtPczhoRk1jVDczakZNSDF3cU82THlRRTFmMTYycXYyQmlELWpTRmRqYWl4dnJpdXo1RDBvbFBydmpVRzdjUjRwSDFaSl90SndyNjJVM3lCTi1vZmNlQ1VoSGh5WkQ0TFA4dllzWHRXa2JMVHNLYVVlOGs0eGpOeWpMQXJIYldJZHMweGxWbEJSMkFhNjlVOExqZlgybDVPUmJ5bnhVdGFlV2tLcFHSAYICQVVfeXFMT2l0NzlnTnFQVWZ6SUprUzZPX1lzZFJidFo0SWNzMjlsRjgwUUs3NzFNbzMybzJHZU1HN1RaRnU1RzAwcXRkXzZodUlfVUJGUTdFZkk1UTdkY2xKdGtqdk5zMFVDZkRWNXFjWjhXVzJ0U29IRnAwRERRbmFSVG9od2ZCazZPUW5xbVlzZjhwVGN5blhnZnZha28yVjRxZXBtYXMtYUlfeUNvQnhxc2ZXUjc5dHFIcGtHS0RMRmFTckRoaGFaWWJXRUYtX21JWHlkSHBneWZCMVZ2a0F3M0VnRHo0bm1uOEIzV0ZjUHJJQnNuaGFtU0J0bnN0aVZKLTFaTTJR?oc=5",
-    "x": ""
-   },
-   {
-    "t": "'Harry Potter y la piedra filosofal': la magia de explotar un fenómeno cultural durante la próxima década",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPek9UUVF0WGtIX243SWFrdGRySWQ3UldjdmZTUWlpSFR1X29Kc01pMEJzcFJYeFIyTFA0MVdLQmpCbEVwZTBheU8ybXRFeDV3eDZ3OVBEcFM1dV81MUdRdGNuNUpDZmgxbUk3SFR0MmZCM0Q0NVFINUNGZmtZOHRSTnl1SWk4SEs4U0ZOY2xQSDFCN0loQnpMMjBSZGU1dHFuZU1aM3pVQ2FMLWpQdXhoY2VjdElFUzdhNWlRMEdBbHphMUw4aFNRNlpIV2J0X1ZxMk4yak5JeVV2bUszSzA2bzhiUDk5aXlxb2lIM0ZsdzBnb3g0TG9tVTZlMNIB5gFBVV95cUxQdFoyRFdUbHdIZFY5bEplNW92SkFBdkl4Wk1sYm9ZNkZudjFyd3EwUTRsbGVjZ0Z0bjBnaXRvZXpjYUNIOFdvWUdJRVZBVlFIZEU5YnVlclFVMUlGRmtvYmNsbndid0tjckVmS0p0dEc3M2xzY1B2RTZ3a3Rlcm9QZjUxeWpKYnpXOFpXNDNuR0N5QmJSek5oZFBMSWNjU29iTDYtWlBiNW0xRWQ5TEdwNkQwenByMmNRVmpibW53V3ktZldHYS1TdVQzSFYxSFdrVS1RZ1Z6anlsRURuSWpWTlZaR1VBZw?oc=5",
-    "x": ""
-   },
-   {
-    "t": "La exmujer de Óscar Freire denunció que el exciclista la obligaba a mantener relaciones sexuales hasta seis veces al día: \"Lo consentía sin ganas, por no discutir\"",
-    "u": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdUwwaTM5ZlRpWVFia25YQVRBRC15aXpfZmo5em1nbzVUV2xveGQxUGEtcENVNVpiamd5ZVdTaW8wZTc1d0hqb29Pb2FXbXhReDVGM01LN1c4ZnlzR2RRRERQcDhBaGdaVUI0MGFBbkFSS0M1bkR3NHB6aG5fZksyTUItTWswSjBKa25EdmNnMTBmeExwdllRRUFJTzJyYWNISk0wY2FIbS1fTkx6a1lxU1BfNVpLWW1YNVg3cTMtQjRCSXVCOTgtYmIycnhjWlRSS1ZwcWwtQVpBVnR4aU5NSWpEdkdPQm9SaFpoX05hRkpiOF9fTkNvUnpFSVI2alFTajI3MlNlLXc4d1VVWkRSUl9FWENtYlJpOEw3NzdybnVvaWhxczhUSGpuVTN4QlNnOVJLblltVFLSAaMCQVVfeXFMT0RNZ0xVSkFxMVJ1TVZBSTJvdDREQlo0TmRRT2UwVXJuc2poWFFiTHZHMGRXRy1POGNmUTdEQ1ZrS19ZT1JsYmFFRjV0UV9VZkpBRDVtQnpSZDc5NDR5U3poM0JyeklQRERmU19lanRFaG9SQ0MtaXdMRlpJbGVtWTJ2cHdVLVlXYjdwMzh2d0VlXy1uUVBkT0xMeWRKeDZVaUtKaV9hbFFaR3poSFBKdWcwVndsTlowTWE3MUJ3WVpGLWlUT0N6Z3VvWkN0ZGNmNFMyTjdCN0VjTFlWa2R6WU94Q181eFA2ZVN2aW9UNHh0cEtXR2d6Z2J1YmQ2eDJJSVBiblZDd1N6ckthc2xyUnBIaGpWSERVTkd1Q01uVXJmZ040?oc=5",
     "x": ""
    }
   ],
@@ -598,6 +621,12 @@
  "buenas": [
   {
    "m": "Good News Network (en inglés)",
+   "t": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+   "u": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "x": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on O"
+  },
+  {
+   "m": "Good News Network (en inglés)",
    "t": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
    "u": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
    "x": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as"
@@ -625,12 +654,6 @@
    "t": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
    "u": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
    "x": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highe"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-   "u": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
-   "x": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting m"
   }
  ],
  "ciencia": [

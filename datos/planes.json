@@ -1,5 +1,5 @@
 {
- "act": "2026-12-26T17:04",
+ "act": "2026-12-26T19:24",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -214,23 +214,6 @@
    ]
   },
   {
-   "id": "princesas-el-musical-2026-12-26-12-30h",
-   "t": "Princesas, el Musical",
-   "f": "2026-12-26",
-   "l": "Auditorio Antonio Gil",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=61451&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "h": "12:30",
-   "p": "desde 15 €",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/9BpNOv84C2Bs.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
    "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2026-12-26",
    "t": "Candlelight Navidad: Bandas Sonoras Navideñas en Alicante",
    "f": "2026-12-26",
@@ -307,6 +290,23 @@
    "g": [
     39.4699,
     -0.3763
+   ],
+   "ga": 1
+  },
+  {
+   "id": "princesas-el-musical-2026-12-26-12-30h",
+   "t": "Princesas, el Musical",
+   "f": "2026-12-26",
+   "l": "Auditorio Antonio Gil",
+   "z": "San Juan",
+   "u": "https://venta.enterticket.es/buy/?id=61451&theme=dark&color=888888",
+   "s": "Taquilla de Sant Joan",
+   "h": "12:30",
+   "p": "desde 15 €",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/9BpNOv84C2Bs.jpg",
+   "g": [
+    38.4014,
+    -0.4366
    ],
    "ga": 1
   },
@@ -427,23 +427,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10161447/huge_avatar"
   },
   {
-   "id": "ase-authentic-student-experience-2026-12-27-19-00h",
-   "t": "Ase - Authentic Student Experience",
-   "f": "2026-12-27",
-   "l": "Auditorio Antonio Gil",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62299&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "h": "19:00",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
    "id": "navidades-magicas-en-alicante-2026-12-27",
    "t": "Navidades Mágicas en Alicante",
    "f": "2026-12-27",
@@ -520,6 +503,23 @@
     39.47343,
     -0.38177
    ]
+  },
+  {
+   "id": "ase-authentic-student-experience-2026-12-27-19-00h",
+   "t": "Ase - Authentic Student Experience",
+   "f": "2026-12-27",
+   "l": "Auditorio Antonio Gil",
+   "z": "San Juan",
+   "u": "https://venta.enterticket.es/buy/?id=62299&theme=dark&color=888888",
+   "s": "Taquilla de Sant Joan",
+   "h": "19:00",
+   "p": "gratis",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
+   "g": [
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "cantajuego-teatro-municipal-jose-maria-rodero-2026-12-27",
@@ -907,22 +907,6 @@
    "h2": "2027-01-02"
   },
   {
-   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
-   "t": "Carteros Reales - Plaza Maisonnave",
-   "f": "2027-01-02",
-   "l": "Plaza Maisonnave",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
    "t": "DJ Symphonic Latino en Valencia",
    "f": "2027-01-02",
@@ -952,6 +936,22 @@
     39.52817,
     -0.41214
    ]
+  },
+  {
+   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
+   "t": "Carteros Reales - Plaza Maisonnave",
+   "f": "2027-01-02",
+   "l": "Plaza Maisonnave",
+   "z": "San Juan",
+   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
+   "s": "Taquilla de Sant Joan",
+   "p": "gratis",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
+   "g": [
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "richie-hawtin-the-bassement-club-2027-01-02",
@@ -1205,6 +1205,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10275430/huge_avatar"
   },
   {
+   "id": "dos-payasos-con-mucha-magia-en-alicante-2027-01-05",
+   "t": "Dos payasos con mucha magia en Alicante",
+   "f": "2027-01-05",
+   "l": "Teatro Corfú 7",
+   "z": "Alicante",
+   "u": "https://ventaoficial.es/c/dos-payasos-con-mucha-magia-alicante-enero-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/dos-payasos-con-mucha-magia-alicante-enero-2027-bb0480444548185acf9af5f2396f662a.webp",
+   "p": "desde 13,50 €",
+   "g": [
+    38.35649,
+    -0.50837
+   ]
+  },
+  {
    "id": "reparto-de-regalos-reyes-magos-5-enero-dejar-regalo-4-enero-ayuntamiento-11-14h-y-17-20h-2",
    "t": "Reparto de Regalos Reyes Magos - 5 Enero (Dejar Regalo: 4 Enero, Ayuntamiento, 11-14H y 17-20H)",
    "f": "2027-01-05",
@@ -1219,21 +1234,6 @@
     -0.4366
    ],
    "ga": 1
-  },
-  {
-   "id": "dos-payasos-con-mucha-magia-en-alicante-2027-01-05",
-   "t": "Dos payasos con mucha magia en Alicante",
-   "f": "2027-01-05",
-   "l": "Teatro Corfú 7",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/dos-payasos-con-mucha-magia-alicante-enero-2027/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/dos-payasos-con-mucha-magia-alicante-enero-2027-bb0480444548185acf9af5f2396f662a.webp",
-   "p": "desde 13,50 €",
-   "g": [
-    38.35649,
-    -0.50837
-   ]
   },
   {
    "id": "luar-na-lubre-cine-teatro-capitol-2027-01-07",
@@ -2985,6 +2985,21 @@
    "h": "16:30"
   },
   {
+   "id": "depedro-mira-teatro-2027-01-23",
+   "t": "DePedro @ Mira Teatro",
+   "f": "2027-01-23",
+   "l": "Mira Teatro",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593207-depedro-at-mira-teatro?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/1077540/huge_avatar",
+   "h": "19:30",
+   "g": [
+    40.44526,
+    -3.80942
+   ]
+  },
+  {
    "id": "de-simba-a-kiara-en-alicante-2027-01-24",
    "t": "De Simba a Kiara en Alicante",
    "f": "2027-01-24",
@@ -3260,6 +3275,21 @@
    "h": "19:00"
   },
   {
+   "id": "c-mari-en-valencia-2027-01-28",
+   "t": "C Marí en Valencia",
+   "f": "2027-01-28",
+   "l": "Auditorio Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/c-mari-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/c-mari-valencia-enero-2027-b61aa9e45cce6c05880505ea4b8158c2.webp",
+   "h": "21:00",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
+  },
+  {
    "id": "nothing-works-bln-la-cuna-teteria-2027-01-28",
    "t": "NOTHING WORKS (BLN) @ La cuna Teteria",
    "f": "2027-01-28",
@@ -3378,21 +3408,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
-   "id": "c-mari-en-valencia-2027-01-28",
-   "t": "C Marí en Valencia",
-   "f": "2027-01-28",
-   "l": "Auditorio Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/c-mari-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/c-mari-valencia-enero-2027-b61aa9e45cce6c05880505ea4b8158c2.webp",
-   "h": "21:00",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
-  },
-  {
    "id": "la-cena-criminal-en-alicante-2027-01-29",
    "t": "La Cena Criminal en Alicante",
    "f": "2027-01-29",
@@ -3502,6 +3517,21 @@
    "g": [
     39.47084,
     -0.37601
+   ]
+  },
+  {
+   "id": "reality-en-valencia-2027-01-29",
+   "t": "Reality en Valencia",
+   "f": "2027-01-29",
+   "l": "Sala Jerusalem",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/reality-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/reality-valencia-enero-2027-b93aa3ffe36919955dc10f48efa1c8f8.webp",
+   "h": "20:00",
+   "g": [
+    39.46688,
+    -0.37934
    ]
   },
   {
@@ -3648,21 +3678,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "reality-en-valencia-2027-01-29",
-   "t": "Reality en Valencia",
-   "f": "2027-01-29",
-   "l": "Sala Jerusalem",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/reality-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/reality-valencia-enero-2027-b93aa3ffe36919955dc10f48efa1c8f8.webp",
-   "h": "20:00",
-   "g": [
-    39.46688,
-    -0.37934
-   ]
   },
   {
    "id": "siloe-en-alicante-2027-01-30",
@@ -4041,6 +4056,21 @@
    ]
   },
   {
+   "id": "michael-foster-en-valencia-2027-02-04",
+   "t": "Michael Foster en Valencia",
+   "f": "2027-02-04",
+   "l": "Loco Club",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/michael-foster-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://s1.ticketm.net/dam/a/27c/7e425663-dab6-4140-999d-b3e52aaba27c_TABLET_LANDSCAPE_16_9.jpg",
+   "h": "21:00",
+   "g": [
+    39.4712,
+    -0.38705
+   ]
+  },
+  {
    "id": "xoel-lopez-la-riviera-2027-02-04",
    "t": "Xoel López @ La Riviera",
    "f": "2027-02-04",
@@ -4126,21 +4156,6 @@
     -3.70193
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/6450359/huge_avatar"
-  },
-  {
-   "id": "michael-foster-en-valencia-2027-02-04",
-   "t": "Michael Foster en Valencia",
-   "f": "2027-02-04",
-   "l": "Loco Club",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/michael-foster-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://s1.ticketm.net/dam/a/27c/7e425663-dab6-4140-999d-b3e52aaba27c_TABLET_LANDSCAPE_16_9.jpg",
-   "h": "21:00",
-   "g": [
-    39.4712,
-    -0.38705
-   ]
   },
   {
    "id": "levitants-2027-02-05",
@@ -4610,6 +4625,21 @@
    ]
   },
   {
+   "id": "mono-en-valencia-2027-02-07",
+   "t": "Mono en Valencia",
+   "f": "2027-02-07",
+   "l": "Sala Jerusalem",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/mono-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mono-valencia-febrero-2027-31d70365662b5679a3d7f204c2932b68.webp",
+   "h": "20:15",
+   "g": [
+    39.46688,
+    -0.37934
+   ]
+  },
+  {
    "id": "puno-dragon-la-riviera-2027-02-07",
    "t": "Puno Dragon @ La Riviera",
    "f": "2027-02-07",
@@ -4667,21 +4697,6 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10367906/huge_avatar",
    "h": "12:00"
-  },
-  {
-   "id": "mono-en-valencia-2027-02-07",
-   "t": "Mono en Valencia",
-   "f": "2027-02-07",
-   "l": "Sala Jerusalem",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/mono-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mono-valencia-febrero-2027-31d70365662b5679a3d7f204c2932b68.webp",
-   "h": "20:15",
-   "g": [
-    39.46688,
-    -0.37934
-   ]
   },
   {
    "id": "mono-sala-but-2027-02-08",
@@ -6277,21 +6292,6 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/3100071/huge_avatar",
    "h": "20:30"
-  },
-  {
-   "id": "reality-sala-but-2027-02-26",
-   "t": "Reality @ Sala But",
-   "f": "2027-02-26",
-   "l": "Sala But",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43145296-reality-at-sala-but?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.427,
-    -3.6997
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/132085/huge_avatar",
-   "h": "21:00"
   },
   {
    "id": "vega-2027-02-27",
