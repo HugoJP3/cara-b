@@ -6,7 +6,7 @@
 <title>Cara B</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; manifest-src 'self'; worker-src 'self'; media-src 'self' blob: https:; connect-src 'self' https://es.wikipedia.org https://en.wikipedia.org https://es.wikisource.org https://musicbrainz.org https://api.listenbrainz.org https://labs.api.listenbrainz.org https://itunes.apple.com https://audio-ssl.itunes.apple.com https://*.mzstatic.com https://coverartarchive.org https://archive.org https://*.archive.org https://api.open-meteo.com https://archive-api.open-meteo.com https://marine-api.open-meteo.com https://*.api.radio-browser.info https://tiles.openfreemap.org https://earthquake.usgs.gov https://api.wheretheiss.at https://raw.githubusercontent.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; manifest-src 'self'; worker-src 'self'; media-src 'self' blob: https:; connect-src 'self' https://es.wikipedia.org https://en.wikipedia.org https://es.wikisource.org https://musicbrainz.org https://api.listenbrainz.org https://labs.api.listenbrainz.org https://itunes.apple.com https://audio-ssl.itunes.apple.com https://*.mzstatic.com https://coverartarchive.org https://archive.org https://*.archive.org https://api.open-meteo.com https://archive-api.open-meteo.com https://marine-api.open-meteo.com https://*.api.radio-browser.info https://tiles.openfreemap.org https://earthquake.usgs.gov https://api.wheretheiss.at https://lrclib.net https://raw.githubusercontent.com; form-action 'none'; base-uri 'none'">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
 <meta name="theme-color" id="tema" content="#0d1230">
 <link rel="preload" href="fuentes/anybody.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,6 +37,7 @@
 <symbol id="i-sol" viewBox="0 0 24 24"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 5v3M4.5 9.5l2 2M19.5 9.5l-2 2"/></symbol>
 <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
 <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.500z"/></symbol>
+<symbol id="i-letra" viewBox="0 0 24 24"><path d="M4 6h16M4 11h11M4 16h16M4 21h7"/></symbol>
 <symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></symbol>
 </svg>
 <main>
@@ -74,7 +75,7 @@
 <div class="titular"><h1>Tus discos</h1><button id="b-add" class="main" type="button">Añadir</button><p class="s" id="d-cuenta"></p></div>
 <div class="chips subs" id="c-sub"><button type="button" data-sub="todos">Todos</button><button type="button" data-sub="cromos">Cromos</button><button type="button" data-sub="baldas">Estanterías</button><button type="button" data-sub="digital">Disco duro</button><button type="button" data-sub="faltan">Te faltan</button></div>
 <div id="s-todos">
-<div class="busca"><input id="q-disco" type="search" placeholder="Artista o disco" aria-label="Buscar en tus discos"><button id="b-cam" type="button"><svg><use href="#i-cod"/></svg>¿Lo tengo?</button></div>
+<div class="busca"><input id="q-disco" type="search" placeholder="Artista o disco" aria-label="Buscar en tus discos"><button id="b-cam" type="button"><svg><use href="#i-cod"/></svg>¿Lo tengo?</button></div><button type="button" class="b-let" data-letras="busca"><svg><use href="#i-letra"/></svg>Buscar una letra</button>
 <div class="filtros"><select id="s-gen" aria-label="Género"></select><select id="s-est" aria-label="Mostrar"><option value="">Todos los discos</option><option value="fav">Mis favoritos</option><option value="si">Marcados con «Más así»</option><option value="V">Vinilos</option><option value="CD">CD</option><option value="mio">Añadidos por mí</option><option value="d">Dañados</option><option value="q">Por identificar</option></select></div>
 <p class="s" id="d-n" aria-live="polite"></p>
 <div id="l-discos" class="muro"></div><button id="b-mas" type="button">Ver más</button>
@@ -83,7 +84,7 @@
 <div id="s-digital"></div>
 <div id="s-baldas"><p class="s" id="es-n"></p><div id="estante"></div></div>
 <div id="s-faltan"><p class="s" id="huecos">Los discos más escuchados de tus artistas que no están en tu lista. Cambia cada pocos días.</p><div id="l-huecos" class="muro"></div></div>
-<details class="bloque"><summary>Gustos, copias y datos</summary><p id="cop-n"></p><div class="row"><button id="b-gustos" type="button">Mis gustos</button><button id="b-copia" type="button">Llevar mis datos</button><button id="b-trae" type="button">Traer mis datos</button><button id="b-avisa" type="button" hidden></button><button id="b-tope" type="button" hidden></button></div><p class="s" id="d-mb"></p></details>
+<details class="bloque"><summary>Gustos, copias y datos</summary><p id="cop-n"></p><div class="row"><button id="b-gustos" type="button">Mis gustos</button><button type="button" data-mes="hoy">Resumen del mes</button><button id="b-copia" type="button">Llevar mis datos</button><button id="b-trae" type="button">Traer mis datos</button><button id="b-avisa" type="button" hidden></button><button id="b-tope" type="button" hidden></button></div><p class="s" id="d-mb"></p></details>
 </section>
 
 <section id="v-planes" class="ancho" hidden>

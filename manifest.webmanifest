@@ -51,6 +51,16 @@
      "sizes": "192x192"
     }
    ]
+  },
+  {
+   "name": "Buscar una letra",
+   "url": "./#letras",
+   "icons": [
+    {
+     "src": "icono-192.png",
+     "sizes": "192x192"
+    }
+   ]
   }
  ],
  "id": "./",

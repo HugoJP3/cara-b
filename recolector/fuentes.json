@@ -6,7 +6,7 @@
     38.4014,
     -0.4366
    ],
-   "r": 12
+   "r": 3
   },
   "San Vicente": {
    "n": "San Vicente del Raspeig",
@@ -22,7 +22,7 @@
     38.3453,
     -0.4831
    ],
-   "r": 25
+   "r": 14
   },
   "Provincia": {
    "n": "provincia de Alicante",
@@ -47,9 +47,28 @@
     -3.7038
    ],
    "r": 60
+  },
+  "Playa de San Juan": {
+   "n": "Playa de San Juan, Alicante",
+   "g": [
+    38.374,
+    -0.42
+   ],
+   "r": 3
   }
  },
  "zonas": {
+  "Playa de San Juan": [
+   "playa de san juan",
+   "playa san juan",
+   "playas de san juan",
+   "san juan playa",
+   "san juan de alicante playa",
+   "platja de sant joan",
+   "platja sant joan",
+   "playa de sant joan",
+   "playa sant joan"
+  ],
   "San Juan": [
    "sant joan d'alacant",
    "sant joan de alacant",

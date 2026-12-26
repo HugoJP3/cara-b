@@ -255,13 +255,14 @@ def f_tarjetas(s):
     return out
 
 def f_agenda_alicante(s):
-    out = []
+    # En la agenda de Alicante, «San Juan» es la playa, que es un barrio suyo, o la fiesta. Nunca el pueblo.
+    out = []; suya = lambda z: 'Alicante' if z == 'San Juan' else z
     for i in rss(get(s['u'])):
         d = html.unescape(i.get('description', '')); fs = re.findall(r'content=["\'](\d{4}-\d\d-\d\dT\d\d:\d\d)', d)
         if not fs or re.search(s.get('fuera', '$^'), i['title'], re.I): continue
         f, h = fecha(fs[0]); f2, _ = fecha(fs[-1]); t = limpio(i['title'])
         if f2 and (dt.date.fromisoformat(f2) - dt.date.fromisoformat(f)).days > 300: continue
-        r = dict(id=ident(t, f), t=t[:140], f=f, z=zona(limpio(d), 'Alicante') if 'san juan' not in plano(d) else 'Alicante', u=seguro(i.get('link', '')), s=s['n'])
+        r = dict(id=ident(t, f), t=t[:140], f=f, z=suya(zona(limpio(d), 'Alicante')), u=seguro(i.get('link', '')), s=s['n'])
         if i.get('_i'): r['i'] = i['_i']
         if h: r['h'] = h
         if f2 and f2 > f: r['h2'] = f2
@@ -460,23 +461,28 @@ def leer_fuente(s):
 
 # ---------- Situar los planes en el mapa ----------
 def cerca(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
+GENERICO = set('sala teatro auditorio auditori club plaza calle avenida centro cultura casa recinto cultural municipal palacio palau hotel cafe bar parque museo iglesia live rock alicante alacant valencia madrid playa juan joan sant vicente provincia'.split())
+def es_ese(lugar, nombre):
+    """El mapa contesta siempre algo, aunque sea otro sitio: ha de compartir al menos una palabra propia."""
+    t = [w for w in re.findall(r'[a-z0-9]{3,}', plano(lugar)) if w not in GENERICO]
+    return not t or any(re.search(r'\b' + w, plano(nombre)) for w in t)
 def situar(planes):
     """Busca cada sala una vez en OpenStreetMap y recuerda dónde está. Una petición por segundo, como piden."""
     L = leer('lugares.json', {}); Z = F['centros']; _freno['nominatim.openstreetmap.org'] = 1.1; n = 0; fin = time.monotonic() + 100
     for p in planes:
         c = Z.get(p.get('z')) or Z['Alicante']
-        if p.get('g') and not p.get('ga') and cerca(p['g'], c['g']) < 2 * c['r']: continue
+        if p.get('g') and not p.get('ga') and cerca(p['g'], c['g']) < c['r']: continue
         k = plano(p.get('l', '')).strip() + '|' + p.get('z', ''); x = L.get(k)
-        if p.get('l') and (x is None or (not x.get('g') and (HOY - dt.date.fromisoformat(x['k'])).days > 45)) and n < 60 and time.monotonic() < fin:
+        if p.get('l') and (x is None or x.get('v') != 2 or (not x.get('g') and (HOY - dt.date.fromisoformat(x['k'])).days > 45)) and n < 60 and time.monotonic() < fin:
             g = None; n += 1; q = urllib.parse.quote(f"{p['l']}, {c['n']}")
-            for u, saca in ((f'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=es&q={q}', lambda j: [float(j[0]['lat']), float(j[0]['lon'])]), (f"https://photon.komoot.io/api/?limit=1&lat={c['g'][0]}&lon={c['g'][1]}&q={q}", lambda j: j['features'][0]['geometry']['coordinates'][::-1])):
-                try: g = saca(json.loads(get(u)))
-                except Exception: continue
-                if g and cerca(g, c['g']) < c['r']: break
+            for u, saca in ((f'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=es&q={q}', lambda j: ([float(j[0]['lat']), float(j[0]['lon'])], j[0].get('display_name', ''))), (f"https://photon.komoot.io/api/?limit=1&lat={c['g'][0]}&lon={c['g'][1]}&q={q}", lambda j: (j['features'][0]['geometry']['coordinates'][::-1], ' '.join(str(v) for v in j['features'][0].get('properties', {}).values())))):
+                try: g, nom = saca(json.loads(get(u)))
+                except Exception: g = None; continue
+                if g and cerca(g, c['g']) < c['r'] and es_ese(p['l'], nom): break
                 g = None
-            x = L[k] = dict(k=HOY.isoformat(), g=[round(v, 5) for v in g] if g else None)
+            x = L[k] = dict(k=HOY.isoformat(), v=2, g=[round(v, 5) for v in g] if g else None)
         p.pop('ga', None)
-        if x and x.get('g'): p['g'] = x['g']
+        if x and x.get('g') and cerca(x['g'], c['g']) < c['r']: p['g'] = x['g']
         else: p['g'] = c['g']; p['ga'] = 1
     escribir('lugares.json', L)
 

@@ -24,9 +24,9 @@ async function busca1(d,prisa){const k=claveR(d);if(IT.r[k]!==undefined&&!(IT.r[
  return IT.r[k]??0}
 const PIS=new Map;
 /* Canciones del disco con fragmento. Si el disco no está, las más conocidas del artista, y se dice. */
-export async function pistas(d){const k=claveR(d);if(PIS.has(k))return PIS.get(k);const x=await busca(d,2);let suyo=true,j=null;if(x)j=await api(`lookup?id=${x[0]}&entity=song&country=ES&limit=60`,2);
+export async function pistas(d){const k=claveR(d);if(PIS.has(k))return PIS.get(k);const x=await busca(d,2);let suyo=true,j=null;/* n: todas las canciones, para las letras; l: las que tienen fragmento */if(x)j=await api(`lookup?id=${x[0]}&entity=song&country=ES&limit=60`,2);
  let L=(j?.results||[]).filter(s=>deApple(s.previewUrl));if(!L.length){suyo=false;const id=IT.a[sinArt(d.a)];if(id>0)L=((await api(`lookup?id=${id}&entity=song&country=ES&limit=9`,2)).results||[]).filter(s=>deApple(s.previewUrl))}
- const o={suyo,u:(j?.results||[]).find(s=>s.collectionViewUrl)?.collectionViewUrl||L[0]?.collectionViewUrl||'',l:L.sort((a,b)=>suyo?(a.discNumber-b.discNumber||a.trackNumber-b.trackNumber):0).slice(0,14).map(s=>({t:s.trackName,p:s.previewUrl,ms:s.trackTimeMillis||0}))};
+ const nom=(j?.results||[]).filter(s=>s.trackName).sort((a,b)=>a.discNumber-b.discNumber||a.trackNumber-b.trackNumber),o={suyo,n:(suyo||!L.length?nom:L).map(s=>({t:s.trackName,a:s.artistName||'',ms:s.trackTimeMillis||0})),u:(j?.results||[]).find(s=>s.collectionViewUrl)?.collectionViewUrl||L[0]?.collectionViewUrl||'',l:L.sort((a,b)=>suyo?(a.discNumber-b.discNumber||a.trackNumber-b.trackNumber):0).slice(0,14).map(s=>({t:s.trackName,p:s.previewUrl,ms:s.trackTimeMillis||0}))};
  PIS.set(k,o);if(PIS.size>40)PIS.delete(PIS.keys().next().value);return o}
 
 /* ---------- Efectos: un motor de audio pequeño que se duerme cuando calla ---------- */

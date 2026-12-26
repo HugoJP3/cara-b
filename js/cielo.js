@@ -1,6 +1,8 @@
 // Sol, luna y estrellas calculados en el móvil (sin internet) y el tiempo de Open-Meteo.
 import {ls,lee,AJ} from '../app.js';
 export const LUGAR={lat:38.374,lon:-.42,n:'Playa de San Juan'};   // desde aquí se mira al mar
+/* El pueblo es otro municipio, a unos tres kilómetros tierra adentro: el tiempo es el de allí. */
+export const PUEBLO={lat:38.4014,lon:-.4366};
 const g=Math.PI/180,mod=(x,n)=>(x%n+n)%n,J2000=Date.UTC(2000,0,1,12);
 const dias=t=>(+t-J2000)/864e5;
 function ecl(l,b,d){const e=(23.439-4e-7*d)*g;l*=g;b*=g;return{ra:mod(Math.atan2(Math.sin(l)*Math.cos(e)-Math.tan(b)*Math.sin(e),Math.cos(l))/g,360),dec:Math.asin(Math.sin(b)*Math.cos(e)+Math.cos(b)*Math.sin(e)*Math.sin(l))/g}}
@@ -20,7 +22,7 @@ const C={0:'despejado',1:'casi despejado',2:'nubes y claros',3:'cubierto',45:'ni
 export const cielo=c=>C[c]||'';
 export let tiempo=ls.get('tiempo',null),mar=ls.get('mar',null);
 const vieja=(o,min)=>!o||Date.now()-o.k>min*6e4;
-export async function leeTiempo(){if(!AJ.linea)return;const q=`latitude=${LUGAR.lat}&longitude=${LUGAR.lon}&timezone=Europe%2FMadrid`;
+export async function leeTiempo(){if(!AJ.linea)return;const q=`latitude=${PUEBLO.lat}&longitude=${PUEBLO.lon}&timezone=Europe%2FMadrid`;
  await Promise.allSettled([vieja(tiempo,25)&&lee(`https://api.open-meteo.com/v1/forecast?${q}&current=temperature_2m,apparent_temperature,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,precipitation&hourly=temperature_2m,precipitation_probability&daily=temperature_2m_max,temperature_2m_min,uv_index_max,weather_code&forecast_days=3`).then(j=>{if(!j.current)throw 0;tiempo={k:Date.now(),c:j.current,h:j.hourly,d:j.daily};ls.set('tiempo',tiempo)}),
   vieja(mar,50)&&lee(`https://marine-api.open-meteo.com/v1/marine?latitude=38.37&longitude=-0.36&timezone=Europe%2FMadrid&current=wave_height,wave_period,wave_direction,sea_surface_temperature`).then(j=>{if(j.current?.wave_height==null)throw 0;mar={k:Date.now(),...j.current};ls.set('mar',mar)})])}
 /* Si la lectura tiene más de seis horas ya no describe el ahora: se calla. */
