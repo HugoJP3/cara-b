@@ -1,5 +1,5 @@
 {
- "act": "2026-12-25T20:28",
+ "act": "2026-12-26T11:57",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -919,6 +919,21 @@
    ]
   },
   {
+   "id": "dj-symphonic-latino-en-valencia-2027-01-02",
+   "t": "DJ Symphonic Latino en Valencia",
+   "f": "2027-01-02",
+   "l": "Palacio de Congresos de Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/dj-symphonic-latino-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/dj-symphonic-latino-valencia-enero-2027-a3652988d4b3be1bf9525e2dc1fe2d26.webp",
+   "p": "desde 35 €",
+   "g": [
+    39.4962,
+    -0.40206
+   ]
+  },
+  {
    "id": "en-el-escenario-me-crezco-en-valencia-2027-01-02",
    "t": "En el escenario me crezco en Valencia",
    "f": "2027-01-02",
@@ -932,21 +947,6 @@
    "g": [
     39.52817,
     -0.41214
-   ]
-  },
-  {
-   "id": "dj-symphonic-latino-en-valencia-2027-01-02",
-   "t": "DJ Symphonic Latino en Valencia",
-   "f": "2027-01-02",
-   "l": "Palacio de Congresos de Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/dj-symphonic-latino-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/dj-symphonic-latino-valencia-enero-2027-a3652988d4b3be1bf9525e2dc1fe2d26.webp",
-   "p": "desde 35 €",
-   "g": [
-    39.4962,
-    -0.40206
    ]
   },
   {
@@ -1874,22 +1874,6 @@
    "g": [
     39.47468,
     -0.38136
-   ]
-  },
-  {
-   "id": "javi-medina-en-valencia-2027-01-15",
-   "t": "Javi Medina en Valencia",
-   "f": "2027-01-15",
-   "l": "Repvblicca",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
-   "h": "22:00",
-   "p": "desde 30,25 €",
-   "g": [
-    39.47266,
-    -0.42673
    ]
   },
   {
@@ -2861,6 +2845,21 @@
    "h": "22:00"
   },
   {
+   "id": "leo-leo-auditorio-joaquin-rodrigo-2027-01-23",
+   "t": "Leo & Leo @ Auditorio Joaquín Rodrigo",
+   "f": "2027-01-23",
+   "l": "Auditorio Joaquín Rodrigo",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43589909-leo-and-leo-at-auditorio-joaquin-rodrigo?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.4952,
+    -3.87735
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10376021/huge_avatar",
+   "h": "19:00"
+  },
+  {
    "id": "gli-incogniti-fundacion-juan-march-2027-01-23",
    "t": "Gli Incogniti @ Fundación Juan March",
    "f": "2027-01-23",
@@ -2962,21 +2961,6 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/9112944/huge_avatar",
    "h": "16:30"
-  },
-  {
-   "id": "leo-leo-auditorio-joaquin-rodrigo-2027-01-23",
-   "t": "Leo & Leo @ Auditorio Joaquín Rodrigo",
-   "f": "2027-01-23",
-   "l": "Auditorio Joaquín Rodrigo",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43589909-leo-and-leo-at-auditorio-joaquin-rodrigo?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.4952,
-    -3.87735
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10376021/huge_avatar",
-   "h": "19:00"
   },
   {
    "id": "de-simba-a-kiara-en-alicante-2027-01-24",
@@ -4956,6 +4940,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/4764068/huge_avatar"
   },
   {
+   "id": "siempre-heroes-en-valencia-2027-02-11",
+   "t": "Siempre Héroes en Valencia",
+   "f": "2027-02-11",
+   "l": "Auditorio Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/siempre-heroes-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/siempre-heroes-valencia-febrero-2027-d6c8424d27f7a9d995e90f458462bc71.webp",
+   "h": "21:00",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
+  },
+  {
    "id": "carmen-113-mananas-de-euforia-en-alicante-2027-02-12",
    "t": "Carmen 113 Mañanas de Euforia en Alicante",
    "f": "2027-02-12",
@@ -6370,7 +6369,7 @@
    "id": "catherine-russell-2027-03-06",
    "t": "Catherine Russell",
    "f": "2027-03-06",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/catherine-russell-la-nucia-1017244",
    "s": "La Ganzúa",
@@ -6401,7 +6400,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "VB Spaces",
+   "l": "Vb Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6459,21 +6458,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.37489,
-    -0.45557
-   ]
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6487,6 +6471,21 @@
    "g": [
     38.38991,
     -0.51202
+   ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.37489,
+    -0.45557
    ]
   },
   {
@@ -6929,7 +6928,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori De La Nucía",
+   "l": "Auditori de la Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
