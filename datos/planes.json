@@ -1,5 +1,5 @@
 {
- "act": "2026-12-26T11:57",
+ "act": "2026-12-26T17:04",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -27,9 +27,10 @@
    "i": "https://ocioalicante.net/_images/166/166282.webp?20261015183934",
    "h2": "2027-06-13",
    "g": [
-    38.35545,
-    -0.48782
-   ]
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "navidad-cultural-2026-2026-12-01",
@@ -224,9 +225,10 @@
    "p": "desde 15 €",
    "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/9BpNOv84C2Bs.jpg",
    "g": [
-    38.35545,
-    -0.48782
-   ]
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2026-12-26",
@@ -436,9 +438,10 @@
    "p": "gratis",
    "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
    "g": [
-    38.35545,
-    -0.48782
-   ]
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "navidades-magicas-en-alicante-2026-12-27",
@@ -914,9 +917,10 @@
    "p": "gratis",
    "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
    "g": [
-    38.39616,
-    -0.43324
-   ]
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
   },
   {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
@@ -1877,6 +1881,22 @@
    ]
   },
   {
+   "id": "javi-medina-en-valencia-2027-01-15",
+   "t": "Javi Medina en Valencia",
+   "f": "2027-01-15",
+   "l": "Repvblicca",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
+   "h": "22:00",
+   "p": "desde 30,25 €",
+   "g": [
+    39.47266,
+    -0.42673
+   ]
+  },
+  {
    "id": "candlelight-ed-sheeran-coldplay-en-valencia-2027-01-15",
    "t": "Candlelight: Ed Sheeran & Coldplay en Valencia",
    "f": "2027-01-15",
@@ -2523,9 +2543,10 @@
    "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nina-polaca-2026.jpg",
    "p": "desde 24,20 €",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "the-young-fresh-fellows-2027-01-22",
@@ -2900,9 +2921,10 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/176545/huge_avatar",
    "h": "21:30",
    "g": [
-    40.33303,
-    -3.86523
-   ]
+    40.4168,
+    -3.7038
+   ],
+   "ga": 1
   },
   {
    "id": "hal9000-sala-chango-2027-01-23",
@@ -4149,9 +4171,10 @@
    "h2": "2027-02-06",
    "p": "desde 24 €",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "candlelight-la-ley-innata-en-alicante-2027-02-05",
@@ -4256,9 +4279,10 @@
    "s": "La Ganzúa",
    "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "whitechapel-sala-lab-wagon-2027-02-05",
@@ -4938,21 +4962,6 @@
     -3.70088
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/4764068/huge_avatar"
-  },
-  {
-   "id": "siempre-heroes-en-valencia-2027-02-11",
-   "t": "Siempre Héroes en Valencia",
-   "f": "2027-02-11",
-   "l": "Auditorio Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/siempre-heroes-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/siempre-heroes-valencia-febrero-2027-d6c8424d27f7a9d995e90f458462bc71.webp",
-   "h": "21:00",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
   },
   {
    "id": "carmen-113-mananas-de-euforia-en-alicante-2027-02-12",
@@ -5870,8 +5879,8 @@
    "u": "https://www.songkick.com/es/concerts/43334235-monsters-at-tnt-blues?utm_medium=organic&utm_source=microformat",
    "s": "Songkick Alicante",
    "g": [
-    38.14745,
-    -0.89259
+    38.29577,
+    -0.62525
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/253269/huge_avatar"
   },
@@ -6219,9 +6228,10 @@
    "s": "La Ganzúa",
    "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alvaro-de-luna-2026.jpg",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "depresion-sonora-la-riviera-2027-02-26",
@@ -6400,7 +6410,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "Vb Spaces",
+   "l": "VB Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6408,9 +6418,10 @@
    "h": "19:30",
    "p": "desde 69 €",
    "g": [
-    38.29223,
-    -0.62137
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "candlelight-tributo-a-michael-jackson-en-alicante-2027-03-07",
@@ -6458,6 +6469,22 @@
    "h": "20:00"
   },
   {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
+  },
+  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6474,21 +6501,6 @@
    ]
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.37489,
-    -0.45557
-   ]
-  },
-  {
    "id": "lepoka-2027-03-13",
    "t": "Lépoka",
    "f": "2027-03-13",
@@ -6501,9 +6513,10 @@
    "h2": "2027-03-14",
    "p": "desde 21 €",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "gilipollas-por-el-mundo-en-alicante-2027-03-13",
@@ -6732,9 +6745,10 @@
    "h": "21:30",
    "p": "desde 19,80 €",
    "g": [
-    38.39475,
-    -0.5268
-   ]
+    38.3964,
+    -0.5255
+   ],
+   "ga": 1
   },
   {
    "id": "alba-reche-la-llotja-2027-04-03",
@@ -6904,9 +6918,10 @@
    "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
    "p": "desde 19,80 €",
    "g": [
-    38.39475,
-    -0.5268
-   ]
+    38.3964,
+    -0.5255
+   ],
+   "ga": 1
   },
   {
    "id": "joaquin-hernandez-en-alicante-2027-04-24",
@@ -6928,7 +6943,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
@@ -7200,9 +7215,10 @@
    "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ultraligera-2027.jpg",
    "p": "desde 38 €",
    "g": [
-    38.27379,
-    -0.7135
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "david-bisbal-2027-07-10",
@@ -7232,9 +7248,10 @@
    "h2": "2027-07-11",
    "p": "desde 52,80 €",
    "g": [
-    38.27379,
-    -0.7135
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "el-barrio-2027-07-16",

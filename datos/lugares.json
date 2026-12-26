@@ -1,10 +1,8 @@
 {
  "auditorio antonio gil|San Juan": {
-  "k": "2026-12-24",
-  "g": [
-   38.35545,
-   -0.48782
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "valencia christmas market|Valencia": {
   "k": "2026-12-24",
@@ -49,7 +47,8 @@
   ]
  },
  "localizacion secreta valencia|Valencia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "teatro corfu 7|Alicante": {
@@ -81,7 +80,8 @@
   ]
  },
  "el cafe de la opera|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.41878,
    -3.71018
@@ -95,7 +95,8 @@
   ]
  },
  "iglesia de san nicolas|Valencia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "real parroquia de los santos juanes|Valencia": {
@@ -113,7 +114,8 @@
   ]
  },
  "metro dance club|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "roig arena|Valencia": {
@@ -124,18 +126,17 @@
   ]
  },
  "teatro cervantes|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.48335,
    -3.36626
   ]
  },
  "sala marearock|Alicante": {
-  "k": "2026-12-24",
-  "g": [
-   38.37489,
-   -0.45557
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "confetti|Alicante": {
   "k": "2026-12-24",
@@ -145,7 +146,8 @@
   ]
  },
  "marearock|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "auditorio roig arena|Valencia": {
@@ -212,7 +214,8 @@
   ]
  },
  "teatro san pol|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.42395,
    -3.72698
@@ -233,11 +236,13 @@
   ]
  },
  "muelle 10 (pier 10)|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "cc las cigarreras|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.35269,
    -0.48208
@@ -265,7 +270,8 @@
   ]
  },
  "marmarela|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "teatro carolina|Valencia": {
@@ -276,7 +282,8 @@
   ]
  },
  "peor para el sol|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.41675,
    -3.71018
@@ -290,14 +297,16 @@
   ]
  },
  "sala the one|San Vicente": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.38991,
    -0.51202
   ]
  },
  "zulu|Valencia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "el volander|Valencia": {
@@ -308,36 +317,39 @@
   ]
  },
  "fundacion juan march|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.43127,
    -3.68144
   ]
  },
  "entredarts|Madrid": {
-  "k": "2026-12-24",
-  "g": [
-   40.33303,
-   -3.86523
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "auditorio bosco - ibi|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "mira teatro|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.44526,
    -3.80942
   ]
  },
  "palau de les arts reina sofia (teatre martin i soler)|Valencia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "la cuna teteria|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "restaurante torre de reixes|Alicante": {
@@ -362,7 +374,8 @@
   ]
  },
  "madrid|Madrid": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    40.41678,
    -3.70351
@@ -404,7 +417,8 @@
   ]
  },
  "baltimore live (marmarela)|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "confetti alicante|Alicante": {
@@ -422,11 +436,9 @@
   ]
  },
  "vb spaces|Alicante": {
-  "k": "2026-12-24",
-  "g": [
-   38.29223,
-   -0.62137
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "fundacion mediterraneo alicante|Alicante": {
   "k": "2026-12-24",
@@ -436,7 +448,8 @@
   ]
  },
  "auditori de la nucia|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.6188,
    -0.12394
@@ -450,7 +463,8 @@
   ]
  },
  "the one|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.38991,
    -0.51202
@@ -478,21 +492,24 @@
   ]
  },
  "la llotja|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.27024,
    -0.68591
   ]
  },
  "rockstar|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.53777,
    -0.11869
   ]
  },
  "sala stereo|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.34953,
    -0.48649
@@ -520,7 +537,8 @@
   ]
  },
  "benijofar market|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "rabasa|Alicante": {
@@ -531,26 +549,31 @@
   ]
  },
  "area 12|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "poniente live 2027|Provincia": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "plaza de toros de alicante|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.35259,
    -0.48454
   ]
  },
  "el muelle live|Alicante": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "multi espacio de san juan de alicante (junto al polideportivo)|San Juan": {
-  "k": "2026-12-24",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "polideportivo municipal|Alicante": {
@@ -575,95 +598,108 @@
   ]
  },
  "overdrive rock cafe|Provincia": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "plaza maisonnave|San Juan": {
-  "k": "2026-12-25",
-  "g": [
-   38.39616,
-   -0.43324
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "torre ansaldo. centre d'interpretacio de l'horta d'alacant i la musica.|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "nou nazareth - zona pistas deportivas|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "plaza jose carreras|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.40179,
    -0.43215
   ]
  },
  "plaza maria auxiliadora|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "jardines de pedro jose (juzgado de paz)|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "sala marmarela|Alicante": {
-  "k": "2026-12-25",
-  "g": [
-   38.37489,
-   -0.45557
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "sala confetti|Alicante": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.34669,
    -0.48592
   ]
  },
  "magma club|Alicante": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.36876,
    -0.44722
   ]
  },
  "recinto la fontana|Provincia": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "parole club|San Vicente": {
-  "k": "2026-12-25",
-  "g": [
-   38.39475,
-   -0.5268
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "sala area 12|Alicante": {
-  "k": "2026-12-25",
-  "g": [
-   38.27379,
-   -0.7135
-  ]
+  "k": "2026-12-26",
+  "v": 2,
+  "g": null
  },
  "sky festival|Provincia": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "poniente live|Provincia": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "recinto reggaeton millennial festival|San Juan": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": null
  },
  "benijofar market|Provincia": {
-  "k": "2026-12-25",
+  "k": "2026-12-26",
+  "v": 2,
   "g": [
    38.30257,
    -0.53313
+  ]
+ },
+ "tnt blues|Alicante": {
+  "k": "2026-12-26",
+  "v": 2,
+  "g": [
+   38.29577,
+   -0.62525
   ]
  }
 }
