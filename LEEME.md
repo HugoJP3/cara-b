@@ -54,7 +54,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Los grupos por significado («miran al cielo», «saben a algo») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`) |
 | Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
 | Arriésgate | Sorteo entre setenta estilos, con ventaja para los que menos tienes. El artista sale de las etiquetas de MusicBrainz y el disco, de los más oídos en ListenBrainz (`js/arriesga.js`) |
-| Precios y «¿Más o menos?» | Discogs, solo si pones tu clave personal gratuita en Discos > Gustos, copias y datos > Precios de Discogs. Se queda en tu dispositivo, no va en las copias, y los precios no se guardan |
+| Precios, «Más caros» y «¿Más o menos?» | Discogs, solo si pones tu clave personal gratuita en Discos > Gustos, copias y datos > Precios de Discogs. Se queda en tu dispositivo, no va en las copias. Se guarda qué edición es cada disco, pero no los precios |
 | Letras | LRCLIB, una base abierta y sin clave que escriben sus usuarios. Se leen al momento y no se guardan |
 | El resumen del mes | Lo que ya hay guardado en tu dispositivo: discos propuestos, votos, juegos y planes (`js/mes.js`). Sale el último día del mes y los cinco primeros del siguiente |
 | El disco de tu año | Temperatura, lluvia y sol de cada día desde 1940, de Open-Meteo (ERA5) |

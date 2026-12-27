@@ -1,22 +1,29 @@
 // Precio orientativo de un disco en Discogs. Es opcional: hace falta una clave personal gratuita, que se guarda solo en este dispositivo
-// (ni va en las copias ni sale hacia ningún otro sitio que no sea Discogs). Los precios se piden al momento y no se guardan: lo exigen sus normas.
-import {$,esc,ls,AJ,F,uno,fisico,buscable,norm,sinArt,plural,inmersivo,cierraInm,decir} from '../app.js';
+// (ni va en las copias ni sale hacia ningún otro sitio que no sea Discogs). Los precios se piden al momento y no se guardan, porque sus normas no dejan enseñar uno de hace más de seis horas. Solo se guarda qué edición es cada disco.
+import {$,esc,ls,iso,dif,hash,AJ,F,uno,fisico,buscable,norm,sinArt,plural,inmersivo,cierraInm,decir} from '../app.js';
 import {tituloLimpio} from './base.js';
 const API='https://api.discogs.com/',clave=()=>{const k=ls.get('discogs','');return typeof k==='string'&&/^[\w-]{20,100}$/.test(k)?k:''};
 export const hayClave=()=>!!clave();
 const vistos=new Map;let cola=Promise.resolve(),marcas=[];
-/* Discogs admite 60 consultas por minuto. De una en una, y parando antes de llegar. */
-const pide=(ruta,k=clave())=>{const p=cola.then(async()=>{const t=Date.now();marcas=marcas.filter(x=>t-x<6e4);if(marcas.length>=50)throw Error('429');marcas.push(t);const c=new AbortController,r=setTimeout(()=>c.abort(),12000);try{const x=await fetch(API+ruta,{headers:{Authorization:'Discogs token='+k},credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:c.signal});if(!x.ok)throw Error(x.status);return await x.json()}finally{clearTimeout(r)}});cola=p.catch(()=>{});return p};
+/* Discogs admite 60 consultas por minuto. De una en una, y parando antes de llegar. El repaso largo se queda más abajo, para que abrir un cromo no espere. */
+const pide=(ruta,k=clave(),tope=0)=>{const p=cola.then(async()=>{const t=Date.now();marcas=marcas.filter(x=>t-x<6e4);if(marcas.length>=(tope||57))throw Error(tope?'tope':'429');marcas.push(t);const c=new AbortController,r=setTimeout(()=>c.abort(),12000);try{const x=await fetch(API+ruta,{headers:{Authorization:'Discogs token='+k},credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:c.signal});if(!x.ok)throw Error(x.status);return await x.json()}finally{clearTimeout(r)}});cola=p.catch(()=>{});return p};
 const FMT={V:'Vinyl',CD:'CD',V7:'7"'};
 export const conPrecio=d=>d&&(fisico(d)||d.f==='V7')&&FMT[d.f]&&buscable(d)&&!F(d,'g')&&!F(d,'X')&&!/^Sin título/.test(d.t);
 const mirar=d=>'https://www.discogs.com/search/?'+new URLSearchParams({q:(d.a==='Varios'?'':d.a+' ')+tituloLimpio(d.t),type:'release'});
 function valen(j,d){const t=norm(tituloLimpio(d.t)),a=sinArt(d.a),va=d.a==='Varios';return(Array.isArray(j?.results)?j.results:[]).map(r=>{const T=String(r.title||''),i=T.indexOf(' - '),ra=sinArt(T.slice(0,Math.max(0,i)).replace(/\s*\(\d+\)|\*/g,'')),rt=norm(tituloLimpio(T.slice(i<0?0:i+3))),f=(r.format||[]).map(String);
   if(!Number.isInteger(r.id)||f.some(x=>/unofficial|test pressing/i.test(x)))return null;if(!va&&!(ra.includes(a)||ra.length>2&&a.includes(ra)))return null;if(!(rt===t||rt.startsWith(t)||t.length>4&&rt.includes(t)))return null;
   if(d.f==='V'&&f.includes('7"')&&!f.includes('LP'))return null;return{id:r.id,p:String(r.country||''),y:parseInt(r.year)||0,s:(rt===t?1000:0)+(d.y&&parseInt(r.year)===d.y?300:0)+Math.min(200,+r.community?.have||0)}}).filter(Boolean).sort((x,y)=>y.s-x.s)}
-export async function precio(d){const k=String(d.id),v=vistos.get(k);if(v&&Date.now()-v.k<5*36e5)return v.r;
- const busca=async p=>valen(await pide('database/search?'+new URLSearchParams({type:'release',...(d.a==='Varios'?{}:{artist:d.a}),release_title:tituloLimpio(d.t),format:FMT[d.f],per_page:'25',...p})),d),mira=async L=>{for(const x of L.slice(0,2)){const s=await pide(`marketplace/stats/${x.id}?curr_abbr=EUR`),v=+s?.lowest_price?.value;if(v>0)return{...x,v,m:/^[A-Z]{3}$/.test(s.lowest_price.currency)?s.lowest_price.currency:'EUR',n:+s.num_for_sale||0}}return null};
+/* Qué edición es cada disco no cambia, así que eso sí se guarda: [id, país, año, firma]. Con id 0, no estaba en Discogs, y se vuelve a buscar al mes. */
+let ED=null;const eds=()=>{if(!ED){const e=ls.get('ediciones',{});ED=e&&typeof e==='object'&&!Array.isArray(e)?e:{}}return ED},firma=d=>hash(d.f+norm(d.a+' '+d.t)+(d.y||''));
+export const edicion=d=>{const e=eds()[d.id];return Array.isArray(e)&&e[3]===firma(d)&&Number.isInteger(e[0])&&(e[0]>0||dif(e[1])>-30)?e:null};
+let apunta=0;const guardaEd=(d,r)=>{eds()[d.id]=r?[r.id,r.p,r.y,firma(d)]:[0,iso(),0,firma(d)];apunta||=setTimeout(()=>{apunta=0;ls.set('ediciones',ED)},1500)};
+export const sabe=d=>{const v=vistos.get(String(d.id));return v&&Date.now()-v.k<5*36e5?v:null};
+export async function precio(d,tope=0){const k=String(d.id),v=sabe(d);if(v)return v.r;const pon=r=>{vistos.set(k,{k:Date.now(),r});return r},mio=clave(),pregunta=r=>pide(r,mio,tope);
+ const e=edicion(d);if(e&&!e[0])return pon(null);
+ const busca=async p=>valen(await pregunta('database/search?'+new URLSearchParams({type:'release',...(d.a==='Varios'?{}:{artist:d.a}),release_title:tituloLimpio(d.t),format:FMT[d.f],per_page:'25',...p})),d),mira=async L=>{for(const x of L.slice(0,2)){const s=await pregunta(`marketplace/stats/${x.id}?curr_abbr=EUR`),v=+s?.lowest_price?.value;if(v>0)return{...x,v,m:/^[A-Z]{3}$/.test(s.lowest_price.currency)?s.lowest_price.currency:'EUR',n:+s.num_for_sale||0}}return null};
+ if(e){const r=await mira([{id:e[0],p:String(e[1]),y:+e[2]||0}]);if(r)return pon(r)}
  /* Primero la edición española, que es la más probable en casa; si no hay ninguna a la venta, la más común. */
- const es=await busca({country:'Spain'});let r=await mira(es),hay=es[0];if(!r){const m=(await busca({})).filter(x=>x.p!=='Spain');r=await mira(m);hay??=m[0]}r??=hay?{...hay,v:0}:null;vistos.set(k,{k:Date.now(),r});if(vistos.size>60)vistos.delete(vistos.keys().next().value);return r}
+ const es=await busca({country:'Spain'});let r=await mira(es),hay=es[0];if(!r){const m=(await busca({})).filter(x=>x.p!=='Spain');r=await mira(m);hay??=m[0]}r??=hay?{...hay,v:0}:null;guardaEd(d,r);return pon(r)}
 export const euros=(v,m)=>new Intl.NumberFormat('es-ES',{style:'currency',currency:m,maximumFractionDigits:v<10?2:0,minimumFractionDigits:v<10?2:0}).format(v);
 const pais=p=>p==='Spain'?'Edición española':p?'Edición de '+({UK:'Reino Unido',US:'Estados Unidos',Germany:'Alemania',France:'Francia',Italy:'Italia',Netherlands:'Países Bajos',Portugal:'Portugal',Japan:'Japón',Europe:'Europa'}[p]||p):'Edición sin país';
 const ojo=d=>F(d,'s')?' Ojo: a la tuya le falta el disco.':/[dDm]/.test(d.e||'')?' La tuya está tocada, así que valdrá menos.':'';

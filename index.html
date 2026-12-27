@@ -73,22 +73,23 @@
 
 <section id="v-discos" class="ancho" hidden>
 <div class="titular"><h1>Tus discos</h1><button id="b-add" class="main" type="button">Añadir</button><p class="s" id="d-cuenta"></p></div>
-<div class="chips subs" id="c-sub"><button type="button" data-sub="todos">Todos</button><button type="button" data-sub="cromos">Cromos</button><button type="button" data-sub="baldas">Estanterías</button><button type="button" data-sub="digital">Disco duro</button><button type="button" data-sub="faltan">Te faltan</button></div>
+<div class="chips subs" id="c-sub"><button type="button" data-sub="todos">Todos</button><button type="button" data-sub="cromos">Cromos</button><button type="button" data-sub="baldas">Estanterías</button><button type="button" data-sub="digital">Disco duro</button><button type="button" data-sub="faltan">Te faltan</button><button type="button" data-sub="caros">Más caros</button></div>
 <div id="s-todos">
 <div class="busca"><input id="q-disco" type="search" placeholder="Artista o disco" aria-label="Buscar en tus discos"><button id="b-cam" type="button"><svg><use href="#i-cod"/></svg>¿Lo tengo?</button></div><button type="button" class="b-let" data-letras="busca"><svg><use href="#i-letra"/></svg>Buscar una letra</button>
-<div class="filtros"><select id="s-gen" aria-label="Género"></select><select id="s-est" aria-label="Mostrar"><option value="">Todos los discos</option><option value="fav">Mis favoritos</option><option value="si">Marcados con «Más así»</option><option value="V">Vinilos</option><option value="CD">CD</option><option value="mio">Añadidos por mí</option><option value="d">Dañados</option><option value="q">Por identificar</option></select></div>
+<div class="filtros"><select id="s-gen" aria-label="Género"></select><select id="s-est" aria-label="Mostrar"><option value="">Todos los discos</option><option value="fav">Mis favoritos</option><option value="si">Marcados con «Más así»</option><option value="V">Vinilos</option><option value="CD">CD</option><option value="mio">Añadidos por mí</option><option value="d">Dañados</option><option value="q">Por identificar</option><option value="caro">Los más caros</option></select></div>
 <p class="s" id="d-n" aria-live="polite"></p>
 <div id="l-discos" class="muro"></div><button id="b-mas" type="button">Ver más</button>
 </div>
 <div id="s-cromos"></div>
 <div id="s-digital"></div>
+<div id="s-caros"></div>
 <div id="s-baldas"><p class="s" id="es-n"></p><div id="estante"></div></div>
 <div id="s-faltan"><p class="s" id="huecos">Los discos más escuchados de tus artistas que no están en tu lista. Cambia cada pocos días.</p><div id="l-huecos" class="muro"></div></div>
 <details class="bloque"><summary>Gustos, copias y datos</summary><p id="cop-n"></p><div class="row"><button id="b-gustos" type="button">Mis gustos</button><button type="button" data-precios="">Precios de Discogs</button><button type="button" data-mes="hoy">Resumen del mes</button><button id="b-copia" type="button">Llevar mis datos</button><button id="b-trae" type="button">Traer mis datos</button><button id="b-avisa" type="button" hidden></button><button id="b-tope" type="button" hidden></button></div><p class="s" id="d-mb"></p></details>
 </section>
 
 <section id="v-planes" class="ancho" hidden>
-<div class="titular"><h1>Planes</h1><div class="segmento" id="c-modo"><button type="button" data-modo="lista">Lista</button><button type="button" data-modo="mapa">Mapa</button></div></div><div class="chips" id="c-cuando" role="group" aria-label="Cuándo"></div><div class="chips" id="c-planes" role="group" aria-label="Filtrar planes"></div><div id="pl-mapa" hidden><div class="mapa"><canvas id="mapa" aria-label="Mapa de planes"></canvas><div class="m-bt"><button type="button" class="ico" id="m-mas" aria-label="Acercar"><svg><use href="#i-masz"/></svg></button><button type="button" class="ico" id="m-men" aria-label="Alejar"><svg><use href="#i-menosz"/></svg></button><button type="button" class="ico" id="m-casa" aria-label="Ir a San Juan"><svg><use href="#i-casa"/></svg></button></div><span class="m-at">© OpenStreetMap, OpenMapTiles, OpenFreeMap</span></div><p class="s" id="m-pie"></p><p class="s" id="m-n"></p><div id="m-s"></div></div><div id="l-planes"></div><p class="s bloque" id="pl-act"></p>
+<div class="segmento par" role="group" aria-label="Qué mirar"></div><div class="titular"><h1>Planes</h1><div class="segmento" id="c-modo"><button type="button" data-modo="lista">Lista</button><button type="button" data-modo="mapa">Mapa</button></div></div><div class="chips" id="c-cuando" role="group" aria-label="Cuándo"></div><div class="chips" id="c-planes" role="group" aria-label="Filtrar planes"></div><div id="pl-mapa" hidden><div class="mapa"><canvas id="mapa" aria-label="Mapa de planes"></canvas><div class="m-bt"><button type="button" class="ico" id="m-mas" aria-label="Acercar"><svg><use href="#i-masz"/></svg></button><button type="button" class="ico" id="m-men" aria-label="Alejar"><svg><use href="#i-menosz"/></svg></button><button type="button" class="ico" id="m-casa" aria-label="Ir a San Juan"><svg><use href="#i-casa"/></svg></button></div><span class="m-at">© OpenStreetMap, OpenMapTiles, OpenFreeMap</span></div><p class="s" id="m-pie"></p><p class="s" id="m-n"></p><div id="m-s"></div></div><div id="l-planes"></div><p class="s bloque" id="pl-act"></p>
 </section>
 
 <section id="v-reto" class="ancho" hidden>
@@ -103,7 +104,7 @@
 </section>
 
 <section id="v-prac" class="ancho" hidden>
-<h1>Radar de prácticas</h1><p class="s" id="pr-act"></p><div id="l-prac"></div>
+<div class="segmento par" role="group" aria-label="Qué mirar"></div><h1>Prácticas</h1><p class="s" id="pr-act"></p><div id="l-prac"></div>
 <div class="bloque" id="ferias" hidden><h2>Ferias y eventos de empleo</h2><div id="l-ferias"></div></div>
 <details class="bloque"><summary>Mirar a mano en otras webs</summary><div id="l-fuentes"></div></details>
 <details><summary>Estado de las fuentes</summary><p class="s">Si una web cambia o se cae, aquí se ve cuál. El resto sigue funcionando.</p><div id="l-estado" class="dos"></div></details>
