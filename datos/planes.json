@@ -1,5 +1,5 @@
 {
- "act": "2026-12-27T17:25",
+ "act": "2026-12-27T19:36",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -4676,22 +4676,6 @@
    "ga": 1
   },
   {
-   "id": "candlelight-canciones-de-amor-de-disney-en-valencia-2027-02-11",
-   "t": "Candlelight: Canciones de Amor de Disney en Valencia",
-   "f": "2027-02-11",
-   "l": "Ateneo Mercantil de Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-canciones-de-amor-de-disney-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-canciones-de-amor-de-disney-valencia-febrero-202-07a039e0327d683471a7edbf594620c6.webp",
-   "h": "19:00",
-   "p": "desde 23 €",
-   "g": [
-    39.47084,
-    -0.37601
-   ]
-  },
-  {
    "id": "parquesvr-2027-02-11",
    "t": "Parquesvr",
    "f": "2027-02-11",
@@ -4705,6 +4689,22 @@
    "g": [
     39.45892,
     -0.38349
+   ]
+  },
+  {
+   "id": "candlelight-canciones-de-amor-de-disney-en-valencia-2027-02-11",
+   "t": "Candlelight: Canciones de Amor de Disney en Valencia",
+   "f": "2027-02-11",
+   "l": "Ateneo Mercantil de Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-canciones-de-amor-de-disney-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-canciones-de-amor-de-disney-valencia-febrero-202-07a039e0327d683471a7edbf594620c6.webp",
+   "h": "19:00",
+   "p": "desde 23 €",
+   "g": [
+    39.47084,
+    -0.37601
    ]
   },
   {

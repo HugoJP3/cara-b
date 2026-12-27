@@ -1,19 +1,26 @@
 {
- "act": "2026-12-27T17:25",
+ "act": "2026-12-27T19:36",
  "fuentes": {
-  "El Mundo": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 28,
-   "bien": "2026-12-27",
-   "u": "https://www.elmundo.es/"
-  },
   "La Vanguardia": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-27",
    "u": "https://www.lavanguardia.com/"
+  },
+  "El Mundo": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 27,
+   "bien": "2026-12-27",
+   "u": "https://www.elmundo.es/"
+  },
+  "El País": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-27",
+   "u": "https://elpais.com/"
   },
   "El Español": {
    "grupo": "noticias",
@@ -29,26 +36,19 @@
    "bien": "2026-12-27",
    "u": "https://www.eleconomista.es/"
   },
-  "elDiario.es": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-27",
-   "u": "https://www.eldiario.es/"
-  },
-  "El País": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-27",
-   "u": "https://elpais.com/"
-  },
   "Cinco Días": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-27",
    "u": "https://cincodias.elpais.com/"
+  },
+  "elDiario.es": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-27",
+   "u": "https://www.eldiario.es/"
   },
   "Good News Network (en inglés)": {
    "grupo": "buenas",
@@ -64,19 +64,19 @@
    "bien": "2026-12-27",
    "u": "https://elpais.com/ciencia/"
   },
-  "Unidad de Prácticas de la UA": {
-   "grupo": "practicas",
-   "ok": true,
-   "n": 2,
-   "bien": "2026-12-27",
-   "u": "https://sa.ua.es/es/practicas-empresa/"
-  },
   "Convocatorias de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 0,
    "bien": "2026-12-27",
    "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  },
+  "Unidad de Prácticas de la UA": {
+   "grupo": "practicas",
+   "ok": true,
+   "n": 2,
+   "bien": "2026-12-27",
+   "u": "https://sa.ua.es/es/practicas-empresa/"
   },
   "GIPE": {
    "grupo": "practicas",
@@ -101,10 +101,18 @@
   },
   "El Muelle Live": {
    "grupo": "planes",
-   "ok": true,
-   "n": 7,
+   "ok": false,
+   "n": 0,
    "bien": "2026-12-27",
-   "u": "https://www.elmuellelive.com/agenda/"
+   "u": "https://www.elmuellelive.com/agenda/",
+   "error": "ValueError: sin tarjetas legibles; puede haber cambiado la página"
+  },
+  "Venta Oficial": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 89,
+   "bien": "2026-12-27",
+   "u": "https://ventaoficial.es/conciertos/alicante/"
   },
   "Songkick Alicante": {
    "grupo": "planes",
@@ -113,26 +121,12 @@
    "bien": "2026-12-27",
    "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
   },
-  "La Ganzúa": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 42,
-   "bien": "2026-12-27",
-   "u": "https://www.laganzua.net/conciertos/alicante"
-  },
   "Agenda de Alicante": {
    "grupo": "planes",
    "ok": true,
    "n": 17,
    "bien": "2026-12-27",
    "u": "https://www.alicante.es/es/agenda"
-  },
-  "Venta Oficial": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 89,
-   "bien": "2026-12-27",
-   "u": "https://ventaoficial.es/conciertos/alicante/"
   },
   "Venta Oficial Valencia": {
    "grupo": "planes",
@@ -147,6 +141,14 @@
    "n": 267,
    "bien": "2026-12-27",
    "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
+  },
+  "La Ganzúa": {
+   "grupo": "planes",
+   "ok": false,
+   "n": 0,
+   "bien": "2026-12-27",
+   "u": "https://www.laganzua.net/conciertos/alicante",
+   "error": "URLError: <urlopen error timed out>"
   }
  },
  "faltan": 0
