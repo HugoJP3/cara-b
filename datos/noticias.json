@@ -1,5 +1,5 @@
 {
- "act": "2026-12-27T10:39",
+ "act": "2026-12-27T12:09",
  "titulares": [
   {
    "medios": [
@@ -55,22 +55,6 @@
    "medios": [
     {
      "m": "El País",
-     "t": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-     "u": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/G55MEDAKHBG77IOPFA4BS6DNB4.jpg?auth=0e0b5b902d8a9ab4e4ebe74aea9692f1194db69e02fa35142987e92b61587f03"
-    },
-    {
-     "m": "elDiario.es",
-     "t": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-     "u": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
-     "i": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
      "t": "España ya no vende casas solo a jubilados británicos o alemanes",
      "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
      "i": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
@@ -80,6 +64,22 @@
      "t": "España ya no vende casas solo a jubilados británicos o alemanes",
      "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
      "i": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+     "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+     "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
     }
    ]
   }
@@ -129,10 +129,10 @@
     "i": "https://imagenes.elpais.com/resizer/v2/HPQ4ZWHEH5CBFEEHEBT6IGZYLY.jpg?auth=ec7072bbf3a620c92721bff1dd5b1500ba4dbae67d794dc84f75e581647dd3ec"
    },
    {
-    "t": "Instrucciones para una nueva etapa",
-    "u": "https://elpais.com/opinion/2026-12-27/instrucciones-para-una-nueva-etapa.html",
-    "x": "Convendrá no confundir los asuntos sobre los que el poder nos invita a discutir con aquellos sobre los que decide con ese lenguaje de cartón piedra que presenta como el nuevo sentido común",
-    "i": "https://imagenes.elpais.com/resizer/v2/JMNZPG5NUJBVRJADQEUUTSRF54.jpg?auth=c58c547e05739925316663698769ec1a82e58ab2dde6e3cc05bc1fa5d8fbbe47"
+    "t": "Habla aparato, habla",
+    "u": "https://elpais.com/ideas/2026-12-27/habla-aparato-habla.html",
+    "x": "No habrá mirlo blanco para liderar el PSOE sin movimientos de los cuadros socialistas",
+    "i": "https://imagenes.elpais.com/resizer/v2/X6KPPB6VKVBZVETGBFOODYK3QU.jpg?auth=66af725e9eb0ed9d9990150a064126e0e1032812fed9d7f9cd7b649c64e06039"
    },
    {
     "t": "El pinganillo de Cervantes",
@@ -291,7 +291,7 @@
    {
     "t": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
     "u": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-    "x": "\"A todas las personas presentes en el edificio marcado en rojo en el mapa adjunto y en los edificios adyacentes: se encuentran cerca de instalaciones de Hizbulá, que las FDI atacarán próximamente\", de",
+    "x": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\", y que seguirá \"actuando a través de los canales diplomáticos e internacionales, en coord",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983573431221_150x0.jpg"
    },
    {
@@ -357,16 +357,16 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b303a108b96a.jpeg"
    },
    {
-    "t": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
-    "u": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
-    "x": "El president de la Generalitat envía un mensaje de optimismo y defiende la “prosperidad compartida”",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
     "t": "Albiol: “La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
     "u": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
     "x": "“Feijóo propondrá a Illa una reunión, si va como president y no como dirigente de Sánchez podrán entenderse en muchas cosas”, señala el alcalde de Badalona y diputado del PP en el Congreso.",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+   },
+   {
+    "t": "Fray Octavi Vilà: “Hay que regresar a un amplio consenso sobre puntos sociales básicos”",
+    "u": "https://www.lavanguardia.com/vida/20261227/11717252/fray-octavi-vila-hay-regresar-amplio-consenso-sobre-puntos-sociales-basicos.html",
+    "x": "“La Iglesia pide calma, a la sociedad y a ella misma”, dice el nuevo arzobispo de Barcelona",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b3001f6d10e5.jpeg"
    },
    {
     "t": "La fuerza del antisanchismo",
@@ -401,13 +401,19 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432778.jpg?p=w:150/h:110&h=zKYvEKqp"
    },
    {
+    "t": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
+    "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+    "x": "El líder del PP señala que \"es compatible la discrepancia ideológica con el respeto\" al jefe del Estado. Bildu, ERC, BNG, Junts y Adelante Andalucía han anunciado que no participarán en la ronda de co",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432846.jpg?p=w:150/h:110&h=EIxJdxOV"
+   },
+   {
     "t": "Adelante Andalucía debutará en el Congreso boicoteando las consultas del Rey como un partido separatista más",
     "u": "https://www.elespanol.com/espana/politica/20261227/adelante-andalucia-debutara-congreso-boicoteando-consultas-rey-partido-separatista/1003744507892_0.html",
     "x": "Los cuatro diputados de AA posaron el miércoles junto a una bandera independentista de Andalucía tras tomar posesión de su escaño. Reivindican la \"lucha por la liberación nacional de Andalucía\", para ",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432747.jpg?p=w:150/h:110&h=LClDzuv_"
    },
    {
-    "t": "Naciones por la Soberanía: EH Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
+    "t": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
     "u": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
     "x": "El grupo estará integrado por 12 senadores y senadoras y será el tercero con mayor representación de la Cámara Alta. Más información: El BNG se une a Adelante Andalucía en el Congreso y forma grupo pa",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432831.jpg?p=w:150/h:110&h=2ad1yBeE"
@@ -431,6 +437,12 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432783.jpg?p=w:150/h:110&h=KkoMJ6uO"
    },
    {
+    "t": "ADT detecta una brecha de seguridad a través de un proveedor externo que pone en riesgo los datos de sus usuarios",
+    "u": "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html",
+    "x": "La compañía ha sufrido un acceso no autorizado a datos de sus usuarios, como el nombre y los apellidos o la palabra clave y contraclave de seguridad. Más información: Renfe alerta de un nuevo ciberata",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432838.jpg?p=w:150/h:110&h=KurDJNN_"
+   },
+   {
     "t": "Feijóo heredará una creciente crisis migratoria en Canarias, que cierra 2026 con el doble de irregulares que el año anterior",
     "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
     "x": "Crece un 83,8% el número de personas, pero sólo han llegado un 33% más de embarcaciones: los cayucos viajan más llenos y la travesía es más mortal. Más información: Clavijo ofrece \"lealtad\" al nuevo G",
@@ -441,20 +453,34 @@
     "u": "https://www.elespanol.com/espana/20261227/frente-amplio-marca-perfil-propio-cruzada-tecnoligarcas-objetivo-sentarlos-banquillo/1003744504541_0.html",
     "x": "Emilio Delgado pide \"límites a una IA que pone en peligro a la humanidad\" y acusa a sus \"dueños\" de ser \"los más ricos y de los que menos impuestos pagan\". Más información: El PSOE tacha de \"ultradere",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432337.jpg?p=w:150/h:110&h=xcO8jNGg"
-   },
-   {
-    "t": "De la rebelión contra el ICE en Mineápolis a la acampada de Madrid: el año en el que el malestar global tomó las calles",
-    "u": "https://www.elespanol.com/mundo/20261227/rebelion-ice-mineapolis-acampada-madrid-ano-malestar-global-tomo-calles/1003744488807_0.html",
-    "x": "Las causas de los estallidos sociales difieren, pero el malestar de fondo se parece mucho sea cual sea el continente. Más información: El otoño del malestar en Europa: de la violencia en Francia, Ital"
-   },
-   {
-    "t": "Cazas polacos interceptan un avión militar de Rusia en aguas internacionales del Báltico: \"Los rusos vuelven a provocar\"",
-    "u": "https://www.elespanol.com/mundo/europa/20261226/cazas-polacos-interceptan-avion-militar-rusia-aguas-internacionales-baltico-rusos-vuelven-provocar/1003744507931_0.html",
-    "x": "El avión volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, pero obligó a intervenir a su fuerza aérea. Más información: Un \"ataque no deliberado\" pero rum",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432772.jpg?p=w:150/h:110&h=7e7g-S9E"
    }
   ],
   "elEconomista.es": [
+   {
+    "t": "Ernesto de Hannover, visita rutinaria al hospital y su gran incógnita para 2027",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2ZTbmNHM3RVeHQ0UHAxVmQwZHJoWGxCdzZ6X3JOQWlyTEZHLXRxS2VOclhZRDlzSnFmdmx1WXZ0V0tuLTFQV1Z5TkR4N1RTZnhkU0tIYlNFNFFFNnVCeVBWdkRRQk5sSzlCT0lFQnVrSkJxR1o4ZDljdE5fMTE1WlhjdmhSdE54SzNOOV9yZkhpemw2YlBPS2NWQ0hVVlgwdmx1ZUJmRy04aGJ3TTZaWVkxMDBaSVNWenR2Z3VpdXc1S3hPS3Z5ekI3ZXBiOTBBUlhla3o1elNmdVRQYVQ3V0FUUGJOUmZaRHfSAdQBQVVfeXFMTzRzNEp5SndPT244VjFjekVsNjF6Uk5JWl9WdmNITUd4Vk04bUMwVXNmOGI3WTh6WmxoTHNrUmpNZFcxNEgxSWlZdWlTTTJaZjk5bW8xY1FLSmQyc0NMdUFUbjFQNXlSR0lsUFBzSFd2b0d1anZsQ0tlaDZIQXFqcDJNSnhGZlpVa3NtdUdHZWZrR2pmYnlieDdWTnFRM29uQXhHSWg0MHRQeF9kYXMtQjNuenJDa0dPZXEwVVN0UTF3LVlabVhzbjU5RlZyeDMxUTlIWWw?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Quién es Florence Eshalomi, la mujer en la que confía Andy Burnham: \"Fui una niña sin hogar y ahora soy la ministra de Sinhogarismo\"",
+    "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxONmV3U0RyTEN4ZWJ5dXRITC0za0FobjFlU0JTb1Q3ZEhJaEFRR2xKaGNseDhhYXJ2c25fNlU0dDE5T0hZaFd5eDg1a2dNNUpnRHVrdmNSS2I3VlZrSzQ2Uk15SkxjVnZhbkp3aUtjLXhtUWdmNWFKLWVrbjA5d3FpbmhQNXFlV2w2S3BTSjJLZnpCLTRqX3F2WlNBSWViTjROSmFQZzVhaE9jcS0wZVUzSExjTUExUU93Q1BoVFgxdzFIcDdMRUo4MEk1LVdpUnlUTlZvdU53Y3dLR1ZLMndPZExyM1pJeTc4bG1qMzY0WnU3QWpwd1hZcERtYWpqUWdpWGlKcEtoSkRjU3VGRmo3LU9meld2NTZGZURkMWFtV0FGM0ttR1Z3ZUd0RXbSAZcCQVVfeXFMTjVRVi1hVHZIM21USFZ4Vlp0LWJhS1BtTVBPbGI2bkJmSGJTWnpRNXFXZUNlUVNWN1NuWHB5dzJZQm90T0ljRDE2blFwclVUUHl4akR4MW1UVk16Ym5MTU5mX1BZaE5adzd5ckdqN2xnSjB5cGYtTDF4UUJnSkFMdHVqSUxMaVNpdVZaMVpLcWhLQk93NDVfVEpEYjkzVkd0MlplUjllYjJhYk9iMzF4eG9EVmNKNF9xR0JSMmpGT1JwRDZKNDhuLXFKN0JzcnB1dW1xbTM3TmowNXN0OGNnNFgwWm5KdUZqdHBBcjJBREN1aEtUUnJ6TmZRYjBrRG1WeW5VWi1GcHFYb3gwMnZlZ0UwRXpYMXZN?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Kate Middleton y el gesto con la hijastra de Peter Phillips que desata las teorías que se han hecho virales",
+    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbHAxekFNdHBfX1dtMS1ZRkRpVUdYRjFtR0VHVzFQXzF6bVNEem9yakxQeE1iVWpoQ0N5cHVOYWpSdE5ZM3JhTEpya25mTWZrUFRpWGpQSk4tdzEzNVdEYUFMWUhnQTVFak9NUFBGMlNrRW4weTJmTUNLQWV1WkRkUjN1U20wMV9XSWt4Z1pYNWw1YndvX242OHZXUENiTEpOWkJtUlJMN1J1dS0yY2N2QVRSVG1PQ25mZFdvOFBsVWVfOTJRWFlKdDc3dXljSG9KNm16UnVnRHgxMTNQTWtvZF9mcUt2aTVDaVF4M0c3M2FXN3o4R1kwanAtdVBTMk1yWkEzVl9iZE43S2k2cDMzVHEyempNY2M?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Los expertos médicos coinciden: el color natural de tu pelo alerta del riesgo de sufrir cáncer o párkinson",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5",
+    "x": ""
+   },
+   {
+    "t": "España sigue en el 'top ten' de países de la UE con más energía renovable",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSU12Y1lTazNFMS1GODZKOUhxMURmQlFKeGhmU3Z5WGRIN0xIRjY0czFMTHpLcjNJUk94Rm9odGdyUEtNQnlCX0E0QldRZ3QwWXczXzVfOGtXd0prOXZzRlh2cmJCbUszSnpEN2M5aUJYTE1LUjlwUkhWU2wtcTBoRnFEbFNjT0FJbzlxOGV0TTJQV0JCNmp0bUtfR000QWk5ODU3THcxa0NXek5yVFhqM0pRbXpkS29lTEdSazROVVlpckZQOVFGRlJZYURmYlBSbkHSAbwBQVVfeXFMTjQ4YVBYS0Y3UGkyVlRxbEduY010WmRIWmt4NDdQN0otdTB2djVFdklMZHRIdm5OTEx5eTBzbHB4aF94UENHR0x2OFJpd0JKd0xWQ2wteUkyZE1ieUV0UDZISHBLbmttdDFWblJyTTRRY255emh6NkpTbWQ4LU9ya3pFN3lRQ1ZNWVl5TnhBNTFNTDlUVE9RNGtwSlhaQkJnbmpTTi1manJGOGJPZGMxUGRoNFh6Z25CU2hVN0o?oc=5",
+    "x": ""
+   },
    {
     "t": "Los expertos en cocina coinciden: el truco definitivo para quitar la acidez a las fresas no lleva azúcar, sino sal",
     "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMmdRRU5CQW43cExDYzF2RWtYenF4dU9nMjdHUkEzX3ZsQnFPalkzTEJ1b2V1ZnpCYXdTbmhEdXgtSHY3WEhWSnVZSkl3YXVXOEtkY3RaNkc3eUJvUG5DTnl3QVl6UzNST1lmaHVvTThIZjRmVWt6X094a2VjTGh0c2tUQTFHdnhSaF9iUnF1QUtoYVJ6MVpxbzBFSTFOa1JSaGo4Y0s3bzYyMHpkajd6dFlwbDdRMVBtU3lwMVJjT0lCNFNseTJwcjlzd19iV1prVDQ2M2VsYzBORlVNM1dfWEdnM2p1QUFtY3Bqa3YtZS1LLTgxVkg2Y1B5S0FJdjUtWXNxU3lJUzBMSVlhVW5iZmNDNXhic1M3Q3BMcnpUSDXSAYsCQVVfeXFMT1dLc3BtR1R4aE5yLVBtandGRXdUX2lJSXpxQkxURmMxaEhrNl9PcHZlTDYwWWtVNVVESXlBSGxFOVV0U2swOVY1OHRZdVNtWV9TWHdaWkxxZTJVWkw3YVdiNzBTRDRHWV9PR1o1eHRwenc4VFpSWmI3TWxTQWI4WkF4LUg0ZU5VSDdBOVRid2R6RUpHVXdHU1VpeDVENXBETXYxc2NYb29CV0RoZnNSQzFETHNOVF93WkhsVXRZSTdheUVjR1VnVDBCejRyV1RCcDN1NENaWWNBd3lSMVZHekRlZmNzejlwOUN5M1QtRndCenh2emZpdmJ0TEFQaDljdTBhei1JWExWaHhV?oc=5",
@@ -462,7 +488,7 @@
    },
    {
     "t": "España apunta a un nuevo récord de cruceristas",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXY0WHQwSkdXWGtSWndKLVJKUVVLdkxwVEhkcDlhT1c4emwxbGRJUklXenNPY2tMWGhsd0pRWUZjdDlGV2xSRkcwbWd0ckFEMGtZYnNoOVRBQXoxbGJuNnh5X2w1MzdobzBnLU4yYWZ6S00wWG5GZzctcWtuQ1k0bGZvRlpqNVFTZmhqdUhKdVZ2SVJSSTlDTV9PeS16ODlXNVFRcFhUVjk0TXB2WkMxVFBYaUk3RTZ5dEp6X001WHjSAasBQVVfeXFMTWtoVHVuOWdfRDFWZUdBd2ZXUU1MMklLc01SbnJiVWNjNzNjc0NXd1B3NVNRbG9xbkdEN3FiaEFscUY3TEVucnVqaEl3OGk0VHdDRTVQcW5qaXRmSk5XU1BqTUl3ek16cWE3MURPM2JGVFhZVGduM2tBMUNpNmdza3hKWjdndmxlSTJ3elRFemtIZ2xzTl9wbFBNcnJ2UkxnUy00Umk5WlRzUXQw?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXY0WHQwSkdXWGtSWndKLVJKUVVLdkxwVEhkcDlhT1c4emwxbGRJUklXenNPY2tMWGhsd0pRWUZjdDlGV2xSRkcwbWd0ckFEMGtZYnNoOVRBQXoxbGJuNnh5X2w1MzdobzBnLU4yYWZ6S00wWG5GZzctcWtuQ1k0bGZvRlpqNVFTZmhqdUhKdVZ2SVJSSTlDTV9PeS16ODlXNVFRcFhUVjk0TXB2WkMxVFBYaUk3RTZ5dEp6X001WHg?oc=5",
     "x": ""
    },
    {
@@ -489,31 +515,6 @@
     "t": "AIC licita las obras del laboratorio de investigación de sistemas energéticos para vehículos eléctricos",
     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOHJXbDJ5UllRSWpZXzZGVzdkOUhRdnc3Q1FNWWtwQzJSNkUtc2R4NFZPcnY5UmpST3pzSG9mZEFWdEVGTjFHclljaWdId0ZyTDVLSldlbzhISDdFUmVkY2xlLUx2R3M0Ty1sUFE1UDFvQkgxTS0yS19NNEM5OGhJc21SLXI2WUFTNzJqcF80bHdRUC0zX1lDcWxuSDhUbWx1ZHNRSTJ5Wm1UREswdWxWemR4MDliQ1BpaEZWM0Y3c0hGY3VTVTUtZU5yNEllZ2VYSFVtRVBQYTE1V19oQ2VrWlF6bS1WekdpR2FYbkRxaFVPMTRSUWFoaHkySGlDdDTSAeoBQVVfeXFMT0tGMmxVdU50Z1VXNS14cHk4MWI0T0VVaElLZ1BScUtaTU1DZDg5SVdVeGx0b09yTzBZYm5rLTFLcGRqaUZnZUFZQkdyZl80SGhrZW82ZFN1S09fc0x2Nk1UQms5ODlub1ptRkxEeTZSQmYwVTJOTFc4aThSaTQyd2xLWDJMYTRWRFdKMTQybGhycmpDYXowZHdNOW91QjdUY0k4S0xFMVFmWExheV9KS2hMdGx5bG1UaWZ3MUtFc0QwRGZodVdUNS1sZURPYnBEbzNkWF8yd1ZTVVlQbExGTV8weUREZ3UzZWFR?oc=5",
     "x": ""
-   },
-   {
-    "t": "De reina de las Campanadas a la incertidumbre: Anne Igartiburu no tiene grandes encargos en RTVE y está pendiente de los cambios que vienen",
-    "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOQ3VtZkQ4RFl6TE1teDUtck14VGo5Tl9kNktyT0x2MFZYZG9xTHpMSkhfVkpQdlFrVFhCTUU2XzBSazJyakhXOFRvRFEzTURyckNlWmgwSW1walZ2RlRkMzA0c3pqVjZ1LWJXVTFEWUp3OWY1eDVhbm9RcElKM3BweEpBV0pvbU0zaWRoTFo3TDVVWjV1c0FqdXVxOFk4VENPVlNWX3liSnR5Y1Y4TlVmZHZfemRrd2FaZEgwYTZuSlQyOU9weG44OWkxeWs3cHRLeWtxdGhWbUFteEZqNlhYRzZwYWZJc2cwSkk3dm1KaXNlVXo3RWduWmVsNklLUjJGWnN1OW1yS3NPQ2QtR1dLbks1MWNIY3pCeG1fTUNMekRxc3MyOGhwUGhLYVgxd3VmQlJ4VkcwVjhzbTIy0gGnAkFVX3lxTE91Q29nRzVlRWxuWVZSZEh2S1NubWZhd0xxWm9yTTJuWUpnQktXclpoOVFNQmdUSWM2bm5EaE5aNjdyT1Byck4xaEdpaVcwZV9XZy04NHhVRVNnRDRINGtyTWhpS2gyb0ZSQi0xSFdvODBta0NBZElXVnZLalo3Skl5MDRfS1htOFpzWHd0ejBNWHNSMnlnY3VITHlrWHphcXRaOFVzVVlyWF9yOVpFS1RGZGhlYlFvZFhSS09BVThSRDZVMlFIeFh5NjRhY3dhenNlMXhZbDRDT2dPOUE5a2ljek1uNkIwdjZ5ajcxV3c0M0V3aWZEVUVpeUFadXFqWFJ5UW5jZTluMVRhcURDYkRrQlBhZE5SQTB4UWJQWXYxV0dnSzk2V1k?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Mac Dowell (Aefi): \"Pedimos un modelo supervisor 'Twin Peaks' y que tenga un mandato específico de innovación\"",
-    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQkI5M2FzeXg1Ukw0QjQzUHNmMlRudlhiNGxqQnBqb0pvRTRDV1dQRUJiRFFfWklEa2dRMFdJQUN3MG02Q1ZiOEg5ZWc0d191aE1BY3YtSjZpaWtETW1sUjgwODlCRVB0X1pFaHB0aU8yMVJQSzhMbDhGdkxQVWJ2azVVTWYyZ3hqVDdtS3BJTkg3THRtZ2RfN0hKdzlqNVRhSWpqT3F0UEE1aEg3cUFPY1RtZXF2dXdIQjJBRGF2eFhsMWFrRVhINmNDbHZzVHc1aFMwc2dNeW5FdmE2RnpnS25uTVhMeWM3TXRNOWJYUzM3eFpJdTB5WWY5M0RnVkc0TlJ4QUln0gHwAUFVX3lxTFBvb1cyYmo0cFdUNnM0dWhMYzBibHd0eHR2d1ZUdHY2T0E5WUtvd0t2UEpMMkJqdE85NTJQdExEd0Vpdm55SDU1SDI1aC1NS3JWUWJwVWM1SVlBbGhEYkk2a0ZjTmY3eENHUWduY19NY1hfOTh3bTlnVkxNY0lXX3JnT2VqTEJhdFJJcWhocjRMSmpaRklBUXZERko1MDNZODd6RkVSeEFjOUQ3U3BiSUtfSlRMVzRrR2l0VWxHMU5YaktXODdjYkk0VmdWa0p4SWdXazNqWVd6T1h0MXV2b1RIa3RiYWFDcXVHeVNKa2UxcQ?oc=5",
-    "x": ""
-   },
-   {
-    "t": "La Fed será más agresiva que el BCE con la subida de tipos en 2027, pero asoma la posibilidad de un recorte en el precio del dinero",
-    "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQUzNkUVNRa3BYX2N3TW9QXzVMWUUwck9EYlJCZ1RabFhTMFh5Z2l4aEd3WDlVZGhxTEJYbzZOWVFRQ1A1c1Ixejhhdi14X2hfaDd6VXE5Q2cxd1doX1Fxb1d2T2psTm82YzRhSngxOHJ3eVJUcElJcUJVYnU0Vkp1QzRVUWJuRUk5N3c5bW5wWTlXYjlpVFA1dDJidnNPdXUzRUozYnRUTjVIR0tLdmVDdFhlQmg4RW5aUEpORXlXRVBlRm41R0hnb2VHTXJDbVd3U0VHX241RThDRG15RzVHeFdYbFBiZlBDZFZHd190WnM1WW11NGlXZE5kLW9Pc0N2eWFkaDJtV185ZnlCeU9mX1FpV3FXNkgxYW80MmIxS0p6cmlzN05UVG82VGd4UWNNVFB30gGeAkFVX3lxTE90b3BwRWgwanBaSDB2RjRLejhDUjNFanpUbVMwclVIUHFUY2FqcmliV196LW1GWlRlYmxqaGtmdE9UM0dpTWF5Q1lHWVFvelJrN0pRcy13eVhaSmtuU0Mxc1BVTDVnWHlmanNaVHdwMzhTRzlkNVIzeVJYYy0tTTRvdFVrN1Y5a1NNNE1PbDlkN1Q2WGMwQ1FpQ0hxWERySnpBTlV3Y295ZDZkb1JhQXYwRERNUnF3V2d0c1BiOVJlVGEzZ1BpZTF5TTdyRGt1enpCUEJTd29BNzhCbk5iamZkNkhzNUViVFNlYi1ieUtJMUNNUDNQQ3IxX0pDSHNIX2QwZHd3S3VXVTRkaEF4NjJuVFBFTm9pNm5mellXWUE?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Irán amenaza con paralizar la producción regional de petróleo y gas si vuelve a recibir ataques",
-    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ19GY0Y3RkNMNEYwaWQ3Wk5fdF82U3ZiRm55SWMtTkstdzNXSmktSmt5blpnRGU3QzdnbWxWdlpQVVZITmY3anBYVl9SYjRQaEVLNTJndFpaWlpMcHBiWUxCeVpFM3k1NWFjbDg2M0RCLUZjRTcwcFdZTjlwUkhyV2RNU2JJVU5HQVZoTjY4QjBmTmUxang5WGIzWlBma2h0ZUJDMi1kemxEU0pvX3pVVnBKNWFzNzZESGxDOTVGcmFHYlJDdC1TNjBVbmFzdGg4a3BYTlBhQ0RYWnRXMVh6VTUzSzA3OWlJLWU3SDFWcUJOZ9IB3AFBVV95cUxQZGkyT3VkUXE5bVpvb3I3UE9ILXpNRl9lWm5KVU91M3gxYW85bDMzV243RjdtS3huNjJxZ3VKNlBDaFBHUjNYTWRHR3oyNWE2MmpIZEIwUWl2dmQ5YWlrT0JoUVVKcHQ0ODQxM2xPOTZCaXZxb3hzNXVlYXJEcmZvbGpQVlJPQU5kNlNJSlJkbkEwdTdycUc1dkt0bS1NaG9fUGdONUI1LU9aZnZkRzhFQTNFdEptR0duUXFQRm93NUcwdG13aFExTE9nU05yMGFSdllPVGxtX296R3RG?oc=5",
-    "x": ""
-   },
-   {
-    "t": "La cadena Medina Hoteles de Benidorm invertirá 25,4 millones en un nuevo complejo en Villajoyosa (Alicante)",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUVJvMGRKZ3k3Y0lsRnlzbVlaVm1EV2F5Tk8xTkVQRjNEeWFWbkY5c0FGdUF3cVZISXpCcnJqbERLWXBkT1Z5eEpwbTVBTm8xZ1lWSWRxaXJTeGNzN1YzVjFyamFHNThzQWlSSld0bkhySldGUjZJbXo4LThYZ2NNM2p6TTBORm92c3MwQXkzU3RrMndRZHJuUERXY21SLVBzaUtIZjNoTnZndkZEc05sbVpzdUlfb1dJQ1dvQmZTYTBoQ2RESHZqa1VMZjF1bkVCNlUxenR0Q2N2VnJaaF9PYmZWbS14S1kta2VLamZSWEJocG16WlVGeURiUG15UTFaTmROX2ZLVHRjNE9abWfSAfgBQVVfeXFMTUk0M0N1TmNTc0FONnNaaW5UM2s4RmxqUmd0d2lzSDB3Ylh6Smt6MHhKVnBNMTg5Nlh1Z1ZRb21oTEdyR09vbjRGSmhRdU0ySWVXeXFadkRXWDM0Y0FIVDFVWlNRY3hUelhNLXlBdGxQelQtU0Z2eTJ2ZWhQWS1Qd180RFN1TjFsSUVUNUVZcEV2UEx0S1BNSXhnbmV4MF9EVVc0M2E3MVgtZkRVanJRc2pfM2djMzl0Uklfajk1SGMxc0JQT2oycUlnMnU0X2pUdUVmVFh2cXpTX2cxRmZGNTlyM19MNTgtQkNvd1F2Z2pHY3dUdFdaejY?oc=5",
-    "x": ""
    }
   ],
   "Cinco Días": [
@@ -528,6 +529,12 @@
     "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
     "x": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
     "i": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
+   },
+   {
+    "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+    "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+    "x": "Los expertos prevén otro año de crecimiento global, aunque advierten de los desequilibrios financieros. La IA debe ser un motor económico no solo por las inversiones que genera, sino también por su im",
+    "i": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
    },
    {
     "t": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
@@ -548,16 +555,16 @@
     "i": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd"
    },
    {
-    "t": "Puig: el nuevo plan estratégico despierta el atractivo del negocio de la belleza",
-    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/puig-el-nuevo-plan-estrategico-despierta-el-atractivo-del-negocio-de-la-belleza.html",
-    "x": "Los analistas destacan el crecimiento que ofrecen las últimas compras y confían en que se acelere el logro de objetivos",
-    "i": "https://imagenes.elpais.com/resizer/v2/OB2TXBWUV5FQBBAVJEJPUXONCQ.jpg?auth=1d1c3bac1e3c8a26ce5c67f69a94764af0fdbb750aeea7ad9a7ac3ea8383c67f"
-   },
-   {
     "t": "¿Cuánto vale el sufrimiento?",
     "u": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
     "x": "La valoración del dolor psicológico y el perjuicio moral en vía judicial es una tarea especialmente compleja, y un reto para los especialistas",
     "i": "https://imagenes.elpais.com/resizer/v2/LAIDYS2DE5CHRIZGM6FCXEVGXA.jpg?auth=9babd50e41afc34691dbd4b6913edb0c22bb2512a13fae111f110e5111c4efa8"
+   },
+   {
+    "t": "Puig: el nuevo plan estratégico despierta el atractivo del negocio de la belleza",
+    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/puig-el-nuevo-plan-estrategico-despierta-el-atractivo-del-negocio-de-la-belleza.html",
+    "x": "Los analistas destacan el crecimiento que ofrecen las últimas compras y confían en que se acelere el logro de objetivos",
+    "i": "https://imagenes.elpais.com/resizer/v2/OB2TXBWUV5FQBBAVJEJPUXONCQ.jpg?auth=1d1c3bac1e3c8a26ce5c67f69a94764af0fdbb750aeea7ad9a7ac3ea8383c67f"
    },
    {
     "t": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
@@ -582,12 +589,6 @@
     "u": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
     "x": "El Ministerio autorizó drenar parte de la oferta en el mercado, pero la medida no ha surtido efecto mientras miles de pequeños productores se juegan la supervivencia",
     "i": "https://imagenes.elpais.com/resizer/v2/NMAC7VME7NARBEKWOOZBFOMC7U.png?auth=15dcee9f790fb6609eb41c90cc53ded843b8cf213631befd43f72cb7fe3ef15c"
-   },
-   {
-    "t": "Los valores favoritos de los gestores para invertir en 2027",
-    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
-    "x": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
-    "i": "https://imagenes.elpais.com/resizer/v2/HO3I3KWUJJKG5OSWTFNT4JQITI.jpg?auth=62b777ebdabf240e2f9819507491b00c463ad9147590fdd3d38f51d1828b708f"
    }
   ]
  },
@@ -601,6 +602,12 @@
   "Cinco Días": "datos/iconos/cinco-dias.png"
  },
  "buenas": [
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Good News in History, December 27",
+   "u": "https://www.goodnewsnetwork.org/events061227/",
+   "x": "46 years ago today—just three weeks before he was killed—John Lennon released his seventh, and final, studio album: Double Fantasy. It hit No.1 and stayed atop the US charts for 8 weeks, along with it"
+  },
   {
    "m": "Good News Network (en inglés)",
    "t": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
@@ -630,12 +637,6 @@
    "t": "Good News in History, December 26",
    "u": "https://www.goodnewsnetwork.org/events061226/",
    "x": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 su"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-   "u": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-   "x": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in"
   }
  ],
  "ciencia": [
