@@ -2,7 +2,7 @@
 import {$,esc,url,D,iso,dif,fl,fch,planes,pracs,grupos,uno,funda,logo,coma,plural,inmersivo,cierraInm,salidas,sinArt} from '../app.js';
 import {ahora,cielo,sol,luna,cruce,franja} from './cielo.js';
 import {cerrados} from './cromos.js';
-import {TODOS,jugados,racha} from './juegos.js';
+import {total,jugados,racha} from './juegos.js';
 import {arte} from './sonido.js';
 const hhmm=t=>t?t.toLocaleTimeString('es-ES',{hour:'numeric',minute:'2-digit'}):'';
 /* Lo que cambia hoy en el cielo de aquí, en una o dos frases. */
@@ -17,7 +17,7 @@ function guion(){const H=[],h=iso(),{t,m}=ahora();
  if(p){const q=n(p);H.push({c:'foto deplan',im:p.i,k:q===0?'Hoy':q===1?'Mañana':q<7?fl(p.f,{weekday:'long'}).replace(/^./,c=>c.toUpperCase()):fl(p.f),t:p.t,x:[[p.h,p.l,p.z].filter(Boolean).join(', '),p.por].filter(Boolean).join('. '),r:'planes',b:'Ver planes'})}
  const e=pracs().filter(p=>p.lim&&dif(p.lim)>=0&&!['no','enviada'].includes(D.marcas[p.id]?.v)).sort((a,b)=>a.lim<b.lim?-1:1)[0],nu=pracs().filter(p=>p.pub&&dif(p.pub)>=-7&&D.marcas[p.id]?.v!=='no').length;if(e||nu)H.push({c:'aviso3',g:e?String(dif(e.lim)):String(nu),t:e?dif(e.lim)===0?'Hoy acaba el plazo':dif(e.lim)===1?'día para apuntarte':'días para apuntarte':nu===1?'oferta de prácticas nueva':'ofertas de prácticas nuevas',x:e?`${e.t}. ${e.e||''}`:'Publicadas esta semana en la UA.',r:'practicas',b:'Ver prácticas'});
  const id=salidas()[h]?.[0],d=id&&uno(id);if(d)H.push({c:'disco',f:funda(d),im:arte(d,300),k:'Tu disco de hoy',t:d.t,x:`${d.a}${d.y?', '+d.y:''}`,pin:String(d.id),b:'Pincharlo'});
- const s=cerrados().length,j=Object.keys(TODOS).length-jugados().length;H.push({c:'fin',g:racha()?String(racha()):'',t:racha()?plural(racha(),'día seguido','días seguidos').replace(/^\d+ /,''):'Y ahora, a jugar',x:[s&&`Tienes ${plural(s,'sobre','sobres')} sin abrir`,j&&`${plural(j,'juego','juegos')} por hacer`].filter(Boolean).join(' y ')+(s||j?'.':'Todo hecho por hoy.'),r:'reto',b:'Jugar'});return H}
+ const s=cerrados().length,j=total()-jugados().length;H.push({c:'fin',g:racha()?String(racha()):'',t:racha()?plural(racha(),'día seguido','días seguidos').replace(/^\d+ /,''):'Y ahora, a jugar',x:[s&&`Tienes ${plural(s,'sobre','sobres')} sin abrir`,j&&`${plural(j,'juego','juegos')} por hacer`].filter(Boolean).join(' y ')+(s||j?'.':'Todo hecho por hoy.'),r:'reto',b:'Jugar'});return H}
 let tim=0;
 export const abreParte=()=>pase(guion());
 /* El pase de pantallas: lo usan el parte y el resumen del mes. */
