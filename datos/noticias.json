@@ -1,14 +1,64 @@
 {
- "act": "2026-12-27T12:09",
+ "act": "2026-12-27T17:25",
  "titulares": [
   {
    "medios": [
     {
-     "m": "elDiario.es",
-     "t": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
-     "u": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
-     "i": "https://static.eldiario.es/clip/e8018503-993f-4ba9-ae54-5c312e1ca87c_16-9-discover-aspect-ratio_default_0.jpg"
+     "m": "El País",
+     "t": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08"
     },
+    {
+     "m": "El Mundo",
+     "t": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+     "u": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983694846941_150x0.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
+     "u": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+    },
+    {
+     "m": "El Español",
+     "t": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
+     "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432846.jpg?p=w:150/h:110&h=EIxJdxOV"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "elDiario.es",
+     "t": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
+     "u": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html",
+     "i": "https://static.eldiario.es/clip/d6aab2f4-acab-4d91-87a6-d9c1f5d40b2f_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Muere un montañero en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
+     "u": "https://www.elmundo.es/andalucia/2026/12/27/6b30d2fafc6c835a658b4570.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983618092639.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "Fallece un montañero en Sierra Nevada y su hijo sobrevive tras pasar horas colgado de una cuerda",
+     "u": "https://www.lavanguardia.com/local/andalucia/20261227/11717589/muere-montanero-sierra-nevada-hijo-sobrevive-pasar-horas-colgado-cuerda.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+    },
+    {
+     "m": "El Español",
+     "t": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+     "u": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11353589.jpg?p=w:150/h:110&h=oBRw_UPm"
+    }
+   ]
+  },
+  {
+   "medios": [
     {
      "m": "El Mundo",
      "t": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
@@ -32,54 +82,16 @@
   {
    "medios": [
     {
-     "m": "elDiario.es",
-     "t": "Cientos de seguidores de Netanyahu se enfrentan a la Policía y dejan 31 agentes heridos",
-     "u": "https://www.eldiario.es/internacional/cientos-seguidores-netanyahu-enfrentan-policia-cortan-autopista-tel-aviv_1_13760216.html",
-     "i": "https://static.eldiario.es/clip/9ce2e249-8141-4970-89ab-eb217fce430d_16-9-discover-aspect-ratio_default_0_x1345y981.jpg"
-    },
-    {
-     "m": "La Vanguardia",
-     "t": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
-     "u": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b302b4c95fca.r_d.642-451-4384.jpeg"
+     "m": "El País",
+     "t": "Los equipos de emergencia tratan de reflotar una embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+     "u": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/CJTDDBVA6NFLHCM35PJ6NLGCYI.jpg?auth=d26835428288a40636007027cdb5c7005945b7cf7753208250c98281959be0cc"
     },
     {
      "m": "El Español",
-     "t": "Netanyahu llama a luchar \"hasta que caiga el Gobierno\" de Eisenkot y sus seguidores se enfrentan a la policía",
-     "u": "https://www.elespanol.com/mundo/oriente-proximo/20261226/netanyahu-llama-luchar-caiga-gobierno-eisenkot-seguidores-enfrentan-policia/1003744507980_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432788.jpg?p=w:150/h:110&h=ls1SpUi3"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "España ya no vende casas solo a jubilados británicos o alemanes",
-     "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
-    },
-    {
-     "m": "Cinco Días",
-     "t": "España ya no vende casas solo a jubilados británicos o alemanes",
-     "u": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-     "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
-    },
-    {
-     "m": "Cinco Días",
-     "t": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-     "u": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2"
+     "t": "Los equipos de emergencias tratan de reflotar el barco encallado en Lanzarote con 1.500 litros de combustible",
+     "u": "https://www.elespanol.com/espana/20261227/equipos-emergencias-tratan-reflotar-barco-encallado-lanzarote-litros-combustible/1003744508235_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432940.jpg?p=w:150/h:110&h=WnaRjEDA"
     }
    ]
   }
@@ -87,16 +99,16 @@
  "portadas": {
   "El País": [
    {
+    "t": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+    "u": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+    "x": "“Es compatible la discrepancia ideológica con el respeto”, advierte el líder del PP",
+    "i": "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08"
+   },
+   {
     "t": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
     "u": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
     "x": "El PP quiere llegar con nuevo presidente al Consejo Europeo de enero y busca un compromiso para cinco Presupuestos, pero Vox se resiste a fijar plazos y mantiene la incógnita sobre su entrada en el Go",
     "i": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
-   },
-   {
-    "t": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
-    "u": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html",
-    "x": "El líder del PP acudirá el 21 de enero previsiblemente a su primer Consejo Europeo",
-    "i": "https://imagenes.elpais.com/resizer/v2/Z6OWAQRF45GZ7KGNA7KZEM5IBE.jpg?auth=fc7bb27f7049c7b5a19e0236d533177ea66be630094814a89cc840f68ffdb06e"
    },
    {
     "t": "Objetivo: abundancia para la España de los 50 millones de habitantes",
@@ -161,16 +173,16 @@
   ],
   "elDiario.es": [
    {
-    "t": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
-    "u": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
-    "x": "Solo un tercio de los 3.260 millones anunciados iba a ciberseguridad, los grandes contratos de ciberdefensa militar no se adjudicaron hasta diciembre de 2025 y la ley que debía reforzar la protección ",
-    "i": "https://static.eldiario.es/clip/a6858c27-04ff-4204-90aa-ebbc74a2cf39_16-9-discover-aspect-ratio_default_0_x846y204.jpg"
+    "t": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+    "u": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+    "x": "En su primer mensaje público desde el discurso de Navidad del rey, el líder del primer partido del Congreso y único candidato a la investidura ha pedido a soberanistas e independentistas que \"reconsid",
+    "i": "https://static.eldiario.es/clip/a4a33699-2c99-4477-b397-4a2e44b50b1d_16-9-discover-aspect-ratio_default_0_x887y421.jpg"
    },
    {
-    "t": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
-    "u": "https://www.eldiario.es/euskadi/acceden-canal-telegram-oficial-ertzaintza-departamento-seguridad-publicar-estafa-informatica_1_13760297.html",
-    "x": "Las fuentes consultadas explican que se ha borrado el mensaje al detectarlo y que se están analizando las circunstancias de lo sucedido para aclarar cómo se ha podido producir La Ertzaintza confirma l",
-    "i": "https://static.eldiario.es/clip/6a5b7752-1ec4-472f-9487-ba33f9f295ff_16-9-discover-aspect-ratio_default_0.jpg"
+    "t": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+    "u": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+    "x": "Las formaciones progresistas se posicionan así como tercera fuerza con mayor representación en la Cámara alta, por encima de Vox Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo parlamentari",
+    "i": "https://static.eldiario.es/clip/e95a380b-5282-4d96-8313-cf3f3cca6cd5_16-9-discover-aspect-ratio_default_0_x424y308.jpg"
    },
    {
     "t": "Del 'caso Begoña Gómez' al 'caso Peinado', un abuso judicial sin castigo",
@@ -179,10 +191,10 @@
     "i": "https://static.eldiario.es/clip/e783308c-0279-4c86-a26c-b49cc8778178_16-9-discover-aspect-ratio_default_0_x570y343.jpg"
    },
    {
-    "t": "Mordaza, secretos oficiales, nacionalidad para los saharauis o tabaco: las reformas que decaen con el nuevo Congreso",
-    "u": "https://www.eldiario.es/politica/mordaza-secretos-oficiales-nacionalidad-saharauis-tabaco-reformas-decaen-nuevo-congreso_1_13757923.html",
-    "x": "Por falta de apoyos parlamentarios, en algunos casos, o por la negativa del Gobierno a impulsarlas, en otros, varias de las normas prometidas por la izquierda ya no saldrán adelante PP y Vox prometen ",
-    "i": "https://static.eldiario.es/clip/478116f5-3ec9-46e7-b0e3-e74639e3f6c4_16-9-discover-aspect-ratio_default_0_x1915y1826.jpg"
+    "t": "El Constitucional desmonta en seis sentencias el blindaje parlamentario de Ayuso",
+    "u": "https://www.eldiario.es/madrid/constitucional-desmonta-seis-sentencias-blindaje-parlamentario-ayuso_1_13752970.html",
+    "x": "El PP ha utilizado su mayoría absoluta en la Asamblea de Madrid para bloquear iniciativas de la oposición sobre los negocios de la pareja de Ayuso, las amenazas de Miguel Ángel Rodríguez o el agujero ",
+    "i": "https://static.eldiario.es/clip/b6efc077-b0a0-4e2b-ac6e-5738d5764849_16-9-discover-aspect-ratio_default_0_x509y269.jpg"
    },
    {
     "t": "Fin a las llamadas spam y respuestas en tres minutos: vence el plazo para cumplir con la ley de atención al cliente",
@@ -197,16 +209,28 @@
     "i": "https://static.eldiario.es/clip/128e0f00-4aa6-4d0f-87ca-1ff2795a2e6c_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
-    "t": "El Constitucional desmonta en seis sentencias el blindaje parlamentario de Ayuso",
-    "u": "https://www.eldiario.es/madrid/constitucional-desmonta-seis-sentencias-blindaje-parlamentario-ayuso_1_13752970.html",
-    "x": "El PP ha utilizado su mayoría absoluta en la Asamblea de Madrid para bloquear iniciativas de la oposición sobre los negocios de la pareja de Ayuso, las amenazas de Miguel Ángel Rodríguez o el agujero ",
-    "i": "https://static.eldiario.es/clip/b6efc077-b0a0-4e2b-ac6e-5738d5764849_16-9-discover-aspect-ratio_default_0_x509y269.jpg"
+    "t": "Mordaza, secretos oficiales, nacionalidad para los saharauis o tabaco: las reformas que decaen con el nuevo Congreso",
+    "u": "https://www.eldiario.es/politica/mordaza-secretos-oficiales-nacionalidad-saharauis-tabaco-reformas-decaen-nuevo-congreso_1_13757923.html",
+    "x": "Por falta de apoyos parlamentarios, en algunos casos, o por la negativa del Gobierno a impulsarlas, en otros, varias de las normas prometidas por la izquierda ya no saldrán adelante PP y Vox prometen ",
+    "i": "https://static.eldiario.es/clip/478116f5-3ec9-46e7-b0e3-e74639e3f6c4_16-9-discover-aspect-ratio_default_0_x1915y1826.jpg"
    },
    {
-    "t": "El Constitucional reprocha al PP de Ayuso que bloquease una comisión de investigación sobre Madrid Network",
-    "u": "https://www.eldiario.es/madrid/constitucional-reprocha-pp-ayuso-bloquease-comision-investigacion-madrid-network_1_13667211.html",
-    "x": "La sala segunda estima un recurso del PSOE y anula los acuerdos de la Mesa de la Diputación Permanente de la Asamblea de Madrid, controlado por el PP, que inadmitieron las propuestas de la oposición p",
-    "i": "https://static.eldiario.es/clip/acd61e48-d981-4dfb-a264-748cc93c7848_16-9-discover-aspect-ratio_default_0_x85y18.jpg"
+    "t": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+    "u": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
+    "x": "Álvarez de Toledo asume la Presidencia de la Cámara Baja sin anunciar expresamente el veto lingüistico, pero la derecha sí plantea un recorte económico a los grupos minoritarios La nueva presidenta ce",
+    "i": "https://static.eldiario.es/clip/a09f803d-1cb1-4a85-a18b-752798412cd0_16-9-discover-aspect-ratio_default_0_x779y351.jpg"
+   },
+   {
+    "t": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+    "u": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
+    "x": "Solo un tercio de los 3.260 millones anunciados iba a ciberseguridad, los grandes contratos de ciberdefensa militar no se adjudicaron hasta diciembre de 2025 y la ley que debía reforzar la protección ",
+    "i": "https://static.eldiario.es/clip/a6858c27-04ff-4204-90aa-ebbc74a2cf39_16-9-discover-aspect-ratio_default_0_x846y204.jpg"
+   },
+   {
+    "t": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
+    "u": "https://www.eldiario.es/euskadi/acceden-canal-telegram-oficial-ertzaintza-departamento-seguridad-publicar-estafa-informatica_1_13760297.html",
+    "x": "Las fuentes consultadas explican que se ha borrado el mensaje al detectarlo y que se están analizando las circunstancias de lo sucedido para aclarar cómo se ha podido producir La Ertzaintza confirma l",
+    "i": "https://static.eldiario.es/clip/6a5b7752-1ec4-472f-9487-ba33f9f295ff_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
     "t": "Los obispos preparan el relevo de Argüello al frente de una Conferencia Episcopal agotada",
@@ -215,48 +239,30 @@
     "i": "https://static.eldiario.es/clip/a5188261-6326-4966-8a63-db5861f42a12_16-9-discover-aspect-ratio_default_0_x738y453.jpg"
    },
    {
-    "t": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
-    "u": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
-    "x": "Las formaciones progresistas se posicionan así como tercera fuerza con mayor representación en la Cámara baja, por encima de Vox Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo parlamentari",
-    "i": "https://static.eldiario.es/clip/e95a380b-5282-4d96-8313-cf3f3cca6cd5_16-9-discover-aspect-ratio_default_0_x424y308.jpg"
-   },
-   {
-    "t": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
-    "u": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
-    "x": "El PSC, los Comuns y ERC se enfrentan al reto de unir posiciones para blindarse ante los embates de la derecha, pero sus relaciones se han deteriorado y volverán a ponerse a prueba ante las municipale",
-    "i": "https://static.eldiario.es/clip/19e4cc92-42c4-4845-bdca-8bf3e96aac1c_16-9-discover-aspect-ratio_default_0_x1064y404.jpg"
-   },
-   {
-    "t": "Los dueños del poder",
-    "u": "https://www.eldiario.es/opinion/zona-critica/duenos_129_13760149.html",
-    "x": "La izquierda, empezando por el PSOE, no ha sabido lidiar con esa percepción antidemocrática y, a pesar de los logros de sus legislaturas, tampoco defender con la suficiente ambición, valentía y falta ",
-    "i": "https://static.eldiario.es/clip/64737440-530e-4a24-9ce2-6ab050355b7e_16-9-discover-aspect-ratio_default_0_x1180y280.jpg"
+    "t": "Los migrantes acogidos en Ceuta piden un trato digno y protestan por la falta de agua o por gusanos en la comida",
+    "u": "https://www.eldiario.es/desalambre/migrantes-acogidos-ceuta-piden-trato-digno-protestan-falta-agua-gusanos-comida_1_13760379.html",
+    "x": "Con pancartas y carteles, decenas de personas acogidas en el campamento de Loma Colmenar piden un trato humano y que no sean expulsados a Marruecos La navidad al raso de los migrantes atrapados en Ceu",
+    "i": "https://static.eldiario.es/clip/2a6bf111-07fe-42dc-b2de-a3de9a7faba9_16-9-discover-aspect-ratio_default_0_x987y579.jpg"
    }
   ],
   "El Mundo": [
    {
-    "t": "Feijóo avisa a sus socios del PPE de que España debe influir tanto como Alemania: \"Vamos a tirar del carro\"",
-    "u": "https://www.elmundo.es/espana/2026/12/26/6b2fda7dfdddff380e8b45b0.html",
-    "x": "El líder del PP no prevé asistir el día 15 a la cumbre del PPE en Helsinki; estará preparando el Consejo Europeo del 21 Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982982031015_150x0.jpg"
+    "t": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+    "u": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+    "x": "El PSOE entra al choque y asegura que \"sonroja\" escuchar al presidente del PP pedir educación dado que, consideran, \"lleva años usando el insulto\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983694846941_150x0.jpg"
    },
    {
-    "t": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
-    "u": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
-    "x": "Un nuevo Gobierno supone afrontar la política exterior con nuevos embajadores Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
+    "t": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no quiere?\"",
+    "u": "https://www.elmundo.es/comunidad-valenciana/2026/12/27/6b30f6d9fdddffd6628b4580.html",
+    "x": "Pilar Bernabé critica que Feijóo y Abascal estén jugando a \"repartirse los asientos\" ante las dudas de Vox sobre su entrada en el futuro gobierno Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983717853140_150x0.jpg"
    },
    {
-    "t": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
-    "u": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
-    "x": "Dos días después, la posible incursión de un Antonov An-124 en plena Navidad lleva a Helsinki a convocar por segunda vez al embajador ruso Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983072613061.jpg"
-   },
-   {
-    "t": "El insospechado poder de la confianza: por qué su desaparición tiene la culpa de todos nuestros problemas (y cómo podemos recuperarla)",
-    "u": "https://www.elmundo.es/papel/historias/2026/12/26/6b2be1cde9cf4a01358b457d.html",
-    "x": "Nuestros niveles de fe en el prójimo, en las instituciones y en nosotros mismos se han desplomado a niveles mínimos. Y la Historia alerta de que cuando la confianza cae, las sociedades se autodestruye",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980380355406.jpg"
+    "t": "Las opciones del Pentágono en Cuba: de una invasión a gran escala a la captura de Miguel Díaz-Canel",
+    "u": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html",
+    "x": "Washington estudia la operación contra los dirigentes cubanos, pero la cohesión del régimen y la falta de un plan de transición complican una intervención similar a la de Venezuela Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983857498909.jpg"
    },
    {
     "t": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
@@ -265,40 +271,46 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980480285575_150x0.jpg"
    },
    {
-    "t": "Ignacio Galán, el ingeniero detrás de la 'supereléctrica': \"Fuimos pioneros en anticipar la electrificación y hoy somos líderes haciéndola realidad\"",
-    "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b25692be9cf4a415d8b456e.html",
-    "x": "En sus 25 años al frente, el salmantino ha llevado a Iberdrola a la Champions del sector, adelantándose a una nueva era que hoy está marcando el desarrollo económico mundial Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980449469987.jpg"
+    "t": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
+    "u": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
+    "x": "Dos días después, la posible incursión de un Antonov An-124 en plena Navidad lleva a Helsinki a convocar por segunda vez al embajador ruso Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983072613061.jpg"
+   },
+   {
+    "t": "De una fábrica en China a su árbol de Navidad: así opera la ruta del papel asiático que tiene en jaque a la industria española",
+    "u": "https://www.elmundo.es/economia/empresas/2026/12/26/6b197555fdddff39488b4590.html",
+    "x": "España ha disparado un 44% las importaciones de papel y cartón de Asia. Las fábricas locales se han visto lastradas por el encarecimiento de la energía y su producción ha caído el doble que la media e",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983579138115.jpg"
+   },
+   {
+    "t": "Ruth López, la presa política más emblemática de El Salvador: un año y medio entre rejas por denunciar la corrupción y con su salud muy deteriorada",
+    "u": "https://www.elmundo.es/internacional/2026/12/27/6b2fa03ce4d4d887278b4581.html",
+    "x": "La defensora cumple más de año y medio en prisión preventiva; su familia denuncia negligencia médica y un proceso secreto, mientras defensores exiliados advierten que su caso forma parte de una persec",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982833751750_150x0.jpg"
+   },
+   {
+    "t": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+    "u": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+    "x": "El grupo estará integrado por 12 senadores y será el tercero con mayor representación de la Cámara Alta Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983719888978.jpg"
+   },
+   {
+    "t": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox",
+    "u": "https://www.elmundo.es/espana/2026/12/27/6b2fdb53e85ece7e608b4590.html",
+    "x": "Un nuevo Gobierno supone afrontar la política exterior con nuevos embajadores Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982984048024.jpg"
+   },
+   {
+    "t": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
+    "u": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
+    "x": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983573431221_150x0.jpg"
    },
    {
     "t": "La operación antiterrorista de Valencia destapa cómo los Hermanos Musulmanes se han infiltrado en España y toda la UE para financiar a Hamas",
     "u": "https://www.elmundo.es/espana/2026/12/27/6b2fa45fe4d4d8c8368b4584.html",
     "x": "España se suma a Inglaterra, Francia, Italia, Países Bajos, Bélgica, Suecia, Austria y Alemania en señalar a la organización islamista Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295_150x0.jpg"
-   },
-   {
-    "t": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-    "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
-    "x": "El futuro presidente del Banco Central Europeo recibirá tras una gala el 5 de febrero el mayor poder nunca entregado en la UE a un español y esquiva de paso ser ministro. Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980416369295_150x0.jpg"
-   },
-   {
-    "t": "Miguel Díaz-Canel: \"Aquí no habrá ni rendición ni sorpresas\"",
-    "u": "https://www.elmundo.es/internacional/2026/12/26/6b303f2ee4d4d8d3088b458f.html",
-    "x": "El mandatario cubano ha mantenido su discurso de defensa numantina, el mismo que empleó Nicolás Maduro en los días previos a su extracción Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983241019942.jpg"
-   },
-   {
-    "t": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-    "u": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-    "x": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\", y que seguirá \"actuando a través de los canales diplomáticos e internacionales, en coord",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983573431221_150x0.jpg"
-   },
-   {
-    "t": "Radicales 'abertzales' recuperan las protestas frente a las cárceles cuando ya solo medio centenar de etarras están encarcelados",
-    "u": "https://www.elmundo.es/pais-vasco/2026/12/27/6b301cd6fdddfffb618b4593.html",
-    "x": "Simpatizantes de 'Aske' reclaman la puesta en libertad de los dos detenidos en un control de la Ertzaintza con datos de polícías y guardias civiles. Bildu prepara la marcha con la que pretende que en ",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983153199116_150x0.jpg"
    },
    {
     "t": "En la boca del lobo con Borja Ramírez: el estibador despedido por denunciar la corrupción del puerto de Valencia",
@@ -309,64 +321,16 @@
   ],
   "La Vanguardia": [
    {
-    "t": "Los ciberataques encienden las alertas: en España se disparan por encima de la UE",
-    "u": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
-    "x": "El BCE, la CNMV o el Banco de España siguen de cerca la crisis de seguridad",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2ff028e4ab0.jpeg"
-   },
-   {
-    "t": "Félix Barrio, director del Incibe: “Las infraestructuras críticas están protegidas”",
-    "u": "https://www.lavanguardia.com/economia/20261227/11717221/infraestructuras-criticas-protegidas.html",
-    "x": "El Instituto Nacional de Ciberseguridad ejerce de primera línea de choque frente al desafío de los ciberataques de estos días",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2ff2e82cee2.jpeg"
-   },
-   {
-    "t": "Unos 6.000 menores esperan en Ceuta y Canarias sus traslados",
-    "u": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html",
-    "x": "PP y Vox tienen en sus manos tumbar el reparto obligatorio entre comunidades",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b300100ea45a.jpeg"
-   },
-   {
-    "t": "Las pesquisas sobre el asalto de Ceuta ponen el foco en Marruecos y la respuesta de Sánchez",
-    "u": "https://www.lavanguardia.com/politica/20261227/11717253/pesquisas-sobre-asalto-ceuta-ponen-foco-marruecos-sanchez.html",
-    "x": "La jueza Tardón dirige la causa hacia la acción o pasividad del Gobierno",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b300271a27fb.jpeg"
-   },
-   {
-    "t": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
-    "u": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html",
-    "x": "Cientos de manifestantes rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b302b4c95fca.r_d.642-451-4384.jpeg"
-   },
-   {
-    "t": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
-    "u": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html",
-    "x": "El ex primer ministro israelí llamó a sus seguidores a seguir luchando “hasta que caiga el Gobierno del engaño y el desastre”",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/27/6b30a0d17f5cb.jpeg"
-   },
-   {
-    "t": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
-    "u": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
-    "x": "Bilal Abu Isa ostentaba el cargo desde noviembre del 2025, en sustitución de Haitham Ali Tabatabai",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b30ae11ce15f.r_d.3067-3139-748.jpeg"
-   },
-   {
-    "t": "¿Hacia un mundo feliz?",
-    "u": "https://www.lavanguardia.com/opinion/20261227/11717354/mundo-feliz.html",
-    "x": "Bien está que nos paremos a reflexionar sobre los problemas del presente",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b303a108b96a.jpeg"
-   },
-   {
-    "t": "Albiol: “La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
-    "u": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
-    "x": "“Feijóo propondrá a Illa una reunión, si va como president y no como dirigente de Sánchez podrán entenderse en muchas cosas”, señala el alcalde de Badalona y diputado del PP en el Congreso.",
+    "t": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
+    "u": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+    "x": "El líder del PP califica de “mala educación” la ausencia de cinco formaciones, una práctica habitual entre los partidos independentistas y republicanos",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "Fray Octavi Vilà: “Hay que regresar a un amplio consenso sobre puntos sociales básicos”",
-    "u": "https://www.lavanguardia.com/vida/20261227/11717252/fray-octavi-vila-hay-regresar-amplio-consenso-sobre-puntos-sociales-basicos.html",
-    "x": "“La Iglesia pide calma, a la sociedad y a ella misma”, dice el nuevo arzobispo de Barcelona",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b3001f6d10e5.jpeg"
+    "t": "“La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
+    "u": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
+    "x": "“Feijóo propondrá a Illa una reunión, si va como president y no como dirigente de Sánchez podrán entenderse en muchas cosas”, señala el alcalde de Badalona y diputado del PP en el Congreso.",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
     "t": "La fuerza del antisanchismo",
@@ -375,31 +339,61 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b30152c53d68.jpeg"
    },
    {
-    "t": "Maragall y la hipoteca PSOE",
-    "u": "https://www.lavanguardia.com/politica/20261227/11717240/maragall-hipoteca-psoe.html",
-    "x": "",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2ffad013c46.jpeg"
+    "t": "Unos 6.000 menores esperan en Ceuta y Canarias sus traslados a la Península",
+    "u": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html",
+    "x": "PP y Vox tienen en sus manos tumbar el reparto obligatorio entre comunidades",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b300100ea45a.jpeg"
+   },
+   {
+    "t": "Los ciberataques encienden las alertas: en España se disparan más que en la UE",
+    "u": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
+    "x": "El BCE, la CNMV o el Banco de España siguen de cerca la crisis de seguridad",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b2ff028e4ab0.jpeg"
+   },
+   {
+    "t": "Eisenkot tiene al enemigo en casa",
+    "u": "https://www.lavanguardia.com/internacional/20261227/11717614/eisenkot-enemigo-casa.html",
+    "x": "Las protestas contra el nuevo gobierno israelí desatan la violencia interna mientras continúa la guerra en Líbano",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+   },
+   {
+    "t": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
+    "u": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html",
+    "x": "Su segundo mandato debía concluir en diciembre de 2028, por lo que su renuncia supone una salida anticipada de dos años",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/27/6b31117151607.jpeg"
+   },
+   {
+    "t": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
+    "u": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
+    "x": "Bilal Abu Isa ostentaba el cargo desde noviembre del 2025, en sustitución de Haitham Ali Tabatabai",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b30ae11ce15f.r_d.3067-3139-748.jpeg"
+   },
+   {
+    "t": "Barcelona multa con medio millón de euros a un fondo inmobiliario",
+    "u": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html",
+    "x": "Segunda sanción en un mes al fondo Vandor por incumplir la obligación de reservar un 30% a vivienda protegida, en este caso por una finca de la calle Rocafort",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3103b36a8e5.r_d.406-626-4300.jpeg"
+   },
+   {
+    "t": "Madrid ya es la segunda ciudad de Europa en aperturas futuras de hoteles de lujo",
+    "u": "https://www.lavanguardia.com/economia/20261227/11717229/madrid-segunda-ciudad-europea-aperturas-futuras-hoteles-lujo.html",
+    "x": "La inversión en el segmento suma 1.140 millones, el 39% del total, en España",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/09/02/6a985cb0c70a8.r_d.3371-3052-0.jpeg"
+   },
+   {
+    "t": "Fiebre mundial por las cartas Pokémon: el nuevo objeto de deseo de los coleccionistas",
+    "u": "https://www.lavanguardia.com/economia/20261227/11716375/fiebre-mundial-cartas-pokemon-nuevo-objeto-deseo-coleccionistas.html",
+    "x": "Las cartas del célebre juego despiertan el interés de los aficionados, pero también de los inversores: “Es como el problema de la vivienda, pero con Pikachu”. ¿Qué hay detrás del fenómeno?",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2cea78643b4.jpeg"
+   },
+   {
+    "t": "Fallece un montañero en Sierra Nevada y su hijo sobrevive tras pasar horas colgado de una cuerda",
+    "u": "https://www.lavanguardia.com/local/andalucia/20261227/11717589/muere-montanero-sierra-nevada-hijo-sobrevive-pasar-horas-colgado-cuerda.html",
+    "x": "El joven, de 18 años, quedó a unos 30 metros de altura en una pared mientras que su padre se precipitó a un lugar de difícil acceso",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    }
   ],
   "El Español": [
-   {
-    "t": "La Vicepresidencia económica que perfila Feijóo englobará Vivienda, Infraestructuras y cuatro ministerios: Hacienda, Economía, Industria y Trabajo",
-    "u": "https://www.elespanol.com/invertia/economia/macroeconomia/20261227/vicepresidencia-economica-perfila-feijoo-englobara-vivienda-infraestructuras-ministerios-hacienda-economia-industria-trabajo/1003744506120_0.html",
-    "x": "De esta estructura colgarán también digitalización, función pública, energía y seguridad social. Más información: El futuro Gobierno comienza el 'casting' para ejecutar cambios en la gestión de las co",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432741.png?p=w:150/h:110&h=2xzulAxG"
-   },
-   {
-    "t": "Cuidado, Cayetana se lo cree",
-    "u": "https://www.elespanol.com/opinion/carta-del-director/20261227/cuidado-cayetana-cree/1003744507738_20.html",
-    "x": "",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432673.jpg?p=w:150/h:110&h=D6VnyTkG"
-   },
-   {
-    "t": "Rodríguez Ibarra: \"O cambiamos la ley electoral o en 20 años sólo habrá partidos regionalistas y España será ingobernable\"",
-    "u": "https://www.elespanol.com/espana/politica/20261227/rodriguez-ibarra-cambiamos-ley-electoral-anos-solo-partidos-regionalistas-espana-ingobernable/1003744498849_0.html",
-    "x": "\"Armengol ha dirigido el Parlamento en función de los intereses del partido que gobernaba. Debe asumir responsabilidades por lo que ha pasado\". \"Patxi López ha sido el mayor defensor en el Parlamento ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432778.jpg?p=w:150/h:110&h=zKYvEKqp"
-   },
    {
     "t": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
     "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
@@ -413,10 +407,28 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432747.jpg?p=w:150/h:110&h=LClDzuv_"
    },
    {
-    "t": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
-    "u": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
-    "x": "El grupo estará integrado por 12 senadores y senadoras y será el tercero con mayor representación de la Cámara Alta. Más información: El BNG se une a Adelante Andalucía en el Congreso y forma grupo pa",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432831.jpg?p=w:150/h:110&h=2ad1yBeE"
+    "t": "Cuidado, Cayetana se lo cree",
+    "u": "https://www.elespanol.com/opinion/carta-del-director/20261227/cuidado-cayetana-cree/1003744507738_20.html",
+    "x": "",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432673.jpg?p=w:150/h:110&h=D6VnyTkG"
+   },
+   {
+    "t": "Bernabé pide a Feijóo explicar \"si va a entregar España\" al \"trío Meloni-Le Pen-Abascal” que \"cuestiona los valores europeos\"",
+    "u": "https://www.elespanol.com/espana/20261227/bernabe-pide-feijoo-explicar-va-entregar-espana-trio-meloni-le-pen-abascal-cuestiona-valores-europeos/1003744508157_0.html",
+    "x": "La dirigente socialista exige al líder del PP que aclare la \"agenda ultra\" de su Ejecutivo y si recortará servicios públicos o el salario mínimo. Más información: El PSOE amenaza con recurrir al Tribu",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432885.jpg?p=w:150/h:110&h=v6E0Fn8b"
+   },
+   {
+    "t": "La Vicepresidencia económica que perfila Feijóo englobará Vivienda, Infraestructuras y cuatro ministerios: Hacienda, Economía, Industria y Trabajo",
+    "u": "https://www.elespanol.com/invertia/economia/macroeconomia/20261227/vicepresidencia-economica-perfila-feijoo-englobara-vivienda-infraestructuras-ministerios-hacienda-economia-industria-trabajo/1003744506120_0.html",
+    "x": "De esta estructura colgarán también digitalización, función pública, energía y seguridad social. Más información: El futuro Gobierno comienza el 'casting' para ejecutar cambios en la gestión de las co",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432741.png?p=w:150/h:110&h=2xzulAxG"
+   },
+   {
+    "t": "Rodríguez Ibarra: \"O cambiamos la ley electoral o en 20 años sólo habrá partidos regionalistas y España será ingobernable\"",
+    "u": "https://www.elespanol.com/espana/politica/20261227/rodriguez-ibarra-cambiamos-ley-electoral-anos-solo-partidos-regionalistas-espana-ingobernable/1003744498849_0.html",
+    "x": "\"Armengol ha dirigido el Parlamento en función de los intereses del partido que gobernaba. Debe asumir responsabilidades por lo que ha pasado\". \"Patxi López ha sido el mayor defensor en el Parlamento ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432778.jpg?p=w:150/h:110&h=zKYvEKqp"
    },
    {
     "t": "Sánchez recoge sus cosas, asume su \"retirada definitiva\" y deja al PSOE descabezado y con un pésimo horizonte electoral",
@@ -431,89 +443,89 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432452.png?p=w:150/h:110&h=QZuhGXrz"
    },
    {
-    "t": "Trump eleva la presión militar sobre Cuba y restringe el tráfico aéreo en el Caribe: La Habana moviliza a sus tropas especiales",
-    "u": "https://www.elespanol.com/mundo/america/20261227/trump-eleva-presion-militar-cuba-restringe-trafico-aereo-caribe-habana-moviliza-tropas-especiales/1003744507946_0.html",
-    "x": "Al menos dos docenas de aviones militares han viajado a Florida desde el viernes, mientras el presidente decide si \"en las próximas semanas\" es necesaria una operación. El presidente cubano, Miguel Dí",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432783.jpg?p=w:150/h:110&h=KkoMJ6uO"
+    "t": "EEUU asegura que el régimen cubano \"se tambalea\" y \"pierde terreno\" mientras las tropas estadounidenses rodean la isla",
+    "u": "https://www.elespanol.com/mundo/america/20261227/eeuu-asegura-regimen-cubano-tambalea-pierde-terreno-tropas-estadounidenses-rodean-isla/1003744508148_0.html",
+    "x": "El embajador de EEUU ante la ONU, Mike Waltz, asegura que el Gobierno cubano es \"inestable\" y que se encuentra \"aislado diplomáticamente\". Más información: Trump vuelve a señalar al Gobierno cubano y ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432891.jpg?p=w:150/h:110&h=2bk5KR96"
    },
    {
-    "t": "ADT detecta una brecha de seguridad a través de un proveedor externo que pone en riesgo los datos de sus usuarios",
+    "t": "Un ciberataque a un proveedor de la empresa de alarmas ADT pone en riesgo los datos y claves de seguridad de sus usuarios",
     "u": "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html",
     "x": "La compañía ha sufrido un acceso no autorizado a datos de sus usuarios, como el nombre y los apellidos o la palabra clave y contraclave de seguridad. Más información: Renfe alerta de un nuevo ciberata",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432838.jpg?p=w:150/h:110&h=KurDJNN_"
    },
    {
-    "t": "Feijóo heredará una creciente crisis migratoria en Canarias, que cierra 2026 con el doble de irregulares que el año anterior",
-    "u": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
-    "x": "Crece un 83,8% el número de personas, pero sólo han llegado un 33% más de embarcaciones: los cayucos viajan más llenos y la travesía es más mortal. Más información: Clavijo ofrece \"lealtad\" al nuevo G",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432598.jpg?p=w:150/h:110&h=7y9UikiQ"
+    "t": "Freire, dispuesto a pagar fianza y llevar pulsera de maltratador para salir de prisión: \"Huir supondría perder a sus hijos\"",
+    "u": "https://www.elespanol.com/reportajes/20261227/freire-dispuesto-pagar-fianza-llevar-pulsera-maltratador-salir-prision-huir-supondria-perder-hijos/1003744508028_0.html",
+    "x": "Paloma Torrejón, letrada del exciclista, argumenta que \"el coste\" de mantener la medida de cárcel es \"muy alto: separa a tres menores de su padre\". Más información: Los 15 minutos de ira de Óscar Frei",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432858.jpg?p=w:150/h:110&h=7vOP1fTE"
    },
    {
-    "t": "Frente Amplio marca perfil propio con una cruzada contra los \"tecnoligarcas\": su objetivo, \"sentarlos en el banquillo\"",
-    "u": "https://www.elespanol.com/espana/20261227/frente-amplio-marca-perfil-propio-cruzada-tecnoligarcas-objetivo-sentarlos-banquillo/1003744504541_0.html",
-    "x": "Emilio Delgado pide \"límites a una IA que pone en peligro a la humanidad\" y acusa a sus \"dueños\" de ser \"los más ricos y de los que menos impuestos pagan\". Más información: El PSOE tacha de \"ultradere",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432337.jpg?p=w:150/h:110&h=xcO8jNGg"
+    "t": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+    "u": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html",
+    "x": "Los alpinistas han sufrido una grave caída mientras realizaban senderismo. El fallecido tenía 53 años y su hijo, evacuado al hospital, 18. Más información: Muere un escalador tras entrar en parada car",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11353589.jpg?p=w:150/h:110&h=oBRw_UPm"
    }
   ],
   "elEconomista.es": [
    {
-    "t": "Ernesto de Hannover, visita rutinaria al hospital y su gran incógnita para 2027",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2ZTbmNHM3RVeHQ0UHAxVmQwZHJoWGxCdzZ6X3JOQWlyTEZHLXRxS2VOclhZRDlzSnFmdmx1WXZ0V0tuLTFQV1Z5TkR4N1RTZnhkU0tIYlNFNFFFNnVCeVBWdkRRQk5sSzlCT0lFQnVrSkJxR1o4ZDljdE5fMTE1WlhjdmhSdE54SzNOOV9yZkhpemw2YlBPS2NWQ0hVVlgwdmx1ZUJmRy04aGJ3TTZaWVkxMDBaSVNWenR2Z3VpdXc1S3hPS3Z5ekI3ZXBiOTBBUlhla3o1elNmdVRQYVQ3V0FUUGJOUmZaRHfSAdQBQVVfeXFMTzRzNEp5SndPT244VjFjekVsNjF6Uk5JWl9WdmNITUd4Vk04bUMwVXNmOGI3WTh6WmxoTHNrUmpNZFcxNEgxSWlZdWlTTTJaZjk5bW8xY1FLSmQyc0NMdUFUbjFQNXlSR0lsUFBzSFd2b0d1anZsQ0tlaDZIQXFqcDJNSnhGZlpVa3NtdUdHZWZrR2pmYnlieDdWTnFRM29uQXhHSWg0MHRQeF9kYXMtQjNuenJDa0dPZXEwVVN0UTF3LVlabVhzbjU5RlZyeDMxUTlIWWw?oc=5",
+    "t": "Así es el nidito de amor de Ester Expósito y Mbappé en Maldivas: una villa flotante de 2.000 euros la noche en una isla privada",
+    "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNWk9CdEhTdFBWMXVtLW16OGNrYlN6eEducjRzNXVrUTMtcTR1MmU5LWUyV0JEc19jZ0dWU3JieVczSFJTUHRES3pONnA2blVpdllyM1JneDNZOUNPeWpBRmJlNzNybkJjOXdPaVFqSWpQemFuTGdha0x4N0xaVHB5NHFUNVdyUDZKb29fYWVDeHhBaUNLWTdPRkxxdlo4bHdyZnhBc2Z3S1F6eVE4V1B2VUh1NTI3MllUOVhvdFotNWxkQ3ZVbVlDUVBCSzYwTjFPNnBpRGRyb0pNRWFPNHNJczJSeFFRaEJOTjJpZ0lyZUE4X0UtMXF6UGY2UVNkSzl1TjNnek5PTVBBRkdkNFRuaXhDY2wxZEpiUFdPYmF0ajRJQnBGekpWN9IBkwJBVV95cUxQRF9yU0sxZ0tRQmZqdkFPZDJkYm4xRjFKRFg4dkI1d1dkY1ZJRnFMUDJ3TTVkY1BZS2VzQnUxM3BvUExSaU44akdGaExfTjV1UGtRY08wNnNtdm9hamFZQjA3SVhaR2I0em5vZTRTTW9XUl9jeVRDeVJLS0dfV3ZvQTFiUGo3dUU3RTBkb0FQSXlaUFA5eXI0Q1c5cUZzNHFKUmN1MEkwZDMza2d3VlY2aEVRcHdJTkJhUXZMUU1xVFQxM1gtU0dPb3g5LWxrNFh6Zm9nZWFVcjJzcXU5ZU5LYjQxeFliaXZsdERoRjVQR21RSFZGS255dER2MXZPc0NRNjhMX05Hc19ZbVhvQWhDTmg0WQ?oc=5",
     "x": ""
    },
    {
-    "t": "Quién es Florence Eshalomi, la mujer en la que confía Andy Burnham: \"Fui una niña sin hogar y ahora soy la ministra de Sinhogarismo\"",
-    "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxONmV3U0RyTEN4ZWJ5dXRITC0za0FobjFlU0JTb1Q3ZEhJaEFRR2xKaGNseDhhYXJ2c25fNlU0dDE5T0hZaFd5eDg1a2dNNUpnRHVrdmNSS2I3VlZrSzQ2Uk15SkxjVnZhbkp3aUtjLXhtUWdmNWFKLWVrbjA5d3FpbmhQNXFlV2w2S3BTSjJLZnpCLTRqX3F2WlNBSWViTjROSmFQZzVhaE9jcS0wZVUzSExjTUExUU93Q1BoVFgxdzFIcDdMRUo4MEk1LVdpUnlUTlZvdU53Y3dLR1ZLMndPZExyM1pJeTc4bG1qMzY0WnU3QWpwd1hZcERtYWpqUWdpWGlKcEtoSkRjU3VGRmo3LU9meld2NTZGZURkMWFtV0FGM0ttR1Z3ZUd0RXbSAZcCQVVfeXFMTjVRVi1hVHZIM21USFZ4Vlp0LWJhS1BtTVBPbGI2bkJmSGJTWnpRNXFXZUNlUVNWN1NuWHB5dzJZQm90T0ljRDE2blFwclVUUHl4akR4MW1UVk16Ym5MTU5mX1BZaE5adzd5ckdqN2xnSjB5cGYtTDF4UUJnSkFMdHVqSUxMaVNpdVZaMVpLcWhLQk93NDVfVEpEYjkzVkd0MlplUjllYjJhYk9iMzF4eG9EVmNKNF9xR0JSMmpGT1JwRDZKNDhuLXFKN0JzcnB1dW1xbTM3TmowNXN0OGNnNFgwWm5KdUZqdHBBcjJBREN1aEtUUnJ6TmZRYjBrRG1WeW5VWi1GcHFYb3gwMnZlZ0UwRXpYMXZN?oc=5",
+    "t": "La estafa del falso fontanero que pone en alerta a los hogares: usan electrólisis para enturbiar el agua y cobrar por filtros milagrosos",
+    "u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOQmxFd1N6cWRBYWVhbEZDNkFqbFVxQklKQXlWYXhiT0JPbUg3TlVjYmFnR1l2V1BjMmJ3eHZScFlfZkw1NzZIaG9xTHhIeXJFSDFEU1A2QXZLUi13VWwyMndGMlpFcERrbmMzMk5Ub1haN1o2d0cxczV1dTJDRUVhQkJxaUt0Zlg3ZUt4MFRsZHJfQ3lEYURIU2JNcy1DeHRtZURiQUdLT0FUMVB5SkpRZ2ZrN1I3UXBsanNUaVdlUnVaSDZuRGhqR3Q3dW9RU3AxMFFpNnFyVFFNZ2o4UWdKMk0wNWlPYjUzT19GanBHaVROcGhNZE5RZGxXbmo2Y1pHNk5GS01SNWZKU0w1b0pEbktoOUR2a1ItY1hqdVdpWmdPUzEzWm9MN29tUdIBlgJBVV95cUxOSjZaOFBtbGIyZjhCT3ZSNkVnYnFQaXFoNFMteUdJY3IzYnduVHAzVVJSeWo4cmVyTFpHZnBLdHBzMXZ0THFWWFJlRzhSc2JpTkVuRl84empBaVF0M2RuR3NPSVJITDdOandBOE1DaUFhejkwcHYyRjdXNmIzTDNLLTBEWl9qLXJSSTlFdG42WTByUUg5bWZFNk81WHUtY1RwTFoybDJ4bjBYN1N2dUVLMjVDQWNBNU5zaHNFeHhmMjdGNXVjSDNkQXJaX3lGc3h6Q1MyNGkxQ0RXWE9Cb1o2NjhqSXNwUV9HbWVBMW9pUUIwT2dtYUM2Q3pXUm5lbk5fSW42UGgyZHFtUTU3Q2N6UGM5aHc0Zw?oc=5",
     "x": ""
    },
    {
-    "t": "Kate Middleton y el gesto con la hijastra de Peter Phillips que desata las teorías que se han hecho virales",
-    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbHAxekFNdHBfX1dtMS1ZRkRpVUdYRjFtR0VHVzFQXzF6bVNEem9yakxQeE1iVWpoQ0N5cHVOYWpSdE5ZM3JhTEpya25mTWZrUFRpWGpQSk4tdzEzNVdEYUFMWUhnQTVFak9NUFBGMlNrRW4weTJmTUNLQWV1WkRkUjN1U20wMV9XSWt4Z1pYNWw1YndvX242OHZXUENiTEpOWkJtUlJMN1J1dS0yY2N2QVRSVG1PQ25mZFdvOFBsVWVfOTJRWFlKdDc3dXljSG9KNm16UnVnRHgxMTNQTWtvZF9mcUt2aTVDaVF4M0c3M2FXN3o4R1kwanAtdVBTMk1yWkEzVl9iZE43S2k2cDMzVHEyempNY2M?oc=5",
+    "t": "Michelle Obama confiesa que sus hijas le recomiendan juguetes sexuales: \"Este funciona...\"",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGJ1RFc4eUxmVWcydEZwMXZFSWI1NWcyUk9pWXhrSHREcmtzMEd0UmZxNnF2c1BNamhFdHNKMmpEWkdtLWwzbkRkRE9SZUstcTR5YTlTNVVNRkk0MmtxOVVCcC1IOVlHeGE5V1RJTlVKTXFVU2dlT0FmbmotS21CTTBNeUtnZVpjN2xTM0RKcjRRWlpYYTV5WENuMXdiZ0d4SHAzR0VuMVhYbnpQS2xNZWZVTExZY1FHRXVoUXVpMTRiakRvTW01emNvSXhVSGtWMUlMbjN1dDhFcXdMM0d3UUNtQ09feVphZjJqUldHT2Rlbzk0MjFQYdIB4wFBVV95cUxPa0hFWXdSNkZkakQ0eEhQV1NpbVY5NFdzVDNTaHgyNXdIak9nX3NZSmtCd1FnSl9tMW5JV3lYUjRtQ3Y4ZUs0OE9fNGZ0dzZVUmwxbnU2RUhVZnJQVUIwcFBGSzdYM0VzRnNreEY0aFNfajZHT2MybWM4UUJueUd1Ymp2RkJUa2p5VmhXY2xYYlp6R0dGa2ZITmFkWHFpV3B5cURhT0Zja05LWXpQNUNtaklEU2J0TnNUTTFrZERHdE1qcF8wLXdSNlVyTE9ESnk0ZV80NWVUblFuTEp5NXZFcVVkMA?oc=5",
     "x": ""
    },
    {
-    "t": "Los expertos médicos coinciden: el color natural de tu pelo alerta del riesgo de sufrir cáncer o párkinson",
-    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5",
+    "t": "EEUU planea comprar cientos de 'vampiros' a la empresa ucraniana SkyFall",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb281d1dVazZ6U3NuNEVEZ1JtaDg0dTh5UjNpQklfc19LRmZfYkxXQlJ3d2hkaUJ2UTJya0FRaDNCUGx2MG9rVEdWZW93MjJRVnJMWTV2X1pvRER5d1JPM2NzcXA3aE9yeHl3VDNSaDJUYWFkaE02R2lUSEVSUlFxR2Y3V0ppNzUxTDdGTEpTV2otN3JlX3UwWDktMXhhU1NvXzJkbngyM3hPcFY0aTQ5R0N1QXJMXzNWZHdUbUM5bGQyMUhrQW1kNm5yRm5kZmF2X1Zn0gG-AUFVX3lxTE9jcnBBb0F3eGZBNENTRF85a3hQWWQxd05jVjU1Q2xNWHNfYkZmYnRDdUhKVGctejZRT2hBQmttMHJpY24xOFFYak5GWHRJTGlYR1Y1YzlrX19HMldQWlJna0V2bEN6OE5RYXpYam1mSGx6Z1NxZUJkek5rQmtZeEFxaGlfV1VTb3JMbk1FRjFZM1FUM2RqY0VXYmtqTFBaU3lKaGVGWFZpYzlOOEdiZ2tFcmV1ei1wR3BKMDlONXc?oc=5",
     "x": ""
    },
    {
-    "t": "España sigue en el 'top ten' de países de la UE con más energía renovable",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSU12Y1lTazNFMS1GODZKOUhxMURmQlFKeGhmU3Z5WGRIN0xIRjY0czFMTHpLcjNJUk94Rm9odGdyUEtNQnlCX0E0QldRZ3QwWXczXzVfOGtXd0prOXZzRlh2cmJCbUszSnpEN2M5aUJYTE1LUjlwUkhWU2wtcTBoRnFEbFNjT0FJbzlxOGV0TTJQV0JCNmp0bUtfR000QWk5ODU3THcxa0NXek5yVFhqM0pRbXpkS29lTEdSazROVVlpckZQOVFGRlJZYURmYlBSbkHSAbwBQVVfeXFMTjQ4YVBYS0Y3UGkyVlRxbEduY010WmRIWmt4NDdQN0otdTB2djVFdklMZHRIdm5OTEx5eTBzbHB4aF94UENHR0x2OFJpd0JKd0xWQ2wteUkyZE1ieUV0UDZISHBLbmttdDFWblJyTTRRY255emh6NkpTbWQ4LU9ya3pFN3lRQ1ZNWVl5TnhBNTFNTDlUVE9RNGtwSlhaQkJnbmpTTi1manJGOGJPZGMxUGRoNFh6Z25CU2hVN0o?oc=5",
+    "t": "Los fontaneros expertos coinciden: para detectar fugas y filtraciones de agua lo ideal es colocar papel de aluminio sobre la zona con humedad",
+    "u": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOeFBmbGV5NjF3d0VTUWtjZ0tLdE5SbjRKODRfNUVfRWxDZnZhVW5YTGtLenRPcHhqSG1PekJXUHZORkt3LVkzZzRPRFhCTDhKYjlNeWl3UjUxWmVxdlF4U2hKRDltQnZFNHZNel93X29sV2kzOFpKNU0zRzY0dl9zQUgtS2FfUkRpSGctdlpLekNXTHdxVXR0SGpVYzRzOElHTlFIallFU2Q3NmR6NUlfX0p5Y0VlU1NjUEppb1djSzJzZGZOWGVUY2RvRlprVzRzdm9LNGdqY1UyWW4yZ3VSNGhrS3IyWnZfVGxpUVBiWUdBV0txaHlBaF9PYVVFTlFvYXBpaXI3R2dzbGlsUzRPYmQ0aG1PTnFKWG1ERWZMUi1MOERublRLazZuTHZtTGlrTWfSAZwCQVVfeXFMTW4yNzlWV1FZQXFGX0ctTUgzQUNKSmVTcThiZWdSb2kyNmRpaFU5ejhwTkFMd0std0t4NEI3ajhOYnZpSEc3ekRZVWhLTFNOeWZ4STdDUU5fSG82VHdhdlFNaE92VjQxVmRGOGRoXzBaLVdaZVRiX0g4bDNWaXNvX2x2c1VSYVZ3NXFEQnNRbDVLTlBMTjNCM3VmSTkxZGcxNHVUQkRRUFRfMmxFdlpCeEhUWlZUZE9DVGd6cjBLUHVaVmU1UmdZTVF1S09JU00wQXBUMThodWIxMEhsWlF2TGhhVWlMUFhNZWI4S05HeHJaNnVOQks3UmF0dGZuVjY3MERuNk94b1ZuSVFTQkZDZ0xDNDQweEVFcDdKa1I?oc=5",
     "x": ""
    },
    {
-    "t": "Los expertos en cocina coinciden: el truco definitivo para quitar la acidez a las fresas no lleva azúcar, sino sal",
-    "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMmdRRU5CQW43cExDYzF2RWtYenF4dU9nMjdHUkEzX3ZsQnFPalkzTEJ1b2V1ZnpCYXdTbmhEdXgtSHY3WEhWSnVZSkl3YXVXOEtkY3RaNkc3eUJvUG5DTnl3QVl6UzNST1lmaHVvTThIZjRmVWt6X094a2VjTGh0c2tUQTFHdnhSaF9iUnF1QUtoYVJ6MVpxbzBFSTFOa1JSaGo4Y0s3bzYyMHpkajd6dFlwbDdRMVBtU3lwMVJjT0lCNFNseTJwcjlzd19iV1prVDQ2M2VsYzBORlVNM1dfWEdnM2p1QUFtY3Bqa3YtZS1LLTgxVkg2Y1B5S0FJdjUtWXNxU3lJUzBMSVlhVW5iZmNDNXhic1M3Q3BMcnpUSDXSAYsCQVVfeXFMT1dLc3BtR1R4aE5yLVBtandGRXdUX2lJSXpxQkxURmMxaEhrNl9PcHZlTDYwWWtVNVVESXlBSGxFOVV0U2swOVY1OHRZdVNtWV9TWHdaWkxxZTJVWkw3YVdiNzBTRDRHWV9PR1o1eHRwenc4VFpSWmI3TWxTQWI4WkF4LUg0ZU5VSDdBOVRid2R6RUpHVXdHU1VpeDVENXBETXYxc2NYb29CV0RoZnNSQzFETHNOVF93WkhsVXRZSTdheUVjR1VnVDBCejRyV1RCcDN1NENaWWNBd3lSMVZHekRlZmNzejlwOUN5M1QtRndCenh2emZpdmJ0TEFQaDljdTBhei1JWExWaHhV?oc=5",
+    "t": "Alerta sanitaria en España: ordenan la retirada de un conocido aceite de oliva picante ante la presencia de semillas \"altamente tóxicas\"",
+    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQczJiLW9pZUdYTUFDSG9MeFk3R1UwZENMQjdTOUlpMzhmT1cyZ3k4N3ZJSVFkV1RObmFxWEdOLUoxSjV3WTlJbF81b3FtM0dpZFRmOEE2OGFCTWdfamdVS2hfUmF1dTA0QWZMLXpXcVllQThYaDlDSDBXSThoVi1mNmZ0TFFGZWVYa0VqUDQ3aHRWVXJQTUtTVnFWVThtbXFUb3I0WU5aM0E0c3ZyMlRndlE0dnhtV0ZvT0hNc0VRTjFlT1RTRlZ5QjB1LTRhUDYyMENDTHFXN0hmU2JBOVhqblg2Mmt1d2NvQk1faTUwZWplZjNiR3VRYmFpQ1kyRmd2MS1LcE5Da18xamdZVHJzYXFNTmJWMEo0eDE4WDN5MWhDNkZZbHJBaUVveUlhc2pJVUNfVUpQZlZyVkhUaHBn0gGqAkFVX3lxTE9Pc1lKWWM2RXJkVDBwWndhMFpnallaSHlaN1B4UHh2cU5QTkVYYVBSLUlzWVFFOTR3bGJPOUdFLVJWTWpQMDQtZG9wdExfZXEyR1Z3UDQ3Y1ZUYjhvU1RNbmlFVzZaYjFxSU5rMjFmbC12RWJyRVdmcUVWYjlSNXVONy1jSDR1Z3hfVjBkNUlmWlBIbGdzZXdzRmk2SV9OTzhCMUw0bEs0aUhuRlIwaE1ZV3VWcVpEeVNfN3JDZHZ5X2wxVzgxNklGaC1kRkhsbnU3QVBLYXZXTzJFU1MwMi1wUHVNRjVNWDJLNDNtdkt5ZXNxLVlDZ1d6S255UGxUUXFpVXFWYlJjbkVNYmdQb3g0bWpvZ0wxNFJyMElLX2hOd1NyMmFXOURqMUE?oc=5",
     "x": ""
    },
    {
-    "t": "España apunta a un nuevo récord de cruceristas",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXY0WHQwSkdXWGtSWndKLVJKUVVLdkxwVEhkcDlhT1c4emwxbGRJUklXenNPY2tMWGhsd0pRWUZjdDlGV2xSRkcwbWd0ckFEMGtZYnNoOVRBQXoxbGJuNnh5X2w1MzdobzBnLU4yYWZ6S00wWG5GZzctcWtuQ1k0bGZvRlpqNVFTZmhqdUhKdVZ2SVJSSTlDTV9PeS16ODlXNVFRcFhUVjk0TXB2WkMxVFBYaUk3RTZ5dEp6X001WHg?oc=5",
+    "t": "Los jóvenes de 25 a 34 años elevan al 33% su participación en el mercado de compraventa de vivienda",
+    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZnlRQkNBRzVTWUFnV1lidmpxRGI2Mkl1QWZCSUhnQVJmbTY1UmN0eWtwT00ySjBzLXpheG1KdjYzdTVJUC1SYjlvLUR6UjlpYm5LNDRQWDdsYTIxbnFqbW9CekMyTjUzNXg2VkhINVFqd0s1YUgzdU1saExrSld0ZFl3SjZTMEI2TDJsdDA1c28wNG9lS29Ba2ZNVXNRRklfM3A5aVRiSllSLUpzbkJfaE5NNWtFS0hiWEdGc3RWdXZlS2NZWTdRRkMtZGhWQ0ExRmIzSFlTRDJUQXpmODBaS2RoSEpxOXN3REthVEIyUU5jTzRwOFFzcV9aOTFhNWhxM3NqNUxtN2zSAfMBQVVfeXFMTkxwMEpOZjc4V0wxcTl5YWl1YmV6NkVuVVFza2gxQ3NKbm9UTHVUaEJNM1BKMTBfRVQ1RHBERExseG5MS09aMjNQZlB2WVQ1RE5pMlNNbWo2QmN4d1VjZDNfWTBLR08tb2g4VlJ2LVBweDFDbEZ0cHpwX2pyUzZWVlltMEM0bEtyakZPdGxYdzNBWlVGcW45czk0S3ozZTk3ZWh5YkdVdE9CdzJ5RThpamxPdDVGLS1HQW1wbHpSdHRXWE1QQ3UybHBaRkpTTWVuaFpaaEhPZEdnNjJhYlNkWTBsNGN1Y211cWU2alh6UHNBcUVB?oc=5",
     "x": ""
    },
    {
-    "t": "Alerta demográfica en Alemania y Estados Unidos: la carga de enfermedad en su vejez empeora frente al modelo de Japón e Italia",
-    "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPOXlYUU9fd2pWaEtLMllzSEM4WV8tU3l6eFBLX0lZbjF0azhUUXNIY3padDRMV2pHc1gyVUdoZWNmQ3ZUU21wTkhhZnpuZ3Y1emFrbkZhNEZwWEdTcDhLTXZuRDJQSmR5dFpCV0VDTXBSRzU2TWNvTnBVcG1NcGtDeEtrSHVQVUFINXJubFNzWFRnTWdxNnlXamFPZHFOeUpuanlKckNDZ0Y3ZGxoaENqQ2ZqNkRaVW92OW1yYi1ady1JbENSbnhWZjRSWW5jaHlvbFBOVUU1elBpbTRITFJNRFhpak05SjhQVFVsRFR3N3hiWXJmSktBc29WcVcxbGZyRE1vR0lsU2ZuWW1rZnRQWDBoemx1VmxKLW5NZ0JWeEJ3dTR50gGPAkFVX3lxTE9NTkxhRWJORWF4SERnVkpNeWo5MVBIcDBrWEdiMm5haUVSTXZzUWlCa3Y3ZVlFbXhxVHE2UWpSVk1Za01BaExzc2ZHRTJDZXZOZElKUzJ0RzVjb0x6NzN0V0VOOVNqX0hzcjR0MUdQeXVXVlljcldvVlBpUFdXOGN6VEpOMGd6am10VURZcU1xam9vNlRULWZTRENLVms2NjkxUnBCaDU0SEZKTTJMa2ZRZS03aDNGZnZGcS1FdWpiMEp2Z3AzRnVWOUFnSk9mR1NYUmMySHJCN05SVzFrVHpYMHNVcENjZXNtSzE1M19lQnY4ZWNxRVEzTDlwU0F5NUFfbjljX1dUM2JpdTNUMlU?oc=5",
+    "t": "Seat afronta 2027 con su viabilidad en el aire por la crisis de Volkswagen",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOW5rWUtINmxRNzI5em5lTk9FMlAzc09TTlRkQUNtSDBxdl9WdllaOEYxYXVmUVVoUW9aTlp0OHI2ZGpDOGhtV21FV2dld3o1YTFzRVl0SFFfVVl5SGMxQnhWUUh1bk81bnVkQXZaTDZYZkNNM1Bza2hVamJ6OXZTdGpwdU9YSjk2VmNiUkd4N2ppMUMtUHJYSXhBVkp2WDVQZ0tpSURvWWVXLTZtRTJTS1VJR1ZjSXRwTVZUQnZub0FTWGY4UkNjM1ZVVi1SNXo5RnfSAbwBQVVfeXFMTVQxWHdNbGxDRkFtVEVISFo2Z2hhYVhKeE9nREtlaVVTdERCdVVsUFZqUEkzVVE3bnF3NFFEZU9LYUU0Rm1MemRKXy1JZmpZNG9xU3FDNnhLOFdvM0NQTm9QME5UNURZdWxZTVVuN3VSSFZDbXdxZHpYTHpUWlBCYjM5NjQ2OG1aNTRWblpHWW1UNkgyc3VjUTJFcUVGVXpwU2VTeFRMX2Ztd2MtSldBcy1teXl5aVZJVm1BdHE?oc=5",
     "x": ""
    },
    {
-    "t": "Los investigadores coinciden: la exposición a la contaminación del aire acelera el envejecimiento biológico en las mujeres",
-    "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUlVvUkQ2NHZlRXZUSkt1TGx6RDRQMUtnSnVoNGJfSW5CWkM1T3JnQmZGMzlpZ0xKR0dvRGlEeVZrVlpxenFFenBSZnE3SkRKV0xlOWtzbzJBRzZCVnJkTkhVMmxwRU9SZW9hNFlmV0huMmdENjdZajJ1Qmdrdkt6SURQcWo3dVJ2aEthSXdUSExKY2s3U01oZ2N1YTVvUVFRRElHRUR5UE9GRmN3MFR5LXZCaDJqbG5ERjVsTDJndEc3RWVlV01sNDBnUGtNTVh5N3hQSVFEeVZVTjRENEhUY290Nk12dnQyckY5VG9nWTZWV0ZqTFJJcU1RZEZLUy1HVU5JS0ZfR2lwUEhPZWU2YzJLNE5kbVU1VWoyMFZqONIBigJBVV95cUxNTjFfVUh1Yk5XWkJKRnk5U243RWN2NXljckEtMmUzdlhsUjVuUXRpYzI2RHplY1VUOE5jeEVGSUJ2Z0hOcGYweldkUFA5THNWMFo2bDN1V1lOdUxkZlZkcHp2TXpSZVBpV3FJaFhiQ0tyemZpcFYzMTczbUNiWngxT1ZtN1NWaE5rZmV3OW1EaVNJSlZ5OEVORGU5aTBDcnhDclpLT1laQ1JuRGR6MTFjWkYyNDFhRno1cTNfTThGdXdlRXV4WmFqaXdPeGNsSmNrSUxqQ05UVVZKSXlNTlNwOGNiRW5hQmNzcDlITVkwZmVDRkVnQk9iSTN6REFwZkx4anRJMjdyTTA4dw?oc=5",
+    "t": "China ultima represalias contra EEUU tras cerrar en secreto sus investigaciones sobre el bloqueo tecnológico",
+    "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORGZta2ZaNUU4R1c0bEpMb2lQUnFBaXhvb0JZZDNnNWptMk9Wc3dnQU1VV1RfZS1EX3BpRnFJYkVyX0lEWlM1c2paT24zZkNHTFZCcHliLTBmSm1QMmxqME15eldBZnVCbUtVWUx1WkVhNjFVc1pFRDdsV0tYRHotcWl4YkF1aDUzV1l3b2EyR0gxLWZpeUFXVmFPNjdwV2hpU083QTN3bl9GdVZyX2xJbDBxU0dMaE1uLWJjZ2tGZmNRTHVzcDNhdWVXT1duUGR6WlRHZ0FrcHZ6dmZSVmVXb1lfWnNOQlQyWmtFa0lqX3pvSnRsSFNIYVlvdWxRcUZ5WmZ6MDdQONIB8gFBVV95cUxOdC1PS2V2OUxRLVV5ZTY1WVVIb092TGNwTnNjTXdldkMycFI3ZW16dTN0Y0YwTHBlMjZuQXZ2UWJUMzRIWWpYOVlzaGh4eWNxY21uOU03eFpfQkN4LXRHdmxWbmFqa1JKT21rM19iUWlUVldLbkRWTjJCSW5nODNtRFRKOTlwWmdfVmx4QlJKWGdjWHF6UjRsUXNUVGF5NGhybUhpR3FFZzZxbDVucWZWYlVoUW1qd293M2FoT0E3YXI1ZlNVcGNKemQ2ak4yb05YUVp4bzBWMnBQSnAtZzNIaEpQendEMTZOR2xxUEZiUEhlUQ?oc=5",
     "x": ""
    },
    {
-    "t": "Furor por el fin de año en España: la demanda exterior se dispara con Italia y Alemania a la cabeza",
-    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaVBoUTF1N1JTQm94UmhRVWhPUHg0YTVVdlFBODktR01WSzktMHIwcnZDSGoxcGZXa3lYMmpQWnFqbUhWUkQxT0dDWWxGbDVZdEJKaU9fVWVmTU02R3JzX2F4R0M3c0Q0b2t0RkdKczRtUUNnVXJBZ0hpUU9fc1hBR2ZKX29iYy00dHlZckZwM1RuRUNzaXZEeTJWSElscVRiOWg3SVY0enhWMGxMQXE0Z3pWY3h3dHU5cDBmSU1rc000cUZEclRBeWZqQURQd291aXZfN1NLWUZCMzRwRXRmQVZkS2FoY3RoZEFPYS02SVA0MXc2R1JJMklQNE5KM3FKdmROYmp30gHwAUFVX3lxTFBERHdXSG5YQ1J3TnhNTlRUcERoUjA4VTQyQ2JjT3JJeTgtN1RqOEp3b0NnUHFpNHpfdWtoWXBQSWxGcklNWXBfcWFvZWduYjFRM0lhdkhnNS04SF9wVThEN0dOYnhGRXlXeDJZWlB3S0haSlM2ME9USDc3QWFacVFpSlR3bF82NVNXeTAtYlRTVkF5bGRmNDVRa01zTlYtY2xKUk9nZzFhcVYwTS1qVzIteUE2cW5JcnNqeHJRZTZ4VTdvdWJkR1lSZzRUZXBNQ2lVODlxUWJWZGRkSXNEVDBHeDg3VS01ZlRXRkZnelh6Xw?oc=5",
+    "t": "Los autónomos que retrasan su jubilación casi se triplican en apenas cuatro años",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdHVBdlJFWmtsVnQ1eDg5SU9UdDFhdTlPNG9lUnNxN0laUkJ3N0NiWE9RQlpvUGttTHlMRkhsbnJKMmZfVnBldlpYZ0JfVlJCM1QyYUF6NFdIeGRfZUhoZTczUGJfU3Vja3g4RmRSRzFXU285WjhWeEdUMTJTaWxaRWZBWmRia08wWnI5THRXdGlWNGdtZFYweVlfZ2lzeER2bUFmTEdtbDNmWnN1b2o0VTNPYU5RQmJDRk9Qb01oOG9BM3pfM2VnZlJYUXczbms0ZnZQbWZ2ZkJ5Nm1BLU9B?oc=5",
     "x": ""
    },
    {
-    "t": "Iberdrola logra luz verde en EEUU para comprar 600 MW de energía eólica durante 20 años",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeVFzc2ZhYnJlSHkxaVpnODg1Rm16TFY3ckk4VGZobjl1aDVZQ1hzMG9zVjAwNFJ3ZVBmLWRhbFkydHF3LXl0RlRxVTNvM3A3SmUxWHJiOW5qZVRIV1VIZGstcDFsTGpJWGpvT2RLMHB5RUZwRkNjN1hWXzQ4aVlTaUM3c3ppOFBSWHp4TjBxNE5Bbkt5dGpPMTNfOWVEZkxOYWsyVnJVSF9ZRFc4ZHBkQ1hHc2hKbzZJOUpwaWwteU5RNWl0dEF0WEI0VlItYWxLNld5WGUxc25xaEphWWxZcnl0ck1FbkHSAdIBQVVfeXFMTnZFSGgzMmhmNzlaX0FrcE8tbG9RUXM4VUlqbjE2N1R3eExzSl9wS3ZDQVYxd0dMRkFfcl9jaW80R25mN1gwaVotczlnWnBjOElUUFgwY1ZueUJmN3NxSFBXZ3I5Y1JSZ2hSaGpLSDdrLUhrcWxQNzlEZEtTcmxwYVdKckpzdUNCWDZBemhUYUo2em0yTlNNOXRDOVBhMDZTSFdKNjZUbTJKdjRyelM0WHBFaEtLTm82RG50WVpkYkxRYkc5cFlXUGpNTl9IRXVKYjJ3?oc=5",
+    "t": "La espina que Carlo Costanzia tiene clavada con sus hermanos en prisión: \"Es algo que me duele muchísimo\"",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR3l3by1JWXprQVdBLUNEc1VCTnRzbzh1R2Vac09MeFVOajRxT2I3Y3Nyby1JQ3ZCa2ZfLVlnOC10N2RNNnUyZzBSbmFGQWVpcUlJclU3dkpvZ2M1c2F0M21LU2xucFhtQ29UT1pEYi1mRTd2QVF4ZWtmVnVqejRQcWFYLWU4TmpMMkRMR0hma2VRU3V0S2lEaWxPNkRWcGhHYlJXTUlHMVdmR2tNVTBUakp4Q1BuN3NacHlWVU81VW5kNGNGbHplZ3g4dVhyUVRtZDB2dXg1cC1UbU1nVGhjSURTOFU1UElPMG5pYjF5OXg3NkwyOTZlc2plaG1rTFhIN3VYajBCbnNIUdIB9AFBVV95cUxPZDllSWg1cWpyU09tYlFxcm82QzBRUDNGYXVxS1ZTYWN2eVRuTkFEdThQRHVyRTktMm1jZlVqQi1kTkVVUHgtSG0xb09fX3lIa0dVaTFxOEp0bldOR21yYkVDMzl4cXB3Y3pZMzZBZVg0amUtRThSMWtOdzkxazUxU3hrZzByUHdVVXVmMVJ1NktWbGItcER4aEt2SG1jMGlDdHA0YV9JZlJuOEh5R0ZlSDFWNEluZDRRRVdRbTRpVWJJTXZ4R2duNFpNNTV2TTU2bHFrdUtvcS15OVhMUE9CbXlDaFIwT0RrVWlybWw4RFVmX09I?oc=5",
     "x": ""
    },
    {
-    "t": "AIC licita las obras del laboratorio de investigación de sistemas energéticos para vehículos eléctricos",
-    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOHJXbDJ5UllRSWpZXzZGVzdkOUhRdnc3Q1FNWWtwQzJSNkUtc2R4NFZPcnY5UmpST3pzSG9mZEFWdEVGTjFHclljaWdId0ZyTDVLSldlbzhISDdFUmVkY2xlLUx2R3M0Ty1sUFE1UDFvQkgxTS0yS19NNEM5OGhJc21SLXI2WUFTNzJqcF80bHdRUC0zX1lDcWxuSDhUbWx1ZHNRSTJ5Wm1UREswdWxWemR4MDliQ1BpaEZWM0Y3c0hGY3VTVTUtZU5yNEllZ2VYSFVtRVBQYTE1V19oQ2VrWlF6bS1WekdpR2FYbkRxaFVPMTRSUWFoaHkySGlDdDTSAeoBQVVfeXFMT0tGMmxVdU50Z1VXNS14cHk4MWI0T0VVaElLZ1BScUtaTU1DZDg5SVdVeGx0b09yTzBZYm5rLTFLcGRqaUZnZUFZQkdyZl80SGhrZW82ZFN1S09fc0x2Nk1UQms5ODlub1ptRkxEeTZSQmYwVTJOTFc4aThSaTQyd2xLWDJMYTRWRFdKMTQybGhycmpDYXowZHdNOW91QjdUY0k4S0xFMVFmWExheV9KS2hMdGx5bG1UaWZ3MUtFc0QwRGZodVdUNS1sZURPYnBEbzNkWF8yd1ZTVVlQbExGTV8weUREZ3UzZWFR?oc=5",
+    "t": "El rebote del dólar este año 'salva' a Wall Street",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVBtanBqeEY0NUFCcUJqUlREVnRTOTRnOXN0QkpIYlJNUS1JN2hWUHZSTTlpUWlDM1hRMjJQUTY3bVhBZjhwRHlMRUtLZS10NFMzY3hoYjZFMWk1TjBTeVFYTlVlbS1WOWRZRk9lU3g1am1Ma1JXX3liczdTa2txdjNUdlhkbWNOZkVBcnR2SE5NMDVMMndrX0lHM21hVTREeUQyNDVTX2lTZkNTSDkxeC1sZEVoclFYYWNQS09EM0hHcEZNYlHSAbABQVVfeXFMT21CT1dWalM3TTVRb3MtcWV6Vi1vSl9rdHRWbG4tcjZ5Mk1JR2JQNWw3WGVTODNnXzZoUnpOOG5tLWYyTmZPX3FoaEVDTjZmdXlMYkFzUDA2M3c1WXVHRGg2cGl5UmREY0J1YVJJSzc4Wmc1eVNoQjZQR3pzZkdXdUhrR2xIblhnRkcxTVhCaXJWd3NFLThScTBNRkVZZm4xMHN0RzB5MXpuR1c5Y1VlU2Q?oc=5",
     "x": ""
    }
   ],
@@ -543,16 +555,22 @@
     "i": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
    },
    {
-    "t": "¿Qué se cena en los hoteles de lujo en Nochevieja? Los menús llegan hasta los 1.400 euros",
-    "u": "https://cincodias.elpais.com/fortunas/2026-12-27/que-se-cena-en-los-hoteles-de-lujo-en-nochevieja-los-menus-llegan-hasta-los-1400-euros.html",
-    "x": "Ostras, caviar, jamón y bogavante son los ingredientes estrellas entre las propuestas para despedir el año",
-    "i": "https://imagenes.elpais.com/resizer/v2/VKVOW4YXBJFQFACSRRGMSFWLMM.jpg?auth=4c3a16917569707e6f0cb39135dea07d37a6cae9c21aff56d8f3538987b2f3a6"
-   },
-   {
     "t": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
     "u": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
     "x": "Nvidia, Broadcom, Micron, Intel y AMD suponen una cuota superior al 50% en las ventas globales. Las injerencias de Trump en las empresas de su país reverberan a lo largo de la cadena de suministro",
     "i": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd"
+   },
+   {
+    "t": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+    "u": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+    "x": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
+    "i": "https://imagenes.elpais.com/resizer/v2/YRAKK2OYD5CA3OYMA2JEMLYQ3Q.png?auth=798cb062d80707dab62987e91449ea5f58c2193123eb51200d6e6fc13bdd54e8"
+   },
+   {
+    "t": "¿Qué se cena en los hoteles de lujo en Nochevieja? Los menús llegan hasta los 1.400 euros",
+    "u": "https://cincodias.elpais.com/fortunas/2026-12-27/que-se-cena-en-los-hoteles-de-lujo-en-nochevieja-los-menus-llegan-hasta-los-1400-euros.html",
+    "x": "Ostras, caviar, jamón y bogavante son los ingredientes estrellas entre las propuestas para despedir el año",
+    "i": "https://imagenes.elpais.com/resizer/v2/VKVOW4YXBJFQFACSRRGMSFWLMM.jpg?auth=4c3a16917569707e6f0cb39135dea07d37a6cae9c21aff56d8f3538987b2f3a6"
    },
    {
     "t": "¿Cuánto vale el sufrimiento?",
@@ -583,12 +601,6 @@
     "u": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
     "x": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
     "i": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21"
-   },
-   {
-    "t": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
-    "u": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
-    "x": "El Ministerio autorizó drenar parte de la oferta en el mercado, pero la medida no ha surtido efecto mientras miles de pequeños productores se juegan la supervivencia",
-    "i": "https://imagenes.elpais.com/resizer/v2/NMAC7VME7NARBEKWOOZBFOMC7U.png?auth=15dcee9f790fb6609eb41c90cc53ded843b8cf213631befd43f72cb7fe3ef15c"
    }
   ]
  },
@@ -602,6 +614,12 @@
   "Cinco Días": "datos/iconos/cinco-dias.png"
  },
  "buenas": [
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+   "u": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+   "x": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can’t really expl"
+  },
   {
    "m": "Good News Network (en inglés)",
    "t": "Good News in History, December 27",
@@ -631,12 +649,6 @@
    "t": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
    "u": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
    "x": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Good News in History, December 26",
-   "u": "https://www.goodnewsnetwork.org/events061226/",
-   "x": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 su"
   }
  ],
  "ciencia": [

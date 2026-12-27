@@ -1,5 +1,5 @@
 {
- "act": "2026-12-27T12:09",
+ "act": "2026-12-27T17:25",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -2554,6 +2554,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/1906336/huge_avatar"
   },
   {
+   "id": "n-o-w-a-v-e-hangar-48-2027-01-22",
+   "t": "N O W A V E @ Hangar 48",
+   "f": "2027-01-22",
+   "l": "Hangar 48",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593448-n-o-w-a-v-e-at-hangar-48?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.4114,
+    -3.71404
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10172421/huge_avatar",
+   "h": "23:30"
+  },
+  {
    "id": "candlelight-tributo-a-phil-collins-en-alicante-2027-01-23",
    "t": "Candlelight: Tributo a Phil Collins en Alicante",
    "f": "2027-01-23",
@@ -3798,21 +3813,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
-   "id": "el-kanka-en-valencia-2027-01-31",
-   "t": "El Kanka en Valencia",
-   "f": "2027-01-31",
-   "l": "Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
-   "h": "20:30",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
-  },
-  {
    "id": "de-la-chachara-a-la-escucha-2027-02-01",
    "t": "De la cháchara a la escucha",
    "f": "2027-02-01",
@@ -4674,6 +4674,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "candlelight-canciones-de-amor-de-disney-en-valencia-2027-02-11",
+   "t": "Candlelight: Canciones de Amor de Disney en Valencia",
+   "f": "2027-02-11",
+   "l": "Ateneo Mercantil de Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-canciones-de-amor-de-disney-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-canciones-de-amor-de-disney-valencia-febrero-202-07a039e0327d683471a7edbf594620c6.webp",
+   "h": "19:00",
+   "p": "desde 23 €",
+   "g": [
+    39.47084,
+    -0.37601
+   ]
   },
   {
    "id": "parquesvr-2027-02-11",
@@ -6096,20 +6112,6 @@
    "h": "21:00"
   },
   {
-   "id": "wah-espacio-5-1-ifema-2027-02-25",
-   "t": "Wah! @ Espacio 5.1, IFEMA",
-   "f": "2027-02-25",
-   "l": "Espacio 5.1, IFEMA",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43586481-wah-at-espacio-51-ifema?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46539,
-    -3.61659
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
    "id": "alvaro-de-luna-2027-02-26",
    "t": "Álvaro De Luna",
    "f": "2027-02-26",
@@ -6300,22 +6302,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6330,6 +6316,22 @@
     38.38991,
     -0.51202
    ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "lepoka-2027-03-13",
@@ -7052,6 +7054,21 @@
    "ga": 1
   },
   {
+   "id": "david-bisbal-2027-07-10",
+   "t": "David Bisbal",
+   "f": "2027-07-10",
+   "l": "Plaza De Toros De Alicante",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
+   "p": "desde 55 €",
+   "g": [
+    38.35259,
+    -0.48454
+   ]
+  },
+  {
    "id": "morat-2027-07-10",
    "t": "Morat",
    "f": "2027-07-10",
@@ -7068,21 +7085,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "david-bisbal-2027-07-10",
-   "t": "David Bisbal",
-   "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
-   "p": "desde 55 €",
-   "g": [
-    38.35259,
-    -0.48454
-   ]
   },
   {
    "id": "el-barrio-2027-07-16",
