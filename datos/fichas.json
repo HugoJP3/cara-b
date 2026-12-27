@@ -3592,5 +3592,49 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-valencia/": {
+  "k": "2026-12-27",
+  "v": 2,
+  "e": [
+   {
+    "id": "concierto-secreto-y-cata-una-experiencia-musical-secreta-en-localizacion-secreta-valencia-",
+    "t": "Concierto Secreto y Cata: una experiencia musical secreta en Localización Secreta Valencia",
+    "f": "2027-01-30",
+    "l": "Localización Secreta Valencia",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-valencia/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-15486103cc40c86974c6334aaa72315b.webp",
+    "h": "20:00",
+    "p": "desde 40 €",
+    "g": [
+     39.4699,
+     -0.3763
+    ],
+    "ga": 1
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/": {
+  "k": "2026-12-27",
+  "v": 2,
+  "e": [
+   {
+    "id": "el-kanka-en-valencia-2027-01-31",
+    "t": "El Kanka en Valencia",
+    "f": "2027-01-31",
+    "l": "Roig Arena",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
+    "h": "20:30",
+    "g": [
+     39.4491,
+     -0.36435
+    ]
+   }
+  ]
  }
 }
