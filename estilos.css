@@ -285,3 +285,6 @@ nav .solo-an{display:grid}nav{inset:0 0 auto;border:0;border-bottom:1px solid va
 .le-a{border:0;background:none;padding:0;min-height:44px}.le-t{white-space:pre-wrap;font-size:18px;line-height:1.65;margin:0}.le-x{width:100%}
 .le-v{display:block;width:100%;text-align:left;border:0;background:none;border-radius:8px;padding:6px 0;min-height:0;font-size:19px;line-height:1.4;font-weight:500;color:inherit;transition:color .2s,opacity .2s}.va .le-v{opacity:.55}.va .le-v[aria-current]{opacity:1;color:var(--hot);font-weight:700}
 .gr .le-t,.gr .le-v{font-size:27px}.va{padding-bottom:45vh}.letras:has(.va) .le-m{position:sticky;top:0;z-index:3;background:var(--bg);width:100%;padding:6px 0}
+/* ---------- Precios ---------- */
+.precio{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;max-width:340px}.precio:empty{display:none}.precio b{font-size:22px}.precio small{flex-basis:100%;color:var(--soft);font-size:14px;line-height:1.4}.sobre-esc .precio{justify-content:center;min-height:62px;align-content:start}.pr-b{min-height:36px;padding:0 12px;font-size:14px}
+.prec ol{margin:0;padding-left:22px;display:grid;gap:8px}.prec input{min-width:0;flex:1}

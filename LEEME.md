@@ -53,6 +53,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | La palabra | Palabra de cinco letras de un titular del día que esté en el diccionario |
 | Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Los grupos por significado («miran al cielo», «saben a algo») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`) |
 | Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
+| Precios | Discogs, solo si pones tu clave personal gratuita en Discos > Gustos, copias y datos > Precios de Discogs. Se queda en tu dispositivo, no va en las copias, y los precios no se guardan |
 | Letras | LRCLIB, una base abierta y sin clave que escriben sus usuarios. Se leen al momento y no se guardan |
 | El resumen del mes | Lo que ya hay guardado en tu dispositivo: discos propuestos, votos, juegos y planes (`js/mes.js`). Sale el último día del mes y los cinco primeros del siguiente |
 | El disco de tu año | Temperatura, lluvia y sol de cada día desde 1940, de Open-Meteo (ERA5) |
