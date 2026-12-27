@@ -1,5 +1,5 @@
 {
- "act": "2026-12-26T19:24",
+ "act": "2026-12-27T10:39",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -198,233 +198,21 @@
    "ga": 1
   },
   {
-   "id": "hipnosis-de-comedia-2026-12-26",
-   "t": "Hipnosis de Comedia",
-   "f": "2026-12-26",
-   "l": "Casa de Cultura Sant Joan d'Alacant",
-   "z": "San Juan",
-   "u": "https://ocioalicante.net/evento/san-juan-alicante/casa-cultura-sant-joan-alacant/espectaculos/hipnosis-comedia-1/?id=170287",
-   "s": "Casa de Cultura de Sant Joan",
-   "i": "https://ocioalicante.net/_images/170/170287.webp?20261211171718",
-   "h": "20:00",
-   "p": "desde 5 €",
-   "g": [
-    38.40233,
-    -0.4326
-   ]
-  },
-  {
-   "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2026-12-26",
-   "t": "Candlelight Navidad: Bandas Sonoras Navideñas en Alicante",
-   "f": "2026-12-26",
-   "l": "Museo Arqueológico de Alicante MARQ",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/candlelight-navidad-alicante-diciembre-2026/",
-   "s": "Venta Oficial",
-   "i": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
-   "h": "20:30",
-   "p": "desde 22 €",
-   "g": [
-    38.35388,
-    -0.47621
-   ]
-  },
-  {
-   "id": "candlelight-navidad-clasicos-navidenos-en-valencia-2026-12-26",
-   "t": "Candlelight Navidad: Clásicos Navideños en Valencia",
-   "f": "2026-12-26",
-   "l": "Ateneo Mercantil de Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-navidad-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-navidad-valencia-diciembre-2026-97d6e3bba3f954dabebca685bef396e9.webp",
-   "h": "19:00",
-   "p": "desde 17,50 €",
-   "g": [
-    39.47084,
-    -0.37601
-   ]
-  },
-  {
-   "id": "falsa-salida-clara-san-miguel-en-valencia-2026-12-26",
-   "t": "FALSA SALIDA + Clara San Miguel en Valencia",
-   "f": "2026-12-26",
-   "l": "Sala Jerusalem",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/concierto-falsa-salida-clara-san-miguel-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-falsa-salida-clara-san-miguel-valencia-diciembre-2026-21b1be408aa1026e74b4a962e9e8f066.webp",
-   "p": "desde 8 €",
-   "g": [
-    39.46688,
-    -0.37934
-   ]
-  },
-  {
-   "id": "navidades-electroclash-con-putilatex-alma-x-y-ferrxn-en-valencia-2026-12-26",
-   "t": "Navidades Electroclash con Putilatex, Alma-X y Ferrxn en Valencia",
-   "f": "2026-12-26",
-   "l": "16 Toneladas | Rock Club",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/navidades-electroclash-con-putilatex-alma-x-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/navidades-electroclash-con-putilatex-alma-x-valencia-diciemb-4ef0246ea8603bec21b75dfddb4b3c6f.webp",
-   "h": "23:00",
-   "p": "desde 16,50 €",
-   "g": [
-    39.48126,
-    -0.38756
-   ]
-  },
-  {
-   "id": "secreto-y-cata-una-experiencia-musical-secreta-en-valencia-en-localizacion-secreta-valenci",
-   "t": "Secreto y Cata: una experiencia musical secreta en Valencia en Localización Secreta Valencia",
-   "f": "2026-12-26",
-   "l": "Localización Secreta Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/concierto-secreto-y-cata-localizacion-secreta-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-secreto-y-cata-localizacion-secreta-valencia-dicie-15486103cc40c86974c6334aaa72315b.webp",
-   "h": "20:00",
-   "p": "desde 40 €",
-   "g": [
-    39.4699,
-    -0.3763
-   ],
-   "ga": 1
-  },
-  {
-   "id": "princesas-el-musical-2026-12-26-12-30h",
-   "t": "Princesas, el Musical",
-   "f": "2026-12-26",
+   "id": "ase-authentic-student-experience-2026-12-27-19-00h",
+   "t": "Ase - Authentic Student Experience",
+   "f": "2026-12-27",
    "l": "Auditorio Antonio Gil",
    "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=61451&theme=dark&color=888888",
+   "u": "https://venta.enterticket.es/buy/?id=62299&theme=dark&color=888888",
    "s": "Taquilla de Sant Joan",
-   "h": "12:30",
-   "p": "desde 15 €",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/9BpNOv84C2Bs.jpg",
+   "h": "19:00",
+   "p": "gratis",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
    "g": [
     38.4014,
     -0.4366
    ],
    "ga": 1
-  },
-  {
-   "id": "david-kratos-2026-12-26",
-   "t": "David Kratos",
-   "f": "2026-12-26",
-   "l": "Overdrive Rock Café",
-   "z": "Provincia",
-   "u": "https://www.laganzua.net/conciertos/david-kratos-fireball-nucia-1019569",
-   "s": "La Ganzúa",
-   "h": "19:00",
-   "g": [
-    38.4783,
-    -0.5686
-   ],
-   "ga": 1
-  },
-  {
-   "id": "taburete-movistar-arena-2026-12-26",
-   "t": "Taburete @ Movistar Arena",
-   "f": "2026-12-26",
-   "l": "Movistar Arena",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43419195-taburete-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42414,
-    -3.67498
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/8691454/huge_avatar",
-   "h": "19:00"
-  },
-  {
-   "id": "wah-espacio-5-1-ifema-2026-12-26",
-   "t": "Wah! @ Espacio 5.1, IFEMA",
-   "f": "2026-12-26",
-   "l": "Espacio 5.1, IFEMA",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43532833-wah-at-espacio-51-ifema?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46539,
-    -3.61659
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "tina-cine-teatro-capitol-2026-12-26",
-   "t": "Tiña @ Cine & Teatro Capitol",
-   "f": "2026-12-26",
-   "l": "Cine & Teatro Capitol",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43532838-tina-at-cine-and-teatro-capitol?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.4204,
-    -3.70662
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/454909/huge_avatar"
-  },
-  {
-   "id": "posada-siroco-2026-12-26",
-   "t": "Posada @ Siroco",
-   "f": "2026-12-26",
-   "l": "Siroco",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43551212-posada-at-siroco?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.427,
-    -3.70776
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/2240608/huge_avatar",
-   "h": "23:59"
-  },
-  {
-   "id": "martin-bruhn-cafe-berlin-old-location-2026-12-26",
-   "t": "Martin Bruhn @ Cafe Berlin - Old Location",
-   "f": "2026-12-26",
-   "l": "Cafe Berlin - Old Location",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43561844-martin-bruhn-at-cafe-berlin-old-location?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42022,
-    -3.70739
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/8051548/huge_avatar",
-   "h": "22:30"
-  },
-  {
-   "id": "simuladores-sala-clamores-2026-12-26",
-   "t": "Simuladores @ Sala Clamores",
-   "f": "2026-12-26",
-   "l": "Sala Clamores",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43564386-simuladores-at-sala-clamores?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.43103,
-    -3.70088
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10337150/huge_avatar"
-  },
-  {
-   "id": "bresh-live-las-ventas-2026-12-26",
-   "t": "Bresh @ Live Las Ventas",
-   "f": "2026-12-26",
-   "l": "Live Las Ventas",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43566363-bresh-at-live-las-ventas?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.43224,
-    -3.66338
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10161447/huge_avatar"
   },
   {
    "id": "navidades-magicas-en-alicante-2026-12-27",
@@ -503,23 +291,6 @@
     39.47343,
     -0.38177
    ]
-  },
-  {
-   "id": "ase-authentic-student-experience-2026-12-27-19-00h",
-   "t": "Ase - Authentic Student Experience",
-   "f": "2026-12-27",
-   "l": "Auditorio Antonio Gil",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62299&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "h": "19:00",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
   },
   {
    "id": "cantajuego-teatro-municipal-jose-maria-rodero-2026-12-27",
@@ -756,9 +527,9 @@
   },
   {
    "id": "nela-espacio-gran-via-2026-12-30",
-   "t": "Nela @ Espacio Gran Vía",
+   "t": "Nela @ Espacio Gran Via",
    "f": "2026-12-30",
-   "l": "Espacio Gran Vía",
+   "l": "Espacio Gran Via",
    "z": "Madrid",
    "u": "https://www.songkick.com/concerts/43538907-nela-at-espacio-gran-via?utm_medium=organic&utm_source=microformat",
    "s": "Songkick Madrid",
@@ -907,6 +678,22 @@
    "h2": "2027-01-02"
   },
   {
+   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
+   "t": "Carteros Reales - Plaza Maisonnave",
+   "f": "2027-01-02",
+   "l": "Plaza Maisonnave",
+   "z": "San Juan",
+   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
+   "s": "Taquilla de Sant Joan",
+   "p": "gratis",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
+   "g": [
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
+  },
+  {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
    "t": "DJ Symphonic Latino en Valencia",
    "f": "2027-01-02",
@@ -936,22 +723,6 @@
     39.52817,
     -0.41214
    ]
-  },
-  {
-   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
-   "t": "Carteros Reales - Plaza Maisonnave",
-   "f": "2027-01-02",
-   "l": "Plaza Maisonnave",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
   },
   {
    "id": "richie-hawtin-the-bassement-club-2027-01-02",
@@ -1205,6 +976,22 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10275430/huge_avatar"
   },
   {
+   "id": "reparto-de-regalos-reyes-magos-5-enero-dejar-regalo-4-enero-ayuntamiento-11-14h-y-17-20h-2",
+   "t": "Reparto de Regalos Reyes Magos - 5 Enero (Dejar Regalo: 4 Enero, Ayuntamiento, 11-14H y 17-20H)",
+   "f": "2027-01-05",
+   "l": "",
+   "z": "San Juan",
+   "u": "https://venta.enterticket.es/buy/?id=62054&theme=dark&color=888888",
+   "s": "Taquilla de Sant Joan",
+   "p": "gratis",
+   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/AIut0mTBddtF.jpg",
+   "g": [
+    38.4014,
+    -0.4366
+   ],
+   "ga": 1
+  },
+  {
    "id": "dos-payasos-con-mucha-magia-en-alicante-2027-01-05",
    "t": "Dos payasos con mucha magia en Alicante",
    "f": "2027-01-05",
@@ -1220,20 +1007,18 @@
    ]
   },
   {
-   "id": "reparto-de-regalos-reyes-magos-5-enero-dejar-regalo-4-enero-ayuntamiento-11-14h-y-17-20h-2",
-   "t": "Reparto de Regalos Reyes Magos - 5 Enero (Dejar Regalo: 4 Enero, Ayuntamiento, 11-14H y 17-20H)",
+   "id": "escandalo-espacio-gran-via-2027-01-05",
+   "t": "Escandalo @ Espacio Gran Via",
    "f": "2027-01-05",
-   "l": "",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62054&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/AIut0mTBddtF.jpg",
+   "l": "Espacio Gran Via",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593325-escandalo-at-espacio-gran-via?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
    "g": [
-    38.4014,
-    -0.4366
+    40.42166,
+    -3.70363
    ],
-   "ga": 1
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/4762248/huge_avatar"
   },
   {
    "id": "luar-na-lubre-cine-teatro-capitol-2027-01-07",
@@ -2405,6 +2190,20 @@
    "h": "22:00"
   },
   {
+   "id": "leyendas-del-rock-espacio-gran-via-2027-01-20",
+   "t": "Leyendas del Rock @ Espacio Gran Via",
+   "f": "2027-01-20",
+   "l": "Espacio Gran Via",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593323-leyendas-del-rock-at-espacio-gran-via?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42166,
+    -3.70363
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10135164/huge_avatar"
+  },
+  {
    "id": "la-clemenza-di-tito-en-valencia-2027-01-21",
    "t": "La Clemenza di Tito en Valencia",
    "f": "2027-01-21",
@@ -2531,6 +2330,20 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "nela-espacio-gran-via-2027-01-21",
+   "t": "Nela @ Espacio Gran Via",
+   "f": "2027-01-21",
+   "l": "Espacio Gran Via",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593322-nela-at-espacio-gran-via?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42166,
+    -3.70363
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/660571/huge_avatar"
   },
   {
    "id": "nina-polaca-2027-01-22",
@@ -3275,21 +3088,6 @@
    "h": "19:00"
   },
   {
-   "id": "c-mari-en-valencia-2027-01-28",
-   "t": "C Marí en Valencia",
-   "f": "2027-01-28",
-   "l": "Auditorio Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/c-mari-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/c-mari-valencia-enero-2027-b61aa9e45cce6c05880505ea4b8158c2.webp",
-   "h": "21:00",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
-  },
-  {
    "id": "nothing-works-bln-la-cuna-teteria-2027-01-28",
    "t": "NOTHING WORKS (BLN) @ La cuna Teteria",
    "f": "2027-01-28",
@@ -3408,6 +3206,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "c-mari-en-valencia-2027-01-28",
+   "t": "C Marí en Valencia",
+   "f": "2027-01-28",
+   "l": "Auditorio Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/c-mari-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/c-mari-valencia-enero-2027-b61aa9e45cce6c05880505ea4b8158c2.webp",
+   "h": "21:00",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
+  },
+  {
    "id": "la-cena-criminal-en-alicante-2027-01-29",
    "t": "La Cena Criminal en Alicante",
    "f": "2027-01-29",
@@ -3517,21 +3330,6 @@
    "g": [
     39.47084,
     -0.37601
-   ]
-  },
-  {
-   "id": "reality-en-valencia-2027-01-29",
-   "t": "Reality en Valencia",
-   "f": "2027-01-29",
-   "l": "Sala Jerusalem",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/reality-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/reality-valencia-enero-2027-b93aa3ffe36919955dc10f48efa1c8f8.webp",
-   "h": "20:00",
-   "g": [
-    39.46688,
-    -0.37934
    ]
   },
   {
@@ -3680,6 +3478,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "reality-en-valencia-2027-01-29",
+   "t": "Reality en Valencia",
+   "f": "2027-01-29",
+   "l": "Sala Jerusalem",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/reality-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/reality-valencia-enero-2027-b93aa3ffe36919955dc10f48efa1c8f8.webp",
+   "h": "20:00",
+   "g": [
+    39.46688,
+    -0.37934
+   ]
+  },
+  {
    "id": "siloe-en-alicante-2027-01-30",
    "t": "Siloé en Alicante",
    "f": "2027-01-30",
@@ -3711,6 +3524,23 @@
     38.35388,
     -0.47621
    ]
+  },
+  {
+   "id": "concierto-secreto-y-cata-una-experiencia-musical-secreta-en-localizacion-secreta-valencia-",
+   "t": "Concierto Secreto y Cata: una experiencia musical secreta en Localización Secreta Valencia",
+   "f": "2027-01-30",
+   "l": "Localización Secreta Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-15486103cc40c86974c6334aaa72315b.webp",
+   "h": "20:00",
+   "p": "desde 40 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
   },
   {
    "id": "editors-2027-01-30",
@@ -3968,6 +3798,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "el-kanka-en-valencia-2027-01-31",
+   "t": "El Kanka en Valencia",
+   "f": "2027-01-31",
+   "l": "Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
+   "h": "20:30",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
+  },
+  {
    "id": "de-la-chachara-a-la-escucha-2027-02-01",
    "t": "De la cháchara a la escucha",
    "f": "2027-02-01",
@@ -4056,21 +3901,6 @@
    ]
   },
   {
-   "id": "michael-foster-en-valencia-2027-02-04",
-   "t": "Michael Foster en Valencia",
-   "f": "2027-02-04",
-   "l": "Loco Club",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/michael-foster-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://s1.ticketm.net/dam/a/27c/7e425663-dab6-4140-999d-b3e52aaba27c_TABLET_LANDSCAPE_16_9.jpg",
-   "h": "21:00",
-   "g": [
-    39.4712,
-    -0.38705
-   ]
-  },
-  {
    "id": "xoel-lopez-la-riviera-2027-02-04",
    "t": "Xoel López @ La Riviera",
    "f": "2027-02-04",
@@ -4156,6 +3986,21 @@
     -3.70193
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/6450359/huge_avatar"
+  },
+  {
+   "id": "michael-foster-en-valencia-2027-02-04",
+   "t": "Michael Foster en Valencia",
+   "f": "2027-02-04",
+   "l": "Loco Club",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/michael-foster-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://s1.ticketm.net/dam/a/27c/7e425663-dab6-4140-999d-b3e52aaba27c_TABLET_LANDSCAPE_16_9.jpg",
+   "h": "21:00",
+   "g": [
+    39.4712,
+    -0.38705
+   ]
   },
   {
    "id": "levitants-2027-02-05",
@@ -4625,21 +4470,6 @@
    ]
   },
   {
-   "id": "mono-en-valencia-2027-02-07",
-   "t": "Mono en Valencia",
-   "f": "2027-02-07",
-   "l": "Sala Jerusalem",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/mono-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mono-valencia-febrero-2027-31d70365662b5679a3d7f204c2932b68.webp",
-   "h": "20:15",
-   "g": [
-    39.46688,
-    -0.37934
-   ]
-  },
-  {
    "id": "puno-dragon-la-riviera-2027-02-07",
    "t": "Puno Dragon @ La Riviera",
    "f": "2027-02-07",
@@ -4697,6 +4527,21 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10367906/huge_avatar",
    "h": "12:00"
+  },
+  {
+   "id": "mono-en-valencia-2027-02-07",
+   "t": "Mono en Valencia",
+   "f": "2027-02-07",
+   "l": "Sala Jerusalem",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/mono-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mono-valencia-febrero-2027-31d70365662b5679a3d7f204c2932b68.webp",
+   "h": "20:15",
+   "g": [
+    39.46688,
+    -0.37934
+   ]
   },
   {
    "id": "mono-sala-but-2027-02-08",
@@ -4829,6 +4674,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "parquesvr-2027-02-11",
+   "t": "Parquesvr",
+   "f": "2027-02-11",
+   "l": "Sala Moon",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/parquesvr-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/9c2f6c59770558a27dee6d118ccf4720.webp",
+   "h": "21:00",
+   "p": "desde 24,20 €",
+   "g": [
+    39.45892,
+    -0.38349
+   ]
   },
   {
    "id": "mujeres-la-riviera-2027-02-11",
@@ -4977,6 +4838,21 @@
     -3.70088
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/4764068/huge_avatar"
+  },
+  {
+   "id": "siempre-heroes-en-valencia-2027-02-11",
+   "t": "Siempre Héroes en Valencia",
+   "f": "2027-02-11",
+   "l": "Auditorio Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/siempre-heroes-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/siempre-heroes-valencia-febrero-2027-d6c8424d27f7a9d995e90f458462bc71.webp",
+   "h": "21:00",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
   },
   {
    "id": "carmen-113-mananas-de-euforia-en-alicante-2027-02-12",
@@ -6249,51 +6125,6 @@
    "ga": 1
   },
   {
-   "id": "depresion-sonora-la-riviera-2027-02-26",
-   "t": "Depresión Sonora @ La Riviera",
-   "f": "2027-02-26",
-   "l": "La Riviera",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43429415-depresion-sonora-at-la-riviera?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.4133,
-    -3.72194
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10150499/huge_avatar",
-   "h": "21:00"
-  },
-  {
-   "id": "macaco-teatro-eslava-2027-02-26",
-   "t": "Macaco @ Teatro Eslava",
-   "f": "2027-02-26",
-   "l": "Teatro Eslava",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43235615-macaco-at-teatro-eslava?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.41711,
-    -3.70651
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/409954/huge_avatar",
-   "h": "20:30"
-  },
-  {
-   "id": "dirty-honey-mon-madrid-2027-02-26",
-   "t": "Dirty Honey @ Mon Madrid",
-   "f": "2027-02-26",
-   "l": "Mon Madrid",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43435670-dirty-honey-at-mon-madrid?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.43591,
-    -3.71646
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/3100071/huge_avatar",
-   "h": "20:30"
-  },
-  {
    "id": "vega-2027-02-27",
    "t": "Vega",
    "f": "2027-02-27",
@@ -6410,7 +6241,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "VB Spaces",
+   "l": "Vb Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6469,22 +6300,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6499,6 +6314,22 @@
     38.38991,
     -0.51202
    ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "lepoka-2027-03-13",
@@ -7224,7 +7055,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
+   "l": "Plaza de Toros de Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",
