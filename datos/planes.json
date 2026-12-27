@@ -1,5 +1,5 @@
 {
- "act": "2026-12-27T10:39",
+ "act": "2026-12-27T11:22",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -3526,23 +3526,6 @@
    ]
   },
   {
-   "id": "concierto-secreto-y-cata-una-experiencia-musical-secreta-en-localizacion-secreta-valencia-",
-   "t": "Concierto Secreto y Cata: una experiencia musical secreta en Localización Secreta Valencia",
-   "f": "2027-01-30",
-   "l": "Localización Secreta Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-15486103cc40c86974c6334aaa72315b.webp",
-   "h": "20:00",
-   "p": "desde 40 €",
-   "g": [
-    39.4699,
-    -0.3763
-   ],
-   "ga": 1
-  },
-  {
    "id": "editors-2027-01-30",
    "t": "Editors",
    "f": "2027-01-30",
@@ -3573,6 +3556,23 @@
     39.47479,
     -0.38108
    ]
+  },
+  {
+   "id": "concierto-secreto-y-cata-una-experiencia-musical-secreta-en-localizacion-secreta-valencia-",
+   "t": "Concierto Secreto y Cata: una experiencia musical secreta en Localización Secreta Valencia",
+   "f": "2027-01-30",
+   "l": "Localización Secreta Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-secreto-y-cata-una-experiencia-musical-secreta-en-15486103cc40c86974c6334aaa72315b.webp",
+   "h": "20:00",
+   "p": "desde 40 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
   },
   {
    "id": "siloe-marmarela-club-2027-01-30",
@@ -6300,22 +6300,6 @@
    "h": "20:00"
   },
   {
-   "id": "kinky-bwoy-2027-03-12",
-   "t": "Kinky Bwoy",
-   "f": "2027-03-12",
-   "l": "Sala The One",
-   "z": "San Vicente",
-   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
-   "h": "20:00",
-   "p": "desde 25 €",
-   "g": [
-    38.38991,
-    -0.51202
-   ]
-  },
-  {
    "id": "siempre-heroes-2027-03-12",
    "t": "Siempre Héroes",
    "f": "2027-03-12",
@@ -6330,6 +6314,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "kinky-bwoy-2027-03-12",
+   "t": "Kinky Bwoy",
+   "f": "2027-03-12",
+   "l": "Sala The One",
+   "z": "San Vicente",
+   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
+   "h": "20:00",
+   "p": "desde 25 €",
+   "g": [
+    38.38991,
+    -0.51202
+   ]
   },
   {
    "id": "lepoka-2027-03-13",
@@ -6774,7 +6774,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori De La Nucía",
+   "l": "Auditori de la Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
@@ -7052,21 +7052,6 @@
    "ga": 1
   },
   {
-   "id": "david-bisbal-2027-07-10",
-   "t": "David Bisbal",
-   "f": "2027-07-10",
-   "l": "Plaza de Toros de Alicante",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
-   "p": "desde 55 €",
-   "g": [
-    38.35259,
-    -0.48454
-   ]
-  },
-  {
    "id": "morat-2027-07-10",
    "t": "Morat",
    "f": "2027-07-10",
@@ -7083,6 +7068,21 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "david-bisbal-2027-07-10",
+   "t": "David Bisbal",
+   "f": "2027-07-10",
+   "l": "Plaza De Toros De Alicante",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
+   "p": "desde 55 €",
+   "g": [
+    38.35259,
+    -0.48454
+   ]
   },
   {
    "id": "el-barrio-2027-07-16",
