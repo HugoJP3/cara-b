@@ -1,5 +1,5 @@
 {
- "act": "2026-12-28T20:27",
+ "act": "2026-12-29T00:31",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -181,50 +181,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "zimmer-williams-y-100-anos-de-cine-en-valencia-2026-12-28",
-   "t": "Zimmer, Williams y 100 Años de Cine en Valencia",
-   "f": "2026-12-28",
-   "l": "Palacio de Congresos de Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/zimmer-williams-y-100-anos-de-cine-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/zimmer-williams-y-100-anos-de-cine-valencia-diciembre-2026-12dc06bdeacb813b6b6c73cb63da2358.webp",
-   "p": "desde 35 €",
-   "g": [
-    39.4962,
-    -0.40206
-   ]
-  },
-  {
-   "id": "ara-malikian-teatro-real-2026-12-28",
-   "t": "Ara Malikian @ Teatro Real",
-   "f": "2026-12-28",
-   "l": "Teatro Real",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43454647-ara-malikian-at-teatro-real?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.41806,
-    -3.70936
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/341036/huge_avatar",
-   "h": "19:00"
-  },
-  {
-   "id": "wah-espacio-5-1-ifema-2026-12-28",
-   "t": "Wah! @ Espacio 5.1, IFEMA",
-   "f": "2026-12-28",
-   "l": "Espacio 5.1, IFEMA",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43532835-wah-at-espacio-51-ifema?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46539,
-    -3.61659
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
    "id": "cupido-la-riviera-2026-12-29",
@@ -1676,22 +1632,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
-   "id": "candlelight-coldplay-imagine-dragons-en-alicante-2027-01-16",
-   "t": "Candlelight: Coldplay & Imagine Dragons en Alicante",
-   "f": "2027-01-16",
-   "l": "Museo Arqueológico de Alicante MARQ",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/candlelight-coldplay-imagine-dragons-alicante-enero-2027/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-coldplay-imagine-dragons-alicante-enero-2027-0978e672d9b87fcffa7ac8c9fe630671.webp",
-   "h": "20:30",
-   "p": "desde 22 €",
-   "g": [
-    38.35388,
-    -0.47621
-   ]
-  },
-  {
    "id": "sergio-dalma-en-valencia-2027-01-16",
    "t": "Sergio Dalma en Valencia",
    "f": "2027-01-16",
@@ -1888,22 +1828,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "the-jazz-room-un-viaje-al-corazon-de-nueva-orleans-en-valencia-2027-01-17",
-   "t": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans en Valencia",
-   "f": "2027-01-17",
-   "l": "El Loco Club",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/the-jazz-room-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/the-jazz-room-valencia-enero-2027-967784e2977b00d3097b47ba813aa71d.webp",
-   "h": "17:00",
-   "p": "desde 20 €",
-   "g": [
-    39.4712,
-    -0.38705
-   ]
   },
   {
    "id": "dinares-galileo-galilei-2027-01-17",
@@ -3705,6 +3629,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "el-kanka-en-valencia-2027-01-31",
+   "t": "El Kanka en Valencia",
+   "f": "2027-01-31",
+   "l": "Roig Arena",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
+   "h": "20:30",
+   "g": [
+    39.4491,
+    -0.36435
+   ]
+  },
+  {
    "id": "de-la-chachara-a-la-escucha-2027-02-01",
    "t": "De la cháchara a la escucha",
    "f": "2027-02-01",
@@ -4241,22 +4180,6 @@
    ]
   },
   {
-   "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
-   "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
-   "f": "2027-02-06",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
-   "h": "21:00",
-   "p": "desde 29,50 €",
-   "g": [
-    39.4534,
-    -0.34567
-   ]
-  },
-  {
    "id": "raule-en-valencia-2027-02-06",
    "t": "RAULE en Valencia",
    "f": "2027-02-06",
@@ -4286,6 +4209,22 @@
    "g": [
     39.45892,
     -0.38349
+   ]
+  },
+  {
+   "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
+   "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
+   "f": "2027-02-06",
+   "l": "Auditorio Mar Rojo - Oceanogràfic València",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
+   "h": "21:00",
+   "p": "desde 29,50 €",
+   "g": [
+    39.4534,
+    -0.34567
    ]
   },
   {
@@ -6037,22 +5976,6 @@
    "ga": 1
   },
   {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
-   ]
-  },
-  {
    "id": "los-invaders-2027-02-27",
    "t": "Los Invaders",
    "f": "2027-02-27",
@@ -6067,6 +5990,22 @@
    "g": [
     38.34953,
     -0.48649
+   ]
+  },
+  {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
    ]
   },
   {
@@ -6122,7 +6061,7 @@
    "id": "catherine-russell-2027-03-06",
    "t": "Catherine Russell",
    "f": "2027-03-06",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/catherine-russell-la-nucia-1017244",
    "s": "La Ganzúa",
@@ -6368,7 +6307,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori De La Nucia",
+   "l": "Auditori de La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",
@@ -6686,7 +6625,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
@@ -6967,7 +6906,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza de Toros de Alicante",
+   "l": "Plaza De Toros De Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",
