@@ -1,5 +1,5 @@
 {
- "act": "2026-12-28T14:04",
+ "act": "2026-12-28T20:27",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -254,7 +254,7 @@
     -3.70162
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/4795603/huge_avatar",
-   "h": "20:30"
+   "h": "20:00"
   },
   {
    "id": "wah-espacio-5-1-ifema-2026-12-29",
@@ -3370,6 +3370,21 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "maria-rodes-condeduque-2027-01-29",
+   "t": "Maria Rodés @ Condeduque",
+   "f": "2027-01-29",
+   "l": "Condeduque",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43594275-maria-rodes-at-condeduque?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42778,
+    -3.71038
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/3010121/huge_avatar",
+   "h": "19:30"
+  },
+  {
    "id": "reality-en-valencia-2027-01-29",
    "t": "Reality en Valencia",
    "f": "2027-01-29",
@@ -4226,6 +4241,22 @@
    ]
   },
   {
+   "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
+   "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
+   "f": "2027-02-06",
+   "l": "Auditorio Mar Rojo - Oceanogràfic València",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
+   "h": "21:00",
+   "p": "desde 29,50 €",
+   "g": [
+    39.4534,
+    -0.34567
+   ]
+  },
+  {
    "id": "raule-en-valencia-2027-02-06",
    "t": "RAULE en Valencia",
    "f": "2027-02-06",
@@ -4957,20 +4988,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "inazio-en-valencia-2027-02-12",
-   "t": "Inazio en Valencia",
-   "f": "2027-02-12",
-   "l": "Palau Alameda",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
-   "g": [
-    39.47262,
-    -0.36283
-   ]
   },
   {
    "id": "los-zigarros-2027-02-13",
@@ -6005,21 +6022,6 @@
    "h": "19:30"
   },
   {
-   "id": "carrera-blanca-sala-el-sol-2027-02-25",
-   "t": "Carrera Blanca @ Sala El Sol",
-   "f": "2027-02-25",
-   "l": "Sala El Sol",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43397564-carrera-blanca-at-sala-el-sol?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.41898,
-    -3.70162
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10272771/huge_avatar",
-   "h": "21:00"
-  },
-  {
    "id": "alvaro-de-luna-2027-02-26",
    "t": "Álvaro De Luna",
    "f": "2027-02-26",
@@ -6120,7 +6122,7 @@
    "id": "catherine-russell-2027-03-06",
    "t": "Catherine Russell",
    "f": "2027-03-06",
-   "l": "Auditori De La Nucía",
+   "l": "Auditori de la Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/catherine-russell-la-nucia-1017244",
    "s": "La Ganzúa",
@@ -6684,7 +6686,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori De La Nucía",
+   "l": "Auditori de la Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
@@ -6965,7 +6967,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
+   "l": "Plaza de Toros de Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",
@@ -7259,6 +7261,22 @@
    "g": [
     38.34364,
     -0.48817
+   ]
+  },
+  {
+   "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2027-12-18",
+   "t": "Candlelight Navidad: Bandas Sonoras Navideñas en Alicante",
+   "f": "2027-12-18",
+   "l": "Museo Arqueológico de Alicante MARQ",
+   "z": "Alicante",
+   "u": "https://ventaoficial.es/c/candlelight-navidad-alicante-diciembre-2027/",
+   "s": "Venta Oficial",
+   "i": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
+   "h": "21:00",
+   "p": "desde 22,50 €",
+   "g": [
+    38.35388,
+    -0.47621
    ]
   }
  ]

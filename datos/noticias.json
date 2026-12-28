@@ -1,93 +1,37 @@
 {
- "act": "2026-12-28T14:04",
+ "act": "2026-12-28T20:27",
  "titulares": [
   {
    "medios": [
     {
      "m": "El País",
-     "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
-     "u": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab"
-    },
-    {
-     "m": "elDiario.es",
-     "t": "Estados Unidos ataca Cuba",
-     "u": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
-     "i": "https://static.eldiario.es/clip/cffd56d8-8731-4428-bfac-6a648e1d9a46_16-9-discover-aspect-ratio_default_0.jpg"
+     "t": "Feijóo y Abascal discrepan sobre Cuba: el PP pide respeto al Derecho Internacional frente al respaldo de Vox a Trump",
+     "u": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/4G3AZAO6Z5FCFJHRDKCQNFKD3M.jpg?auth=9cf74677587e531edb8e8e30dea00c4fe50c30b099362e570f8774f07bf52a87"
     },
     {
      "m": "El Mundo",
-     "t": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
-     "u": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
-     "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
-    },
-    {
-     "m": "La Vanguardia",
-     "t": "EE.UU. lanza un ataque militar para forzar el colapso del régimen de Cuba",
-     "u": "https://www.lavanguardia.com/internacional/20261228/11717962/estados-unidos-lanza-ataque-cuba.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-    },
-    {
-     "m": "El Español",
-     "t": "EEUU lanza un ataque \"de precisión\" en Cuba contra dos centros militares para \"eliminar sus drones y misiles\"",
-     "u": "https://www.elespanol.com/mundo/20261228/trump-afirma-ejercito-estadounidense-lanzado-ataque-precision-cuba/1003744508433_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433084.jpg?p=w:150/h:110&h=mFztcLCU"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
-     "u": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/TADF35TXKJC6LCEGA5BGCYGHPE.jpeg?auth=760b2a34b85f9ace8dfe774b99cb1d3c599f94f770b35ad5785247ea9e0ede08"
-    },
-    {
-     "m": "elDiario.es",
-     "t": "Las imágenes de \"drones y misiles\" con las que Trump justifica el ataque a Cuba",
-     "u": "https://www.eldiario.es/internacional/imagenes-drones-misiles-trump-justifica-ataque-cuba_3_13761696.html",
-     "i": "https://static.eldiario.es/clip/5dac0a1a-3946-45d4-b8bf-d3b847b2665d_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "m": "La Vanguardia",
-     "t": "Las imágenes de un programa de “drones y misiles” en Cuba para justificar el ataque de EE.UU.",
-     "u": "https://www.lavanguardia.com/internacional/20261228/11717968/cuba-estados-unidos-eeuu-ataque-guerra-drones-misiles-imagenes-donald-trump.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b3211d92bfc9.jpeg"
-    },
-    {
-     "m": "El Español",
-     "t": "Drones submarinos y aéreos: las imágenes del armamento de Cuba difundidas por EEUU para justificar el ataque a la isla",
-     "u": "https://www.elespanol.com/observatorio-defensa/20261228/drones-submarinos-aereos-imagenes-armamento-cuba-difundidas-eeuu-justificar-ataque-isla/1003744508552_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433136.jpg?p=w:150/h:110&h=i4b6TOAp"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "elDiario.es",
-     "t": "EEUU contra Cuba: un ataque ilegal y criminal",
-     "u": "https://www.eldiario.es/opinion/tribuna-abierta/eeuu-cuba-ataque-ilegal-criminal_129_13761779.html",
-     "i": "https://static.eldiario.es/clip/3432ba90-6a38-4ffd-a94c-941360713f90_16-9-discover-aspect-ratio_default_0_x533y331.jpg"
-    },
-    {
-     "m": "El Mundo",
-     "t": "Abascal apoya el ataque de EEUU a Cuba como vía para \"poner fin a esa dictadura criminal\"",
+     "t": "Feijóo pide \"contención y respeto al Derecho Internacional\" para que haya una \"transición pacífica\" hacia una \"democracia plena\" en Cuba",
      "u": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
      "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984491861403_150x0.jpg"
     },
     {
      "m": "La Vanguardia",
-     "t": "Abascal apoya el ataque de Estados Unidos en Cuba para limitar su “capacidad ofensiva”",
+     "t": "Feijóo pide respeto al Derecho Internacional y una transición pacífica en Cuba",
      "u": "https://www.lavanguardia.com/politica/20261228/11718165/abascal-apoya-ataque-estados-unidos-cuba-limitar-capacidad-ofensiva.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280f109546f.r_d.3711-2221-0.jpeg"
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3132d3844c5.r_d.2194-1895-0.jpeg"
     },
     {
      "m": "El Español",
-     "t": "Así ha ejecutado EEUU el ataque en Cuba: cazas F-35, 32 bombas guiadas y cuatro almacenes de drones destruidos",
-     "u": "https://www.elespanol.com/observatorio-defensa/20261228/unidos-empleado-cazas-f-35-quinta-generacion-ataque-precision-instalaciones-militares-cuba/1003744508458_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/7956145.jpg?p=w:150/h:110&h=HdPVx1z8"
+     "t": "Feijóo pide respeto al derecho internacional y una transición en Cuba mientras Abascal apoya la intervención de EEUU",
+     "u": "https://www.elespanol.com/espana/politica/20261228/abascal-respalda-ataque-trump-cuba-acusa-ue-apoyar-regimen-reclama-fin-dictadura-criminal/1003744508759_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433395.jpg?p=w:150/h:110&h=V3pOzRqW"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "Feijóo y Abascal discrepan sobre Cuba: el PP pide respeto al Derecho Internacional frente al respaldo de Vox a Trump",
+     "u": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/4G3AZAO6Z5FCFJHRDKCQNFKD3M.jpg?auth=9cf74677587e531edb8e8e30dea00c4fe50c30b099362e570f8774f07bf52a87"
     }
    ]
   },
@@ -95,15 +39,49 @@
    "medios": [
     {
      "m": "El País",
-     "t": "La Habana se despierta tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
-     "u": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/4XMH7DWE5BEVNOXFVR3QC2FJK4.jpeg?auth=82b1c527d3624d9f50793390a3cb3483097d30e82c3c56a90baf629823567b0d"
+     "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+     "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Qué pretende Trump con su ataque ilegal en Cuba",
+     "u": "https://www.eldiario.es/internacional/pretende-trump-ataque-ilegal-cuba_129_13762365.html",
+     "i": "https://static.eldiario.es/clip/eed81bab-724e-4b40-bb4a-731c8e6e602d_16-9-discover-aspect-ratio_default_0_x299y452.jpg"
     },
     {
      "m": "La Vanguardia",
-     "t": "Qué se sabe hasta ahora del ataque de Estados Unidos a Cuba",
-     "u": "https://www.lavanguardia.com/internacional/20261228/11717977/que-ataque-estados-unidos-cuba.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b321bb51c551.r_d.873-671-2993.jpeg"
+     "t": "Díaz-Canel niega que Cuba tenga armamento para atacar a EE.UU. y descarta una escalada",
+     "u": "https://www.lavanguardia.com/internacional/20261228/11718016/cuba-responde-ataque-ee-uu-exigimos-respeto-soberania-cubana.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+     "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+     "u": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/ZSMPZUQ6QFFBXGZWZW4F3OREQU.jpeg?auth=79be66916f5287d6b9eaf5d28cd58062764783260b489a655a3de442d0841aca"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Estados Unidos ataca Cuba",
+     "u": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
+     "i": "https://static.eldiario.es/clip/86fb9e11-3d1f-4cf5-8b4a-332876b0707b_16-9-discover-aspect-ratio_default_1158732.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "Ataque de Estados Unidos a Cuba, en directo | Cuba pide “firmeza” a la ONU y que no permita que Trump actúe “con impunidad”",
+     "u": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b329b6dd6ec8.jpeg"
     },
     {
      "m": "Cinco Días",
@@ -112,45 +90,84 @@
      "i": "https://imagenes.elpais.com/resizer/v2/WY6LPIHEOFA4JEKGI3H3TAULQ4.jpg?auth=af180b162f57956b31ddf6532b15dcae3507bc074841bc95598c0404320beaa2"
     }
    ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "Los mapas del ataque de EE UU contra los presuntos drones en Cuba",
+     "u": "https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Las imágenes de \"drones y misiles\" con las que Trump justifica el ataque a Cuba",
+     "u": "https://www.eldiario.es/internacional/imagenes-drones-misiles-trump-justifica-ataque-cuba_3_13761696.html",
+     "i": "https://static.eldiario.es/clip/5dac0a1a-3946-45d4-b8bf-d3b847b2665d_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Trump, sobre los ataques a Cuba: \"No podíamos permitir que un régimen hostil tuviera drones y misiles\"",
+     "u": "https://www.elmundo.es/internacional/2026/12/28/6b3272c2e9cf4aa0018b4581.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984710642379_150x0.jpg"
+    },
+    {
+     "m": "El Español",
+     "t": "Drones submarinos y aéreos: las imágenes del armamento de Cuba difundidas por EEUU para justificar el ataque a la isla",
+     "u": "https://www.elespanol.com/observatorio-defensa/20261228/drones-submarinos-aereos-imagenes-armamento-cuba-difundidas-eeuu-justificar-ataque-isla/1003744508552_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433136.jpg?p=w:150/h:110&h=i4b6TOAp"
+    }
+   ]
   }
  ],
  "portadas": {
   "El País": [
    {
-    "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
-    "u": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-    "x": "El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y afirma que no contempla más bombardeos por el momento. El régimen cuban",
-    "i": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab"
+    "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+    "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+    "x": "El presidente estadounidense amenaza con usar “una fuerza como nunca han visto” si la isla responde a la operación y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas ",
+    "i": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
    },
    {
-    "t": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
-    "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-    "x": "EE UU ataca la isla para “eliminar su programa de drones y misiles” y asegura que no tiene previstas más ofensivas",
-    "i": "https://imagenes.elpais.com/resizer/v2/2P32G7JQCVFLRDR5BFT34FYSP4.jpg?auth=b7426674e8011d52ab7f55d442905d630c6549f15de0093ab759606df484f91e"
+    "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+    "u": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+    "x": "El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y amenaza con más bombardeos si La Habana responde. El régimen cubano rep",
+    "i": "https://imagenes.elpais.com/resizer/v2/MYHEPS2HZ5EDRHDP4WTD2BH3MA.jpg?auth=6badb4e471dc6ae4dcaddb94c49f89929f22a63970fa5cc01c0c48475fb54786"
+   },
+   {
+    "t": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
+    "u": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+    "x": "El presidente justifica el ataque alegando que La Habana es una amenaza directa para EE UU y asegura que está preparado para hablar con la cúpula cubana",
+    "i": "https://imagenes.elpais.com/resizer/v2/36P6SL4PPZEDPPLK4F67TXNQLI.jpg?auth=42e057f2b9a6eed7563abcf37b9e3677f824a1dd99db0bfdc9a500f40a693e8b"
+   },
+   {
+    "t": "Falta la voz de los cubanos",
+    "u": "https://elpais.com/opinion/2026-12-28/falta-la-voz-de-los-cubanos.html",
+    "x": "Con el ataque a Cuba, Estados Unidos vuelve a arrogarse el derecho a intervenir en un país soberano al margen de la ley internacional",
+    "i": "https://imagenes.elpais.com/resizer/v2/DVMITLTWRJAWPDZUDZ5W35JLLA.jpg?auth=68c9fd1bfd8f66d3e69c63f14ad2880a39238fcad492547f078ba2f5d76488d3"
    },
    {
     "t": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
     "u": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
     "x": "El presidente de EE UU asegura que ha lanzado un “ataque de precisión”. Las autoridades cubanas hablan de “golpe limitado” que ha causado un herido",
-    "i": "https://imagenes.elpais.com/resizer/v2/EPEMF6RXABDSZDQCC4KK5YMLQI.jpg?auth=9a18bf2ccf248df79c36712bc85a040df78dbe9bb896589791c818782e569c1f"
-   },
-   {
-    "t": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
-    "u": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
-    "x": "Trump asegura que que ha lanzado el ataque para eliminar el programa de misiles y drones de La Habana",
-    "i": "https://imagenes.elpais.com/resizer/v2/TADF35TXKJC6LCEGA5BGCYGHPE.jpeg?auth=760b2a34b85f9ace8dfe774b99cb1d3c599f94f770b35ad5785247ea9e0ede08"
+    "i": "https://imagenes.elpais.com/resizer/v2/GYMRBL3XU5BP7NL3SEAWP7UG6Q.jpg?auth=0cf88e313cdf7fcee145340ccce9d939c949c25a0259c304cba0f513bc1d0d00"
    },
    {
     "t": "La Habana se despierta tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
     "u": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
     "x": "Algunos cubanos confunden con truenos las explosiones en la zona de los astilleros de Casablanca",
-    "i": "https://imagenes.elpais.com/resizer/v2/4XMH7DWE5BEVNOXFVR3QC2FJK4.jpeg?auth=82b1c527d3624d9f50793390a3cb3483097d30e82c3c56a90baf629823567b0d"
+    "i": "https://imagenes.elpais.com/resizer/v2/YMVMMV2FRZE77HQM4W6GWEBPEY.jpg?auth=a18fac2ad735ef6592efaad825bc1badf8bde94d61395b9494cc989fd405c086"
    },
    {
-    "t": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\"",
-    "u": "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
-    "x": "El presidente, Miguel Díaz-Canel, califica los bombardeos de “limitados” pero “injustificados” y llama a la población de la isla a movilizarse",
-    "i": "https://imagenes.elpais.com/resizer/v2/OON36HWYHZOYFGTRNNPEHYEA2I.jpg?auth=9df85500604fd65bd8468e4160943b61220be0de3ce1c6f3e6f8a191f1eeed77"
+    "t": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+    "u": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
+    "x": "Las fotografías difundidas hasta el momento por la Administración estadounidense muestran vehículos aéreos fáciles de interceptar y una pequeña flota de embarcaciones de ataque en una fase inicial de ",
+    "i": "https://imagenes.elpais.com/resizer/v2/ZSMPZUQ6QFFBXGZWZW4F3OREQU.jpeg?auth=79be66916f5287d6b9eaf5d28cd58062764783260b489a655a3de442d0841aca"
+   },
+   {
+    "t": "Cuba rompe relaciones con Estados Unidos tras el ataque militar en La Habana",
+    "u": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
+    "x": "El ministro de Relaciones Exteriores, Bruno Rodríguez, emplaza al personal diplomático estadounidense a que abandone la isla",
+    "i": "https://imagenes.elpais.com/resizer/v2/LQWIW3QXEZAIHAPQ7AQEZFWBDY.jpg?auth=4959a3d94a13aa9bed802fec8f9a0dc792c40b1368678042a174092d609e3db3"
    },
    {
     "t": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
@@ -159,46 +176,34 @@
     "i": "https://imagenes.elpais.com/resizer/v2/T4P4MGE5J5K4RFZ7KOTUSRMZVM.jpg?auth=5bc0116832c711eb5fa9dc48d75d771f008b31259c7f2090b2f0ccf837ac2cf8"
    },
    {
-    "t": "El exilio cubano en Miami celebra el ataque: “Que se vaya ya la dictadura”",
-    "u": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
-    "x": "Cientos de cubanos se congregaron en el restaurante Versailles, bastión del exilio en la ciudad de Florida",
-    "i": "https://imagenes.elpais.com/resizer/v2/LOD44VEVCZBZNIXROJCVUNXNTM.JPG?auth=4fd11d9e0a1e1efaf10da260a43bd037dfef25ea4cbb3b27bcd75fb6f31ef21c"
+    "t": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+    "u": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+    "x": "Los líderes del Senado y de la Cámara anuncian medidas contra el “aventurerismo militar” del presidente cuando el 3 de enero haya una mayoría demócrata en el Congreso",
+    "i": "https://imagenes.elpais.com/resizer/v2/NKLV2UQKAFB7BO6UHC46AOA5B4.JPG?auth=b5f8c4ad832a2b52c02e3c5015f1d4340580cc45cfed0a28ee05259652beef5a"
    },
    {
-    "t": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
-    "u": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
-    "x": "Senadores y representantes califican la decisión del presidente de EE UU de “inconstitucional”, mientras algunos congresistas republicanos apoyan el ataque en La Habana",
-    "i": "https://imagenes.elpais.com/resizer/v2/N7SJEKM5PRBARJPCEFFKZMIMPQ.JPG?auth=c153f3fa070464a1517dd4ff45fd14a15f8a99c217a0cd7670244cf56a7fbee8"
+    "t": "El exilio cubano en Miami, rendido ante el ataque a la isla: “Trump les va a meter mano”",
+    "u": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+    "x": "Cientos de cubanos se congregaron en el restaurante Versailles, bastión del exilio en la ciudad de Florida, para celebrar la operación militar",
+    "i": "https://imagenes.elpais.com/resizer/v2/LOD44VEVCZBZNIXROJCVUNXNTM.JPG?auth=4fd11d9e0a1e1efaf10da260a43bd037dfef25ea4cbb3b27bcd75fb6f31ef21c"
    },
    {
     "t": "Los mapas del ataque de EE UU contra los presuntos drones en Cuba",
     "u": "https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html",
     "x": "Donald Trump ha asegurado este lunes que las fuerzas estadounidenses han bombardeado un arsenal de drones en el puerto de La Habana"
-   },
-   {
-    "t": "Un vecino graba el sonido de las explosiones durante el ataque de EE UU a Cuba: “Eso no son truenos, son bombas”",
-    "u": "https://elpais.com/internacional/2026-12-28/un-vecino-graba-el-sonido-de-las-explosiones-durante-el-ataque-de-ee-uu-a-cuba-eso-no-son-truenos-son-bombas.html",
-    "x": "Las imágenes, obtenidas desde una terraza de La Habana, han sido verificadas y distribuidas por la agencia Reuters",
-    "i": "https://imagenes.elpais.com/resizer/v2/YYD2JAOXRVGVDAZLKUNGKS6V7E.jpg?auth=5114df1096d941c7cd517da3dd90e4e4d1f3f6dca96be804bf358832b6cb1e38"
-   },
-   {
-    "t": "Abascal apoya la intervención de Trump en Cuba mientras Feijóo guarda silencio",
-    "u": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
-    "x": "El líder de Vox respaldará “cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo”",
-    "i": "https://imagenes.elpais.com/resizer/v2/4G3AZAO6Z5FCFJHRDKCQNFKD3M.jpg?auth=9cf74677587e531edb8e8e30dea00c4fe50c30b099362e570f8774f07bf52a87"
    }
   ],
   "elDiario.es": [
    {
-    "t": "Estados Unidos ataca Cuba",
-    "u": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
-    "x": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump eleva la amenaza sobre Cuba y dice que EEUU “tiene la oportunidad de libe",
-    "i": "https://static.eldiario.es/clip/cffd56d8-8731-4428-bfac-6a648e1d9a46_16-9-discover-aspect-ratio_default_0.jpg"
+    "t": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde al bombardeo ilegal y abre la puerta a más ataques \"si no cambia\"",
+    "u": "https://www.eldiario.es/internacional/trump-amenaza-gobierno-cubano-ataque-fuerza-han-visto-si-responden-bombardeos-eeuu_1_13762425.html",
+    "x": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora,",
+    "i": "https://static.eldiario.es/clip/58fba93d-35dc-4169-83dc-8ed3717073ec_16-9-discover-aspect-ratio_default_0_x1168y317.jpg"
    },
    {
-    "t": "El ataque de EEUU a Cuba, en directo | Díaz Canel evita una \"escalada militar\" pero \"responderá con firmeza ante cualquier agresión\"",
+    "t": "El ataque de EEUU a Cuba, en directo | Cuba asegura que \"nunca atacará a EEUU\", pero defiende su derecho soberano a defenderse",
     "u": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
-    "x": "El presidente de Cuba, Miguel Díaz Canel, ha respondido este lunes al ataque que EEUU ha lanzado contra su país. Ha asegurado que es un ataque “limitado e injustificado”. Si bien, ha abogado por no “d",
+    "x": "El presidente de Cuba, Miguel Díaz-Canel, ha respondido este lunes al ataque que EEUU ha lanzado contra su país . Ha asegurado que es un ataque “limitado e injustificado”. Si bien, ha abogado por no “",
     "i": "https://static.eldiario.es/clip/845b455b-e2c8-42fe-b95e-3a6b019e55e8_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
@@ -208,9 +213,21 @@
     "i": "https://static.eldiario.es/clip/c29ea967-feb4-4072-ae4a-98193e330357_16-9-discover-aspect-ratio_default_0_x1031y256.jpg"
    },
    {
+    "t": "Qué pretende Trump con su ataque ilegal en Cuba",
+    "u": "https://www.eldiario.es/internacional/pretende-trump-ataque-ilegal-cuba_129_13762365.html",
+    "x": "La acción estadounidense es una incuestionable agresión ilícita de quien busca el control absoluto de todo el continente, evitando la influencia de Rusia y China en toda América y eliminando a todos l",
+    "i": "https://static.eldiario.es/clip/eed81bab-724e-4b40-bb4a-731c8e6e602d_16-9-discover-aspect-ratio_default_0_x299y452.jpg"
+   },
+   {
+    "t": "Estados Unidos ataca Cuba",
+    "u": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
+    "x": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ileg",
+    "i": "https://static.eldiario.es/clip/86fb9e11-3d1f-4cf5-8b4a-332876b0707b_16-9-discover-aspect-ratio_default_1158732.jpg"
+   },
+   {
     "t": "Trump ataca Cuba: qué sabemos hasta ahora",
     "u": "https://www.eldiario.es/internacional/trump-ataca-cuba-ahora_1_13761435.html",
-    "x": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el Ejército estadounidense ha atacado Cuba, donde se han oído explosiones ",
+    "x": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones ",
     "i": "https://static.eldiario.es/clip/1a2b2e80-cafe-4341-8c8c-31f490a22104_16-9-discover-aspect-ratio_default_0_x807y253.jpg"
    },
    {
@@ -220,66 +237,48 @@
     "i": "https://static.eldiario.es/clip/6cd8946e-a87d-4173-83e1-32c1d0718b41_16-9-discover-aspect-ratio_default_0_x899y644.jpg"
    },
    {
+    "t": "Cómo ha escalado Trump la presión contra Cuba: de las amenazas y las sanciones al ataque militar directo",
+    "u": "https://www.eldiario.es/internacional/escalado-trump-presion-cuba-amenazas-sanciones-ataque-militar-directo_1_13761593.html",
+    "x": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha ce",
+    "i": "https://static.eldiario.es/clip/04ccafc6-3aa1-466c-9b84-dd29f577bf24_16-9-discover-aspect-ratio_default_0_x931y409.jpg"
+   },
+   {
     "t": "Las imágenes de \"drones y misiles\" con las que Trump justifica el ataque a Cuba",
     "u": "https://www.eldiario.es/internacional/imagenes-drones-misiles-trump-justifica-ataque-cuba_3_13761696.html",
     "x": "Trump ha acusado a Cuba de estar fabricando misiles y drones para justificar el ataque militar sin contar con el respaldo del Congreso Estados Unidos ataca Cuba EN DIRECTO - Sigue el minuto a minuto y",
     "i": "https://static.eldiario.es/clip/5dac0a1a-3946-45d4-b8bf-d3b847b2665d_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
+    "t": "Air Europa cancela sus vuelos entre Madrid y La Habana de este lunes y martes tras el ataque de EEUU",
+    "u": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html",
+    "x": "\"La seguridad de los pasajeros y las tripulaciones es siempre la máxima prioridad\", ha afirmado la aerolínea, que basa su decisión en la recomendación de la Agencia Europea de Seguridad Aérea de no so",
+    "i": "https://static.eldiario.es/clip/bb2d0cc6-ed38-44ea-b2c4-b058dfd491e7_16-9-discover-aspect-ratio_default_0.jpg"
+   },
+   {
+    "t": "Incertidumbre en Cuba tras el ataque de Trump: \"Nadie quiere que su país esté sometido a una guerra\"",
+    "u": "https://www.eldiario.es/internacional/incertidumbre-cuba-ataque-trump-nadie-quiere-pais-sometido-guerra_1_13762209.html",
+    "x": "Tras los ataques estadounidenses a La Habana y mientras Trump asegura que Marco Rubio negocia con el castrismo, muchos cubanos muestran su inquietud sobre lo que puede pasar ahora Opinión - EEUU contr",
+    "i": "https://static.eldiario.es/clip/24aca262-1a9c-4c19-a121-a7aeaac6414c_16-9-discover-aspect-ratio_default_0_x1116y423.jpg"
+   },
+   {
     "t": "EEUU contra Cuba: un ataque ilegal y criminal",
     "u": "https://www.eldiario.es/opinion/tribuna-abierta/eeuu-cuba-ataque-ilegal-criminal_129_13761779.html",
     "x": "En el campo geopolítico global, quienes esperen reacciones concretas de Rusia y China —en una suerte de búsqueda idealizada de pesos y contrapesos en esta situación global de anomia— probablemente se ",
     "i": "https://static.eldiario.es/clip/3432ba90-6a38-4ffd-a94c-941360713f90_16-9-discover-aspect-ratio_default_0_x533y331.jpg"
-   },
-   {
-    "t": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
-    "u": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
-    "x": "Las derechas mantienen su negociación secreta, posponen el pacto a 2027 y dejan en el aire la entrada de los ultras en el Gobierno, divididos internamente sobre una posible coalición, mientras ambos a",
-    "i": "https://static.eldiario.es/clip/a5d56e9e-ff66-4ad8-96b8-e18a149476af_16-9-discover-aspect-ratio_default_1158654.jpg"
-   },
-   {
-    "t": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
-    "u": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html",
-    "x": "Cinco empresas que administra la esposa del diputado Ricardo Chamorro facturan millones con la fotovoltaica; crítico con \"las invasiones de placas\" en zonas rurales, suena como titular de Agricultura ",
-    "i": "https://static.eldiario.es/clip/fbcaac3f-08ca-4487-b30d-5690267f081f_16-9-discover-aspect-ratio_default_0_x454y449.jpg"
-   },
-   {
-    "t": "🎙 PODCAST | El año de Ceuta, laboratorio para Marruecos y Vox",
-    "u": "https://www.eldiario.es/un-tema-al-dia/podcast-ano-ceuta-laboratorio-marruecos-vox_132_13755470.html",
-    "x": "Un mismo lugar, dos relatos completamente enfrentados. El que dice que son todos el invasor, el enemigo, criminales y violadores. El que señala que son en realidad víctimas, también, de un pulso polít",
-    "i": "https://static.eldiario.es/clip/d3e58d18-cb2d-48a6-be0d-a676d0d3c091_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
-    "t": "El guardia civil que se enfrentó a la Policía para salvar migrantes en Ceuta: \"Que no se queden, pero que tampoco se mueran\"",
-    "u": "https://www.eldiario.es/politica/guardia-civil-enfrento-policia-salvar-migrantes-ceuta-no-queden-mueran_1_13755994.html",
-    "x": "Los audios de las declaraciones del teniente coronel de la Guardia Civil y del inspector jefe de la Policía que declararon el 26 de octubre en la Audiencia Nacional revelan dos conceptos de la segurid",
-    "i": "https://static.eldiario.es/clip/3c7ced82-f6b0-49c5-b1d4-6a6cbe87797b_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
-    "t": "Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
-    "u": "https://www.eldiario.es/madrid/informe-gobierno-ayuso-reconoce-madrid-comunidad-invierte-alumno_1_13753524.html",
-    "x": "El documento se ha publicado en pleno conflicto de la consejería con los profesores y educadoras de infantil que continúan en huelga y constata que, además, Madrid es la región con las ratios más alta",
-    "i": "https://static.eldiario.es/clip/ab5f391e-6486-4e04-942c-e570ed2527dd_16-9-discover-aspect-ratio_default_0_x867y645.jpg"
    }
   ],
   "El Mundo": [
    {
-    "t": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
-    "u": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
-    "x": "El presidente de EEUU dice haber eliminado el programa de drones y misiles del régimen y amenaza con un golpe \"mucho más potente\" si hay respuesta Leer",
-    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+    "t": "Trump, sobre los ataques a Cuba: \"No podíamos permitir que un régimen hostil tuviera drones y misiles\"",
+    "u": "https://www.elmundo.es/internacional/2026/12/28/6b3272c2e9cf4aa0018b4581.html",
+    "x": "En rueda de prensa junto a Hegseth y Rubio, el presidente de EEUU justifica los ataques alegando que los drones podrían llegar a EEUU en \"minutos\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984710642379_150x0.jpg"
    },
    {
-    "t": "Miguel Díaz-Canel confirma un herido: \"Las fuerzas armadas revolucionarias están preparadas para el combate y listas para repeler cualquier agresión\"",
+    "t": "Miguel Díaz-Canel responde a Trump: Cuba \"nunca\" atacará EEUU, pero \"jamás\" renunciará al derecho a defenderse",
     "u": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
     "x": "Para el Ministerio de Exteriores de la isla, la operación es un \"ataque inaceptable contra la soberanía y la integridad territorial de Cuba, así como contra los principios fundamentales de la paz y la",
     "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
-   },
-   {
-    "t": "Cuba: Que llegue el primero de enero",
-    "u": "https://www.elmundo.es/internacional/2026/12/28/6b30c234fc6c834b0b8b458c.html",
-    "x": "El encargado de negocios de la Embajada de EEUU en La Habana nos dijo a un grupo de exiliados en Madrid que la isla sería libre en 2026; ¿tendrá que pedirnos que sigamos esperando? Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983877815032_150x0.jpg"
    },
    {
     "t": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes",
@@ -288,39 +287,27 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984488876576_150x0.jpg"
    },
    {
-    "t": "Abascal apoya el ataque de EEUU a Cuba como vía para \"poner fin a esa dictadura criminal\"",
+    "t": "Cuba y Washington: la batalla final",
+    "u": "https://www.elmundo.es/internacional/2026/12/28/6b3233c121efa0bb498b4570.html",
+    "x": "No es, ni por asomo, Venezuela, donde el chavismo no eliminó la propiedad privada, la economía de mercado pervivió por maltrecha que fuera y la oposición nunca desapareció, llegando a ganar unas elecc",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984521995629_150x0.jpg"
+   },
+   {
+    "t": "Feijóo pide \"contención y respeto al Derecho Internacional\" para que haya una \"transición pacífica\" hacia una \"democracia plena\" en Cuba",
     "u": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
-    "x": "El PSOE exige a Feijóo defender el derecho internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer",
+    "x": "Abascal apoya el ataque de EEUU a la isla como vía para \"poner fin a esa dictadura criminal\" y el PSOE exige a Feijóo defender la legalidad internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984491861403_150x0.jpg"
    },
    {
-    "t": "El régimen cubano detiene en La Habana al líder disidente Manuel Cuesta Morúa",
-    "u": "https://www.elmundo.es/internacional/2026/12/28/6b32414fe85ecef33b8b4583.html",
-    "x": "En un vídeo difundido en redes sociales se comprueba cómo el opositor es conducido por varios miembros del aparato represivo castrista Leer",
-    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+    "t": "El reloj de arena que obliga a cambiar todas las cerraduras de Internet cada vez más rápido y hace temblar a la banca y el bitcoin",
+    "u": "https://www.elmundo.es/economia/empresas/2026/12/28/6b25785be9cf4ac5538b459f.html",
+    "x": "Los expertos piden acelerar la transición a la criptografía post cuántica ante los recientes avances que amenazan con terminar con las criptodivisas y dejar al descubierto los mayores secretos financi",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980451921800_150x0.jpg"
    },
    {
-    "t": "Rosalía, la estrella mundial que ha cambiado la música sin renunciar a sus raíces: \"Dentro de 50 años, recordaremos el nombre de Rosalía\"",
-    "u": "https://www.elmundo.es/cultura/musica/2026/12/27/6b2c08b621efa0a1388b45ac.html",
-    "x": "Hace una década que Rosalía apareció en el panorama cultural y, desde entonces, ha renovado el flamenco, ha transformado la música latina y ahora es un icono del pop mundial con una propuesta rompedor",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980478852343.jpg"
-   },
-   {
-    "t": "Ignacio Ezquiaga: \"En España es más difícil subir los salarios que bajar el precio de la vivienda\"",
-    "u": "https://www.elmundo.es/economia/vivienda/2026/12/27/6b2f9937e85ece461a8b4578.html",
-    "x": "Doctor en Ciencias Económicas y Empresariales e investigador de Funcas, Ezquiaga cree que \"Feijóo se la ha jugado con la promesa de un millón de viviendas\" y que los ayuntamientos y CCAA serán fundame",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983656346941_150x0.jpg"
-   },
-   {
-    "t": "Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
-    "u": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html",
-    "x": "Con la propuesta de PP y Vox para recortar las subvenciones a los grupos del Congreso, los más pequeños perderían mucho. El cambio puede aprobarse el próximo día 7 Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983947229357_150x0.jpg"
-   },
-   {
-    "t": "UPN confirma al Rey su voto a favor de Feijóo, a quien pedirá \"reconsiderar\" el recorte de subvenciones a los grupos de la Cámara",
+    "t": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
     "u": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
-    "x": "Cristina Ibarrola telefoneará al futuro presidente del Gobierno para reclamarle que dé marcha atrás en una medida que asfixiará a las formaciones más pequeñas del Hemiciclo Leer",
+    "x": "Los primeros partidos minoritarios reclaman al PP \"reconsiderar\" el recorte de subvenciones a los grupos del Congreso Leer",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984589815032.jpg"
    },
    {
@@ -330,36 +317,48 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937004351905.jpg"
    },
    {
-    "t": "La madre de una de las víctimas de la T-4, 20 años después: \"Me duele ver cómo tienen el homenaje a mi hijo\"",
-    "u": "https://www.elmundo.es/espana/2026/12/27/6b314a75e85ece622c8b4579.html",
-    "x": "Jaqueline Sivisapa, madre de Diego Armando Estacio, uno de los dos ecuatorianos fallecidos en el atentado con el que ETA rompió el diálogo con Zapatero, rompe su silencio para pedir dignidad para su m",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983924963015_150x0.jpg"
+    "t": "La tregua trampa bañada en sangre que marcó a Zapatero: \"Dentro de un año estaremos mejor que hoy\"",
+    "u": "https://www.elmundo.es/espana/2026/12/28/6b31586621efa0dc578b45aa.html",
+    "x": "ETA practicó lo que sabía hacer: asesinar y traicionar la esperanza. Hasta el fin de la violencia en 2011, la banda añadió a su macabra lista una decena de víctimas más Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983960695884_150x0.jpg"
+   },
+   {
+    "t": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
+    "u": "https://www.elmundo.es/espana/2026/12/28/6b32751421efa01f028b457e.html",
+    "x": "Apunta también a pagos del partido por 99.220 euros y a otros abonos al ex dirigente bajo el concepto 'Guías de Montaña' sin que se sepa a qué responden Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/07/17/17212126583270_150x0.jpg"
+   },
+   {
+    "t": "Alcaraz tropieza en la exhibición de Arabia Saudí ante un Musetti que amenaza para 2027",
+    "u": "https://www.elmundo.es/deportes/tenis/2026/12/28/6b32b0d2e4d4d895228b4596.html",
+    "x": "El italiano confirma las buenas sensaciones que dejó en la Copa Davis ante un español en plena pretemporada y que no tiene previsto volver a la competición oficial hasta mediados de enero Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984842231217_150x0.jpg"
+   },
+   {
+    "t": "Emmanuel Carrère, autor del mejor ensayo de 2026: \"Mi historia personal está ligada a la catástrofe de Ucrania y la 'fascización' de Rusia\"",
+    "u": "https://www.elmundo.es/la-lectura/2026/12/28/6b23927afdddff5e158b459e.html",
+    "x": "Koljós, el mejor libro de no ficción para La Lectura, es un monumento a la madre del autor (a todas las madres, en realidad), a la vez que una contracrónica histórica y literaria del último siglo siem",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978484216768.jpg"
    }
   ],
   "La Vanguardia": [
    {
-    "t": "EE.UU. lanza un ataque militar para forzar el colapso del régimen de Cuba",
+    "t": "Trump amenaza con nuevos ataques si el diálogo con Cuba no ofrece resultados “pronto”",
     "u": "https://www.lavanguardia.com/internacional/20261228/11717962/estados-unidos-lanza-ataque-cuba.html",
-    "x": "Trump viola el derecho internacional por la “amenaza” que representaba el arsenal de drones de La Habana",
+    "x": "Trump justifica la la ofensiva por la amenaza del arsenal de drones y misiles de la isla y advierte del uso de una fuerza “nunca vista” si el diálogo con La Habana no da resultados “pronto”",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b325e26036f2.jpeg"
+   },
+   {
+    "t": "Los cubanos, a la espera del cambio",
+    "u": "https://www.lavanguardia.com/internacional/20261228/11717989/cubanos-espera-cambio-eeuu-ataque-cuba.html",
+    "x": "La población civil sobrevive atrapada entre la resignación y el deseo de una vida más justa",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "Estados Unidos ataca Cuba, última hora en directo: La UE prohíbe a sus aerolíneas sobrevolar Cuba hasta el 4 de enero",
-    "u": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
-    "x": "Cuba mantendrá “por el momento” la actividad laboral tras el bombardeo de Estados Unidos contra el puerto de La Habana, que ha dejado un herido, según ha anunciado el presidente Miguel Díaz-Canel",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b323d5c83b8f.jpeg"
-   },
-   {
-    "t": "Qué se sabe hasta ahora del ataque de Estados Unidos a Cuba",
-    "u": "https://www.lavanguardia.com/internacional/20261228/11717977/que-ataque-estados-unidos-cuba.html",
-    "x": "Cuba exige “respeto” a su soberanía tras una “agresión que viola el derecho internacional”",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b321bb51c551.r_d.873-671-2993.jpeg"
-   },
-   {
-    "t": "De Venezuela a Cuba un año después: la nueva ofensiva de Estados Unidos en el Caribe",
-    "u": "https://www.lavanguardia.com/internacional/20261228/11717969/venezuela-cuba-ano-nueva-ofensiva-estados-unidos-caribe.html",
-    "x": "Desde la captura de Maduro, la Administración Trump ha presionado a La Habana para que introduzca reformas económicas y políticas",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b3211c4a698f.r_d.618-391-3704.jpeg"
+    "t": "Así ha sido el ataque de EE.UU. a Cuba: cuatro cazas, nocturnidad y “bombas pequeñas”",
+    "u": "https://www.lavanguardia.com/internacional/20261228/11718396/asi-sido-ataque-ee-uu-cuba-cuatro-cazas-nocturnidad-bombas-pequenas.html",
+    "x": "El jefe del Estado Mayor Conjunto estadounidense, Dan Caine, ofreció junto a Trump detalles del operativo relámpago",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32a5e220744.r_d.1965-1667-1365.jpeg"
    },
    {
     "t": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
@@ -368,28 +367,34 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b324e6a4abfa.r_d.2999-1999-748.jpeg"
    },
    {
+    "t": "Detectan varias apuestas del ataque de EE.UU. a Cuba en Polymarket antes de que ocurrieran",
+    "u": "https://www.lavanguardia.com/internacional/20261228/11718381/detectadas-apuestas-ataque-ee-uu-cuba-polymarket-ocurrieran.html",
+    "x": "Una de las cuentas se creó a apenas dos horas antes de que Donald Trump anunciara la ofensiva",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b321d0b4a4f9.r_d.3905-2984-0.jpeg"
+   },
+   {
     "t": "Díaz-Canel niega que Cuba tenga armamento para atacar a EE.UU. y descarta una escalada",
     "u": "https://www.lavanguardia.com/internacional/20261228/11718016/cuba-responde-ataque-ee-uu-exigimos-respeto-soberania-cubana.html",
     "x": "El presidente cubano afirma que el ataque de Washington a La Habana ha sido “limitado, pero totalmente injustificado” y que las fuerzas armadas “están listas para repeler cualquier agresión”",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "Los cubanos, a la espera del cambio",
-    "u": "https://www.lavanguardia.com/internacional/20261228/11717989/cubanos-espera-cambio-eeuu-ataque-cuba.html",
-    "x": "La población civil sobrevive atrapada entre la resignación y el deseo de una vida más justa",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32097552650.r_d.5775-3153-560.jpeg"
+    "t": "Ataque de Estados Unidos a Cuba, en directo | Cuba pide “firmeza” a la ONU y que no permita que Trump actúe “con impunidad”",
+    "u": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
+    "x": "Donald Trump no descarta nuevos ataques y ofrece negociar “durante una breve ventana de tiempo”, mientras que La Habana ha roto las relaciones diplomáticas con Washington y niega que la isla sea una a",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b329b6dd6ec8.jpeg"
    },
    {
     "t": "Cuba y el Síndrome de Miami",
     "u": "https://www.lavanguardia.com/internacional/20261228/11718183/cuba-sindrome-miami.html",
     "x": "",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32439f48a96.jpeg"
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32439f48a96.r_d.1000-667-0.jpeg"
    },
    {
-    "t": "Las imágenes de un programa de “drones y misiles” en Cuba para justificar el ataque de EE.UU.",
-    "u": "https://www.lavanguardia.com/internacional/20261228/11717968/cuba-estados-unidos-eeuu-ataque-guerra-drones-misiles-imagenes-donald-trump.html",
-    "x": "Washington asegura que La Habana contaba con un “numeroso” arsenal",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b3211d92bfc9.jpeg"
+    "t": "China y Francia creen que el ataque de EE.UU. a Cuba “viola el derecho internacional”",
+    "u": "https://www.lavanguardia.com/internacional/20261228/11718057/italia-sobre-ataque-ee-uu-cuba-esperamos-haya-escalada.html",
+    "x": "Pekín y París se suman a las peticiones de contención de Berlín y Roma",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b3260915e8e9.r_d.5749-2951-543.jpeg"
    },
    {
     "t": "Rusia dice que los ataques son “una agresión no provocada”",
@@ -404,24 +409,18 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/05/18/6a0b1e1697967.r_d.3968-2300-0.jpeg"
    },
    {
-    "t": "España limita el impacto económico del conflicto en Cuba: las hoteleras salieron en julio",
+    "t": "Air Europa, American Airlines y Lufthansa cancelan los vuelos a Cuba por el ataque",
     "u": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
-    "x": "Air Europa, única española que opera a La Habana, mantiene ruta pero no descarta ajustes",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/06/03/6a20008548d0f.r_d.1927-940-1536.jpeg"
+    "x": "España limita el impacto económico del conflicto en Cuba: las hoteleras salieron en julio",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/01/14/69677b408c5f4.jpeg"
    }
   ],
   "El Español": [
    {
-    "t": "EEUU lanza un ataque \"de precisión\" en Cuba contra dos centros militares para \"eliminar sus drones y misiles\"",
-    "u": "https://www.elespanol.com/mundo/20261228/trump-afirma-ejercito-estadounidense-lanzado-ataque-precision-cuba/1003744508433_0.html",
-    "x": "Asegura que la ofensiva ha sido un éxito total y que ha eliminado todas las armas ofensivas y amenaza con \"contundencia\" si hay represalias. Más información . Cuba muestra a Trump la fuerza de sus com",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433084.jpg?p=w:150/h:110&h=mFztcLCU"
-   },
-   {
-    "t": "Díaz-Canel asegura que Cuba está \"en completa disposición combativa\" y \"responderá con fuerza a cualquier agresión\"",
-    "u": "https://www.elespanol.com/mundo/america/20261228/diaz-canel-asegura-cuba-completa-disposicion-combativa-respondera-fuerza-cualquier-agresion/1003744508710_0.html",
-    "x": "El presidente cubano ha asegurado que \"el pretexto utilizado\" por Trump para atacar Cuba es \"totalmente calumnioso y falso\". Más información: Así es la capacidad real de Cuba para resistir a EEUU: pro",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433222.jpg?p=w:150/h:110&h=9narQnKb"
+    "t": "Trump advierte a Cuba de que dialogará por \"un breve período\" pero amenaza con ir \"hasta el final\": \"No hemos terminado\"",
+    "u": "https://www.elespanol.com/mundo/america/20261228/trump-amenaza-cuba-fuerza-nunca-vista-advierte-lideres-solo-breve-periodo/1003744509086_0.html",
+    "x": "El presidente de EEUU justifica la acción militar por la acumulación de armas en la isla, pero sin presentar pruebas. Más información: Trump acusa a Cuba de \"estar fabricando misiles y drones\" y afirm",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433523.jpg?p=w:150/h:110&h=IWIRgEBf"
    },
    {
     "t": "Así ha ejecutado EEUU el ataque en Cuba: cazas F-35, 32 bombas guiadas y cuatro almacenes de drones destruidos",
@@ -442,10 +441,16 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433136.jpg?p=w:150/h:110&h=i4b6TOAp"
    },
    {
-    "t": "Abascal respalda el ataque de Trump en Cuba, acusa a la UE de 'apoyar' al régimen y reclama el fin de 'una dictadura criminal'",
+    "t": "Cuba, el otro gran negocio de Trump: del embargo al pelotazo turístico",
+    "u": "https://www.elespanol.com/mundo/20261228/cuba-gran-negocio-trump-embargo-pelotazo-turistico/1003744508878_0.html",
+    "x": "",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433465.png?p=w:150/h:110&h=a29jtVpW"
+   },
+   {
+    "t": "Feijóo pide respeto al derecho internacional y una transición en Cuba mientras Abascal apoya la intervención de EEUU",
     "u": "https://www.elespanol.com/espana/politica/20261228/abascal-respalda-ataque-trump-cuba-acusa-ue-apoyar-regimen-reclama-fin-dictadura-criminal/1003744508759_0.html",
-    "x": "El líder de Vox se separa de Marine Le Pen, que condena el ataque como ya hizo con el de Venezuela. Más información: Trump anuncia que el ejército de EEUU ha atacado Cuba destruyendo una instalación m",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433255.jpg?p=w:150/h:110&h=5DWe9DrD"
+    "x": "El presidente del PP pide contención a las partes, al tiempo que el líder de Vox respalda el ataque y se separa de Marine Le Pen, que condena la operación. Más información: Trump anuncia que el ejérci",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433395.jpg?p=w:150/h:110&h=V3pOzRqW"
    },
    {
     "t": "Exiliados cubanos en España respaldan el ataque de EEUU: \"Necesitamos ayuda de Trump, de los marcianos, de quien sea\"",
@@ -454,16 +459,9 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/9597263.jpg?p=w:150/h:110&h=cpIPLIBk"
    },
    {
-    "t": "UPN confirma el voto a Feijóo pero le pide que Álvarez de Toledo \"reconsidere\" el recorte a los grupos en el Congreso",
-    "u": "https://www.elespanol.com/espana/politica/20261228/upn-confirma-voto-feijoo-pide-alvarez-toledo-reconsidere-recorte-grupos-congreso/1003744508665_0.html",
-    "x": "Ibarrola critica la ausencia de Bildu en Zarzuela y dice no temer a Vox porque los derechos forales \"están totalmente blindados\" en su pacto con el PP. Más información: Feijóo pide \"buena educación\" p",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433266.jpg?p=w:150/h:110&h=AaSRwyi8"
-   },
-   {
-    "t": "Primer marrón para Cayetana: el boicot al Rey no debería quedar así",
-    "u": "https://www.elespanol.com/opinion/20261227/primer-marron-cayetana-boicot-rey-no-deberia-quedar/1003744508347_13.html",
-    "x": "",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433009.jpg?p=w:150/h:110&h=ctDrli6l"
+    "t": "Última hora política, en directo | Colau critica tras reunirse con el Rey \"la sumisión de Vox al psicópata pedófilo de Trump\"",
+    "u": "https://www.elespanol.com/espana/politica/20261228/ultima-hora-politica-directo-rey-inicia-upn-ronda-consultas-proponer-candidato-presidente/1003744508421_10.html",
+    "x": "Siga la actualidad política en España y las últimas noticias sobre la formación de gobierno. Más información: Feijóo prevé tener gobierno el 14 de enero y pedir que el Consejo Europeo se retrase al 28"
    },
    {
     "t": "Feijóo prevé tener gobierno el 14 de enero y pedir que el Consejo Europeo se retrase al 28 por la mala información de Sánchez",
@@ -472,10 +470,16 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426211.jpg?p=w:150/h:110&h=yRN8BH01"
    },
    {
-    "t": "La Audiencia avala investigar los pagos de Zarrías a Leire Díez: \"Estaba al tanto de su labor para desprestigiar y atacar a la UCO\"",
+    "t": "La Audiencia avala investigar si Zarrías recibió 100.000€ del PSOE para sufragar \"el ataque y desprestigio\" de Leire a la UCO",
     "u": "https://www.elespanol.com/espana/tribunales/20261228/audiencia-avala-investigar-pagos-zarrias-leire-labor-desprestigiar-atacar-uco/1003744508828_0.html",
-    "x": "",
+    "x": "La Sala de lo Penal subraya que, indiciariamente, el exconsejero andaluz conocía las maniobras de la 'fontanera' y puso su empresa al servicio de la 'cloaca'. Más información: La UCO accederá a seis c",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11242049.jpg?p=w:150/h:110&h=qzZpLPcb"
+   },
+   {
+    "t": "La mayoría progresista del TC impone la suspensión de la Ley de Concordia, exigida por Vox para investir a María Guardiola",
+    "u": "https://www.elespanol.com/espana/tribunales/20261228/mayoria-progresista-tc-impone-suspension-ley-concordia-exigida-vox-investir-maria-guardiola/1003744508758_0.html",
+    "x": "Un Tribunal Constitucional dividido en 7 votos frente a 5 paraliza la derogación de la ley extremeña de memoria histórica y democrática de 2019. Más información: El PSOE amenaza con recurrir al Tribun",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433252.png?p=w:150/h:110&h=2oacRT9y"
    },
    {
     "t": "Gil Garre, el primer analista que detectó la invasión de Ceuta: \"El ministro Marlaska es el mayor exponente de la traición\"",
@@ -486,89 +490,89 @@
   ],
   "elEconomista.es": [
    {
-    "t": "Felipe VI abre los contactos para proponer candidato con el respaldo de UPN a Feijóo y el plantón nacionalista",
-    "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcGdycTZGb2lyNzBodVNjRk9pLTRFYW56dHJCbXVMRlBvd0ZoNEppZU5nN0RlSVRFaEVXekQxSndza2VCZFZrdngxUXVyN0RpcEl5Q1RyREtSU2hWOGRaZ0FsbXU0R01VUExXOVhCcnViVHBYNW5uZGQtN2lqU3BoeHIxZUNuNUlaSU44blNhbkxqSWVNV3NfT1hWVkN4cmw3QXp4aGhDaUxPdWNBVk52eTNpczFNY0NXZnVwMXBETVVVMHJEMGZ2MlZvVkNISndJeVhDTlVqNTVhYkQyN2R1UU8telJsZ2R4LU5NbEVFek13dHg2QWlDQlczQ3I1U3NuWVNZY2NtUQ?oc=5",
+    "t": "Los mayores batacazos de audiencia de la televisión en abierto: de 'Babylon Show' al 1,3% de 'Congelados'",
+    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQanprY1c2bjZ3YmpWMFI4ZDlWUTk0SkRNYThobGtvMlkzZmM1MWZwZkVSdW1sZWpHMUxPOW5RUVRzc0Z6VkhhbEVvN3dQUTZZWHR6UVZKbWhzWDNBOHFobDlNUE9QajB5N1BtdVdQemhlYXRteEtvUWNHRGxZNjZrTG5td2JoQUhHakhNbjhaWXBPWnZ2N2dLZTNSNzdpQVJSMEd1OXBCdERlMjJLLTZMN09DODZtOFpGZUpXbDR6ZTZxdHpzdkd5NnAwVVNYYnBhMGJtUk82WnJmRW9xRVA3N2hyd1IxYUN5aWYxUXNYMjlMTkpwVks4MFZ0UDFvQ21BZ0JYTUZuaU_SAfMBQVVfeXFMTXFFVm9WQVJaOU5NNVF0S3dUZ0lMa1ZLWEpwNDI1TXBOWmhwNHJhZTdIMEhkTkE1Vm0tUFRTRXFVMHpTRzBsaDBSWVh3T3hsdDR5RG1xNE0zSkxXVm9GeGhNdEM2U1U1d0UzVURLc1B6cnpsTXc2U0UzLVFzRXdXZFdBTmRoUWVGbmJGVmdHQTlSZzQ4N3hSeTQ5dkJiSV9VRTJjT1BGMkh5YXdrYWZoZWtPemQwbTlia1BlOXhFSXgyY1hmeHlwRVFkMnk5VGphNXNfb2YyeldqVlc4c3BiYmx3alhKeGZMWldFOXZJdk1KcG9R?oc=5",
     "x": ""
    },
    {
-    "t": "Los chefs italianos coinciden: \"el chorro de aceite en la olla de la pasta crea una barrera impermeable que arruina los macarrones\"",
-    "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTXYydXFjYXRmLV9mYS1pTFdkMDk5cU1UX1h3NjlGa3RMcjU4a1lvaHMyLUI2WDRtLWZIQmp3eVdUSC0weXdDdmxsQ3VlVzVIaGw2SnphSjNkRmpVOE5kUmd2QzN3eEg0R05DVm9jN3RyRkV0V0hia3lKbnBZQWtSdjRHZEV6WUtZVXJuTzkwbEExbjRQelNwa3hsQnR4QnJSOUhmaXdMQmhic2k5dmRFRUtvdWxMamo3QWNkbzhfUTBjYTgwaDJvWUFfSkhRRFRqQzdLdnVSSzVleEhVY0hlV3gxSTBkbnd1WngtRzVJaVlyeG1jczE0ZDFxZ3FBZnFKVWVOMUU0c1ZzZFNOYXBYcGdUS3ktRVU5MzFqa1NB0gGIAkFVX3lxTFBDOGNGQ3AyaXJPRjUzR0NIcVFRZUdScXhLX0ljdk94c2hqS09zM0VpejNLV2JXb3k3cC1YS0o2dndmS1ZVRlhIcjkzeW5ONVNRdXVqdExnU3JiNHNJV1hfdTk3cThqT2cycEg0cDhCNWFsQ1ZvUXRtRENFLUNCYjVvZTlCT000MWRZZ1R1OFJtb2VNcU5HTTVnSThyczcwMUJKMjhpeVUxRjlyazFKcmFnV3REQ2xIV2ZULXFsb2c4TUVzV3R3M3hpVEUwN3JLbGRnaVlDVUlLVmc3TXVUNHVrSlN5b19uY3V2MVhfVHdHT1p4WkdFS1liSFNUOGNNajM5NVVENFFZYw?oc=5",
+    "t": "Roban el Smart al periodista Aurelio Manzano en un parking de Madrid: \"El seguro no me va a dar otro coche\"",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWUl4V19uOWZ2RFhHM3JKOXVjMThjbWc0UUFlRmF1Sm4zdER6WEFiN19FVzlzZGRKVkpfUlNSOERHYkszSjd6eE9BeUNkaUVNM1gwMGdRWkgzNUljS2hoRHVheHBjdE5CRVJ5U0hYN0hDNmxWMkx1NTI4N05sRk42d2Fxbi16YlNMSjF1SS00bFJYY0ZISHVpdUFVWG1HWFQ1ajJNbmpIMFAtWDhPdC10dnJFb1BNcTBCVDRkS0lXdzREZEhMbU1qM3BudS1mXy1jalBBTHdVX3I5VGtMVUREQUZQV01zaHNiRWVMM2FsZ3oxUENILXF0Rjk5MFp3dGNyWXBZRW4xR3lZdkJV0gH3AUFVX3lxTE1SX2lFY3hnV0praW5xSnFXNk52Vkg0SlAwVWFsLTJkc0RMNTl4N1ctVjdWR3VzRjJrMnZUcDlYNGJiQXIyQ0pQdnJIUFRMZnQ5Q1d5ekNIQklHTGZSbHpIT2hHYlU2Z2g0SHlnVWl6N0pRcHJCVm54OHo2RHBvMGxoSjNSZm1LckJ6eHdkSW9QWG5pQkNoVm5tQjh1NjZKc2prLXdYN1EyNFdVNDBrVHNvNzNqM1ZQamljNGNwSVVpbjFtN3pKYjZfWDFiaXFuWXF4eFdnMkNCX2N6ZGYtd1MwX1NsOFBDSmVUa3dMTHBzWF8wYm1DTTQ?oc=5",
     "x": ""
    },
    {
-    "t": "Los chefs italianos coinciden: \"añadir la mantequilla y el queso fuera del fuego no busca enfriar el risotto, sino impedir que la grasa se separe y se corte la crema\"",
-    "u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaEZ1QXlJRjVoT1YyY25xXzB1V1VVSWY3TzdFNkJUMWFsLVl2cnZNOVRPWUQzN3hFcXZDZEwzNWVIYjNBVW5td1N2Sks1a2thUTR1dVZGSzhORXdQbjVsSWVjMkV5RFAxZnNCTW5SaWd5d1Z3clhuYno2S1dsX1ctLUljMHE3MUdJNGZzdzM5QWxDc0IyNGJnRDJla3NadWZZY1hTZloxNTVseXFEMXgzdmV1TWFqLTF5MUc5RWVRMmdFdzNsOVFxa1BmT1pRRF81S3N0bzM2QkVBVEtVaWhVZEk5b3duNUlPZ2g4cnNJajdYWFlGQUthZ1BPVXZUbl9YWF9JY1pNYnpSNlV4NzZtTE9WRlg4bUd4d0lKTXJVQ3c4Y0VxREh5WXpfQWxlZ2NvbUdKeTJaUVNndlBLSHJVNmNNaXUzSlJkSTVB0gG2AkFVX3lxTE0zeURpMlhpZmpTT0hJN0VlMl9LODVaWGFMdUZzUDRYNlV4RTB4Y3NBUlI4NjQ0Q2JUZ3lKSV9PRVI4MG9Oa01ZbElleFpWdHFIZGZFRkNwdGRyd2JzV19hcWlFYlNIVjgwellBbVpmb28tZ09qckhLeldWcE5IZXpvSWxDZThpRUZLVndOaXg3RVBTTl9hSTM1dzVHVXlFZV93LWZoU3pIb2FucE5QOFVUTnYwT244YzZULVdqdUt3SzVqTkRNbnFqWEJHbjdianFkSXNIVmdsbkd1VkJtSjg1WF82RDNzWUx5dXE4Q0Z4UVhDVUZoRWRLSjRFczk5cWtpQU1lLXQzNWZzTGxmZ1ptcWVRUWtkVThValVMLUg5RmY5UHRhbllsbXFYYlJ0eXdIT0JsTVE?oc=5",
+    "t": "Aitana y Plex: cuatro casas, cinco sociedades y un Lamborghini de 500.000 euros",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNWJNS19haGFaTm5LZElIc0E1eldpUWFjbVVSNE1faUxjSXQ0RjFBQlpyRDZWbDB1OTFFMndhaUZoVTZSZFpDZEs3WlNWTGxmMUdUeXI3YzdtU2J0Y2VNSFQzV014NEtfemdaZjludkhIX3R6dlRDSklpYWRxLWpxMDdfcU5hYzY1SGo0TWFTSHQ3UnZ1b2tjVlJGYkxmcVplUjZJQ0JJWXlja0w3cFZfdktXdEI5clFLc19HQVF3SjhHOVhPME9LZzBlX1R6bW5tTUlRaU5aR3BTME5keDVhdzZCUmI4NknSAdIBQVVfeXFMTkc4ekFXZnIxMXZjcDNIS2xYelp0eUVYU0N4Rzd0anNFMkcxWHdVeVJjam9HeUh2RzBtVTNVdzVxY0hJdFJEamJfOGhoODJxWmFBNnVzSUt1UzZhek0xWUdTU0c1Nll1NmxyWmJxQmZtSDlyM0Nia1ZrR3dDcjc5V2xGV3ZqLXpLVHB5ci1tQzR1dm8tTWgxM0NrSzNhWldQM0JoTU1wR2Y5bERhdXQzRERXUEFRdmxOVlFVek1YMHMtM0I0d1VibXpkcHRaM0dHOWdR?oc=5",
     "x": ""
    },
    {
-    "t": "Los chefs franceses coinciden: \"echar un grano de sal al chocolate negro no busca contrastar, sino inhibir los receptores del amargor en la lengua para potenciar su dulzor natural\"",
-    "u": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQZGg2TXMtby1mZHlwVXIwazBlcG9CQ0dzb29sV2R4WkNuUlpYUzdHSWJzaTlMVzFlUVVTRFpVbG1rZlhDQ1poN1BKcXpKSVY3ZGZib29QQ0VVcG5maHp1b1czSF9VZ2ZodUF3LUg2dTd6UmtlS0xTNmpmb1gwQzlMbmNBTzZNdUw4UTBoVVdhR0pWR3Nma1dXak4yNDRjZDYwRl9abVNQUHl6MnZHLVhaZF9xUDJoUm01QWo4bXBwY3dZT2kwNElvX2cwYmhja0NCY3RMOFJMSjZUU2lGUmh2VVpaQUJtU1Jwdm5mTFpaRUM5NFUxTWVLcU5fX3B3TzFUMFBFTGJlVi1kZlRMb0xTMWQtWEVrQ3hpQ2JaSWpBS2hydk84Vy1QZURwYUduSjNtRExUUnVfWUZKVGdpdmIzUEFxQjc4ZWVfNVBuNTFUMmNuQV82ZmNxZ2IzdVhNUdIByAJBVV95cUxNcENKbGk5RUFWSGctSWc3MlJuRE5tYm9KM2VfQmoyb0h4YWI0NjFKZ0pyRkZCaDZ2akhYSVB2NGhnVVJmNlRvcGNSV2NUdzBHakppTjVyUTkySXNaWkctaTBteXNUb0poR2tOLXEzUkIwY19IX1lZM1lUblY1SEtfOThtY3BIeUdnZEY4MUhrRFV4ZUZrdk9UXzZ4Tk1CcFlDcmdCN2cybzlBbjVoOV9EUURHeExvdmF1Y05yZm11WWNCb0tXTW1ETk1hSkRSY2g1NnVReGMwQkZXdUM2VDdkQ2ZKNmEwNmJHVnlPWDBUYmcxSC0xUlNaUXFDbUhfak9PYU1rUk5WbUdZSVRvVFNQdE9hcDI2VTJaNUZpejk4aFdUYXNkVFM0UEw1andScTZHR1M0RkdOeUtvR1BVcmFWbzZRSEQ2VTgx?oc=5",
+    "t": "O3 Capital movilizará hasta 50 millones de euros en inversión inmobiliaria en los próximos dos años",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYW1lRFZITzB1WWtfZ2d6VjZKSFNLNGJVNmNaVzdMWXFwUlhyT1k5cDYxc2Q4amxKeEtDUVpGSUk4SUVVQVMwb3VUR0Vua05Ca0pEQVQyb1R3V21OYVc0eDF1WTVZUWxjMzNVaHR2LVl0OHB5Q0pLbjUxSFlDVWJuSGpKNjNZZGFkdHBLTGRLY1o2NHFRRnM2WVRrVHBla3Z0aE55em92RGVGb3IwQTEzRVR2WnpiV09qa2RxdDBUQkRCalBuWGtWYURjZ2YxNENENnp3QjVuVmQ2a2Vjck9EUUdpT1h3Qml2Zzk4d1JsSl84OFR1SGVYZ1ZwdE90UHpDNFZxY3ZDR1ZZZ9IB9AFBVV95cUxQbl9KTWpyRFNTdlhGV3JwWFo3cjBoRUVxYXVnV0NOZEZHRFdwWkxLT1kyODJKVDdnUnVqaGpKZVNSZEJabjZzUHlvU0ZibWdEQWZ2Z0N6UnhfdVBtWUNNLWIySGRMcnMxclhkSm1xX3hYZ21weHp5QTZiMmpaV05yYkRzWk43ZVFDdy1QMFYtajRSSEEyQXVoY0JCZjFWZ2s4cUV6bWljdUJXNzNBYjhxRUJKRmRBMkl0dHI1T2p1elZyaWdDY28zNGdCLTVnMjdTM0hVQ0t3ZS1uVmdzYm5tODh0MlA1eGlxUkJCdmFCbTgzdlFL?oc=5",
     "x": ""
    },
    {
-    "t": "Comprobado | Científicos de Barcelona descubren que las alucinaciones de los pacientes con párkinson muestran una actividad cerebral similar a la del sueño",
-    "u": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNV0dGQUdIQjhqbDNScWVWay12bGxELUx1NXBhT0gyY0RLR3ZkVmdJUzE5RlBrWkZwSno0Q1ZTUVNhQW04VHk2blVqZGp1em4xVXVSVEtEc0JqYUc4Q1JnUnIwVnRHZkZqSHVnaUJTVlUyd2daT3hyeDJtWEwweVJqb3hDZUFIQXUxOWNOS0NiNUFUZFk3UmVGb05rd1JUMzhQV3lIeWxhZWJ5QjUyWFVJOXZUTG5pbDZ2a2dXaXc1d0dlY2FuU3pCSlp1bkVXYUpuNVVhbnpTOGs0VE1nNG1xRTlKTy1URmJ1NWFzb3IyUHQtbERJQjUxNHV1LWs1Ykc2MFF0Zi1uaGg3aTFhVHgtU0t1UVVsZ3ZNZ2NEUFRsMVRoNDJRdUpramZ4M1dpNUdZeEdfcWJNWEpiWGJpUHphbjdIMzFPUXo2NmpTb3M3eDBhWVFVTWh2R2Z5aW53V1Rh0gHLAkFVX3lxTE1KQk41azBsT0ktalU4cUJjelFvcEI5amYtckdISzduZWFQc2ZVdVhDaWhRM3hmY3BVaDBzNGE1WEd4NTNwMjl0Z2hzeVBzMHVDYi1PWlQwZk9UZ2NHcldFN3FpcXRRRmpZeDVEdWJ1UWNlbkVoOUVQcmV1Q3pOVllLNjRHR1NodE5BUnhMbTB1cXFhNUVhNmRXSWQyT0J3UndjRTRGOFczWGdKMGt3b1JuWmE3RWlYNEw4Tk92SkFib1ZPSDVUM2lwVjdQYnQzT0JRdlBweF9fNzZycm5BRjA0QV9aQThVaVlLMXlGeUZ0U1NNYWZlRk0zVkpJVlBBUUpLWEVTNlIybHpwYlladlVoTlFGNlE5SExHMUFNcE51and5R3RIR1dtZTZ4N1ZjcTRwOU82X0ZNaWhUZFZZQ2lqc1pQZEhUckhFUDg?oc=5",
+    "t": "Cindy Crawford y su familia reciben el año en México, casi tres meses después de la muerte de su hijo, Presley",
+    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMWFleTdCZVN3TGRIMlR0c2lpZFJuWTFiRzZ3ZFh4dVRBVWQ1R1dOdXJmVU83SUJVQnNxaExJZ2E3VENSdExSUUFyRVFUUC13OExCSU44SjgtWU5GRVQ0b0tTb0ZpVzhremJMWHdCTVp5ZkxZLUpkNWp5UlZoOFQwdDBPczhLdnUxV1pJWkFCZHpmVERHVEtDRnluTXgwT0VUV1pXSTl4a3h1M3BWSldwRk10aF9kSXNpbUFRZTRyZndRSEZpNVBZbzlWWHRyZkhVXzg2VThqMUY4ME03YzBndExDV2w0U1VYMUVMalFLYklzXzVuUnVWNkRDTlFQU2RkdTl3MXIwZm1Xc1BHSUVzMkRR0gH8AUFVX3lxTE94LVQzNHY2TFNBWTk4MmlFSWh1SDVvOW5vTjZNYjlQZnRPSzlmbEZILUdYeU00Q2VJTkpkNWxVV1EzSExicTFaMGk4S18xYW93anJYVHZ1ZDhuT0RfQ1lCWFBQTUVHLTJoWTdiWDFvdXI5SGVucm85SHNkNVRPVXc1a1ZnUnZRNzllRHI0VXdMcEdOT1B5Y0dOVklQM3JZa0J2Z1RCeHJsZFNzaDlWX3J3blYzOEFDTXJsRlFhSThmLWNaUzVHWWR1WW1hSExyRG82eVdwV2szZDM1LWh3a0lqUEhBUEZBZ2loMjByeU4tVzFRRFVJYUh2eTE0cg?oc=5",
     "x": ""
    },
    {
-    "t": "El 'blindaje' de los caseros contra los impagos endurece el alquiler a estudiantes y amenaza con excluir a las rentas bajas",
-    "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONEYybDBreHJkSFJtc3IxTXYtbGx2ampockJ3MU5JUG91VklpMk1LOWY5Z1oxVTVSUkZPOERFY3hEdTlIT1Zna0sxZXRGd0hBb2k4QXlrVHVQTUdyc2IxSDFLSlRaOW1YT2h2Yms0ZFRweTc2X1Exb05aOFE4MFNLQVRCc01WUUxqTE5UR0ZFOGFveVhRNUEtdEh0TE9Mb09JNmlpTlgxMHBHSElrdEZUVVdaTFZWSmpnV0NLTFRpV1RtNmNNU0pncnU1TGtCcWNlUXZKUWZ5WWJoQWVxa2hHMlVSTXNMSnRIWHFJdXFYRjd5c3ZvMWFRam0yNWRZV2hXNVlCOF84dzI4UE83dmlGaUQ5S3YzQmd5dWJQRGJRVnRIdF9vYjNN0gGSAkFVX3lxTE5OWjhpNmY1WUttVk5Fa2Rwak1UaE15bHZOa2pMUDBOX1VwS1NZYmh4QXZGeV82Mk5aOVZfb1lkU0FrVFpWbUZBbnV5elFXWmhfUlkzbGRlT096SjNqTm5IWGFjLVdQNjFjd2QwcFFxSlQzX3ZyZl9QVHc2SjZBMElYZHJ4anF6MkMtdUxmajgtcUM1RllyOE9VV04wRFlJbjRYUjY2d2JmRFRrZldDNDJiS2drNE9ZMVFzVEZTWlBVMWtqWUVIbHZVVVluZmhpUDIxdmlpc1FaTnE2eUVkaWdaRk9Damd6dzZBS0dTOUxDWjJnRExsZUxIdlNURlBGUXczQWRoTWJOaFlPM0hGQm9xbEE?oc=5",
+    "t": "La Junta ve con \"preocupación\" la situación en Cuba y cifra en 11.000 los ciudadanos de Castilla y León en la isla",
+    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOS2JwOWp1QmhPbEZIZG10MWtnazE2OW5RTnVXeEljbmlaM25BNHZJb0dLMGVMZWw0cFhKdWZZcVc5S2p4MkRVR3VCVzItQm5DQUozREJ4M1JGdE5FM2VEbWdIVklwWF9EUWxNYmZ4Y3pmLWdmdHpSVktmWnpPNzZrN3pqV1pWeFVZMkRwQ3hUWFBfMGJ5Q2FOVGdOZGVSYnNrRzZTMnItY3lHZ1dRSVhKUGc5TS1qZVQzSWptQ01kQ21JbmlpallYX1JEVnF3RkdVNFNxUkR5UXVOMmtMWmJDcThIRXRrakktMUlhb25IQko0dWpMNF9ZbVBuMERIZWZSR3Q4X0piLWZkVjjSAfYBQVVfeXFMT2p6QWZ2NGZIdU5VYlB1YjhwLUtVQWM2ZklzSWFfNElBNHh2ckItSTJaU1pjcF9aYVFBR3BZMkhmRFEtNnAxalRNeTRvZWp2Zmw4RzY3eUNlTmI2dmFsa1BrR2phSmNrMTVKQmJNQzl0UGgwRG85aWI0MDhKOGlUMDk2cF9VUDd3N0s3X0lGWXp0RzNPRHhURGVhVXZGNDhqelRfeXIyc3NELVQtVXJTNWhxOEFMTGdqcXNyWVBhSWFiOXoydjdxbndRSENPQ1VTOHdjM0djNzhBYzAycWU4OFFNa0xqdENRMllqZjg4QUVYY09qS3RR?oc=5",
     "x": ""
    },
    {
-    "t": "Más de 600 agentes de Policía Nacional se preparan para cubrir el dispositivo de seguridad en la Puerta del Sol en Madrid: a partir de las 21.00 horas, se desalojará la plaza",
-    "u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNeGxZM1VQaFhkYnk0cHFfN2hYWTg1c0tWSktscmd4VFNOZFRsVTdwWjI5VVkwUXhJRHFteGZZN3ozbmw1ajBlU1NISTRoOFhQeUZjR29DT1dTOElxVWp0eTBtdndSdmFDZm9KQ0paakNPMFpkZDlzVUJ0Si0tWExTN2haQTZxT1lvUEI4VlBiMzNTUlZiQW1UOTgwWWk4WHdoQ3NhNDE4aEVXOXI3TUJiUWFtR1MxYm84dWJ6aDV6ck9QU19VRTVRYTVuTENtUER1cHZtMVNlbzh5SzBjYmRhNkZNQmpJWEJURUVlSkhId3RPaFY4ckd3WmQydXYtZ1dGNzhpSkh0cmZMNDlDaWgxTGU2TDgzYlBuYU0tczc4LWdjd1lTT3JsWG9oeXZDUW1SQktHaDdZQmk5aUU5eGg4TzdFRERZb0NXVUVPOUZsWFVkWk5hMDVYbDJ3NNIBxgJBVV95cUxNS3dhbVRDTE1KYWNDUUphMnp4NmpvYllRcnVJQ19wdlJhZk4wZlpKdmszdGFJVU5LWS1RZXdoRVNDMWlHLURmdkFqb3hZbW1MOHVLalp1QWktZmVZb3Z5dU5janVXTGNOd21nbFJzd1FOa3VfcmxRNjNKRWlYMjlQS094MGVxcElMVXlLMDM3RW9DVEZSMDNmaTh2cXVBTFU3ZU5TVk9EZGFuSHV5SW5XOWxhVjgyNWh2bktxQWNGekxXOTY1emNlRTgtV2pwN3BoekxsY1dhZ2lxeEkxUzVlV2NsWlE4MVQybU9HXzJZM051Q25OTlFjUGVGYlRhbkhBbjNzTVVVQ2hBam9RMVNWVlMxN0VfUlRCMlJLZVFyR25GYXBUS1ZvN3hfWXFYZ0VUaUlBLW1aYkkyZ0JwdjJNS3JuelJIQQ?oc=5",
+    "t": "Funcionarios coinciden: \"Hasta 2033 los coeficientes reductores por jubilación anticipada aumentan un 1,5% cada año cuando la pensión prevista supere la máxima\"",
+    "u": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOM01RdWNlTzEyWDZBUnhhOFJhU3h1Z202dmJlZWNYZDliY0U3NEo1dmlXbW1fb0J4cllGNU9OcHdaUnlGNFcxVEZJSnpCZUoyWXR5YmdOaWFfX3R0b0FmYWN1RGIzTEJHMHVWMzdYRVRBLTZPVWVEcTA4WFo5RnI0b1h4akpYQUNoZ0JHTy1qZDFBYzNZYkdORmZVUzFpbnZYWWJPem9YLTd5dTJuMVUzTHU3VHNndHdTUTIwajRrWE9tZ0lPc0xBS1NmT0VBT0h0UzdtZklDVi1DQ2xmS3FVd0JuWnE4cWxwWkFoRUxaWTI2Z1cxWndyVzlzeWg3LXlZbVBnd3h6cFRGN202VDEzQVpxZU5GWnk2YzF2enh4QXlJZW5zcElhQXBqSFlMZFoyNl85a3RKYVNzMDRUUUhkZXFjZw?oc=5",
     "x": ""
    },
    {
-    "t": "El Gobierno concederá 837 euros al mes de Ingreso Mínimo Vital a las personas que viven con sus padres, incluso si tienen más de 30 años",
-    "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNck1YRnNHbnlpenRrMEtaU1l1RGFZQ0h1WkZadUJtTEgyWjQ4dWJaWlVzMndWV1gwWlg3eDh0RkFORjJ5dlk2TVBXZUI0YlZIUmwtNHdyZzl2OWI1SlFlRjB0Z0p0eDQ2WXRKNE11aHdtWndqZDQxbU1CNk56ZmdIZ2Ita19UMFBpOEtVd0JoQVd3ajBXWnFPanMxZHFnOVo3bkI3WWdHVGp5UzhNUXVwOWhiYUxmb2xZbnlJYzd5MmZxRGdqQ2oyamVJZ3VQc0NlX0pNQVF6b0lidjlyVHI5a1RHVXZ5UzVyX3QtcXp0Vm42QWpTTTFzWFAwc2lxcUhHZmpfTVlwaWpUYk96VXc2bzBWSEVjMjZYN3ZURFR5dU13Wl94eG1YXw?oc=5",
+    "t": "Ni pechuga ni contramuslo. Expertos en nutrición coinciden: la parte más saludable del pollo solo aporta 110 calorías, 25 gramos de proteína y un gramo de grasa por cada 100 gramos",
+    "u": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPSFVaQ1ZxOEs5M2otbVQ4U0V1MnhLVEVGeWhUYzQ5TGtSUHN1a0ZQWFhibFhjYkRhWXdZbEk0UGV4RUxzTWhLaEFEcy1RcGdYYVdxblBOVm1LU21BX1JKSUxOMGR0NGpHWkIzeEpwbzhwWHhrb0ZUSFNGaXcta1g4MVBidVJIQUN5SHRsQ0luTFJJT2RxRHg3VTYzd2V6TmdwUnNrMXB1ZjhBY0hIWk5vcnk1N3hFNFVWOTcycTZWSkhfRVBLVUZTN0VwQVVGaUJMUm14THFaM2hFdi1lZG9kZnpJZ2ZjNU52NHpzNTROaTdFeEtGSTByZkdpcmhySDRDa1dXaWZOS3ByLURfYWVzNElXRUY5a3c2OUVvdW5kMVlZbEtJcHAwQ1dFRTNtaW1ZVU13Z2RWbUw1RFEtcXhMWE4ydzc0eUtNTDRvUEdqXzV5TGZhMWc2M2FZS1JBXzJTYXVxTUJlMUlhLVpPVTYtUlR5MXFOUjQ?oc=5",
     "x": ""
    },
    {
-    "t": "Miguel Ángel España asume la presidencia del Consorcio del Jamón Serrano Español",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcmEwVU1VaWRfU0k1OUJaNndPVWdhd25Rd2xZZ29QNDRtZmI0ZFJnWHNuekE3bndfTWxndjVHSGlmamNHT3lreVQ4cXZzWkVSY2FvY3ZRYW1aek9DYnhIWEI0bnd2MC1MeHRYaFhRNWFaRkw2ZjhXdy1UQkctODdWZUxpS3hlMzE5SzBWMG5CRF8zSWlpNFBRZS1UZTBiTW1KamEwV0V4WXlPcm9lY0E1dmQzYjZEWTJBV1JQbU5PbHczUzRtaDNuMlRmU0Nzb2FrMHJ5ZVlNUlRIUjFSVGxTb3J3R0dKSGPSAdIBQVVfeXFMUDFCSEltS1V1V1h5cXJqODZqZEhWb3p5cWRNbmhvbFVvOFNvMzg2ZVlaUTFWM0ZhVWlZZkJWQTExbXhLd2swYVVJQ3hURHVyQ2U5dVdPcFRsZHB4bFFDUWE1cV9JY0RNUGFsQkx5cHkxWUs3OC1rM2M4MVNralFKMjVXOVZhRlIzVXhrM2h6LWZSSzh6N3AtSW9Hc1N1ckVPQWxiY0RsNU1PREFGVC1aQnFUbWRQYlI0dllWaUtZbW5RZkV6T21vZWVBTTNvUkVEbE9n?oc=5",
+    "t": "Transportes recoloca al jefe de ciberseguridad de Renfe en Seguridad Ferroviaria tras dos hackeos en tres meses",
+    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPRlg2Z29GQmo2Rm4wOS1VMXpyYTVNTHpselc4WnBzWEs4MHhKS3NXb1Uyam1xeHo4THdEV09yVndIZGM3blFjekdRZzBIM2x4U2I2RHdUZzZ3VG43SUh3ekRETWZIM0h0SnhSUUV2cDdkdE90YU5qUk9fOVg1Y0R3Ym5VSkVnS3J5YWQ4Nks4eE5RYThSZzZvTGhWSkg3YndPdXdpRXVzQlRmeUo2MmVpMEx4dHFOelRaR1dhaURmcDJ1eF9OdzQyajlxNmlwRjJmMDJyQ29lV3VXOXhuOHVwUTMzaUx6c0pldVc0N2xDUEdLYzloUVdOV2RZV0xkSEdjQWJvdzlQQkQ4WkdJdXlZalNfd1puN2vSAYICQVVfeXFMT281Ynd0VEdVR3VDT0hZNmE5OXpKdVlIdmgxdnRtVkY0aWhkZXR6eFFmajVFVEtUNWphTmpETmlERVplRXhPenlwUi03U3phWkZacldoRy1QR1hvQ045NHJJX1ZYZEwyOFlHTjdHNklHVTVaLTFBTjRnV05heFU4ckxMbkE4YlcyTU1ITmRDZkN5ZGN0dXRRMEg3Q2tvNnczTEQ4Q3hjZ1NBX09BUVZhd2QxWEpZMzFHR1VlQVNBSFVueWRvUlk4V3oyeldFcHBaSkFEN1VocFVEVDU0cE96NDAzbGlreTE3azFsdkZHcTlVLUdNcGp0ZUtJTHBxVGg0X2F3?oc=5",
     "x": ""
    },
    {
-    "t": "Un empresario, sobre los trabajadores jóvenes: \"Prefiero contratar a una persona mayor de 40 o 50 años para señor o señora de la limpieza porque va a tener más responsabilidad\"",
-    "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQZ1ktZlJENDhBM3lMUWs0aXVFbl9rVWpKaXo0S0padUE4X3JKVnMyYndSdUlpc2lYQ0M2R3pVc0piUkhWbXNIVUZoQ2puc2NDVnBUQ0Z1c2x6cENzSnBzUkRCZHJzRnhuVEtyOVJfSkVMaWtmZTBjcHJ4WUVSY2g5VzlaSTdwTHpTRTdSODQtTFZxV3Q4a3RuMW54WkFVLVFIZ1ltSzNMeGJiS0VFaGswWS1ZZFctQ3ptT2o0LTlteWhKaUxWREsxMzR2dmNTWEY1SFpkYlVtdUdxQVBJbUdHNVJ6cm1KdUhPUUxWemRZcmJMSjQ2RENJVU03eWVxQUQ3cHVxRk1ocGZnaV9yOWNkSHBXRzlHemlkM0M1cDFocXJuRHV2QnpHUFNXQmVyNVdwdkl5TVZBTUNOU0NSMlNqTVh1LURvN2hJRHU0ZThYRkRaOEg1SjczM19R?oc=5",
+    "t": "El SEPE concede seis meses de paro por cada 540 días cotizados, aunque se perderán las cotizaciones sobrantes",
+    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQTAwbHgyTG45NG4tVmFRZXExR2RqYjd5VHpKNkRXYlBZMXh6QzA5QVFZcV9pUmhGSkRaQVd2bmdUZkVWZGNFLTEwTlloSDVwZTNYVVF3RlZIOElSNGR5LXQ5LVlLN1lsdUxyaG05SWlmQnNWd29FMU9lakhMYkRKZ29acER3cEM0MDVCZGxOdy1zRno0NmtSUktjOENpbEpjS1EwcDJsbWx1QzFfMDlvZ3FPWXlYbUtyRUVYVTVoWVN2V1ZSNzJNWWZTcF9PTk50ak9pMDh3TjlMYjA5T0FvbXRwVkNPSzlERldDeHJUeUJvY3pTc3RpX3ZndjNrVnZTNUlPYw?oc=5",
     "x": ""
    },
    {
-    "t": "Los chefs franceses coinciden: \"añadir sal a la cebolla al empezar el sofrito no sirve para sazonar, sino para forzar la ósmosis y que sude sin quemarse\"",
-    "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOa3JRTHNZVDNJVExLbzhJQkM3YXM2c2RycWt3Xzd2MERhR2gwbmRPTTFhSlVSZWlhZ2RUWGd6ZDhjNmdXRHByOUFod0o2ZHo1cmhnOGpSMWFNTXZzMi1WaEI3SkNsZUxTX1JsLU1fTkc5dFdRN3VEcDZCbWZkQS1sT2JKZi0tMjBiY2o3aHpCY1dORUpPWVRMVDFNY2IwSkdkdjhRenNQeVFETEVKM045Y1Vzc1E5NG5CZWxUSUxEeDV6eE9McWRnY1N2YjR4WFRkaXZHZ3lGX0NERjVXRzFKTnlJMWxCNVlpcE1HUFM1MVpVblZRS0VwX3lUU3QxNFk1MW8ycG94S1VTV2dINGRWRW02aTNvRl9iUWNxN3EwNzlJdmZSZnVRUjhsZ2UxeFVSSWNYM2FVS0JYdw?oc=5",
+    "t": "En 1980, el otro fundador de Apple, regaló 10 millones a sus empleados antes de abandonar la empresa",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWdPS2E2cHVub2ZSb1ZUZ0xocDFkTExuT2ZoeFJJakFFQjg0d3NZZVNTUF9TaE5PWm0yTEQ3MnNBQjRKamszOXg2cWFzQUtVVmtuampVcUVJc3dMRmFoLW9BMl9NQzNEZ05JbTdtUk1tZFVNaEc0YkI4NENsZ05vcXVTRlg3LVloZ2xRRGhWd25zcXBjQTgtdW9oUTgyTjJRVGpwc1lSbk1idkpYXzNMeHJRZUM1QlBhc2s1MnYwdUZiYUFNdlhRb2J4ckpyYzJjbVdYTHRpS0x4eVBSNDM5dmtqcTJ3dXFEalBEWWxBdS1BQjhmbHJNVFln?oc=5",
     "x": ""
    },
    {
-    "t": "El PP reactiva la opción del soterramiento del tren en Valladolid y pide al nuevo Gobierno \"diálogo\" para desbloquearlo",
-    "u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNa3hFQ3BFZ3I3X3ZVTXZJdDBwdF95Q1NSVHZkbk13WHByVnNUcW80aWNzZGZqLTRPS1BHdlJjaWE2VmJNMXhDRzByRmtkc2J2QWMtektRRkpPQkJBcnZHbnpNV0trQlZoYXQtcjFaMDR2V25wMnJURmxXdXgyTVRVd2lTSlNwVmMyeUFON3A4Vm8wRDk3U0JodXc2eUFnOWpZZmhaYmJ1SVlhNC1waEJVN0RvNVMzRTBZUVM4Y29LaWxmRHk3dXliZDRpODhIZk9vZ0dGTnhnOXBNNndLSkZkWUcyaEo0VWxoZzlONDBMTF9CcHdsZUNuMUhjRkVPOUZoREU3aDF5N0MzWnZvcjFmZnkyVVpsSTRLZVNNQU9zRW1vZ9IBjAJBVV95cUxQM2k3ejFuNHJ0R25VVXotT0lMc1hCbkw0a21seW50bnI1cmRiN2lWajFsNzJfYW5mN2hfM2UzTzlvMUxEdllqQjVQZmdxS1VkTTZQZzA1NEZkbVdEc2Z2cnJFaEs0Z1Y3c3JYdVpJQ2tNcFItcHFBdXpjcnJrb055cEJZOGdwb1lwaElvdVFXcXpMN0d2TDBqNHY2MHR0Q2h4d2NydndEX2NtNEVaUk1Pa3UxVVR5cDNlZ2tfaWh4dDhJQm1wSGU2a1F4RE5lRWNyX0h1THZfQWlFSGRyaXRJT3VFUU5RWFoyZk5NRHVjQTVKYVRRRUcySWpPNGs4RFQ1a0JKQ01GZHpCam43?oc=5",
+    "t": "Cómo cuidar la flor de Pascua en casa: todo un reto para que el color rojo de sus hojas perdure todo el año 2027",
+    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQUZsQ1pkTG9aZG02b2xxdEJyZFoyUU1saUo3dklZaTdBUDl6M2RqX3hjb3U5YXJSS2ZCb0FJR0VvNDgxZmlxd21EMm5UNF82bXpVZzA2Y25rTDVPQjNfR081eFdrYy1wRFhPVVdWc3F4ZFZMU0pHakU0UFZmWDR6N3BJVmVJcmVOcldYNWpudHFGNU1FRGtmby13dUtTZnlIZzdZV2h2MWFPM0tNRTlDVWcwbnVxMzhSVDBWOVBwSkM5WE5YRWV4Y05JUV9XMkNIUGtpeFJtNjJBTldJU3FoTUlReklPTzV1eWxhM3VkMnd0QlBrY0IweXZyMi1SRm9ac1hpM2NKYlY0N03SAfYBQVVfeXFMT3Zrdm9XZDZJTllyY3poTkc0eFNZMWd2NWZQRWNsZ3hQLXJ1cUI2bUZmdDdEWTNpRnB3TW5HNTkyaFhXbkpyZVc4cU5TQklJbWVCSEh6Y2theEVtM1BYdlNpY3lpUUZQRmw3OUdQaXkwa3NDVTB4NnkxNjZLYkhMaXlKcERlMkNfX2NXZUdCMGxwN296eXdDUXhKZUtnaHhjRDAtSHM0ZG9yNjBCd0JVU3NXdmdKZkRhTGIwUXNRTGF1QkhMQ3hjQmstaHlnQlhfRUQwcVNPVzhrVk8xS3FiUWVLQkkxSFUzRlRuZmxtQVk2Y0JuRlJn?oc=5",
     "x": ""
    }
   ],
   "Cinco Días": [
    {
-    "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
-    "u": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-    "x": "El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y afirma que no contempla más bombardeos por el momento. El régimen cuban",
-    "i": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab"
+    "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+    "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+    "x": "El presidente estadounidense amenaza con usar “una fuerza como nunca han visto” si la isla responde a la operación y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas ",
+    "i": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
    },
    {
-    "t": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
-    "u": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-    "x": "EE UU ataca la isla para “eliminar su programa de drones y misiles” y asegura que no tiene previstas más ofensivas",
-    "i": "https://imagenes.elpais.com/resizer/v2/2P32G7JQCVFLRDR5BFT34FYSP4.jpg?auth=b7426674e8011d52ab7f55d442905d630c6549f15de0093ab759606df484f91e"
+    "t": "Las Bolsas europeas se sobreponen al ataque de EE UU a Cuba y a las caídas de Wall Street",
+    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+    "x": "El Ibex 35 mantiene los 19.500 puntos y el dólar se fortalece ante la búsqueda de refugio. El mercado enfoca su atención en los límites a la exportación de chips de EE UU",
+    "i": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44"
    },
    {
     "t": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
     "u": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
-    "x": "Air Europa, única aerolínea que mantiene conexiones con España, confirma que seguirá operando aunque no descarta “introducir ajustes”",
+    "x": "Air Europa, única aerolínea que mantiene conexiones con España, cancela sus vuelos planificados para este lunes y martes",
     "i": "https://imagenes.elpais.com/resizer/v2/WY6LPIHEOFA4JEKGI3H3TAULQ4.jpg?auth=af180b162f57956b31ddf6532b15dcae3507bc074841bc95598c0404320beaa2"
    },
    {
-    "t": "Abascal apoya la intervención de Trump en Cuba mientras Feijóo guarda silencio",
+    "t": "Feijóo y Abascal discrepan sobre Cuba: el PP pide respeto al Derecho Internacional frente al respaldo de Vox a Trump",
     "u": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
-    "x": "El líder de Vox respaldará “cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo”",
+    "x": "El líder de Vox asegura que respaldará “cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo”",
     "i": "https://imagenes.elpais.com/resizer/v2/4G3AZAO6Z5FCFJHRDKCQNFKD3M.jpg?auth=9cf74677587e531edb8e8e30dea00c4fe50c30b099362e570f8774f07bf52a87"
    },
    {
@@ -584,12 +588,6 @@
     "i": "https://imagenes.elpais.com/resizer/v2/GYPKXELHR5O63J2MUI3743YQI4.jpg?auth=4b7d36ff2fa06e560dbea91569f9e75cc6dac0bc823a768eb06c2e2e7b9b720e"
    },
    {
-    "t": "Cautela en las Bolsas europeas por las tensiones tecnológicas y el bombardeo de EE UU a Cuba",
-    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
-    "x": "El Ibex cae ligeramente; el dólar se aprecia en un contexto de mayor aversión al riesgo y búsqueda de activos refugio",
-    "i": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44"
-   },
-   {
     "t": "El yen cae a mínimos de julio tras el ataque de EE UU a Cuba y crecen los rumores de intervención del Banco de Japón",
     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/el-yen-cae-a-minimos-de-julio-tras-el-ataque-de-ee-uu-a-cuba-y-crecen-los-rumores-de-intervencion-del-banco-de-japon.html",
     "x": "La divisa japonesa se acerca a las 163 unidades por dólar pese a la subida de los tipos de interés al 1,5%, su nivel más alto desde 1995",
@@ -602,16 +600,22 @@
     "i": "https://imagenes.elpais.com/resizer/v2/YMHNGBMEEZKXHB5C7AZVFE56GY.jpg?auth=e6a6bc158fc52af85df5c8cdedbbf26fa61b643d207865443fd6566bd22651bd"
    },
    {
-    "t": "Amper acelera en su avance en defensa con dos nuevos contratos con Navantia",
-    "u": "https://cincodias.elpais.com/companias/2026-12-28/amper-acelera-en-su-avance-en-defensa-con-dos-nuevos-contratos-con-navantia.html",
-    "x": "La compañía cerró una alianza con Indra la pasada semana, atrayendo el interés de los inversores",
-    "i": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
+    "t": "La guerra golpea la industria petrolera rusa y desata los nervios en el Kremlin",
+    "u": "https://elpais.com/internacional/2026-12-28/la-guerra-golpea-la-industria-petrolera-rusa-y-desata-los-nervios-en-el-kremlin.html",
+    "x": "Putin intenta contener la caída de su popularidad con una ley que castiga con cárcel a los responsables de medios que informen de los bombardeos de Ucrania",
+    "i": "https://imagenes.elpais.com/resizer/v2/464BON4V4BNMVHYSD7THBUTKNE.jpg?auth=64c6590d79c71491f993fba08427a8a3e09cb7e68ccd21fb5d215dc9061756af"
    },
    {
-    "t": "Ocho de cada 10 euros del turismo español en el extranjero se quedan en Europa",
-    "u": "https://elpais.com/economia/2026-12-28/ocho-de-cada-10-euros-del-turismo-espanol-en-el-extranjero-se-quedan-en-europa.html",
-    "x": "Los españoles gastan anualmente casi 15.000 millones en viajes internacionales, según los últimos datos del INE. Los mayores desembolsos se registran en Francia, Italia y Portugal",
-    "i": "https://imagenes.elpais.com/resizer/v2/RT6DCVWBTJARBN5PUGUKTJ7SUE.jpg?auth=85615e1ebc7c4c56cb3bcbe74014730d06499c055050f81c8ed09f249d1fa7a2"
+    "t": "UBS eleva su participación en Indra al 4,5% con un paquete valorado en 570 millones",
+    "u": "https://cincodias.elpais.com/companias/2026-12-28/ubs-eleva-su-participacion-en-indra-al-45-con-un-paquete-valorado-en-570-millones.html",
+    "x": "El banco suizo incrementa su posición directa en acciones y reduce su exposición en derivados",
+    "i": "https://imagenes.elpais.com/resizer/v2/MDUXDG5JGBIBJJRIXW7A2S4SI4.jpg?auth=e21427bee9f2331b0aa925ca74043456b70f13257c75dc70281f11b5847599f4"
+   },
+   {
+    "t": "Amper acelera en su avance en defensa con dos nuevos contratos con Navantia",
+    "u": "https://cincodias.elpais.com/companias/2026-12-28/amper-acelera-en-su-avance-en-defensa-con-dos-nuevos-contratos-con-navantia.html",
+    "x": "La compañía cerró una alianza con Indra la pasada semana. La acción sigue su tendencia alcista con una subida del 20% en cinco sesiones",
+    "i": "https://imagenes.elpais.com/resizer/v2/AYFEMBQ3PJH2BFHW5KOZBJYHSM.jpg?auth=a66167e597dea60ce5fee7dbbad2ba39bcbfa01800ddc99aaa56b51c32100ace"
    },
    {
     "t": "Las pólizas de guerra se disparan ante la inseguridad en los mares y llegan hasta el 40% del valor de un barco",
@@ -633,15 +637,27 @@
  "buenas": [
   {
    "m": "Good News Network (en inglés)",
-   "t": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-   "u": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-   "x": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital."
+   "t": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+   "u": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "x": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
   },
   {
    "m": "Good News Network (en inglés)",
-   "t": "Good News in History, December 28",
-   "u": "https://www.goodnewsnetwork.org/events061228/",
-   "x": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered "
+   "t": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+   "u": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+   "x": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could h"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+   "u": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+   "x": "With a new year on the way, many need a reminder that it’s never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University "
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+   "u": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "x": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital."
   },
   {
    "m": "Good News Network (en inglés)",
@@ -666,6 +682,18 @@
    "t": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
    "u": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
    "x": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can’t really expl"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+   "u": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "x": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+   "u": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "x": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on O"
   }
  ],
  "ciencia": [
