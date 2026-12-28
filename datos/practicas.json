@@ -1,16 +1,6 @@
 {
- "act": "2026-12-27T12:09",
+ "act": "2026-12-28T14:04",
  "items": [
-  {
-   "id": "ua-convocatoria-de-ayudas-fundacion-banc-sabadell-para-realizar",
-   "t": "Convocatoria de ayudas Fundación Banc Sabadell para realizar prácticas en el Centro de Competencias Tecnológico CCTA",
-   "e": "Universidad de Alicante",
-   "pub": "2026-12-18",
-   "x": "Si estás interesado o interesada en las prácticas que ofrece el CCTA del Banco Sabadell para el curso 2026-27, el plazo de inscripción estará abierto entre el 18 de diciembre 2026 y el 29 de enero de 2027. Más información en la página de la convocatoria",
-   "u": "https://sa.ua.es/es/practicas-empresa/practicas-en-la-ua/convocatorias/ccta-banco-sabadell/convocatoria-practicas-en-el-ccta-banco-sabadell-2026-27.html",
-   "s": "Unidad de Prácticas de la UA",
-   "lim": "2027-01-29"
-  },
   {
    "id": "gipe-16160",
    "t": "Estudiante Grado Marketing, ADE o titulaciones afines.",
@@ -60,6 +50,16 @@
    "x": "Referencia 16099",
    "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas?idOferta=16099",
    "s": "GIPE"
+  },
+  {
+   "id": "ua-convocatoria-de-ayudas-fundacion-banc-sabadell-para-realizar",
+   "t": "Convocatoria de ayudas Fundación Banc Sabadell para realizar prácticas en el Centro de Competencias Tecnológico CCTA",
+   "e": "Universidad de Alicante",
+   "pub": "2026-12-18",
+   "x": "Si estás interesado o interesada en las prácticas que ofrece el CCTA del Banco Sabadell para el curso 2026-27, el plazo de inscripción estará abierto entre el 18 de diciembre 2026 y el 29 de enero de 2027. Más información en la página de la convocatoria",
+   "u": "https://sa.ua.es/es/practicas-empresa/practicas-en-la-ua/convocatorias/ccta-banco-sabadell/convocatoria-practicas-en-el-ccta-banco-sabadell-2026-27.html",
+   "s": "Unidad de Prácticas de la UA",
+   "lim": "2027-01-29"
   }
  ],
  "ferias": [],
