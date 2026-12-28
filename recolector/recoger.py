@@ -531,7 +531,7 @@ def main():
     print('Prensa…', flush=True)
     vn = leer('noticias.json', {}); no = lanzar('noticias'); bu = lanzar('buenas'); ci = lanzar('ciencia')
     por_medio = [v for v in no.values() if v]; ti = agrupar([x for v in por_medio for x in v[:25]]) if por_medio else []
-    buenas = [x for v in bu.values() for x in (v or [])[:6]]
+    buenas = [x for v in bu.values() for x in [y for y in v or [] if not re.search(r'good news in history|horoscope|quote', y['t'], re.I)][:10]]
     escribir('noticias.json', dict(act=sello if por_medio else vn.get('act'), titulares=ti or vn.get('titulares', []), portadas={**vn.get('portadas', {}), **{v[0]['m']: [{k: x[k] for k in 'tuxi' if k in x} for x in v[:12]] for v in por_medio}}, iconos=iconos(F['noticias']), buenas=buenas or vn.get('buenas', []), ciencia=[x for v in ci.values() for x in (v or [])[:5]] or vn.get('ciencia', []), medios=[x['n'] for x in F['noticias']]))
     print('Prácticas…', flush=True)
     vp = leer('practicas.json', {}); rp = lanzar('practicas')

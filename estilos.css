@@ -300,3 +300,5 @@ nav .solo-an{display:grid}nav{inset:0 0 auto;border:0;border-bottom:1px solid va
 @media(min-width:960px){.par{display:none}}
 /* Los más caros */
 .ca-t{margin:20px 0 4px;font-size:18px}.ca-t b{display:block;font:var(--peso) 44px/1.05 var(--tit)}#ca-x{margin-top:14px}.ca-t:not([hidden])+#ca-x{margin-top:4px}#ca-p{width:100%;height:8px;margin:16px 0 0;accent-color:var(--act)}#s-caros .row{margin-top:14px}#ca-e{min-height:1.5em;margin-top:10px}.ca-l{counter-reset:p}.ca-l li{counter-increment:p;grid-template-columns:34px minmax(0,1fr) 104px;content-visibility:auto;contain-intrinsic-size:auto 78px}.ca-l li::before{content:counter(p);font:var(--peso) 18px/1 var(--tit);align-self:center}.ca-l .mini small{display:block}
+/* La buena noticia del día */
+#l-buena .nota{border:0;padding:0}#l-buena .s{margin-top:8px}#l-buena .row{margin-top:14px}
