@@ -1,5 +1,5 @@
 {
- "act": "2026-12-27T19:36",
+ "act": "2026-12-28T14:04",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -48,21 +48,6 @@
    "ga": 1
   },
   {
-   "id": "navidad-cultural-en-espacio-seneca-2026-12-04",
-   "t": "Navidad Cultural en Espacio Séneca",
-   "f": "2026-12-04",
-   "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/navidad-cultural-espacio-seneca-2",
-   "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/seneca-taller-navidad.jpg?itok=FsUoI30L",
-   "h2": "2026-12-27",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "arte-y-poder-en-la-coleccion-de-la-casa-de-alba-cigarreras-grandes-exposiciones-2026-12-04",
    "t": "\"Arte y poder en la colección de la Casa de Alba”. Cigarreras, grandes exposiciones",
    "f": "2026-12-04",
@@ -71,21 +56,6 @@
    "s": "Agenda de Alicante",
    "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/arte-poder.png?itok=WFe7sWTj",
    "h2": "2027-03-28",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
-   "id": "exposicion-en-seneca-la-gran-aventura-inmersiva-2026-12-04",
-   "t": "Exposición en Séneca. \"La gran aventura inmersiva\"",
-   "f": "2026-12-04",
-   "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/exposicion-seneca-gran-aventura-inmersiva",
-   "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/imagen.jpg?itok=YMkeU_O6",
-   "h2": "2026-12-27",
    "g": [
     38.3453,
     -0.4831
@@ -138,14 +108,29 @@
    "ga": 1
   },
   {
-   "id": "exposicion-si-una-es-una-2026-12-18",
-   "t": "Exposición. Si una es una",
+   "id": "exposicion-la-pendiente-2026-12-18",
+   "t": "Exposición. La pendiente",
    "f": "2026-12-18",
    "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/exposicion-si-es",
+   "u": "https://www.alicante.es/es/agenda/exposicion-pendiente",
    "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/es.jpg?itok=rmRNLVDt",
+   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/ines-camara-leret.jpg?itok=lvlAVPDi",
    "h2": "2027-04-03",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
+  },
+  {
+   "id": "exposicion-gigantes-de-la-ciudad-de-crisber-aguiar-sanchez-2026-12-18",
+   "t": "Exposición \"Gigantes de la Ciudad\" de Crisber Aguiar Sánchez",
+   "f": "2026-12-18",
+   "z": "Alicante",
+   "u": "https://www.alicante.es/es/agenda/exposicion-gigantes-ciudad-crisber-aguiar-sanchez",
+   "s": "Agenda de Alicante",
+   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/62398_0.jpg?itok=A2qNvsBp",
+   "h2": "2027-01-19",
    "g": [
     38.3453,
     -0.4831
@@ -196,144 +181,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "ase-authentic-student-experience-2026-12-27-19-00h",
-   "t": "Ase - Authentic Student Experience",
-   "f": "2026-12-27",
-   "l": "Auditorio Antonio Gil",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62299&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "h": "19:00",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/B7wkMi1cpyGb.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "navidades-magicas-en-alicante-2026-12-27",
-   "t": "Navidades Mágicas en Alicante",
-   "f": "2026-12-27",
-   "l": "Teatro Corfú 7",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/navidades-magicas-alicante-diciembre-2026/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/navidades-magicas-alicante-diciembre-2026-fcbdd3b89c16058f8836c6ae56bca12d.webp",
-   "p": "desde 19,50 €",
-   "g": [
-    38.35649,
-    -0.50837
-   ]
-  },
-  {
-   "id": "candlelight-tributo-a-adele-en-alicante-2026-12-27",
-   "t": "Candlelight: Tributo a Adele en Alicante",
-   "f": "2026-12-27",
-   "l": "Museo Arqueológico de Alicante MARQ",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/candlelight-tributo-a-adele-alicante-diciembre-2026/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-adele-alicante-diciembre-2026-80c6859bd3297c92d311bda7a2eb2e34.webp",
-   "h": "20:30",
-   "p": "desde 18 €",
-   "g": [
-    38.35388,
-    -0.47621
-   ]
-  },
-  {
-   "id": "blau-de-mar-concert-de-presentacio-del-disc-en-alicante-2026-12-27",
-   "t": "Blau de mar: Concert de presentació del disc en Alicante",
-   "f": "2026-12-27",
-   "l": "Palau Altea",
-   "z": "Provincia",
-   "u": "https://ventaoficial.es/c/blau-de-mar-alicante-diciembre-2026/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/blau-de-mar-alicante-diciembre-2026-541243f2a6cbccb9645ade8c4114676f.webp",
-   "p": "desde 10 €",
-   "g": [
-    38.59943,
-    -0.05816
-   ]
-  },
-  {
-   "id": "the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong-en-valencia-2026-12-27",
-   "t": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong en Valencia",
-   "f": "2026-12-27",
-   "l": "Calle del Erudito Orellana, 12",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/the-jazz-room-valencia-diciembre-2026/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/the-jazz-room-valencia-diciembre-2026-42f47dc36670c5e8ac069ac4b5a48049.webp",
-   "h": "17:00",
-   "p": "desde 20 €",
-   "g": [
-    39.4712,
-    -0.38705
-   ]
-  },
-  {
-   "id": "viernes-2026-12-27",
-   "t": "VIERNES",
-   "f": "2026-12-27",
-   "l": "Auditorio Esclavas Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/viernes-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/viernes-en-valencia-74f5f3e6949dd49bb59d4eab3f39db9d.webp",
-   "h": "19:00",
-   "p": "desde 21,50 €",
-   "g": [
-    39.47343,
-    -0.38177
-   ]
-  },
-  {
-   "id": "cantajuego-teatro-municipal-jose-maria-rodero-2026-12-27",
-   "t": "CantaJuego @ Teatro Municipal José María Rodero",
-   "f": "2026-12-27",
-   "l": "Teatro Municipal José María Rodero",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43479616-cantajuego-at-teatro-municipal-jose-maria-rodero?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46005,
-    -3.47425
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/9112944/huge_avatar",
-   "h": "16:30"
-  },
-  {
-   "id": "piano-jazz-el-cafe-de-la-opera-2026-12-27",
-   "t": "Piano Jazz @ El Café de la Ópera",
-   "f": "2026-12-27",
-   "l": "El Café de la Ópera",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43493620-piano-jazz-at-el-cafe-de-la-opera?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/7867094/huge_avatar",
-   "g": [
-    40.41878,
-    -3.71018
-   ]
-  },
-  {
-   "id": "wah-espacio-5-1-ifema-2026-12-27",
-   "t": "Wah! @ Espacio 5.1, IFEMA",
-   "f": "2026-12-27",
-   "l": "Espacio 5.1, IFEMA",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43532834-wah-at-espacio-51-ifema?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46539,
-    -3.61659
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
    "id": "zimmer-williams-y-100-anos-de-cine-en-valencia-2026-12-28",
@@ -722,6 +569,20 @@
    "g": [
     39.52817,
     -0.41214
+   ]
+  },
+  {
+   "id": "glen-harkin-2027-01-02",
+   "t": "Glen Harkin",
+   "f": "2027-01-02",
+   "l": "The Irish Bar",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/glen-harkin-solo-stones-alfaz-del-pi-1019588",
+   "s": "La Ganzúa",
+   "h": "20:00",
+   "g": [
+    38.38531,
+    -0.41656
    ]
   },
   {
@@ -1412,12 +1273,12 @@
    ]
   },
   {
-   "id": "javier-botella-babylon-jazz-club-2027-01-10",
-   "t": "Javier Botella @ Babylon Jazz Club",
+   "id": "javier-botella-babylon-madrid-2027-01-10",
+   "t": "Javier Botella @ Babylon Madrid",
    "f": "2027-01-10",
-   "l": "Babylon Jazz Club",
+   "l": "Babylon Madrid",
    "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43531934-javier-botella-at-babylon-jazz-club?utm_medium=organic&utm_source=microformat",
+   "u": "https://www.songkick.com/concerts/43531934-javier-botella-at-babylon-madrid?utm_medium=organic&utm_source=microformat",
    "s": "Songkick Madrid",
    "g": [
     40.4173,
@@ -1813,6 +1674,22 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "candlelight-coldplay-imagine-dragons-en-alicante-2027-01-16",
+   "t": "Candlelight: Coldplay & Imagine Dragons en Alicante",
+   "f": "2027-01-16",
+   "l": "Museo Arqueológico de Alicante MARQ",
+   "z": "Alicante",
+   "u": "https://ventaoficial.es/c/candlelight-coldplay-imagine-dragons-alicante-enero-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-coldplay-imagine-dragons-alicante-enero-2027-0978e672d9b87fcffa7ac8c9fe630671.webp",
+   "h": "20:30",
+   "p": "desde 22 €",
+   "g": [
+    38.35388,
+    -0.47621
+   ]
   },
   {
    "id": "sergio-dalma-en-valencia-2027-01-16",
@@ -2694,6 +2571,21 @@
    "h": "22:00"
   },
   {
+   "id": "depedro-mira-teatro-2027-01-23",
+   "t": "DePedro @ Mira Teatro",
+   "f": "2027-01-23",
+   "l": "Mira Teatro",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43593207-depedro-at-mira-teatro?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/1077540/huge_avatar",
+   "h": "19:30",
+   "g": [
+    40.44526,
+    -3.80942
+   ]
+  },
+  {
    "id": "leo-leo-auditorio-joaquin-rodrigo-2027-01-23",
    "t": "Leo & Leo @ Auditorio Joaquín Rodrigo",
    "f": "2027-01-23",
@@ -2811,21 +2703,6 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/9112944/huge_avatar",
    "h": "16:30"
-  },
-  {
-   "id": "depedro-mira-teatro-2027-01-23",
-   "t": "DePedro @ Mira Teatro",
-   "f": "2027-01-23",
-   "l": "Mira Teatro",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43593207-depedro-at-mira-teatro?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/1077540/huge_avatar",
-   "h": "19:30",
-   "g": [
-    40.44526,
-    -3.80942
-   ]
   },
   {
    "id": "de-simba-a-kiara-en-alicante-2027-01-24",
@@ -4485,12 +4362,12 @@
    "h": "19:00"
   },
   {
-   "id": "walter-geromet-babylon-jazz-club-2027-02-07",
-   "t": "Walter Geromet @ Babylon Jazz Club",
+   "id": "walter-geromet-babylon-madrid-2027-02-07",
+   "t": "Walter Geromet @ Babylon Madrid",
    "f": "2027-02-07",
-   "l": "Babylon Jazz Club",
+   "l": "Babylon Madrid",
    "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43548410-walter-geromet-at-babylon-jazz-club?utm_medium=organic&utm_source=microformat",
+   "u": "https://www.songkick.com/concerts/43548410-walter-geromet-at-babylon-madrid?utm_medium=organic&utm_source=microformat",
    "s": "Songkick Madrid",
    "g": [
     40.4173,
@@ -4903,6 +4780,23 @@
    ]
   },
   {
+   "id": "tabu-de-dani-ales-2027-02-12",
+   "t": "Tabú de Dani Ales",
+   "f": "2027-02-12",
+   "l": "Teatro Carolina",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
+   "h": "20:45",
+   "p": "desde 16 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
+  },
+  {
    "id": "xoel-lopez-marmarela-club-2027-02-12",
    "t": "Xoel López @ Marmarela Club",
    "f": "2027-02-12",
@@ -5063,6 +4957,20 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "inazio-en-valencia-2027-02-12",
+   "t": "Inazio en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau Alameda",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
+   "g": [
+    39.47262,
+    -0.36283
+   ]
   },
   {
    "id": "los-zigarros-2027-02-13",
@@ -6776,7 +6684,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",

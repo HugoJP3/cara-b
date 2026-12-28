@@ -3658,5 +3658,70 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/candlelight-coldplay-imagine-dragons-alicante-enero-2027/": {
+  "k": "2026-12-28",
+  "v": 2,
+  "e": [
+   {
+    "id": "candlelight-coldplay-imagine-dragons-en-alicante-2027-01-16",
+    "t": "Candlelight: Coldplay & Imagine Dragons en Alicante",
+    "f": "2027-01-16",
+    "l": "Museo Arqueológico de Alicante MARQ",
+    "z": "Alicante",
+    "u": "https://ventaoficial.es/c/candlelight-coldplay-imagine-dragons-alicante-enero-2027/",
+    "s": "Venta Oficial",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-coldplay-imagine-dragons-alicante-enero-2027-0978e672d9b87fcffa7ac8c9fe630671.webp",
+    "h": "20:30",
+    "p": "desde 22 €",
+    "g": [
+     38.35388,
+     -0.47621
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/": {
+  "k": "2026-12-28",
+  "v": 2,
+  "e": [
+   {
+    "id": "tabu-de-dani-ales-2027-02-12",
+    "t": "Tabú de Dani Ales",
+    "f": "2027-02-12",
+    "l": "Teatro Carolina",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
+    "h": "20:45",
+    "p": "desde 16 €",
+    "g": [
+     39.4699,
+     -0.3763
+    ],
+    "ga": 1
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/inazio-valencia-febrero-2027/": {
+  "k": "2026-12-28",
+  "v": 2,
+  "e": [
+   {
+    "id": "inazio-en-valencia-2027-02-12",
+    "t": "Inazio en Valencia",
+    "f": "2027-02-12",
+    "l": "Palau Alameda",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
+    "g": [
+     39.47262,
+     -0.36283
+    ]
+   }
+  ]
  }
 }
