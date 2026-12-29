@@ -3723,5 +3723,71 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/candlelight-navidad-bandas-sonoras-navidenas/": {
+  "k": "2026-12-28",
+  "v": 2,
+  "e": [
+   {
+    "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2027-12-18",
+    "t": "Candlelight Navidad: Bandas Sonoras Navideñas en Alicante",
+    "f": "2027-12-18",
+    "l": "Museo Arqueológico de Alicante MARQ",
+    "z": "Alicante",
+    "u": "https://ventaoficial.es/c/candlelight-navidad-alicante-diciembre-2027/",
+    "s": "Venta Oficial",
+    "i": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
+    "h": "21:00",
+    "p": "desde 22,50 €",
+    "g": [
+     38.35388,
+     -0.47621
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/": {
+  "k": "2026-12-28",
+  "v": 2,
+  "e": [
+   {
+    "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
+    "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
+    "f": "2027-02-06",
+    "l": "Auditorio Mar Rojo - Oceanogràfic València",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
+    "h": "21:00",
+    "p": "desde 29,50 €",
+    "g": [
+     39.4534,
+     -0.34567
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/candlelight-navidad-alicante-diciembre-2027/": {
+  "k": "2026-12-29",
+  "v": 2,
+  "e": [
+   {
+    "id": "candlelight-navidad-bandas-sonoras-navidenas-en-alicante-2027-12-18",
+    "t": "Candlelight Navidad: Bandas Sonoras Navideñas en Alicante",
+    "f": "2027-12-18",
+    "l": "Museo Arqueológico de Alicante MARQ",
+    "z": "Alicante",
+    "u": "https://ventaoficial.es/c/candlelight-navidad-alicante-diciembre-2027/",
+    "s": "Venta Oficial",
+    "i": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/1eec67ea-3f9e-11f0-95bb-3a80c691bf35.jpg",
+    "h": "21:00",
+    "p": "desde 22,50 €",
+    "g": [
+     38.35388,
+     -0.47621
+    ]
+   }
+  ]
  }
 }
