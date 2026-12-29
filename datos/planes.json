@@ -1,5 +1,5 @@
 {
- "act": "2026-12-29T13:31",
+ "act": "2026-12-29T21:57",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -1415,6 +1415,22 @@
    "g": [
     39.47468,
     -0.38136
+   ]
+  },
+  {
+   "id": "javi-medina-en-valencia-2027-01-15",
+   "t": "Javi Medina en Valencia",
+   "f": "2027-01-15",
+   "l": "Repvblicca",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
+   "h": "22:00",
+   "p": "desde 30,25 €",
+   "g": [
+    39.47266,
+    -0.42673
    ]
   },
   {
@@ -4862,21 +4878,6 @@
    ]
   },
   {
-   "id": "hermanos-martinez-en-valencia-2027-02-12",
-   "t": "Hermanos Martínez en Valencia",
-   "f": "2027-02-12",
-   "l": "Radio City",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/hermanos-martinez-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/hermanos-martinez-valencia-febrero-2027-4da01ab930d2ea39f3430d8b26609a2d.webp",
-   "h": "22:30",
-   "g": [
-    39.47468,
-    -0.38136
-   ]
-  },
-  {
    "id": "los-zigarros-2027-02-13",
    "t": "Los Zigarros",
    "f": "2027-02-13",
@@ -5924,6 +5925,22 @@
    "ga": 1
   },
   {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
+   ]
+  },
+  {
    "id": "los-invaders-2027-02-27",
    "t": "Los Invaders",
    "f": "2027-02-27",
@@ -5938,22 +5955,6 @@
    "g": [
     38.34953,
     -0.48649
-   ]
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
    ]
   },
   {
@@ -6255,7 +6256,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori De La Nucia",
+   "l": "Auditori de La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",
@@ -6854,7 +6855,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
+   "l": "Plaza de Toros de Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",
