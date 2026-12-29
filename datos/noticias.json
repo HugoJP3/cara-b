@@ -1,36 +1,37 @@
 {
- "act": "2026-12-29T10:30",
+ "act": "2026-12-29T13:31",
  "titulares": [
   {
    "medios": [
     {
+     "m": "El País",
+     "t": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
+     "u": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
+    },
+    {
      "m": "elDiario.es",
-     "t": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
-     "u": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
-     "i": "https://static.eldiario.es/clip/63604e88-b839-45e1-b5e9-3b1fe98a0c70_16-9-discover-aspect-ratio_default_0_x1114y391.jpg"
+     "t": "Abascal confirma que hará presidente a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza el día de la investidura\"",
+     "u": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+     "i": "https://static.eldiario.es/clip/d5c91159-ee75-48d5-859a-7d707df8aff3_16-9-discover-aspect-ratio_default_1158797.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+     "u": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985382959191.jpg"
     },
     {
      "m": "La Vanguardia",
-     "t": "Feijóo ante el ataque a Cuba",
-     "u": "https://www.lavanguardia.com/opinion/20261229/11718443/feijoo-ataque-cuba.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32d4ff257ed.jpeg"
+     "t": "Abascal traslada al Rey su apoyo a Feijóo y deja en el aire la posibilidad de entrar en el gobierno",
+     "u": "https://www.lavanguardia.com/politica/20261229/11718713/abascal-traslada-rey-apoyo-feijoo-reticencia-dilacion.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33893b4482b.jpeg"
     },
     {
      "m": "El Español",
-     "t": "EEUU ataca Cuba, en directo | La UE evita nombrar a EEUU en su reacción al ataque a Cuba: no condena a Washington pero pide \"máxima contención\"",
-     "u": "https://www.elespanol.com/mundo/20261228/ultima-hora-cuba-directo-trump-asegura-eeuu-lanzado-ataque-precision-habana-amenaza-ofensiva-mayor/1003744508438_10.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433440.jpg?p=w:150/h:110&h=kvT2g1sM"
-    },
-    {
-     "m": "elEconomista.es",
-     "t": "Elena Tablada, tras el ataque de Estados Unidos a Cuba: \"Es una dulce amargura\"",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdndXbmc0UC1NdzBreEJzN0hsQ0I3Wk5LcmJnS1Z0dUM1QXNMRnRueGtZaFNaS1ROVjROZEl5ZC0ySE5YQW1ORUdlM3Jqd045MW5QaWY0VGIta1JSMlpIdF9kRk5XOGs3RXVqYklZMzB0YUE4RDRzSGY5V29yR0pPcU5FWnMtRnR6Wl9ES1YwNjNpV2N0TnNnQl9CM1VPWTRlMEZ2UVdtMGlqUHVSNmpURGY0T1dtUDJ4c1FlMXRqUmpMek14UTk3YWtuYnU1ZXVOdm5oR2ZzTzFfQjlsdnd1MXpvWlR0d9IB0AFBVV95cUxQMFBDMzV4SlZJZ1R6djVaYVpNVjJabWZEU3AwWEI4TFFWdnMtMnMySDc1TGRkZ3ppeGV2dk55MnpyRnFNN0FCZDNtREJXMS1FbjVEZllHRFIwSXFxM3FSNWgyUHJUdy14Z3FuSzBrSU9yZTlXV3FFVHFDUVZiSktvdER0ekpvTjlFLW9tUWdxVkF6WjhYR3RaYVB6bGgzbG5KbWwxd3djbDBTNFpzWXhXZzA5YlR0R1VCd3FESFdOdEVHbEJ0Tjdsb0lYdVpJa3lu?oc=5"
-    },
-    {
-     "m": "Cinco Días",
-     "t": "El ataque de EE UU a Cuba aleja el regreso de las hoteleras españolas con un impacto millonario",
-     "u": "https://elpais.com/economia/2026-12-29/el-ataque-de-ee-uu-a-cuba-aleja-el-regreso-de-las-hoteleras-espanolas-con-un-impacto-millonario.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/KTYSQSBMMBDILOPBKGBMWYHT5Q.jpg?auth=dfc576b60f09c9fc2e02e62fb607b926e521ad9db52b1a9b31f40786343affd3"
+     "t": "Abascal apoyará la investidura de Feijóo, admite \"posiciones distantes\" con el PP y no aclara si Vox entrará en el Gobierno",
+     "u": "https://www.elespanol.com/espana/politica/20261229/abascal-comunica-rey-ronda-consultas-diputados-vox-apoyaran-investidura-feijoo/1003744509818_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433850.jpg?p=w:150/h:110&h=mE7532U6"
     }
    ]
   },
@@ -38,9 +39,71 @@
    "medios": [
     {
      "m": "El País",
-     "t": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
-     "u": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/EAT7DUGRANMGDJ5Y6NXQU5KGUE.jpg?auth=8d0cf756a982989254514ca1575fe0ce39aa2e7f28a6701d95e2af3b7a93b07a"
+     "t": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N",
+     "u": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "El Supremo entierra las acusaciones de pucherazo de Vox en Melilla",
+     "u": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
+     "i": "https://static.eldiario.es/clip/e5ed5f88-835d-40c1-bb98-0ecbffd05e37_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "m": "El Mundo",
+     "t": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+     "u": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985396947415_150x0.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
+     "u": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12d5c4d7efa.r_d.2959-1973-0.jpeg"
+    },
+    {
+     "m": "El Español",
+     "t": "El Tribunal Supremo rechaza el recurso de Vox por el resultado del 29-N en Melilla y no habrá repetición de las elecciones",
+     "u": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414648.jpg?p=w:150/h:110&h=BdZ8mxSS"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
+     "u": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/HULWSNQTMFEHPL5SC347IL3SLM.JPG?auth=0aa71d6b220de6dd719ee554e623d3686a6dc9d3bdb49be2f73328b2ca62387f"
+    },
+    {
+     "m": "elDiario.es",
+     "t": "Cómo va la guerra económica entre Estados Unidos y China",
+     "u": "https://www.eldiario.es/economia/guerra-economica-estados-unidos-china_129_13761530.html",
+     "i": "https://static.eldiario.es/clip/cda6eb03-9567-4d61-a290-19694c3a058f_16-9-discover-aspect-ratio_default_0_x890y485.jpg"
+    },
+    {
+     "m": "La Vanguardia",
+     "t": "La policía de Miami evita enfrentamientos entre partidarios y detractores del ataque de Estados Unidos a Cuba",
+     "u": "https://www.lavanguardia.com/internacional/20261229/11718615/policia-miami-evita-enfrentamientos-partidarios-detractores-ataque-estados-unidos-cuba.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33486d57d6d.jpeg"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
+     "u": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/HULWSNQTMFEHPL5SC347IL3SLM.JPG?auth=0aa71d6b220de6dd719ee554e623d3686a6dc9d3bdb49be2f73328b2ca62387f"
+    }
+   ]
+  },
+  {
+   "medios": [
+    {
+     "m": "El País",
+     "t": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+     "u": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/Z5SVHJAWWBMLTL2NANYDX565WY.jpg?auth=6e1df9499028e323080dcefb53966b34e186379e0813ef26e9ddb2445e6eed94"
     },
     {
      "m": "elDiario.es",
@@ -61,71 +124,21 @@
      "i": "https://imagenes.elpais.com/resizer/v2/IW2ZJB3RUVPOPOVU6UDQDSD4ZE.jpg?auth=0d6a0948a44d591b5dcb2f76614c52142779192dcbe822c7db61d4821bfd1ae9"
     }
    ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
-     "u": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/63DFE3ALEFH5XEMYF4OGPRIQI4.jpg?auth=59dfebbdfc96c54941af78a2af4488165e91adff928e43aa32bb31de510377fe"
-    },
-    {
-     "m": "elDiario.es",
-     "t": "El rey cierra la ronda de consultas con Feijóo, Abascal y Armengol con la incógnita de la fecha de la investidura",
-     "u": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
-     "i": "https://static.eldiario.es/clip/5349c691-7094-494d-a41f-a87e75090949_16-9-discover-aspect-ratio_default_0_x971y115.jpg"
-    },
-    {
-     "m": "El Español",
-     "t": "Última hora política, en directo | Abascal comunica al Rey que los 52 diputados de Vox apoyarán la investidura de Feijóo",
-     "u": "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433850.jpg?p=w:150/h:110&h=mE7532U6"
-    },
-    {
-     "m": "Cinco Días",
-     "t": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
-     "u": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/63DFE3ALEFH5XEMYF4OGPRIQI4.jpg?auth=59dfebbdfc96c54941af78a2af4488165e91adff928e43aa32bb31de510377fe"
-    }
-   ]
-  },
-  {
-   "medios": [
-    {
-     "m": "El País",
-     "t": "Detenidos dos menores por la muerte de la pianista Rosa Capilla tras un robo en Vilassar de Mar",
-     "u": "https://elpais.com/espana/catalunya/2026-12-29/detenidos-dos-menores-por-la-muerte-de-la-pianista-rosa-capilla-tras-un-robo-en-vilassar-de-mar.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/IY2ERBCWDRE7ZINSV4UVIFHOGA.jpg?auth=1233cdd4d854250b90348aba8be5092f16ffb8e30d8a887ff7ed9faac6ec2532"
-    },
-    {
-     "m": "El Mundo",
-     "t": "Detenidos dos menores de edad por la muerte de Rosa Capilla, la pianista de 93 años asaltada en Vilassar de Mar (Barcelona)",
-     "u": "https://www.elmundo.es/cataluna/2026/12/28/6b32cb17fdddff195d8b456f.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984913869254_150x0.jpg"
-    },
-    {
-     "m": "La Vanguardia",
-     "t": "Una tarjeta de Rosa Capilla, la pianista muerta en Vilassar, delata a un menor de 17 años",
-     "u": "https://www.lavanguardia.com/sucesos/20261229/11718445/tarjeta-rosa-capilla-pianista-muerta-vilassar-delatan-menor-17-anos.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32dab1e7ac9.jpeg"
-    }
-   ]
   }
  ],
  "portadas": {
   "El País": [
    {
+    "t": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en cualquier circunstancia”",
+    "u": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+    "x": "El líder de Vox dice que las negociaciones con el PP progresan, pero son complejas: “Hay muchos asuntos en los que nuestras posiciones son muy distantes” | El Rey acaba las consultas con Feijóo, el pr",
+    "i": "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
+   },
+   {
     "t": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
     "u": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
     "x": "El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve período”",
     "i": "https://imagenes.elpais.com/resizer/v2/HULWSNQTMFEHPL5SC347IL3SLM.JPG?auth=0aa71d6b220de6dd719ee554e623d3686a6dc9d3bdb49be2f73328b2ca62387f"
-   },
-   {
-    "t": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
-    "u": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-    "x": "Trump amenaza con usar “una fuerza como nunca han visto” si la isla responde | Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
-    "i": "https://imagenes.elpais.com/resizer/v2/Y5TOZZZFHBILBHBIRMBI2X3SLE.jpg?auth=1fd6370c499b622ef254149def793b757f238427f10a511de5817038b773777d"
    },
    {
     "t": "El laberinto del poder en Cuba: ¿quiénes mandan en la isla?",
@@ -134,61 +147,91 @@
     "i": "https://imagenes.elpais.com/resizer/v2/YIQKIYT5O5HTLHSZAL2STJ6GNM.jpg?auth=43dfafa4c3507c4d3f43f047e2a01a3607464aa1673e02b5b21c89bf90b4496c"
    },
    {
-    "t": "Miles de personas en La Habana se manifiestan en contra del ataque de EE UU: “Este suceso confirma que no desean ningún bien a la nación cubana”",
-    "u": "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html",
-    "x": "El Gobierno convocó a una concentración y marcha en respuesta al bombardeo aéreo ejecutado en la madrugada del lunes",
-    "i": "https://imagenes.elpais.com/resizer/v2/FZO2NXUIT5ELLC3LSWXAQFLGMY.jpg?auth=ac07c24ad0ed48b1aad24aa5bbb14b8c29a6f663ba8a0dca0d59eb65eeeb423c"
+    "t": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+    "u": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+    "x": "Eslovaquia se niega a firmar un comunicado de mínimos que no menciona a Estados Unidos",
+    "i": "https://imagenes.elpais.com/resizer/v2/Z5SVHJAWWBMLTL2NANYDX565WY.jpg?auth=6e1df9499028e323080dcefb53966b34e186379e0813ef26e9ddb2445e6eed94"
    },
    {
-    "t": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
-    "u": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
-    "x": "El presidente de EE UU ha alegado la defensa de la seguridad nacional para el bombardeo, mientras La Habana asegura que no dudará en defenderse",
-    "i": "https://imagenes.elpais.com/resizer/v2/EAT7DUGRANMGDJ5Y6NXQU5KGUE.jpg?auth=8d0cf756a982989254514ca1575fe0ce39aa2e7f28a6701d95e2af3b7a93b07a"
+    "t": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
+    "u": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+    "x": "Trump amenaza con usar “una fuerza como nunca han visto” si la isla responde | Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+    "i": "https://imagenes.elpais.com/resizer/v2/Y5TOZZZFHBILBHBIRMBI2X3SLE.jpg?auth=1fd6370c499b622ef254149def793b757f238427f10a511de5817038b773777d"
    },
    {
-    "t": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
-    "u": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
-    "x": "Con Cuba, las fuerzas de EE UU han atacado nueve países y bombardeado lanchas en el Caribe y el Pacífico sin la autorización del Congreso",
-    "i": "https://imagenes.elpais.com/resizer/v2/YMVMMV2FRZE77HQM4W6GWEBPEY.jpg?auth=a18fac2ad735ef6592efaad825bc1badf8bde94d61395b9494cc989fd405c086"
-   },
-   {
-    "t": "Marco Rubio se juega su futuro político y el de Cuba en la misma partida",
-    "u": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html",
-    "x": "El secretario de Estado de Estados Unidos, hijo de inmigrantes cubanos, es partidario de una operación quirúrgica que no afecte a una posible candidatura presidencial",
-    "i": "https://imagenes.elpais.com/resizer/v2/2GPSH6WZWNLF7CTPMDGQZLQYGA.jpg?auth=a3a8d0f9e4d23c58b7758c01f3c34957e3ea553cc7879f91325d04bb395dd54a"
-   },
-   {
-    "t": "Un bombardeo “no tan pequeño” bajo la ‘doctrina Donroe’: claves del ataque de EE UU a Cuba",
-    "u": "https://elpais.com/internacional/2026-12-29/un-bombardeo-no-tan-pequeno-bajo-la-doctrina-donroe-claves-del-ataque-de-ee-uu-a-cuba.html",
-    "x": "Guillermo Pulido, experto en Defensa de la revista Ejércitos, analiza el bombardeo a la isla y las opciones del país cubano en este nuevo escenario",
-    "i": "https://imagenes.elpais.com/resizer/v2/OLTFSPSDS5AOZK6HDZEJV5JSXM.JPG?auth=8bd31bdffcb93eae8a1dfd2f1e90ccf402aa1c4c2c0e6951810ca5484077f30f"
+    "t": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
+    "u": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
+    "x": "La mayoría demócrata en las dos cámaras, que toma posesión el próximo 3 de enero, amenaza con limitar las acciones militares del presidente estadounidense",
+    "i": "https://imagenes.elpais.com/resizer/v2/SAUYFWF4XBPYPHT7FPIYLE6AEE.jpg?auth=c2370d281085270276940b430bff9d33176c020bfca2048b5d9fea9fe67ecedb"
    },
    {
     "t": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
     "u": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
     "x": "El líder de Vox se alinea con Milei y De la Espriella frente a Le Pen o Meloni",
-    "i": "https://imagenes.elpais.com/resizer/v2/XBJ7N44XPNDXXNM554G7K7AFF4.jpg?auth=f8e062695c941ba4931e6722d647d5defd4671fcaf01e71d76335915b38816c3"
+    "i": "https://imagenes.elpais.com/resizer/v2/RCY5QOTV4FBVRBEA5AN3L5GTKU.jpg?auth=31c28c8d3dc23ce6170caea6a36049e1307531c82356b5fdf6b75e08ba8f4873"
    },
    {
-    "t": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
-    "u": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-    "x": "El Rey finaliza hoy la ronda de consultas y propondrá previsiblemente al candidato del PP para la presidencia",
-    "i": "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
+    "t": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
+    "u": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html",
+    "x": "El grupo donostiarra pone el miércoles en Madrid el broche a un exitoso ‘tour’ que ha discurrido entre el fervor de los escenarios y una extraña controversia en las redes sociales",
+    "i": "https://imagenes.elpais.com/resizer/v2/PHUFFKBQ7RDPBLUHLBKLFTF5BM.JPG?auth=fee13fdd726a20864c1fd46fbd0c53666e3679710997f3388e2f2968c3d303b4"
    },
    {
-    "t": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
-    "u": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-    "x": "Tras el previsible encargo de Felipe VI al líder del PP, Álvarez de Toledo deberá fijar el pleno de investidura, aunque no tiene que hacerlo de forma inmediata y puede dar más tiempo a la negociación",
-    "i": "https://imagenes.elpais.com/resizer/v2/63DFE3ALEFH5XEMYF4OGPRIQI4.jpg?auth=59dfebbdfc96c54941af78a2af4488165e91adff928e43aa32bb31de510377fe"
+    "t": "La inocentada televisiva que escandalizó a un país",
+    "u": "https://elpais.com/television/2026-12-29/la-inocentada-televisiva-que-escandalizo-a-un-pais.html",
+    "x": "El programa se estrenó el pasado octubre y la polémica fue tal que se canceló antes de que llegara a emitirse la segunda entrega",
+    "i": "https://imagenes.elpais.com/resizer/v2/EEPLIGU6Z5EJ5D6VDBW7BUK5X4.jpg?auth=f1c7c1bc685ea99a19f5f3cc1475bb1a133290689e27dd312f2decf88d2a9795"
    },
    {
-    "t": "Carta desesperada a los dirigentes de Vox",
-    "u": "https://elpais.com/opinion/2026-12-29/carta-desesperada-a-los-dirigentes-de-vox.html",
-    "x": "Como un socio menor y acomplejado del PP no vais a llegar muy lejos y vuestros votantes os lo acabarán reprochando",
-    "i": "https://imagenes.elpais.com/resizer/v2/JNLZ5UQSQJAR3FPJAEZITJZYN4.jpg?auth=26a502724977e92640f6f54665f304d58591801d5d72a17417f5fff32d5a7076"
+    "t": "Cuatro propósitos sexuales para el 2027",
+    "u": "https://elpais.com/estilo-de-vida/2026-12-29/cuatro-propositos-sexuales-para-el-2027.html",
+    "x": "La lista de intenciones de año nuevo contempla una vuelta al modo analógico, al amor propio y a los besos con lengua. ¿Demasiado ambiciosa? Quizás, pero contamos con 365 días, y sus noches, para poner",
+    "i": "https://imagenes.elpais.com/resizer/v2/SS45NDT7CVH6VFO42KHUXXSMSI.jpg?auth=4a0698edbcc1c3a27ab783eccb46319e98231dfbee2693dbd20370141809e67d"
+   },
+   {
+    "t": "¡Que vuelva el canapé! Seis bocados de 10 en pan de molde para Nochevieja",
+    "u": "https://elpais.com/gastronomia/el-comidista/2026-12-29/que-vuelva-el-canape-seis-bocados-de-10-en-pan-de-molde-para-nochevieja.html",
+    "x": "Proponemos rellenos para mini sándwiches para revivir el verdadero espíritu de la Navidad: de huevo, de gambas, de pollo y aguacate y más",
+    "i": "https://imagenes.elpais.com/resizer/v2/XJA2GHGS5VDGDLGKWVI4JUTLXU.jpg?auth=c3475b01e42c2829ba551fe927413f69653ac44e919eab9c0add588da377125c"
+   },
+   {
+    "t": "Aitana Sánchez-Gijón y Maxi Iglesias, Kim Kardashian y Lewis Hamilton, Ester Expósito y Mbappé y otras parejas sorprendentes de 2026",
+    "u": "https://elpais.com/gente/2026-12-29/aitana-sanchez-gijon-y-maxi-iglesias-kim-kardashian-y-lewis-hamilton-ester-exposito-y-mbappe-y-otras-parejas-sorprendentes-de-2026.html",
+    "x": "Actores con actrices, actrices con futbolistas, futbolistas con modelos y modelos con cantantes. Las variaciones son limitadas, pero su capacidad para disimular cuando los fotógrafos andan cerca es in",
+    "i": "https://imagenes.elpais.com/resizer/v2/5NOPY7M2SVCOJKGI7X7FLWW2FM.jpg?auth=507ef44ae5a927fb9b707d931766a75b0a58040a2e36d579dbef00737fced47d"
    }
   ],
   "elDiario.es": [
+   {
+    "t": "Abascal confirma que hará presidente a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza el día de la investidura\"",
+    "u": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+    "x": "El líder de Vox mantiene la incógnita sobre si entrará en el Gobierno y pide \"comprensión\" por el secretismo de las negociaciones, que embarrancan en la política exterior El ataque de EEUU a Cuba evid",
+    "i": "https://static.eldiario.es/clip/d5c91159-ee75-48d5-859a-7d707df8aff3_16-9-discover-aspect-ratio_default_1158797.jpg"
+   },
+   {
+    "t": "Última hora sobre la ronda de consultas del rey y la actualidad política, en directo",
+    "u": "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13763367.html",
+    "x": "El rey ha cerrado hoy la undécima ronda de consultas con los líderes políticos tras unas elecciones generales. Felipe IV ha recibido al líder de Vox, Santiago Abascal; a la presidenta de la gestora de",
+    "i": "https://static.eldiario.es/clip/bea4ae1d-8dcb-4045-bb11-d42684821225_16-9-discover-aspect-ratio_default_0_x1296y400.jpg"
+   },
+   {
+    "t": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
+    "u": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
+    "x": "El líder del PP exige a Donald Trump “contención y respeto al Derecho Internacional”, mientras su aliado y probable socio de Gobierno reclama “apoyar cualquier acción que limite la capacidad ofensiva ",
+    "i": "https://static.eldiario.es/clip/63604e88-b839-45e1-b5e9-3b1fe98a0c70_16-9-discover-aspect-ratio_default_0_x1114y391.jpg"
+   },
+   {
+    "t": "El dilema exterior de Feijóo",
+    "u": "https://www.eldiario.es/opinion/zona-critica/dilema-exterior-feijoo_129_13762210.html",
+    "x": "El ataque de Washington a La Habana ha sido la primera gran prueba de madurez exterior para el aspirante a presidir el Gobierno de España, y su equidistante reacción inicial arroja un balance desolado",
+    "i": "https://static.eldiario.es/clip/64737440-530e-4a24-9ce2-6ab050355b7e_16-9-discover-aspect-ratio_default_0_x1180y280.jpg"
+   },
+   {
+    "t": "El Supremo entierra las acusaciones de pucherazo de Vox en Melilla",
+    "u": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
+    "x": "Los jueces desestiman el recurso del partido de Santiago Abascal y avalan los resultados de las pasadas elecciones generales en la Ciudad Autónoma, dando validez también a la proclamación de diputados",
+    "i": "https://static.eldiario.es/clip/e5ed5f88-835d-40c1-bb98-0ecbffd05e37_16-9-discover-aspect-ratio_default_0.jpg"
+   },
    {
     "t": "Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
     "u": "https://www.eldiario.es/internacional/trump-lanza-cuba-nuevo-ataque-ilegal-huida-adelante_1_13762269.html",
@@ -208,28 +251,10 @@
     "i": "https://static.eldiario.es/clip/de0f7c63-c554-410c-acf8-2eaec7950904_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
-    "t": "El dilema exterior de Feijóo",
-    "u": "https://www.eldiario.es/opinion/zona-critica/dilema-exterior-feijoo_129_13762210.html",
-    "x": "El ataque de Washington a La Habana ha sido la primera gran prueba de madurez exterior para el aspirante a presidir el Gobierno de España, y su equidistante reacción inicial arroja un balance desolado",
-    "i": "https://static.eldiario.es/clip/64737440-530e-4a24-9ce2-6ab050355b7e_16-9-discover-aspect-ratio_default_0_x1180y280.jpg"
-   },
-   {
-    "t": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
-    "u": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
-    "x": "El líder del PP exige a Donald Trump “contención y respeto al Derecho Internacional”, mientras su aliado y probable socio de Gobierno reclama “apoyar cualquier acción que limite la capacidad ofensiva ",
-    "i": "https://static.eldiario.es/clip/63604e88-b839-45e1-b5e9-3b1fe98a0c70_16-9-discover-aspect-ratio_default_0_x1114y391.jpg"
-   },
-   {
     "t": "La arriesgada apuesta de Trump en Cuba puede volverse en su contra",
     "u": "https://www.eldiario.es/internacional/arriesgada-apuesta-trump-cuba-volverse_129_13762066.html",
     "x": "El lanzamiento del ataque contra la isla mete al presidente de EEUU y su secretario de Estado en la obligación autoimpuesta de tener que vender un resultado exitoso a su público interno CLAVES - Trump",
     "i": "https://static.eldiario.es/clip/bc0769ed-b95a-4c13-be4d-4817c80f0a99_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
-    "t": "Por qué es poco creíble que los drones cubanos sean una amenaza para EEUU, como dice Trump",
-    "u": "https://www.eldiario.es/internacional/theguardian/creible-drones-cubanos-sean-amenaza-eeuu-dice-trump_129_13762987.html",
-    "x": "Hay pocos indicios de que La Habana represente un peligro inminente para la primera potencia militar del mundo, por lo que el argumento en el que se basa el supuesto ataque preventivo es débil Trump a",
-    "i": "https://static.eldiario.es/clip/dce1bf79-895d-453e-9a6c-9ae4e7c45738_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
     "t": "Qué pretende Trump con su ataque ilegal en Cuba",
@@ -238,31 +263,43 @@
     "i": "https://static.eldiario.es/clip/eed81bab-724e-4b40-bb4a-731c8e6e602d_16-9-discover-aspect-ratio_default_0_x299y452.jpg"
    },
    {
-    "t": "Trump frente a Cuba: el falso argumento de la seguridad convertido en un espectáculo de improvisación",
-    "u": "https://www.eldiario.es/internacional/trump-frente-cuba-falso-argumento-seguridad-convertido-espectaculo-improvisacion_129_13762958.html",
-    "x": "La operación militar lanzada por Estados Unidos contra Cuba es, además de una grave violación del derecho internacional, una intervención controlada y a medida, y una síntesis de los diversos interese",
-    "i": "https://static.eldiario.es/clip/57bb32ff-b399-4698-8619-7ad79d54ce03_16-9-discover-aspect-ratio_default_1158759.jpg"
-   },
-   {
-    "t": "Ni Meliá, ni Iberia: repliegue histórico de las empresas españolas en Cuba por las presiones de Trump",
-    "u": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
-    "x": "El año 2026 ha sido el del repliegue de las compañías españolas, sobre todo, las hoteleras, un golpe para el turismo, el principal motor económico de la isla Estados Unidos ataca Cuba El ataque milita",
-    "i": "https://static.eldiario.es/clip/38fa77ed-ebdc-43df-b75b-99761f4a9e00_16-9-discover-aspect-ratio_default_0.jpg"
-   },
-   {
     "t": "Enfado y desconcierto en La Habana tras el ataque de EEUU: \"Es una provocación\"",
     "u": "https://www.eldiario.es/internacional/theguardian/enfado-desconcierto-habana-ataque-eeuu-provocacion_1_13762953.html",
     "x": "Tras varios días de temor por la amenaza de un gran despliegue militar estadounidense, muchos habitantes de La Habana no fueron conscientes de que su país había sido bombardeado, aunque advierten: \"Nu",
     "i": "https://static.eldiario.es/clip/9ca8d48f-ec8f-4755-8807-f5627f3ede1d_16-9-discover-aspect-ratio_default_0_x1062y528.jpg"
    },
    {
-    "t": "De Venezuela a Cuba pasando por Irán: Estados Unidos cierra 2026 con el doble de ataques a otros países",
-    "u": "https://www.eldiario.es/internacional/venezuela-cuba-pasando-iran-estados-unidos-cierra-2026-doble-ataques-paises_1_13761993.html",
-    "x": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2",
-    "i": "https://static.eldiario.es/clip/f4509645-eccd-44fe-95d0-ead141aef732_16-9-discover-aspect-ratio_default_0.jpg"
+    "t": "Trump frente a Cuba: el falso argumento de la seguridad convertido en un espectáculo de improvisación",
+    "u": "https://www.eldiario.es/internacional/trump-frente-cuba-falso-argumento-seguridad-convertido-espectaculo-improvisacion_129_13762958.html",
+    "x": "La operación militar lanzada por Estados Unidos contra Cuba es, además de una grave violación del derecho internacional, una intervención controlada y a medida, y una síntesis de los diversos interese",
+    "i": "https://static.eldiario.es/clip/57bb32ff-b399-4698-8619-7ad79d54ce03_16-9-discover-aspect-ratio_default_1158759.jpg"
    }
   ],
   "El Mundo": [
+   {
+    "t": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+    "u": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+    "x": "Anuncia que las negociaciones con el PP \"progresan poco a poco\" y al final de las mismas se verá cuál es el \"alcance del apoyo de Vox en el futuro\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985382959191.jpg"
+   },
+   {
+    "t": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+    "u": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+    "x": "La Sala de lo Contencioso concluye que \"ninguna de las irregularidades\" denunciadas en \"viene avalada por datos que permitan valorarlas como indicios objetivos suficientes para cuestionar la totalidad",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985396947415_150x0.jpg"
+   },
+   {
+    "t": "Rechazo trasversal en el Congreso al tijeretazo a las minorías: \"No tendremos voz\"",
+    "u": "https://www.elmundo.es/espana/2026/12/29/6b32b1b5fdddff7c1d8b457d.html",
+    "x": "UPN y CC se unen al grito de la izquierda y piden retirar el recorte en el Congreso Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984863865620.jpg"
+   },
+   {
+    "t": "Bombas de 100 kilos para acabar con drones de juguete",
+    "u": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html",
+    "x": "Ninguna de las armas de supuesta fabricación cubana exhibidas por la Casa Blanca parece tener la mínima sofisticación ni hay motivos para ver detrás de ellas tecnología iraní Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984874721048.jpg"
+   },
    {
     "t": "La desesperada búsqueda de 'una Delcy' cubana para la 'Cubastroika'",
     "u": "https://www.elmundo.es/internacional/2026/12/28/6b329bdce85ece13778b4592.html",
@@ -276,46 +313,22 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984862559746_150x0.jpg"
    },
    {
-    "t": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
-    "u": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html",
-    "x": "La sequía, el calor extremo y la escalada de los costes de producción hunden la rentabilidad agraria, que ya es un 1,8% inferior a la de hace 36 años Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984692035571_150x0.jpg"
+    "t": "Derecho y geografía contrapuestos en Cuba",
+    "u": "https://www.elmundo.es/internacional/2026/12/29/6b32afadfc6c831f688b45ac.html",
+    "x": "Llama la atención la soledad que Washington ha elegido exhibir; hay motivos para inquietarse por el precedente que constituye el bombardeo Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984839130668_150x0.jpg"
    },
    {
-    "t": "Bombas de 100 kilos para acabar con drones de juguete",
-    "u": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html",
-    "x": "Ninguna de las armas de supuesta fabricación cubana exhibidas por la Casa Blanca parece tener la mínima sofisticación ni hay motivos para ver detrás de ellas tecnología iraní Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984874721048.jpg"
+    "t": "El horizonte cada vez más cercano de la automejora recursiva: 2027, el año en que la IA puede empezar a construirse sola",
+    "u": "https://www.elmundo.es/papel/futuro/2026/12/28/6b28eae921efa098368b4589.html",
+    "x": "Los laboratorios admiten que sus modelos ya ayudan a fabricar a los siguientes. Dos nombres del informe 'AI 2027' y un experto en seguridad cuentan qué puede pasar Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984756122737.jpg"
    },
    {
-    "t": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
-    "u": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html",
-    "x": "Discrepan en el ataque de EEUU a Cuba, en la idea de Europa, la relación con Marruecos, la ofensiva de Israel en Gaza o el acuerdo con Mercosur Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984879911369_150x0.jpg"
-   },
-   {
-    "t": "Cuba, último territorio de ultramar, con 183.000 españoles y un reto para Feijóo: \"Con el PSOE España perdió la oportunidad de participar en la democratización\"",
-    "u": "https://www.elmundo.es/espana/2026/12/28/6b32a05fe85ece95238b4594.html",
-    "x": "Albares opta por el silencio tras el ataque de Trump. La única comunicación pública fue un mensaje de la Embajada en La Habana para informar de la cancelación de citas para trámites Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984800183625.jpg"
-   },
-   {
-    "t": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
-    "u": "https://www.elmundo.es/internacional/2026/12/28/6b32652e21efa0167e8b457e.html",
-    "x": "Tras el varapalo republicano en las elecciones de noviembre, el inquilino de la Casa Blanca está actuando como un oso herido más que como un pato cojo Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984659976703_150x0.jpg"
-   },
-   {
-    "t": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
-    "u": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html",
-    "x": "La primera jornada de consultas del Monarca se salda con un único apoyo a Feijóo, el de UPN Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984855543916.jpg"
-   },
-   {
-    "t": "Rechazo trasversal en el Congreso al tijeretazo a las minorías: \"No tendremos voz\"",
-    "u": "https://www.elmundo.es/espana/2026/12/29/6b32b1b5fdddff7c1d8b457d.html",
-    "x": "UPN y CC se unen al grito de la izquierda y piden retirar el recorte en el Congreso Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984863865620.jpg"
+    "t": "Vivas dice que Feijóo \"activará mecanismos\" para devolver los menores a Marruecos y hará devoluciones en frontera si hay otra entrada masiva en Ceuta",
+    "u": "https://www.elmundo.es/espana/2026/12/29/6b33841be85eceb37a8b45a2.html",
+    "x": "Plantea una lista de peticiones al nuevo Gobierno que incluye un \"blindaje de la frontera\" y un nuevo marco de relaciones con el país vecino Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/03/17937030834234_150x0.jpg"
    },
    {
     "t": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
@@ -330,10 +343,10 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984833122737.jpg"
    },
    {
-    "t": "Detenidos dos menores de edad por la muerte de Rosa Capilla, la pianista de 93 años asaltada en Vilassar de Mar (Barcelona)",
-    "u": "https://www.elmundo.es/cataluna/2026/12/28/6b32cb17fdddff195d8b456f.html",
-    "x": "Los testigos vieron a dos personas que hicieron caer al suelo a la mujer en un intento de robo con tirón el día de Navidad Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984913869254_150x0.jpg"
+    "t": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales",
+    "u": "https://www.elmundo.es/cataluna/2026/12/29/6b339a42e4d4d8951d8b456e.html",
+    "x": "Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983671119942.jpg"
    }
   ],
   "La Vanguardia": [
@@ -356,10 +369,10 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33486d57d6d.jpeg"
    },
    {
-    "t": "Feijóo ante el ataque a Cuba",
-    "u": "https://www.lavanguardia.com/opinion/20261229/11718443/feijoo-ataque-cuba.html",
-    "x": "El PP entre la retórica de la defensa del derecho internacional y recomponer vínculos con la Casa Blanca",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32d4ff257ed.jpeg"
+    "t": "EE.UU. ataca Cuba, hoy en directo: última hora de la ofensiva de Trump en La Habana, situación y reacciones internacionales",
+    "u": "https://www.lavanguardia.com/internacional/20261229/11718613/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.html",
+    "x": "El Departamento ‌de Estado de ‌EE.UU. elevó el lunes su aviso de ‌viaje para Cuba ​al ‌nivel 3, ⁠instando a los estadounidenses a reconsiderar sus planes ⁠de visitar el país",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3385bbbd640.r_d.3697-2490-0.jpeg"
    },
    {
     "t": "Miami exige un cambio de régimen pero Washington no sabe cómo hacerlo",
@@ -368,10 +381,10 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "La UE evita condenar el ataque a Cuba en un comunicado sin la firma de Eslovaquia",
-    "u": "https://www.lavanguardia.com/internacional/20261229/11718613/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.html",
-    "x": "El Departamento ‌de Estado de ‌EE.UU. elevó el lunes su aviso de ‌viaje para Cuba ​al ‌nivel 3, ⁠instando a los estadounidenses a reconsiderar sus planes ⁠de visitar el país",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b325e26036f2.jpeg"
+    "t": "Guevara en Madrid",
+    "u": "https://www.lavanguardia.com/internacional/20261229/11718607/guevara-madrid-cuba.html",
+    "x": "Cauta reacción de la derecha española al ataque de Estados Unidos a la depauperada Cuba",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b32f16467499.r_d.2657-1800-1204.jpeg"
    },
    {
     "t": "Un cubano no ha votado jamás",
@@ -386,36 +399,42 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32539b38e9e.jpeg"
    },
    {
-    "t": "El precedente venezolano: ¿uno de los mayores éxitos internacionales de Trump?",
-    "u": "https://www.lavanguardia.com/internacional/20261229/11718147/venezuela-cuba-ee-uu-trump-maduro-delcy-rodriguez.html",
-    "x": "Bajo la tutela de EE.UU., Caracas ha puesto en marcha reformas clave que podrían hacer posible la celebración de elecciones en 2027",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b303f8416c99.r_d.1441-664-2379.jpeg"
+    "t": "Feijóo ante el ataque a Cuba",
+    "u": "https://www.lavanguardia.com/opinion/20261229/11718443/feijoo-ataque-cuba.html",
+    "x": "El PP entre la retórica de la defensa del derecho internacional y recomponer vínculos con la Casa Blanca",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32d4ff257ed.jpeg"
    },
    {
-    "t": "Guevara en Madrid",
-    "u": "https://www.lavanguardia.com/internacional/20261229/11718607/guevara-madrid-cuba.html",
-    "x": "Cauta reacción de la derecha española al ataque de Estados Unidos a la depauperada Cuba",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b32f16467499.r_d.2657-1800-1204.jpeg"
+    "t": "Abascal traslada al Rey su apoyo a Feijóo y deja en el aire la posibilidad de entrar en el gobierno",
+    "u": "https://www.lavanguardia.com/politica/20261229/11718713/abascal-traslada-rey-apoyo-feijoo-reticencia-dilacion.html",
+    "x": "El líder de Vox explica que las negociaciones avanzan y condiciona un ejecutivo de coalición al “alcance” del acuerdo",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33893b4482b.jpeg"
    },
    {
-    "t": "El PP se alinea con sus socios europeos en la crisis cubana y Vox aplaude a Trump",
-    "u": "https://www.lavanguardia.com/politica/20261229/11718402/pp-alinea-socios-europeos-crisis-cubana-vox-aplaude-trump.html",
-    "x": "Feijóo pide el respeto al derecho internacional que apoya la mayoría de la UE",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+    "t": "El Cercle d'Economia avisa al nuevo Gobierno que sería “inaceptable” una recentralización",
+    "u": "https://www.lavanguardia.com/economia/20261229/11718635/cercle-d-economia-avisa-nuevo-gobierno-seria-inaceptable-recentralizacion.html",
+    "x": "La entidad carga contra Vox y reclama no alterar unilateralmente los consensos de la España democrática: el compromiso europeo, el modelo territorial y el estado del bienestar",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/06/04/6a20a48b06053.r_d.1863-1198-0.jpeg"
    },
    {
-    "t": "El Rey escucha hoy a PP, PSOE y Vox para encargar que se forme gobierno",
-    "u": "https://www.lavanguardia.com/politica/20261229/11718405/rey-escucha-hoy-pp-psoe-vox-encargar-forme-gobierno.html",
-    "x": "La mayoría de partidos minoritarios trasladan al Rey su oposición a Feijóo: Frente Amplio, PNV y Compromís rechazan al líder del PP y Coalición Canaria espera a ver su política migratoria",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b32aeffa0939.jpeg"
+    "t": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
+    "u": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html",
+    "x": "El alto tribunal desestima el recurso interpuesto por Vox con el que la extrema derecha pedía repetir los comicios en la ciudad autónoma que terminaron con tres décadas de hegemonía del Partido Popula",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12d5c4d7efa.r_d.2959-1973-0.jpeg"
    }
   ],
   "El Español": [
    {
-    "t": "Última hora política, en directo | Abascal comunica al Rey que los 52 diputados de Vox apoyarán la investidura de Feijóo",
+    "t": "Abascal apoyará la investidura de Feijóo, admite \"posiciones distantes\" con el PP y no aclara si Vox entrará en el Gobierno",
+    "u": "https://www.elespanol.com/espana/politica/20261229/abascal-comunica-rey-ronda-consultas-diputados-vox-apoyaran-investidura-feijoo/1003744509818_0.html",
+    "x": "El líder de Vox garantiza la investidura \"aunque Feijóo me lance ese día adoquines a la cabeza\" y avisa de que no entrará \"a cambio de sillones\". Más información: \"No sin mi pinganillo\", Compromís se ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433850.jpg?p=w:150/h:110&h=mE7532U6"
+   },
+   {
+    "t": "Última hora política, en directo | Armengol transmite al Rey la \"gran preocupación del PSOE\" por la formación de un Gobierno \"retrógrado\"",
     "u": "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html",
     "x": "Siga la actualidad política en España y las últimas noticias sobre la formación de gobierno. Más información: \"No sin mi pinganillo\", Compromís se dirige al Rey en valenciano para defender que haya tr",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433850.jpg?p=w:150/h:110&h=mE7532U6"
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434067.jpg?p=w:150/h:110&h=dnzBXCL0"
    },
    {
     "t": "Trump escenifica un ataque sin víctimas para amedrentar al castrismo mientras Rubio negocia su caída incruenta",
@@ -448,28 +467,22 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433678.jpg?p=w:150/h:110&h=6cTG0jMf"
    },
    {
-    "t": "El ‘idilio’ de Sánchez con Cuba: un viaje histórico sin ver a los opositores, 57,5 M en ayudas y su negativa a llamarlo dictadura",
-    "u": "https://www.elespanol.com/reportajes/20261229/idilio-sanchez-cuba-viaje-historico-sin-ver-opositores-ayudas-negativa-llamarlo-dictadura/1003744507411_0.html",
-    "x": "El Gobierno mantuvo abiertos los canales de diálogo y cooperación con La Habana mientras aumentaban la deuda cubana y la retirada de empresas españolas de la isla. Más información: Exiliados cubanos e",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433721.jpg?p=w:150/h:110&h=YV-i63iY"
-   },
-   {
     "t": "¿Y después del castrismo qué? La 'cubastroika' de Raulito y otras cuatro posibles salidas para el régimen cubano",
     "u": "https://www.elespanol.com/mundo/america/20261229/despues-castrismo-cubastroika-raulito-posibles-salidas-regimen-cubano/1003744508987_0.html",
     "x": "De la 'vía venezolana' de El Cangrejo al choque total con EEUU, el Gobierno cubano baraja sus opciones para resistir ante la presión de Trump. Más información: Trump advierte a Cuba de que dialogará p",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433725.jpg?p=w:150/h:110&h=xp9WfBzB"
    },
    {
-    "t": "Cuba, sin armamento del siglo XXI: el régimen no tiene respuesta militar pero puede volver a echarse al monte",
-    "u": "https://www.elespanol.com/observatorio-defensa/20261229/cuba-sin-armamento-siglo-xxi-regimen-no-respuesta-militar-puede-volver-echarse-monte/1003744509386_0.html",
-    "x": "La superioridad militar de EEUU deja a las Fuerzas Armadas cubanas sin margen de respuesta. Una campaña aérea difícilmente provocará por sí sola la caída del régimen. Más información: Así es la capaci",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433690.jpg?p=w:150/h:110&h=OAkV824f"
-   },
-   {
     "t": "Lo que todos olvidan de Cuba está bajo tierra",
     "u": "https://www.elespanol.com/opinion/tribunas/20261229/olvidan-cuba-tierra/1003744509561_12.html",
     "x": "Las Fuerzas Armadas cubanas son un desastre, pero un desastre organizado, enterrado y bien engrasado.",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11433704.jpg?p=w:150/h:110&h=tAvfgb9d"
+   },
+   {
+    "t": "El Tribunal Supremo rechaza el recurso de Vox por el resultado del 29-N en Melilla y no habrá repetición de las elecciones",
+    "u": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html",
+    "x": "Considera que las irregularidades denunciadas no están avaladas por \"indicios objetivos suficientes\" y declara válida la proclamación de parlamentarios. Más información: Marruecos facilitó el cruce de",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414648.jpg?p=w:150/h:110&h=BdZ8mxSS"
    },
    {
     "t": "La Justicia considera el 'lobby' de Zarrías como una terminal de la 'cloaca de Ferraz' para camuflar los pagos a Leire Díez",
@@ -486,63 +499,63 @@
   ],
   "elEconomista.es": [
    {
-    "t": "Una mujer desempleada acaba en la ruina por la acumulación de créditos: \"Perdió su casa y aun así seguía debiendo 180.000 euros de una hipoteca que ya no tenía\"",
-    "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNS1JNUURnN0hoa1ROdkREZmpGZkNwOG9laEhsaG9fNmdSeTRQeldEeF9QQW9aYmZFU3NnekxwM3BsTUZhT0J0OVN5aF81cG50bXpNM1BXV25xUXQ2NGxCcmtYeWozSk5iRHU0Uks0eWI1YUlQbHBTenFvRldSdGtoeF9JZVMzNTJuX05iRXRLOEJyOGVRRUYxZkp2ZjRiNnpBUi1TOURnUzlJT1J4NDBOUGJkYnhzWVZxaGt5dU1tWVJ4eGw3cWppR1d1UFcya0gxSzdOSG5rSGdIRkpDQnd1ejlMd0ZGU1NkNXBvT0J2Z2pIR1dWcDhHZW04aWtTS3l6eXUxSGttM1F5YkNSVkhmQnZ6aWZ2Q1o3Q3l0anNxYURIOGVPRjZ4Q1NDamNoSEdfa2NrVnNZOV9OdVlsbzM2cTNLTVU?oc=5",
+    "t": "Se graduó sin abrir un libro: aprobó 22 exámenes orales y escritos en una universidad usando la IA",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcXhweGRjTFd4RlJXWmk1c2cxUHlibHE3QlpGNVNyYkdmazdLd2t2eGJkNHlpUE9ySHcxcktQalBjcFpkRE5Qel83VUx5WFNEM2l2RTNRTFAwVjZYVVFpd180d0NLd0c3cXBud2ZCRnN1bjl3aDg0SVlUdk45SmhWT0ZYWElWZERwMHdVdjRtT3Z5R0V2U2N2c0FlUE02VC13VXEyRmdPOVl0Q29GMmtRek9yRnd2QjRqZ0ljM1drUlZrSUViUTFnbWNwcXlaQVh2dnNhLUszcHFrVC11RE43SzdCZjBRSlJFSzdTcmpUdjJnUmJ6Q1pSSg?oc=5",
     "x": ""
    },
    {
-    "t": "Cocineros coinciden: \"El caldo casero resulta más nutritivo y mejora en sabor si añades las verduras lo más picadas posible\"",
-    "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTdmcmtRQWhHZUJ1QTVWck15VDVxVHU3dG5aX0Y5aVZndjM1UlBXMDFHMTZ2b2UwVEFLcm5Zb2Y1LU9XUWFKdEJfVjJZa1BtZU5RN21wRXhlcldDbDNfZllwbC05ZlhtUlMxcURKX00xWjFOX0NIUEo3a0ptTmgyaEFtUmtyX2NWTWtYdElWLTc5bUNiZW9oUzRkV1hQdHJGMlBRMTh0MEtnUU9ObTVtU2FjRVhVQ1NQNW00VXY1N0NHNE1saGlfeTJtWDF2eldtR0lLRXBGY082OTZLRlFXRzhqUWVfWWlyRExhY1JPS19PTnZicDJhM0hjQW0zN3F6ekpGRUF4OWFUTUZBcWx6SU1HUGZQdTBQ0gGDAkFVX3lxTFB6ZWdhU3podDlWYkdBNGV4VHdFNVdHZjFFVGNwaVNHQ1JFN2txbFRBNzE2cTU4QUhpWjBacXZEMlBpRDl4aDBTUVFuYjdQZUd5NWx4aDRRMFczT1lrQ1hqckdpeEI2ekdoaDFJdWhkX3B0U01xZkt3Q0s2Z1dHTnlKYzRJeTA1NWIwc0ozU2xDVXlSdzFzaldyZGJiVU9qbHNQYWdhSllOSVVvY3J1MGZBOXBDdlJRc1ZaUF85UEJ2NkIwU25GYU1adXg2VFJBM0daUmZwVGxrVGphM290R0hQNU1aUXhXVWkzOEZHdnlDUDJQVlB3X0lhS2JULVVKVFdQQnc?oc=5",
+    "t": "Ni salir a caminar ni bicicleta estática: el ejercicio para mejorar la circulación y mantener la salud del corazón",
+    "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOYklSbXlSLWxDTlpZOXU4by1WTU8teURCRWItbUFleElmYjZ4X0Z3LXNPSWNmaW9MMEJTYzVETklWSnBsYW5JWlh3MGk0UDlsNWNtdS1KSUdHNU9FNzZ5RjlWUkZaNVdKZ0I2X2VxR2pER25pdUFWRUl2VGh5TjJlcS1ySlloOFlfYVV2REc5SFZ4U3dCZjJZYkFBZ1VTaHB6VmJyZE84VVlJMzdhSTUyZ3RmeWwzYVNsa18wV1NXUjc0a1ZocElxWFlESTR4bDNUa0QzamNRR001VlNPSVlwUGRlekhuQXNzVWUzSXFzNUgtVFpYTi1KejhjVENSN1I3WXlqM1RIeTRtejIzTUNfOU5ETmZLRDB5YjlWQ1IwSTlZNWPSAY4CQVVfeXFMTTRSM2FQcVpRQVNzTU1EamJ5UWRRTTdYekF4UTBqRExPYm44eG13VWY5VjRuNGFDT2lTQjBZajBtQkdMV3ktSVVjanJESGdpQTBEaGVjWjUycEpLRXFwVnp3Q0dqWVZuWThlbEZhZEJvaXZPSS1ZcmM2bUgxUEpiQjgyMnIyaUVWb0VtcndFcDF2dmRDODY3V0owakhYZjZLSm1QV1RBTlFfWjVYT2hMWEZfRVhvZnhpQW9fdC1ZcXJxcjFpRGN3T3Z6ZkdxNW9HZEVoX3ZzUjJiZERaSFVXMVBVWGVPMzVfYV83Z05tRjJMTUZWb1dMYmdWeEZ1YnU3ckxmcmJOM2xyaFRRVU5R?oc=5",
     "x": ""
    },
    {
-    "t": "Expertos en nutrición confirman: la idea de que tomar la fruta antes de las comidas ayuda a adelgazar es falsa, pero hacerlo entre horas permite una mayor sensación de saciedad dur",
-    "u": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQclhEaXNFUWtZQUh3ZGJ5SUc3NFRGbkxNdVVNQ2x2S2tmUU9PeURDc1NZSWpXYjBFdmdmeEVrTkc3VHp4NFBfTlhmaXpILUpnQ2tVZ1haZzg3QXk0OHE3cWw2aENWLXZ0eWJNRVZqZGxiUm9jUTZtVGM5TlpIaVhxRVFlTDlaUk95Y2IwLWF4dHVIbm1LZVlrN0I3bEZuSGxCZEh1OWpmOXByNXVLYXo2Q2pKS2JnVGdNcVlzYXhtMEt0RHZndm9fU2RoM21HVG1vQVFrTFdDZU9pdTFlS3NGMkQxZ3dZN0pTbHdOMWhGSDRBb1JqWGF4ZFNHazVzX2s1ek5xNDdUNGhMZFdFaGwwQVVVblc4UzkxTmIzQ2dHeXZmRGNZRTNoSHo1X0ItR0RILXgxRm5ieUxVcUFHb3VnbHFkRnpyV2xYd2R6bnNHX2FDZjVMTmlKYlRrNVczb1Z3S3NUUTAxY2UyR3huVkp1QklzQ1pJU2gtbjRIN0JSVktHZWsydzF30gHyAkFVX3lxTE1jaHpxRTBaUWJHbW5PcUVZRTlrN1ZINk8yRDJjQkNjMHZCMmx0YmZQaUJsVTByekJGVDdQUGJmWVBrZFVZV2VNYlc2WnpJd09FZlUwSTBjWVBuU1BIYU1pdThYbGhKVjFQZVNhR1B1eFViYkdDeENtcXNUY1FpdW1LenU3UU1hSWViNlVsV05pb1BDdkpudjkyRmJDSTlYQVh6NFhUV1A1bkRha1NLMHFrYnN1Si1QSTNVblFfUXNHWHMybk1xVHVjbEtSV0d4ZXZDUFpycXhSNENkSWRoVE1HUFU4MDRFeGplRk5RYlBOQ3cwWHdubUZMU1NCQ3VidDNsb3RnYmlReUxHWlAzQ2xfU0JSdi1hdlYzREt3VnE3S2VXeXViRHloTFlwU3oydmFWYlk4aW5KTTZaOVB1M3FESlJjSl9Xa2hqR3k4UEZ2VFRxcnMxS2JXNzZQQUF0cUptWGxkejhjT3JPbm9oYjFkdUE?oc=5",
+    "t": "El aviso de los pediatras para Nochevieja: cómo preparar las uvas para evitar que los niños se atraganten",
+    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNk4ySFFhU29JVkdKX2hDT1otT0pRNnA2R3BOTVVwczMxekNaU3ViSVlaMWFzV0RETHFOWktwdGlVOEEwTEd6RVJTMlhCeG1fYkpjX1FJdWx5M0JUQ0hnRF8wQXJXWkI3dGc5dHhiX2pKeWRvWHBxTHJmRjhxZ2JhRjZ5bUFiYUVwZWZsR2VsaHZ3aGNuaW4yLWR3U3V6YjJucks4SHdQeEpRRE52eGU3WWhHNjJRLWQ0bW0yM0NwcGJSdDJqRy1OZGZWNURJd3lxcTh4b283WWFldmEtYkFtcUJWZmdYcTBFbVhhTm5kNlVnakNiYV9qQjVMOU5kSl9ucVRwVUl4QjTSAfMBQVVfeXFMUDRnY1pmSVhBalM5Wm5VNzIyaDM5MER6c0FXcC05ek95MDhtMkFVay11TzFsbmE5bVF1ZFZVN21zOXNwUmp1cEtlQVRScnJ5bUo2UV9wVXRRMEpZc2czWnc4N1RDTUQwUzRwbU9XemRvZXlaQWRvMWVZLThKLXNlVlp0YjZ6U2JCUEpHME95aGp5Nk5FNnl4dk41X0VVVDU4RE1rWkYwU0ljYlJfdlZ3TUJfN1hKQkZpS3pnc3hsYWJOTFBodWhDTXQweUtYckVqWTJjM3NZYTJlWWFJYVlDSHMwY0RfVTRPNmR2US1tNnVUQjdN?oc=5",
     "x": ""
    },
    {
-    "t": "Un policía fuera de servicio detiene al autor de un robo y recupera los 3.000 euros del hombre de 88 años que salía de un banco en Cartagena",
-    "u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxONzRtTFpLbV83VVYxTnhHeGdOaVdOVVIyc2JxVkpNaVZjb0g0NXl6emg0UmNvU1kySzd3ZmdIelBXbVNOdkl5T2lob1poX3h1OWxGRWd2bDBDQTVBQ1JDOHFMQi1kWHUyQnRfMXZxeV9wVTVJTmZ6MEU2cC1YaWFjc3hHM25SdVZGeGRuNTlwaTVJc2wxWmhtNjFTaXJCdmZfMWdVTUpKdTVzeERFMmdmRDRWUFVhb2ZRdUhGUFJhTG1Ta3JvZjFZTllYM2gxdkI3VmZLbWVjMk1FUGE2ejctcFItd3g1N3I5ZjVfaWhzZHRjcDNJT0hxY2thbmRvbXcyb3M2NXhYeEp3c1plZlZKbjltZmNZS3VKSm40aUJkRUdiTlgxazdBYUwyTjgtQXFP0gGbAkFVX3lxTE8wbHowTFNyYWZ3bnpNUEVob2tTTHpRYTAyUnNfcXdHSWhTQ2xjalNESlVveXFMajNYQ0k0d3dKbWJUMW5XWnB3ME9TV2FNM3pOOG53RS1zOUJkYkVSR21iZWlzOS1wV2tqdTNyZGNLSFh6TkFRRDZIeURyMjBGWlVxVXJVSWs5RVc1VUh0UkhWbkpxRWJsby1kd0FxTWhyaTMyNzR3eFpJN01wYzE5MVVvMEVwdjg5LXJkRW9VUEZnLWx3bDJINzNWc3pDR0Vwc1o2YnNjWng4SVJ1SjJ0Q3J6cFJGb0hLRE9mWjZwTmstVnhGZUgxektzZFV4cXlOLUdmT01vTnNfN2JYVjhwTHFzaTV4VWNTbkxFTzA?oc=5",
+    "t": "Dabiz Muñoz se pone un año más el vestido de Cristina Pedroche de las Campanadas y Marcos Llorente alucina con la foto: \"Si nos cocinas así hoy, me da algo\"",
+    "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPaEh4NmNRb2c0aWxQQm9mVDNwOTI2ZG5FTnlteDlqOUVtMmg3bVdtTmVuaXc0ZmM4ZnNld0VoYUIyRlVQOTZaR1ZzdTkzZGM4MnV0VmtSc2RYNmdwS2kwT2VjbzhBSnBlSGdrYUpQSTA0Ykt1X3YwbV8xSTBHUTJlWlE2TDNpbC1sUUEwaTZGQ0gwYTdhTzFLeDYtOVFYdkFaSkViQ1ZLNE5aVGVESmJCVDhrRjZRVzdSWldtOWdERmVxRU5ZaWo4Ty1aTFhJXzI5OXpMU1VNcHZEQW85OGl4c2VfZ3VnZnpIRzNIQnk1NWRuZ05lNWNBdHNQLXJ0R0dhdEFyTEFITmR2TDBYNndJX1czNUphdy1DaUNsaXQ2SVFmckNMbXB3X1lsRi1HWTFpZzBRR3F2LW4xSzNJN2fSAagCQVVfeXFMTVh6Zk8xOUFrdkQ4dzY0VWhxTTF5Y0NVampobHE0VVRTVWhLUmRNYkxZaHUwSVFMdzVnLUlLWjJnTUtUVWNRZ0VhdjZacW5ub2ZzeUt6ZnNyLVA2RHg2b1BUYVJaTm5xUXpqbjg0YjFZZHBRU3VPQ2hvVl9Xd1Z0R2pwSWZlb2RKZTJvbmZvRFNZbFpQZ1lXRlFwRXVoUWhjN1hVR1dYODFFRjFZNlBaWDJiaS1YMzVoNmVZM2ZDSDR6LUR4cXduT2o4eGZCSV9tWG5TekZTMFVFdU83akRZSXJrMHNYZkxKU1BFUHhNc0JWamRYdEtObEg0d051RkJselIwVnBRNHVHZkdCcDIwel9QY19NbzhoVzA4MnhfRk0yYmEzSWRNQWc?oc=5",
     "x": ""
    },
    {
-    "t": "Ni pechuga ni contramuslo. Expertos en nutrición coinciden: \"La parte más saludable del pollo solo aporta 110 calorías, 25 gramos de proteína y un gramo de grasa por cada 100 gramo",
-    "u": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQRzlLY0QxN3lmcUJyTnlaVzJTVTM3enN0dmxRemNLMlRYYVE3Q201R1drNTlzMTMzSmU4c0taNkc5aVpxZHNERERLRHc1clVzcEE4X0lSWmtkWG13MENXSjgyTURVSjAtdExoUWlwdHQ1WFIwWVBMZVcwYWh4X2N5dmg5RHl5OXUwQWt6bml6Q1VXZ3NyblB3bkVBZTVUZGdiNVlOek92NDdJdnJFWTBZMDEzM2w1dnlEdTdoR1JTSHBRcVY4WWNNaFd1T0p1MDhNeVR1UmFwWkVKcXRHWDhNNXlnOE9mTGE3MHNlOFpDYUxsVUE4VFFxQU4xYi1HRHZNY2wwamstaGtJZmpCS0VGMklmZkZrU0F2NnlTRGZLa20wSXppdTdxdnBtXy1HYkpmd1R1cXF3cXRkRDBvYnIxVDRiczhwNHdnZVB1NDAzSWdQYUg1N2FXczJVLU1Lb0FieWQ4OGdGcGpUVDNRSHBCMUxFQ3oxQlRuR3fSAeQCQVVfeXFMTWlRV25DcVdUNTduMUV1TWJ6RjlKTUVGTzF0MmJDTEtkaTYwN0FueXhBN3NuOGlrNGszdnEtblYxOEE0aXhvVUhMQ2xGdUx6ZWgwSEJRVzNpWEd6U3htYVRBT1VvZkZtVUVkOW1pc2Vrc0hmNFNscmdLSlB3eVN1RkFDLW1EY0JFUEowbkNsdHJKc1VSWFJ6d2NYVFBLaVpRc244cFRaaUJKZ08yWFBaYXFHcURnM3JXUmYwODRBdTRTbm1OZl9PZXVZWWUyYnpiS0gyaXpSWFNBOWpyWEotajhCdkp2Zzk2NkYwN25XLUctNGkxYktGY3dsTzBGOTFLSWV5MmdZOUJWSk9UeDlmSEMwSFZNZ24wdmQwekdUR2V4TmJJUWg2ckZkbXpqVlFvVEhIQVVCMEFHaENiaklKZjkzVDFnVk1rZHdKNGN6WWR2aEdFMEpEajJlTk1qcWtUZ3MzRjA?oc=5",
+    "t": "Eva González y Roberto Leal, los otros protagonistas de la Nochevieja de Antena 3 antes de que Pedroche y Chicote se asomen a la Puerta del Sol",
+    "u": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNV1VyZjgzSkVSU0xHd003LXdkeFlnU3hqeDdNeUFQUS1FbWxNLUZoWXdjOXNKWGh1T2ZKQ2kxRy1oZVZ6OXhwSVRZMDl5aG5sTlU0Sk0tMmZORzlxX0dJOFFzelQwSG9BNEx4SXFndVRoeHVESmpYRUV6QjNjWmtqY0xxU2NUMXRTWG9XdGJvVWxNR3JiRFp5LVc4MkxfWHo1TGtWZUdMdmlSejhRbTZJUDhhUlRlWFVENlEyTnd1em1RUW52QmJWclpmTXRWS0Y3UWtvenJBQzVFU3ZaMFhuVXhFLWw4QmhpQmg1SGNnaUt3Q3JPd1hIendfSWFlUnZIYUFyVmt0NlJDa1FSR0RJdnZBdS1abHRrZ2FNYjFTMllzUWo0WUF1RUVRSnBTUlZlTGNLanVYMGppQzFhX1BmTHNvc9IBrgJBVV95cUxOU2RmSW93dU9VUlNhWkRDMlpRZEx6a05mVHM4XzBocTR3S194WUVDbkxPcXNpX3B2d3FBcFJNaGg2RUktSEdRQTNzM2tGUG1XX2hDS2g0RU5VcF9jZVJFS0M1SWd1SHI2RzROX0lYdkcySXpvUFc0YTYyZDhDelpwdV9lT0FtTzZBaHg4WWJPQWhCM2tJZUVBelhOUlI1RG9rNmNXVEJYSkRsYlpFeDdPYzNaOUpGU2J6bi0yUVdRNEFoekJISi1FdFV6c3ozVXR1cVVKNUcwWjBfTEdnWE9WYkNTLUJPRWpWTHltRTZWOFA1UWUteklnTFNGT1FZOVlidW5lMHNaVXkzS0NQSGlYdTJUX3pSd1RBRFF1UEdqX3pRLU9hWnFpeGtqM0Qydw?oc=5",
     "x": ""
    },
    {
-    "t": "Precio del oro hoy en euros: datos de cotización en tiempo real por gramos en España",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYkRTaGdmWF9pT1hSZjcxZTBpdWxQNlBrM0dnaXZhLVpwMUYyYTlwa1E5UnV3SEZWMlQ3b1ZxTWdPbWtDb0NyNlFBV1djWUFtUEN2SWctSmQ2ZXgxUG55WnJZS0gwbjhyY3NGQVFpT2djYUJhcm9wX3JsZWlnOUVBTnBHeUR2SFk3bGRTVXVjYkJldkhhTXJCN1E3SC05MjRtTEdGUktHOTNWUFRqUnQyVE9nNVNjWUsyaFBIbkxoUGMteFdIWmJQZzA4b0k2QnlGelNNa0Uxb3lPeGthQmhaT3k5ZTg4RVpLTVZPZnBDbTU1MHkz0gHfAUFVX3lxTE8wTWxLSlBnTm1qdlZ3QW9XY19hS3FPWEF5czNGbThVa0o1eXNFTkhJTmYzd3BJRXYyeUVXRnFvTGhsekRDSmZUd19uTGhwN1VNWHhjUjFZZVo1Tzk3RjR0RXFZOW0xWi11c2RSOUhUaXBJN29PbkFKZlBmSHUxSFN2MmxtaFF5NlRLMHgxS1NxcjFTNlg0VlpPajU1cXUtMVBoMzlVeUhlVkt2dXN6ZHhCaGJYdUN2bGxoeGozcmh5Y050S2d6SXYtSXlEeUFRTzV5R2piLUZMLXZaa1BXMWs?oc=5",
+    "t": "Álvaro Pascual-Leone, catedrático de neurología: \"Olvidar el nombre de alguien es consecuencia del cambio del cerebro cuando envejecemos y no es preocupante. No recordar con quién ",
+    "u": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSVlPNHdGMWliQVdUWnhFZEVLYXhHZ3N3dmJoOFhHdnJNa2hkZ3c0a2JGaGxCM3JGUE5oYjdGcFFVNk5XYWFDLUFmdHNLQ0xPTVlONjNiZDdXSEhfQWljVnJBbGt4NjRqNG5MZW00aUtsSnBLMnBHVERRWkRmem9GWEZSRGxOc3kwSGx2SlEya2kyUHhCWXZUNDdHcFpBcm5JbElsRnRpRFFnaC1aTWs1Qnd0RlM4QmlySWFYSGhHTkFjRmtVWUJZWlJESTM0MWF5SGlBN2FiR2lsaXlCWXRKZmJEYTU2dzR4X0k3Qi1wcVBHd2dIakRScGwzYXJ6OHFWZU5VN2lQUUwwbTM5TVZoYjRnbnc0RVRWMW1XblhZb2xxVVlHdGh5YXc5WHJJQU8ybDFJbzNRTzZZbDNsTWdLcXp2MmZTOXhSaUlQcGJZMmw0ZURDeW0wa1dyNWhmSEtFa1NMRjBmeUI2ekFPMlpoR2FEQ3N0dmdmZFI1ZkRrY0hfd1pHV09jdXRCQ3JhMXVYZGZUeFNvWTZYcm00UW1HeVFhT1ZDWmJBN3V1NzVYYmZmUdIBnANBVV95cUxNRjF0NkFyZUNzWkxMMG5rMWIyTFhLR2I1MEZ6X3ptY3Vpd2tuaFE5TERMVVgtd1l6N1l2bExYLWFmdl85OVdlT013aEx5VXIyMHpIOVhrUEZYUHljbEotRkxqeC1LcmF3ZGd2d01jWldYanI4ZUZwY3hVNDhzT013QURJaXJIVmxvaWpOSkl5ZWM2OGtjSmJuMF9iZkFTbFU1T25rR3JsNUxJZVJDMTNjem01MTBNNjB4SklPWDdJcUtjNHl3U1pPczc4TTd1Wl9nVTlKTTJWQkdQcXFUaEVRbTFPc3BGZE95d1ZEUEN6ZDRQMHRFY2dlTUtObFNLbzM5Y0hmN0F6QTlPYmJkdUc3NVZjM2FuOEFHM3hYb0hxdmt5TXJQWkRBWkNQTkgybTVOSHZqeFplMDN3NXBRMTdPSzdjcGl4bVhZT3R2MEtTdmtWRWFKRFM1TWdfb2NhYkE5aG9VZTQ3cE5TeDBhajNtcS1PZUd1MU51Nm9jZjZScTFaZ0JZUVdLS3luQ09xdG5fam1oQmI3U3EwMEo4?oc=5",
     "x": ""
    },
    {
-    "t": "La Gala Inocente pierde tirón en TVE: baja cuatro puntos y es la menos vista de toda la historia",
-    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdzVVQ3AyYWVlMUk3a3k0eUNtR2wxMk5oVGxtWm1xUW55TGVzMWphUWRFYnh5aGkxTGVwQmt1Q3duWEpmcjlHQ3B4OGNKSFlmNlp3Y3JvVkJfUGRvOTcwVEIxQkxFTU9zTUJHZFZaSDcwOWdBY0R3S05oalFMTmhaNm5vY21WMjBQUVhtZEowUG9GR2lJNGd6TllCUmlKNDhhQ3p4eFBwcG0zanhKLVpnbzB5MFd2d1hyUDlCNGNKQ3lRQV9hVlNVZm5CaVNKaElmR3dxOS15M0JmNmRnOXZyV2pXaXMxTkgzZ08xckx4U3ZfdVJaZ0h2bG5rMVpnT2ZjMFV5SdIB7wFBVV95cUxNQnZVNUt3U3lGVVBMOUhNbWFwbWNNY3VuUk5BekdSNkNIaGxMMTRCd2dLRzBVQjBsRkc0c3BUM1FVa21mWUczYUVjTUxsNlg0VzRRdGxYNzRhbTVQY2M4T0x3UGRzRmNwSHdZUERvN1BqZ21qLUVUZlBHRmZwd3o1T1hLZTFiRFE1UFN6XzVFaThsbm81bmxXMWpGRkdqbDNmZGpNeXdhVGc1QUU4c1J4QUdMS0I5cU1kdGhyMk4yWllUcHk0NVY1N0NMdF9BLWI5dE9aX3dtZ2liVzQ2M1YxYW4xOC1Fcjc0TTJ1YXUyMA?oc=5",
+    "t": "Científicos alertan de que el agujero de la capa de ozono es de los más grandes registrados en los últimos 48 años",
+    "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYThsbjU3cWpyQjhTakFpNFR4ZlFXcFlpSzI5UWMxWmJXN2dNMGp4Z0hVeGp5Z0ROU3JDU2dJVUVSQW9jcjdUU0FOTzNkMU9tdjNJb3FaRGpHQS1QZUhQVnVCSnJUZmV2bUgwU2lMbTFNRkZVZkpEVDN1bmhnOXJYOENjUUxicjVTRWtwQmhmVmduRUhNV25GVlNiWjlqVkJtNWxHTHZVMnBHNmozeFdzWHFnX19BMFgzRzRvTlN2MjB2SWFDQlNLS1UwVE9Ga1QzTGE2Q2ZRV0t6RFN1T2FkeUk5ZVJHYnpkUDc3ZjRMaExDT2t3cXNzc2F5Uk5iT2o3bC1kSzlzT050cTRXR2tR?oc=5",
     "x": ""
    },
    {
-    "t": "Calendario de dividendos 2026: próximos pagos e importes",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTBfRmV3cmo3OGhKdzltMmg4azdfUjNrM2RmSlJEVHV4TXBnYjZGUWtBWHZXLXJZRGNDdV9saW00SkxwUzNkbFNkcW8xYWdJSVhtYWo5YkJSQTNRZFBzOVhUejMxakh2a1cta3BnM0FBUFNPMHVYNUpvVVVMT3Q4TUFNSlZoNDZ3VEF3RXR5MnBVTWpCMG5QZmpwazhZellWNHN0anBOX01QUnJ6QUU1eTBwSEtXelJCS3BpTS15bVdwZmRNaHNIUUhnOEQ2dTDSAboBQVVfeXFMTms0SWpfOGI3dlNhcW00RThBM3RWYS1VTDNlc1pjYTl3NThCTkh1VU1GYmo2TTRKa21CYWhDWjRjbXpkdzA2WUZYdXdjNjhtWVVWaWkyeWNWYlFJSnpNRV9UR2pGUkEyV2RBdENJbzR5ekdsdDBHaGpuVnRTNS1RRHllYUFFVVp0MFhmblJuVWhHaGRMSnc0NzZSaE1VWDlTa1lLUGU5cm1WcGVQR2prWmwwNXZRd3VzT2h3?oc=5",
+    "t": "Georgina Rodríguez presume de posado galáctico con Cristiano Ronaldo, Kylian Mbappé y Ester Expósito en Dubái",
+    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZEhxb21mY2V2am5VbE1tLTVZM3VhM2tzVldiWTBFOWQ3VV9vNlRGaVpxb3htWWhHZ1JyWWZ6TjctRDU2bklkM3BYOFh0ZTdaQUdBVW9oT0RhNzhmSjI1a0ExOHJjNEJKOC12VlNYdWktT2hPNUVrRVFyTmdSY3FtQlYyb2NmNEtQeHdTQzQ0NmFPMEdTRDU5eE9oZVRPc2lPWVE5SnctdEdYVkRqS3ppcGVvVEI5X2xaRTB2V3pwS3VYZnNNMlh2N0Iwd0VCbXg4VEVWeDRZQjNIM1JNUUkxUi1jWnlWWE1yeTNINzFldkhHaDZTb2tlZ1BfbTd0eUFyQktyUUEteWpydjBpYlpfYmR30gH8AUFVX3lxTFBQZ1JHOHNyNnhpa0hDSGZqekZSLTBHbkhCejRfS1J2dmY4RmV6TzFpbC0zUEI3QWROWmE2WHBFMFlWZVA3X1h1anNPR2kxUWc2ZTZpQi11SFhaSnZtNkpWWGdrY2lZZjF0dXBNV1dteUlIZjZvTVpEUzBqWkFjSkhQeU9IdGZ6UW5Gb0t2UjdJWV9MdmVsNHBKZGRwc3NOU2txd25yeWt1YzQ4aEd1c2E0bkxkdHExOUNvMHhJNE8zTFl1V0ZaR3FzWkphMVhTa0gwNENoZVF6ZWpOallvVUpOblZSQ2dqLVlvU2ZpcjBVcEE5MEFvYXRZalEwaQ?oc=5",
     "x": ""
    },
    {
-    "t": "La psicología sugiere que las personas que siempre interrumpen a los amigos mientras hablan no es por falta de educación, sino porque les cuesta inhibir la respuesta",
-    "u": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNZnRwTWd6QUpCUjRBZ3VwYUQxNnB4VndGemkwMGNVUHVrUlNFVmp4b1UyNzh4X2xfOTYxM0hFc0tkcjFjOWVFdlJzR2U5dHJzMDhlV1NfUnM1bDhzV3M5Rm5RNmtMak5uRURxNXdjNG9wa25CNUwxVW1PeVVRc2tnd2VrSFlZY0YyLTE0dnoxNHBJdnZnMVlUVjVOYjh3RXVxa1FjLU5ReTN3b0NOMEo5U2ZSRUMwNTdvZHdCT1Fick0xQzFnY2tzQjgzT01BSF81eUJkQXdJRkl0ZGFkWWxDdF85RlZ6NUxKa0cyWEJxbmxEQm44OFpWTWpKNS1Pbmxsb3BVcV9LUFlKejRFM21tLTlncW54Vl82QkZWaHJUNV8tV1JUZWhOWjRsVFRueU40RktkUm81aTBOdVRqbmZESUlEZ2lGV2FIdEVmZnJXeEMzUVNfeHM0OUZaQlN6UFlwa2xZcThVMVNVQQ?oc=5",
+    "t": "El ocio nocturno ingresará 219 millones de euros en Nochevieja con la asistencia de más de 6 millones de personas",
+    "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQ25rXzhseWliNW5DQi1EbHNjdW0zNUpiVVZLcW5VUm1VeTl5am1vdzFZYUk4ZDl0MDNUWkhBTFF5QXp4QTJibjdsMjR0YzYxd3NBcWZqaXdQZTNUQ1VLblgzdGVNaG96MkR4UE1HZVducng5SkVNd1VQNzVHVERHU2pOdW4teUExY0IydGlrdFN3MnRTa2d1cmhpVGVPbWdNTGp5MVBSNmVKLXNBR2VpWUpjb0k0dG5WelFyRURpUGZTSjNwT2hTYmpocGdpYjFQeDh1N3JZMmlkTmRkcHFuSnprSDBjV0NMb3ZndjFBaFI4eGdiNF90a05yQTRuTFFMTWo5R3dJNFp0YmZUUEJCR0pBb9IB_gFBVV95cUxOSEh5UEc2SzFKbTdSOWVvZ2NJR2llTEtWaThLSTk4aHZSWVF3MDlXMDRJcVhCQzV1dHJpanZfX05VM2Z4OFpKNFBOOHlDTkpuSXRNdFpVVUVDOC1hUEQ1RG1BNTNVelhMaG9YdmQzTGlyMFVyUDVCZ2ZNWFJObnlXREhUUW9YTFBCQzgzTFlvNWhtd2lmNmRKY1h6SUtHQ0VLaExPTzcydU9rSm8yVlhyUmphSUZBVWd5UngyWkRjNk5mZDYxQi02M3JCbksxZmZpT3VCeVQ4Q29zS1BDT3RhWEFNYWl2dUpHRFVyUlZKYlhVbGNFcV95YTdaZTJfZw?oc=5",
     "x": ""
    },
    {
-    "t": "Los cocineros asturianos coinciden: \"El mejor arroz con leche y más nutritivo se hace con arroz cocido en agua y el azúcar se agrega al final\"",
-    "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaEt1SlhSSDVBSTVhY1RnZ1otQ1IxcTA4RGk5bE9Hcjd3ZDZPSE9FN1U3NVQzTjFlcElYQm82cVBFZ1M4ZDctSW9TMFMwOXJkZ2NLSE1EQXRvbFZXTW9DQWxVTk5wd2FBeHU0RExCeDMwaDhpNFJrd1VBYXI2d1dVOXBFMWI5Mm9UWkdUbjY2bXUtajNUVW1kbWVLemt4Um5PdHFVSHd0Q0Fsby1ZZi1TX2ZwUzhJWVpTT3hiZ3Njcjc5N1hRSmtNT1hBTF9CQzdseDZwbEh2U1RHQWZDbjJTbXhWc0l0ekd0blNuZTlkYll5RWZVdXFDQWU4a0h6T2FydkYtZjh3NkdkVXg5X3FucGpvMzdyRG00QTUtbzZTRlFRNlZXOXZldUt0WDNJdjdzMHNQSGpQT0Q1UlpubzVsU18tamc?oc=5",
+    "t": "Máxima y Guillermo de Holanda buscan mayordomo: puedes ganar más de ocho mil euros al mes y tener 222 empleados a tu cargo",
+    "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWmVIVHg0NmpnaXdYZVhPdGxSQmlCSkRieFJTR0UtVVdad2tPWDg4WjFMc0ktYTBhYkY3Y0tjZ1JJcWp4c0tXZzdQWmY1blV0ZDBaRUVfeU1LV0tMRml1cHBETjY0bVQ3c195Wm03M2tYZUR4TjlDSE13QkF0ZWY3cFk2MHQ4RVdpQUtabDhKOFJsUGY0S0lsNF9VVUI1dDB6cTE1S09GM2NwRVBJNlpXM2xaV2wyWWt1WGtJVF93TUxqUzcyVFRXbk5IX2x0S29qM25yTDZldkNQVVZkSVJEM2tneFZudmxBVHU1NXI2dGVDWnpBcHFnWTJhbTZwUFBoRmJCWHRVcWJlb1JKaVV2Yi15UnBXWVVXZk9iclE5bGc2TDgzOWd5RFFR0gGUAkFVX3lxTFBGcEFlQ1U1SV9DVUtVd195cGRCTk50eUM4Q3FRNHhXdnh1eEtXR3ZoeWZPX0c4N196eWNRTE9KRHdSeXlUa19LaUpGcU1BMW1iQWhKdFlrNWhFVWZtbFBrY1FnWnZGYU5XTzlIaTdja1FROEV3QURJRWNkR2d6OGpjQnNlRWVWcXpmQm5uZFBFckZHLUZEUHVUemgzbmxUSkozcThlUU1pOUhhNlp6VEJqTENjd28yVl80bXhYWGM2aUdBUlhjWlN3Z2RTRWpqelMwbS1IdC0tMG5mX3laVGY4MnJPOHd2bVBYRWxBUGdpSlpHSnVLMS10bGxIbjl4cmRHaXhLRkVHR0J0ck9nVy1SaU50SQ?oc=5",
     "x": ""
    },
    {
-    "t": "Las Navidades más oscuras para José Luis Moreno: del rey de los especiales de Nochevieja a afrontar 56 años de cárcel",
-    "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxON3NoZTNfRVlCejQ5Q3FacW9MMXJKX29GbDdub3lzSGhCWUh3TlBfNVdYM3pCajNSTmc1bXVwVndldDZXLWpDTHl4X0Z5bjh3UjdCSWd3Q0NXc2Y0Q1FPdVp6SWd6QUNhNWFPakc2d3JKX0F5LTFjemNmWWUxZzAzcERxWmhQQno0NERURTFLZXNnSHZLSGpkNjZqRlJPQjRYOVo4YnlpWDB0OFowUUdaNENpQnF5Vlozc0M4YmVYWGRiTGtXaHVmZ1FwNDhwSGxRWG1LRkRlTlAxQzBNVmxuOVVKem55azRpclNPMWFpVVk3NzljNkdsWThJaXRIaUxHOVJkUmphbVFhRWNHUEJhN28tMTJkT1VrejRNbNIBhwJBVV95cUxOS0xqaFVLN0Q5VXVQei1CUV9UUk1DX3lRMi15TEFqaFZob1lMSUpDWHBMUVRCTlQ0ZllDTTVmYnY1eUtpRWxXMjhQeVVKaEl1OC00ZVBHSWQxZzNYZkFnVVdCVDR3cGgyaC0xbmkwLWRncWRJc19fTW9kR0VCeHNaWW9fZmNXcWRhRkhsWmNiZk9MLWdFam5MNDJNSGU2VUNBcUkxSnlPYUVMdVNMWUFxVWhTRUw5MHNxTWNOaV9ENW5PcWZXQk1FZ1JJdWNFZDZNQ0VpdGVVVkRHODVFOW5Kb1BoTGdTWl9YZmhJQUxyWGF6QjVERExRWkhtVXkyUFZITU5WaW9zTQ?oc=5",
+    "t": "La Guardia Civil intercepta a un varón que navegaba con cinco centollas sin licencia en la ría de Pontevedra",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNlNSRk5SSEpjcGs0c2Z6blpaTU0tRHl6TjF4UnJ4dWcxSWVxMUdWNnlEdldYbzVDQVVLcGVzNWI0VEJHd2xDc3RsdVk3YnFYQmNzY0FrcnJ2ZzB2cjZ1QXI0VDBNTWZaeUtHUC1QbmRNdWVueDdUVUFGWFZUZ0tRNjlCaG9IOFRacndJQXpCYi0zVmpWZXh3YW1LTjFpeXJ1MDN4TTRuODNIMmc5aTJPSFFMRVA4UkZUQTc2R3Ata1VJOTlmdkZFYy1xWnZEUjVjWHRFeTRJMjNYNXdFVXU2MEZ0aFdPNExyU3g2SUhzODhfMGtPT1U0WnJmQXVER2FKVkNOUDNNRThIUdIB9AFBVV95cUxNNzhfdlFxVWhCNVZmVFJmRnZpUDQ0UE9tSjZLOExXRW12LVZtcUFMMGRsYWhoRm9NdzRfNVJlTEdUQllpdXh5cFpqS2ZwMjBIX082dzFNY3E4NjdQNXhNMW5tS0dWcFJaanZEeXZCYlJuUjJpcmJ4Ml8wYzVOQlNKeHktak5GRWdRSmJ1cTR0YlJaYzZ6SHpOajh5NzNDX25JMUVsWkh2S0VfZ2prd2tFZ0x4cDlJeXJuSGFzM1hMTUVFZ1R6OWJoN3F1LTVMMmtlQ0xFdG5EYlFsY1RySjJDTGdJN3dBZkFsWnNSbGZfSDU2a1Vj?oc=5",
     "x": ""
    },
    {
-    "t": "De la RAE de Fernández-Ordóñez al Balón de Oro de Putellas: las diez protagonistas que han definido 2026",
-    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWlpXdWNnVTNxNVBpSEdYd3ZudnR2MVJiVUhjdzFDMWpuTzlPTmtNaklTQnBINnl2WHF2ajBNV3JfSHFUbHplRGNKNDNoWE1jeEEySVg4a2M2eE4zdHJQWWg0R1FZcTAtV0piRlotTTNEOWEzWHBnVHJRNGxqN0pacGZiVTBsWFZLaTRPZWJmbnZFYkNEWF9fZG1WcGhFV05DXzg3ZUI5UC0xMWNnQUxXZ0dYTXpTeXNvMUx4aEV3ZEZmYU9Uci1pRnp4cDh3em84VUtiT0Y1V0hpSFc0djNuTG1kY2FXY3dGLVdiR3otSUt2V2xWU2NFOWJBY2R2WWJKOHhCTUh6V3U0Z9IB9AFBVV95cUxOUF9XVDNndlhvaWtkSW5Cc3FuN2xIRmg0M1c4UW04akVQUlR2aGxGai1RNnp6akp6S3ZtcVpTOWdxenNySG5XcWFZWWpySkY3WmZmeXhUNFBYcnBKLUdfMWZLeGJkS3lUS1lQalJqQmdBOUJlV1V6VzE0ZjZ5RkhXUG5EVUQtN0luazJPQkRtVlBlc3NJc3g0ZnN2SkZjcF9ScEhLQ1pZTTNIVzlZMDVfdjlFMjk4UDAxZUtzUmVoZWpORjZDUG9DMVY4UkwwX01iV280Skc5VkhRUmpTbmo2bnNMMmdyV3hDUGNPU0dEaUE4RDlh?oc=5",
+    "t": "Los chefs franceses coinciden: \"añadir sal a la cebolla al empezar el sofrito no sirve para sazonar, sino para forzar la ósmosis y que sude sin quemarse\"",
+    "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQUUZubXB2M3ZMMkIwVml3UGZfMVc1TE8zMkxySmdORkRmaVJJdkdpd3I5ME5WTkljRWJmODVUYkZlQ1RfMTJvWTJNUDJyYzZsZC1mQlhpX2QtWDluYVhRRkpvWGI0clZJU19kaklCd051a29sOWVFVTNBWmRzUzdpeFR1ZXZaRE8yNUprdjN5VUpSakt4Smxqbk1wdmo0NVNmWlMwQ1JLOHY1YnZkXzFDMmRhTzF4OHNhYUlSZ1YyZjRmWG9WamZ6TnNpRXl5aGl4akF6LXlBUkxPalp1dXpLYkpwUEp2alBYanQ0TlVIQ2QzZjRndjByZVhodjZLVU9VV2pQS21kaVp2ZUpvWll4dFQtdGNNUEZzZXNZYnU1RE9uR25TYnk2dTVHdXFFNy15SVJpaFRySTNyZmhQ?oc=5",
     "x": ""
    }
   ],
@@ -560,10 +573,10 @@
     "i": "https://imagenes.elpais.com/resizer/v2/HULWSNQTMFEHPL5SC347IL3SLM.JPG?auth=0aa71d6b220de6dd719ee554e623d3686a6dc9d3bdb49be2f73328b2ca62387f"
    },
    {
-    "t": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-    "u": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
-    "x": "El año registra hitos históricos en lo económico, con una huelga general, salidas a Bolsa estratosféricas y dos accidentes ferroviarios que pusieron en jaque al tren nacional",
-    "i": "https://imagenes.elpais.com/resizer/v2/FAOCR5G2I5G6NJFSLXBO6KA3WQ.jpg?auth=0201bedea193619bc858b2ac574ea4df24a40e706ac951050d9ebc151e601e6a"
+    "t": "El Tribunal Supremo cierra la vía a Telefónica en el litigio por los costes del fútbol",
+    "u": "https://cincodias.elpais.com/companias/2026-12-29/el-tribunal-supremo-cierra-la-via-a-telefonica-en-el-litigio-por-los-costes-del-futbol.html",
+    "x": "El alto tribunal inadmite el recurso de la operadora que tuvo que compensar a Vodafone y otros dos operadores con más de 30 millones",
+    "i": "https://imagenes.elpais.com/resizer/v2/STDT5RJJSZPBVOFDMSPQ27AEBQ.jpg?auth=1833aba80e5ff720e9f8ad41f987bf651c4d0172d8ea0941852f513df0da4a1d"
    },
    {
     "t": "El Santander y JP Morgan suman cinco años consecutivos al frente de la banca de inversión en España",
@@ -590,22 +603,22 @@
     "i": "https://imagenes.elpais.com/resizer/v2/MBH5VPY35VIMPALLZMS5G2NXMM.jpg?auth=b19913f05b9da11f7b252d55f9b836fdedb61ef9999f5098d48d011b44c1eedf"
    },
    {
-    "t": "Condenada una abogada a pagar 28.000 euros a un cliente por no comprobar si un piso podía alquilarse a turistas",
-    "u": "https://elpais.com/economia/mis-derechos/2026-12-29/condenada-una-abogada-a-pagar-28000-euros-a-un-cliente-por-no-comprobar-si-un-piso-podia-alquilarse-a-turistas.html",
-    "x": "El comprador perdió 26.000 euros de señal después de descubrir horas antes que la comunidad de vecinos había prohibido los alquileres turísticos en 2019",
-    "i": "https://imagenes.elpais.com/resizer/v2/TGNRVDKXUVERFO5A6JARILPB4Q.jpg?auth=2d3265c23e57be51f07c83e45a8e59f28d7190deb0e4863ac5e6073cc2825a66"
-   },
-   {
-    "t": "El Sabadell paga un dividendo de 325 millones a sus accionistas",
-    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/el-sabadell-paga-un-dividendo-de-325-millones-a-sus-accionistas.html",
-    "x": "La entidad reparte hoy siete céntimos brutos por acción tras destinar más de 2.400 millones a recompras desde 2023",
-    "i": "https://imagenes.elpais.com/resizer/v2/SKTBJ24WXJNDVPT2MAT2OBBBXA.jpg?auth=cfe15d0932f6c1be0b611f6728dd81c715c4aa652c8864cea6455fa9519a1631"
+    "t": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
+    "u": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
+    "x": "El sistema destinó en el último mes del año 14.610 millones al pago de estas prestaciones, un 6,2% más que en 2025",
+    "i": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d"
    },
    {
     "t": "Las empresas no son responsables de las irregularidades por las llamadas comerciales realizadas por subcontratas",
     "u": "https://cincodias.elpais.com/companias/2026-12-29/las-empresas-no-son-responsables-de-las-irregularidades-por-las-llamadas-comerciales-realizadas-por-subcontratas.html",
     "x": "Una sentencia del Supremo elimina casi todas las multas impuestas por Protección de Datos a Vodafone por campañas de captación realizadas por firmas externas",
     "i": "https://imagenes.elpais.com/resizer/v2/UEYWRLAG2VCUDPTP2TWZIIFVK4.png?auth=4cce8dd17c78c48dffe36403e230b0c25c27541d6349618f91b76402c1c2bf83"
+   },
+   {
+    "t": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
+    "u": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
+    "x": "El año registra hitos históricos en lo económico, con una huelga general, salidas a Bolsa estratosféricas y dos accidentes ferroviarios que pusieron en jaque al tren nacional",
+    "i": "https://imagenes.elpais.com/resizer/v2/FAOCR5G2I5G6NJFSLXBO6KA3WQ.jpg?auth=0201bedea193619bc858b2ac574ea4df24a40e706ac951050d9ebc151e601e6a"
    },
    {
     "t": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
@@ -698,7 +711,7 @@
    "t": "La NASA empieza a probar el cohete de Artemis 3",
    "u": "https://elpais.com/ciencia/2026-12-29/la-nasa-empieza-a-probar-el-cohete-de-artemis-3.html",
    "x": "La agencia espacial estadounidense traslada la lanzadera medio montada a la plataforma de despegue, en una nueva estrategia para prevenir las fugas de hidrógeno que retrasaron las dos misiones anterio",
-   "i": "https://imagenes.elpais.com/resizer/v2/ACBB2364SFI5RM4TRBFRDHK4Z4.jpg?auth=08e9c3917a47cfa8ba62df0225e523a158a5cd53c14d51c94a00d10872d29813"
+   "i": "https://imagenes.elpais.com/resizer/v2/IMMHBOGIQBFCDIFB2YSMLR6NJY.JPG?auth=c3b6e8e18e399b61dbf0724858ad11d0ff250a3abf73cd4732cf76a93c1c4d9b"
   },
   {
    "m": "El País Ciencia",

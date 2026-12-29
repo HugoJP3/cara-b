@@ -1,5 +1,5 @@
 {
- "act": "2026-12-29T10:30",
+ "act": "2026-12-29T13:31",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -495,22 +495,6 @@
    "h2": "2027-01-02"
   },
   {
-   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
-   "t": "Carteros Reales - Plaza Maisonnave",
-   "f": "2027-01-02",
-   "l": "Plaza Maisonnave",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
    "t": "DJ Symphonic Latino en Valencia",
    "f": "2027-01-02",
@@ -671,53 +655,6 @@
    "h": "20:00"
   },
   {
-   "id": "carteros-reales-l-alqueria-torre-ansaldo-2027-01-03",
-   "t": "Carteros Reales - L'Alqueria Torre Ansaldo",
-   "f": "2027-01-03",
-   "l": "Torre Ansaldo. Centre d'Interpretació de l'Horta d'Alacant i la Música.",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62047&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/sDcNm7YWN7ae.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-nou-nazareth-2027-01-03",
-   "t": "Carteros Reales - Nou Nazareth",
-   "f": "2027-01-03",
-   "l": "Nou Nazareth - Zona Pistas deportivas",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62048&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/CbQJEwDAqQAa.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-plaza-jose-carreras-2027-01-03",
-   "t": "Carteros Reales - Plaza Jose Carreras",
-   "f": "2027-01-03",
-   "l": "Plaza Jose Carreras",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62049&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/jhc3B6SWyCgq.jpg",
-   "g": [
-    38.40179,
-    -0.43215
-   ]
-  },
-  {
    "id": "piano-jazz-el-cafe-de-la-opera-2027-01-03",
    "t": "Piano Jazz @ El Café de la Ópera",
    "f": "2027-01-03",
@@ -759,38 +696,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "carteros-reales-plaza-maria-auxiliadora-2027-01-04",
-   "t": "Carteros Reales - Plaza Maria Auxiliadora",
-   "f": "2027-01-04",
-   "l": "Plaza María Auxiliadora",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62050&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/6SpQU3aEubuw.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-jardines-juzgado-de-paz-2027-01-04",
-   "t": "Carteros Reales - Jardines Juzgado de Paz",
-   "f": "2027-01-04",
-   "l": "Jardines de Pedro José (Juzgado de Paz)",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62051&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/N171B7jTegZN.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
   },
   {
    "id": "pablo-navarro-gran-teatro-caixabank-principe-pio-2027-01-04",
@@ -4733,6 +4638,23 @@
    ]
   },
   {
+   "id": "tabu-de-dani-ales-2027-02-12",
+   "t": "Tabú de Dani Ales",
+   "f": "2027-02-12",
+   "l": "Teatro Carolina",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
+   "h": "20:45",
+   "p": "desde 16 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
+  },
+  {
    "id": "le-murmure-des-songes-en-valencia-2027-02-12",
    "t": "Le Murmure des Songes en Valencia",
    "f": "2027-02-12",
@@ -4762,23 +4684,6 @@
     39.45803,
     -0.35591
    ]
-  },
-  {
-   "id": "tabu-de-dani-ales-2027-02-12",
-   "t": "Tabú de Dani Ales",
-   "f": "2027-02-12",
-   "l": "Teatro Carolina",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
-   "h": "20:45",
-   "p": "desde 16 €",
-   "g": [
-    39.4699,
-    -0.3763
-   ],
-   "ga": 1
   },
   {
    "id": "xoel-lopez-marmarela-club-2027-02-12",
@@ -4943,6 +4848,20 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "inazio-en-valencia-2027-02-12",
+   "t": "Inazio en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau Alameda",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
+   "g": [
+    39.47262,
+    -0.36283
+   ]
+  },
+  {
    "id": "hermanos-martinez-en-valencia-2027-02-12",
    "t": "Hermanos Martínez en Valencia",
    "f": "2027-02-12",
@@ -4955,20 +4874,6 @@
    "g": [
     39.47468,
     -0.38136
-   ]
-  },
-  {
-   "id": "inazio-en-valencia-2027-02-12",
-   "t": "Inazio en Valencia",
-   "f": "2027-02-12",
-   "l": "Palau Alameda",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
-   "g": [
-    39.47262,
-    -0.36283
    ]
   },
   {
@@ -6019,22 +5924,6 @@
    "ga": 1
   },
   {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
-   ]
-  },
-  {
    "id": "los-invaders-2027-02-27",
    "t": "Los Invaders",
    "f": "2027-02-27",
@@ -6049,6 +5938,22 @@
    "g": [
     38.34953,
     -0.48649
+   ]
+  },
+  {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
    ]
   },
   {
@@ -6194,22 +6099,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6224,6 +6113,22 @@
     38.38991,
     -0.51202
    ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "lepoka-2027-03-13",

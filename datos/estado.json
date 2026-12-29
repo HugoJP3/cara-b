@@ -1,12 +1,12 @@
 {
- "act": "2026-12-29T10:30",
+ "act": "2026-12-29T13:31",
  "fuentes": {
-  "El País": {
+  "El Mundo": {
    "grupo": "noticias",
    "ok": true,
-   "n": 40,
+   "n": 24,
    "bien": "2026-12-29",
-   "u": "https://elpais.com/"
+   "u": "https://www.elmundo.es/"
   },
   "La Vanguardia": {
    "grupo": "noticias",
@@ -15,19 +15,12 @@
    "bien": "2026-12-29",
    "u": "https://www.lavanguardia.com/"
   },
-  "elDiario.es": {
+  "El País": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-29",
-   "u": "https://www.eldiario.es/"
-  },
-  "El Mundo": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 25,
-   "bien": "2026-12-29",
-   "u": "https://www.elmundo.es/"
+   "u": "https://elpais.com/"
   },
   "El Español": {
    "grupo": "noticias",
@@ -36,6 +29,13 @@
    "bien": "2026-12-29",
    "u": "https://www.elespanol.com/"
   },
+  "Cinco Días": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-29",
+   "u": "https://cincodias.elpais.com/"
+  },
   "elEconomista.es": {
    "grupo": "noticias",
    "ok": true,
@@ -43,12 +43,12 @@
    "bien": "2026-12-29",
    "u": "https://www.eleconomista.es/"
   },
-  "Cinco Días": {
+  "elDiario.es": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-29",
-   "u": "https://cincodias.elpais.com/"
+   "u": "https://www.eldiario.es/"
   },
   "Good News Network (en inglés)": {
    "grupo": "buenas",
@@ -64,19 +64,19 @@
    "bien": "2026-12-29",
    "u": "https://elpais.com/ciencia/"
   },
-  "Unidad de Prácticas de la UA": {
-   "grupo": "practicas",
-   "ok": true,
-   "n": 2,
-   "bien": "2026-12-29",
-   "u": "https://sa.ua.es/es/practicas-empresa/"
-  },
   "Convocatorias de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 0,
    "bien": "2026-12-29",
    "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
+  },
+  "Unidad de Prácticas de la UA": {
+   "grupo": "practicas",
+   "ok": true,
+   "n": 2,
+   "bien": "2026-12-29",
+   "u": "https://sa.ua.es/es/practicas-empresa/"
   },
   "GIPE": {
    "grupo": "practicas",
@@ -95,39 +95,10 @@
   },
   "Taquilla de Sant Joan": {
    "grupo": "planes",
-   "ok": false,
-   "n": 0,
-   "bien": "2026-12-29",
-   "u": "https://santjoanentradas.es/",
-   "error": "ValueError: sin tarjetas legibles; puede haber cambiado la página"
-  },
-  "El Muelle Live": {
-   "grupo": "planes",
    "ok": true,
-   "n": 7,
+   "n": 1,
    "bien": "2026-12-29",
-   "u": "https://www.elmuellelive.com/agenda/"
-  },
-  "Songkick Alicante": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 50,
-   "bien": "2026-12-29",
-   "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
-  },
-  "Agenda de Alicante": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 15,
-   "bien": "2026-12-29",
-   "u": "https://www.alicante.es/es/agenda"
-  },
-  "La Ganzúa": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 43,
-   "bien": "2026-12-29",
-   "u": "https://www.laganzua.net/conciertos/alicante"
+   "u": "https://santjoanentradas.es/"
   },
   "Venta Oficial": {
    "grupo": "planes",
@@ -136,12 +107,12 @@
    "bien": "2026-12-29",
    "u": "https://ventaoficial.es/conciertos/alicante/"
   },
-  "Songkick Madrid": {
+  "El Muelle Live": {
    "grupo": "planes",
    "ok": true,
-   "n": 264,
+   "n": 7,
    "bien": "2026-12-29",
-   "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
+   "u": "https://www.elmuellelive.com/agenda/"
   },
   "Venta Oficial Valencia": {
    "grupo": "planes",
@@ -149,6 +120,34 @@
    "n": 60,
    "bien": "2026-12-29",
    "u": "https://ventaoficial.es/conciertos/valencia/"
+  },
+  "Agenda de Alicante": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 15,
+   "bien": "2026-12-29",
+   "u": "https://www.alicante.es/es/agenda"
+  },
+  "Songkick Alicante": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 50,
+   "bien": "2026-12-29",
+   "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
+  },
+  "La Ganzúa": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 43,
+   "bien": "2026-12-29",
+   "u": "https://www.laganzua.net/conciertos/alicante"
+  },
+  "Songkick Madrid": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 264,
+   "bien": "2026-12-29",
+   "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
   }
  },
  "faltan": 0
