@@ -1,5 +1,5 @@
 {
- "act": "2026-12-29T00:31",
+ "act": "2026-12-29T10:30",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -433,6 +433,20 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10267632/huge_avatar",
    "h": "23:45"
+  },
+  {
+   "id": "tom-mori-four-seasons-madrid-2026-12-31",
+   "t": "Tom Mori @ Four Seasons Madrid",
+   "f": "2026-12-31",
+   "l": "Four Seasons Madrid",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43594358-tom-mori-at-four-seasons-madrid?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.41701,
+    -3.70039
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10422616/huge_avatar"
   },
   {
    "id": "concierto-ano-nuevo-en-valencia-2027-01-01",
@@ -1215,6 +1229,22 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "blau-de-mar-concert-de-presentacio-del-disc-en-alicante-2027-01-10",
+   "t": "Blau de mar: Concert de presentació del disc en Alicante",
+   "f": "2027-01-10",
+   "l": "Palau Altea",
+   "z": "Provincia",
+   "u": "https://ventaoficial.es/c/blau-de-mar-alicante-enero-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/blau-de-mar-alicante-enero-2027-9c0392f6a10cd4ba1bf5ae231df0b3d0.webp",
+   "h": "19:30",
+   "p": "desde 10 €",
+   "g": [
+    38.59943,
+    -0.05816
+   ]
+  },
+  {
    "id": "piano-jazz-el-cafe-de-la-opera-2027-01-10",
    "t": "Piano Jazz @ El Café de la Ópera",
    "f": "2027-01-10",
@@ -1480,22 +1510,6 @@
    "g": [
     39.47468,
     -0.38136
-   ]
-  },
-  {
-   "id": "javi-medina-en-valencia-2027-01-15",
-   "t": "Javi Medina en Valencia",
-   "f": "2027-01-15",
-   "l": "Repvblicca",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
-   "h": "22:00",
-   "p": "desde 30,25 €",
-   "g": [
-    39.47266,
-    -0.42673
    ]
   },
   {
@@ -3238,6 +3252,21 @@
    "h": "19:00"
   },
   {
+   "id": "maria-rodes-condeduque-2027-01-29",
+   "t": "Maria Rodés @ Condeduque",
+   "f": "2027-01-29",
+   "l": "Condeduque",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43594275-maria-rodes-at-condeduque?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42778,
+    -3.71038
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/3010121/huge_avatar",
+   "h": "19:30"
+  },
+  {
    "id": "pia-tedesco-teatro-monumental-2027-01-29",
    "t": "PIA TEDESCO @ Teatro Monumental",
    "f": "2027-01-29",
@@ -3292,21 +3321,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "maria-rodes-condeduque-2027-01-29",
-   "t": "Maria Rodés @ Condeduque",
-   "f": "2027-01-29",
-   "l": "Condeduque",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43594275-maria-rodes-at-condeduque?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42778,
-    -3.71038
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/3010121/huge_avatar",
-   "h": "19:30"
   },
   {
    "id": "reality-en-valencia-2027-01-29",
@@ -3627,21 +3641,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "el-kanka-en-valencia-2027-01-31",
-   "t": "El Kanka en Valencia",
-   "f": "2027-01-31",
-   "l": "Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
-   "h": "20:30",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
   },
   {
    "id": "de-la-chachara-a-la-escucha-2027-02-01",
@@ -4212,22 +4211,6 @@
    ]
   },
   {
-   "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
-   "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
-   "f": "2027-02-06",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
-   "h": "21:00",
-   "p": "desde 29,50 €",
-   "g": [
-    39.4534,
-    -0.34567
-   ]
-  },
-  {
    "id": "obscura-revi-live-2027-02-06",
    "t": "Obscura @ Revi Live",
    "f": "2027-02-06",
@@ -4750,6 +4733,37 @@
    ]
   },
   {
+   "id": "le-murmure-des-songes-en-valencia-2027-02-12",
+   "t": "Le Murmure des Songes en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau de les Arts Reina Sofia (Teatre Martin I Soler)",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/le-murmure-des-songes-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/le-murmure-des-songes-valencia-febrero-2027-cd4d132822012417d43936dc9df8502f.webp",
+   "p": "desde 32 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
+  },
+  {
+   "id": "ocv-en-valencia-2027-02-12",
+   "t": "OCV en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau de les Arts Reina Sofia (Auditori)",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/ocv-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/ocv-valencia-febrero-2027-7d155d6e31fb04c2287f9c5ac1f2e394.webp",
+   "p": "desde 33 €",
+   "g": [
+    39.45803,
+    -0.35591
+   ]
+  },
+  {
    "id": "tabu-de-dani-ales-2027-02-12",
    "t": "Tabú de Dani Ales",
    "f": "2027-02-12",
@@ -4927,6 +4941,35 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "hermanos-martinez-en-valencia-2027-02-12",
+   "t": "Hermanos Martínez en Valencia",
+   "f": "2027-02-12",
+   "l": "Radio City",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/hermanos-martinez-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/hermanos-martinez-valencia-febrero-2027-4da01ab930d2ea39f3430d8b26609a2d.webp",
+   "h": "22:30",
+   "g": [
+    39.47468,
+    -0.38136
+   ]
+  },
+  {
+   "id": "inazio-en-valencia-2027-02-12",
+   "t": "Inazio en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau Alameda",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
+   "g": [
+    39.47262,
+    -0.36283
+   ]
   },
   {
    "id": "los-zigarros-2027-02-13",
@@ -5435,21 +5478,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/664508/huge_avatar"
   },
   {
-   "id": "malmo-040-movistar-arena-2027-02-19",
-   "t": "Malmö 040 @ Movistar Arena",
-   "f": "2027-02-19",
-   "l": "Movistar Arena",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43072155-malmo-040-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42414,
-    -3.67498
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/9755464/huge_avatar",
-   "h": "19:30"
-  },
-  {
    "id": "almost-monday-sala-wagon-2027-02-19",
    "t": "Almost Monday @ Sala Wagon",
    "f": "2027-02-19",
@@ -5463,6 +5491,21 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/5027828/huge_avatar",
    "h": "20:30"
+  },
+  {
+   "id": "malmo-040-movistar-arena-2027-02-19",
+   "t": "Malmö 040 @ Movistar Arena",
+   "f": "2027-02-19",
+   "l": "Movistar Arena",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43072155-malmo-040-at-movistar-arena?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42414,
+    -3.67498
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/9755464/huge_avatar",
+   "h": "19:30"
   },
   {
    "id": "cecilio-g-unas-chung-lee-2027-02-19",
@@ -5976,6 +6019,22 @@
    "ga": 1
   },
   {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
+   ]
+  },
+  {
    "id": "los-invaders-2027-02-27",
    "t": "Los Invaders",
    "f": "2027-02-27",
@@ -5990,22 +6049,6 @@
    "g": [
     38.34953,
     -0.48649
-   ]
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
    ]
   },
   {
@@ -6151,22 +6194,6 @@
    "h": "20:00"
   },
   {
-   "id": "kinky-bwoy-2027-03-12",
-   "t": "Kinky Bwoy",
-   "f": "2027-03-12",
-   "l": "Sala The One",
-   "z": "San Vicente",
-   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
-   "h": "20:00",
-   "p": "desde 25 €",
-   "g": [
-    38.38991,
-    -0.51202
-   ]
-  },
-  {
    "id": "siempre-heroes-2027-03-12",
    "t": "Siempre Héroes",
    "f": "2027-03-12",
@@ -6181,6 +6208,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "kinky-bwoy-2027-03-12",
+   "t": "Kinky Bwoy",
+   "f": "2027-03-12",
+   "l": "Sala The One",
+   "z": "San Vicente",
+   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
+   "h": "20:00",
+   "p": "desde 25 €",
+   "g": [
+    38.38991,
+    -0.51202
+   ]
   },
   {
    "id": "lepoka-2027-03-13",
@@ -6307,7 +6350,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori de La Nucia",
+   "l": "Auditori De La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",

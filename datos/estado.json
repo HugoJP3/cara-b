@@ -1,6 +1,13 @@
 {
- "act": "2026-12-29T00:31",
+ "act": "2026-12-29T10:30",
  "fuentes": {
+  "El País": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-29",
+   "u": "https://elpais.com/"
+  },
   "La Vanguardia": {
    "grupo": "noticias",
    "ok": true,
@@ -8,10 +15,17 @@
    "bien": "2026-12-29",
    "u": "https://www.lavanguardia.com/"
   },
+  "elDiario.es": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-29",
+   "u": "https://www.eldiario.es/"
+  },
   "El Mundo": {
    "grupo": "noticias",
    "ok": true,
-   "n": 22,
+   "n": 25,
    "bien": "2026-12-29",
    "u": "https://www.elmundo.es/"
   },
@@ -22,26 +36,12 @@
    "bien": "2026-12-29",
    "u": "https://www.elespanol.com/"
   },
-  "elDiario.es": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-29",
-   "u": "https://www.eldiario.es/"
-  },
   "elEconomista.es": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
    "bien": "2026-12-29",
    "u": "https://www.eleconomista.es/"
-  },
-  "El País": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-29",
-   "u": "https://elpais.com/"
   },
   "Cinco Días": {
    "grupo": "noticias",
@@ -95,10 +95,11 @@
   },
   "Taquilla de Sant Joan": {
    "grupo": "planes",
-   "ok": true,
-   "n": 8,
+   "ok": false,
+   "n": 0,
    "bien": "2026-12-29",
-   "u": "https://santjoanentradas.es/"
+   "u": "https://santjoanentradas.es/",
+   "error": "ValueError: sin tarjetas legibles; puede haber cambiado la página"
   },
   "El Muelle Live": {
    "grupo": "planes",
@@ -114,13 +115,6 @@
    "bien": "2026-12-29",
    "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
   },
-  "La Ganzúa": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 43,
-   "bien": "2026-12-29",
-   "u": "https://www.laganzua.net/conciertos/alicante"
-  },
   "Agenda de Alicante": {
    "grupo": "planes",
    "ok": true,
@@ -128,26 +122,33 @@
    "bien": "2026-12-29",
    "u": "https://www.alicante.es/es/agenda"
   },
-  "Venta Oficial Valencia": {
+  "La Ganzúa": {
    "grupo": "planes",
    "ok": true,
-   "n": 60,
+   "n": 43,
    "bien": "2026-12-29",
-   "u": "https://ventaoficial.es/conciertos/valencia/"
+   "u": "https://www.laganzua.net/conciertos/alicante"
   },
   "Venta Oficial": {
    "grupo": "planes",
    "ok": true,
-   "n": 87,
+   "n": 88,
    "bien": "2026-12-29",
    "u": "https://ventaoficial.es/conciertos/alicante/"
   },
   "Songkick Madrid": {
    "grupo": "planes",
    "ok": true,
-   "n": 265,
+   "n": 264,
    "bien": "2026-12-29",
    "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
+  },
+  "Venta Oficial Valencia": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 60,
+   "bien": "2026-12-29",
+   "u": "https://ventaoficial.es/conciertos/valencia/"
   }
  },
  "faltan": 0
