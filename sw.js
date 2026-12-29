@@ -1,6 +1,6 @@
 // Guarda la app entera para que abra al instante y sin conexión. Se renueva sola cuando cambia este archivo.
-const V='cara-b-17',PORT='portadas-2',ENT='entrada';
-const BASE=['./','index.html','app.js','estilos.css','manifest.webmanifest','icono-192.png','icono-512.png','insignia.png',
+const V='cara-b-18',PORT='portadas-2',ENT='entrada';
+const BASE=['./','index.html','app.js','estilos.css','manifest.webmanifest','cara-192.png','cara-512.png','insignia.png',
  ...['base','cielo','sonido','camara','escena','radio','gl','mapa','maqueta','cromos','juegos','logica','logica-gen','parte','sorpresa','pasa','descubre','ano','mes','letras','precio','caros','arriesga','cartel','novedades'].map(f=>`js/${f}.js`),'lib/earcut.js','lib/qr.js',
  'fijo/cielo.json','fijo/temas.json','fijo/palabras.txt','fijo/tierra.webp','escena/pc.webp',
  ...['noche','umbral','oro1','dia','tarde','oro2'].flatMap(l=>['fondo','mesa','disco','brazo','brazo0','eje','sombra','sombra0'].map(k=>`escena/${l}-${k}.webp`)),
@@ -20,6 +20,6 @@ self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method
 
 /* Aviso diario: el texto lo dejó escrito la propia app la última vez que se abrió. */
 const bd=()=>new Promise((ok,ko)=>{const q=indexedDB.open('cara-b',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>ok(q.result);q.onerror=()=>ko(q.error)}),lee=(b,k)=>new Promise(ok=>{const q=b.transaction('k').objectStore('k').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}),pon=(b,k,v)=>new Promise(ok=>{const t=b.transaction('k','readwrite');t.objectStore('k').put(v,k);t.oncomplete=t.onerror=()=>ok()});
-async function aviso(){const d=new Date,h=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,b=await bd(),[A,ab,ya]=await Promise.all([lee(b,'avisos'),lee(b,'abierta'),lee(b,'avisado')]),n=A?.[h];if(!n||ab===h||ya===h)return;await pon(b,'avisado',h);const s=d.getHours()<9||d.getHours()>21;return self.registration.showNotification(String(n.t).slice(0,120),{body:String(n.b||'').slice(0,240),icon:'icono-192.png',badge:'insignia.png',tag:'dia',silent:s,data:/^[a-z]+$/.test(n.u)?n.u:'hoy'})}
+async function aviso(){const d=new Date,h=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,b=await bd(),[A,ab,ya]=await Promise.all([lee(b,'avisos'),lee(b,'abierta'),lee(b,'avisado')]),n=A?.[h];if(!n||ab===h||ya===h)return;await pon(b,'avisado',h);const s=d.getHours()<9||d.getHours()>21;return self.registration.showNotification(String(n.t).slice(0,120),{body:String(n.b||'').slice(0,240),icon:'cara-192.png',badge:'insignia.png',tag:'dia',silent:s,data:/^[a-z]+$/.test(n.u)?n.u:'hoy'})}
 self.addEventListener('periodicsync',e=>{if(e.tag==='dia')e.waitUntil(aviso())});
 self.addEventListener('notificationclick',e=>{e.notification.close();const u='./#'+(e.notification.data||'hoy');e.waitUntil(self.clients.matchAll({type:'window'}).then(L=>L[0]?L[0].focus().then(c=>c.navigate?c.navigate(u):c):self.clients.openWindow(u)))});
