@@ -3789,5 +3789,136 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/blau-de-mar-alicante-enero-2027/": {
+  "k": "2026-12-29",
+  "v": 2,
+  "e": [
+   {
+    "id": "blau-de-mar-concert-de-presentacio-del-disc-en-alicante-2027-01-10",
+    "t": "Blau de mar: Concert de presentació del disc en Alicante",
+    "f": "2027-01-10",
+    "l": "Palau Altea",
+    "z": "Provincia",
+    "u": "https://ventaoficial.es/c/blau-de-mar-alicante-enero-2027/",
+    "s": "Venta Oficial",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/blau-de-mar-alicante-enero-2027-9c0392f6a10cd4ba1bf5ae231df0b3d0.webp",
+    "h": "19:30",
+    "p": "desde 10 €",
+    "g": [
+     38.59943,
+     -0.05816
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/le-murmure-des-songes-valencia-febrero-2027/": {
+  "k": "2026-12-29",
+  "v": 2,
+  "e": [
+   {
+    "id": "le-murmure-des-songes-en-valencia-2027-02-12",
+    "t": "Le Murmure des Songes en Valencia",
+    "f": "2027-02-12",
+    "l": "Palau de les Arts Reina Sofia (Teatre Martin I Soler)",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/le-murmure-des-songes-valencia-febrero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/le-murmure-des-songes-valencia-febrero-2027-cd4d132822012417d43936dc9df8502f.webp",
+    "p": "desde 32 €",
+    "g": [
+     39.4699,
+     -0.3763
+    ],
+    "ga": 1
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/ocv-valencia-febrero-2027/": {
+  "k": "2026-12-29",
+  "v": 2,
+  "e": [
+   {
+    "id": "ocv-en-valencia-2027-02-12",
+    "t": "OCV en Valencia",
+    "f": "2027-02-12",
+    "l": "Palau de les Arts Reina Sofia (Auditori)",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/ocv-valencia-febrero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/ocv-valencia-febrero-2027-7d155d6e31fb04c2287f9c5ac1f2e394.webp",
+    "p": "desde 33 €",
+    "g": [
+     39.45803,
+     -0.35591
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/hermanos-martinez-valencia-febrero-2027/": {
+  "k": "2026-12-29",
+  "v": 2,
+  "e": [
+   {
+    "id": "hermanos-martinez-en-valencia-2027-02-12",
+    "t": "Hermanos Martínez en Valencia",
+    "f": "2027-02-12",
+    "l": "Radio City",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/hermanos-martinez-valencia-febrero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/hermanos-martinez-valencia-febrero-2027-4da01ab930d2ea39f3430d8b26609a2d.webp",
+    "h": "22:30",
+    "g": [
+     39.47468,
+     -0.38136
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/mundo-chillon-en-alicante-alicante-alacant-abril-2027/": {
+  "k": "2026-12-30",
+  "v": 2,
+  "e": [
+   {
+    "id": "mundo-chillon-en-alicante-2027-04-03",
+    "t": "Mundo Chillón en Alicante",
+    "f": "2027-04-03",
+    "l": "El Taller Tumbao",
+    "z": "Alicante",
+    "u": "https://ventaoficial.es/c/mundo-chillon-en-alicante-alicante-alacant-abril-2027/",
+    "s": "Venta Oficial",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mundo-chillon-en-alicante-alicante-alacant-abril-2027-ee3b1ab4379537e00020f56d98ffd8ef.webp",
+    "h": "20:00",
+    "p": "desde 15 €",
+    "g": [
+     38.34603,
+     -0.48792
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/": {
+  "k": "2026-12-30",
+  "v": 2,
+  "e": [
+   {
+    "id": "tardeo-pop-rock-indie-en-valencia-2027-01-16",
+    "t": "Tardeo POP/ROCK/INDIE en Valencia",
+    "f": "2027-01-16",
+    "l": "Sala FANTASTIC",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tardeo-pop-rock-indie-valencia-enero-2027-b1aec3b5206b2b707037fbdcbb4e955b.webp",
+    "h": "18:30",
+    "p": "desde 8,56 €",
+    "g": [
+     39.4699,
+     -0.3763
+    ],
+    "ga": 1
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "act": "2026-12-29T00:31",
+ "act": "2026-12-30T12:51",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -108,44 +108,14 @@
    "ga": 1
   },
   {
-   "id": "exposicion-la-pendiente-2026-12-18",
-   "t": "Exposición. La pendiente",
+   "id": "exposicion-si-una-es-una-2026-12-18",
+   "t": "Exposición. Si una es una",
    "f": "2026-12-18",
    "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/exposicion-pendiente",
+   "u": "https://www.alicante.es/es/agenda/exposicion-si-es",
    "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/ines-camara-leret.jpg?itok=lvlAVPDi",
+   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/es.jpg?itok=rmRNLVDt",
    "h2": "2027-04-03",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
-   "id": "exposicion-gigantes-de-la-ciudad-de-crisber-aguiar-sanchez-2026-12-18",
-   "t": "Exposición \"Gigantes de la Ciudad\" de Crisber Aguiar Sánchez",
-   "f": "2026-12-18",
-   "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/exposicion-gigantes-ciudad-crisber-aguiar-sanchez",
-   "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/62398_0.jpg?itok=A2qNvsBp",
-   "h2": "2027-01-19",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
-   "id": "navidad-cultural-zona-centro-de-alicante-2026-12-19",
-   "t": "Navidad Cultural zona centro de Alicante",
-   "f": "2026-12-19",
-   "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/navidad-cultural-zona-centro-alicante",
-   "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/gisela_2.jpg?itok=A0VNc0j8",
-   "h2": "2026-12-29",
    "g": [
     38.3453,
     -0.4831
@@ -181,50 +151,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "cupido-la-riviera-2026-12-29",
-   "t": "Cupido @ La Riviera",
-   "f": "2026-12-29",
-   "l": "La Riviera",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43323257-cupido-at-la-riviera?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.4133,
-    -3.72194
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/8502848/huge_avatar",
-   "h": "21:00"
-  },
-  {
-   "id": "como-vivir-en-el-campo-sala-el-sol-2026-12-29",
-   "t": "Como Vivir En El Campo @ Sala El Sol",
-   "f": "2026-12-29",
-   "l": "Sala El Sol",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43546550-como-vivir-en-el-campo-at-sala-el-sol?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.41898,
-    -3.70162
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/4795603/huge_avatar",
-   "h": "20:00"
-  },
-  {
-   "id": "wah-espacio-5-1-ifema-2026-12-29",
-   "t": "Wah! @ Espacio 5.1, IFEMA",
-   "f": "2026-12-29",
-   "l": "Espacio 5.1, IFEMA",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43532836-wah-at-espacio-51-ifema?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.46539,
-    -3.61659
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
    "id": "un-solo-color-infinitas-posibilidades-2026-12-30",
@@ -435,6 +361,20 @@
    "h": "23:45"
   },
   {
+   "id": "tom-mori-four-seasons-madrid-2026-12-31",
+   "t": "Tom Mori @ Four Seasons Madrid",
+   "f": "2026-12-31",
+   "l": "Four Seasons Madrid",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43594358-tom-mori-at-four-seasons-madrid?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.41701,
+    -3.70039
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10422616/huge_avatar"
+  },
+  {
    "id": "concierto-ano-nuevo-en-valencia-2027-01-01",
    "t": "Concierto Año Nuevo en Valencia",
    "f": "2027-01-01",
@@ -479,22 +419,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/events/43418061/huge_avatar?series_id=3805611",
    "h": "17:00",
    "h2": "2027-01-02"
-  },
-  {
-   "id": "carteros-reales-plaza-maisonnave-2027-01-02",
-   "t": "Carteros Reales - Plaza Maisonnave",
-   "f": "2027-01-02",
-   "l": "Plaza Maisonnave",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62046&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/QYPijbluxQuO.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
   },
   {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
@@ -657,53 +581,6 @@
    "h": "20:00"
   },
   {
-   "id": "carteros-reales-l-alqueria-torre-ansaldo-2027-01-03",
-   "t": "Carteros Reales - L'Alqueria Torre Ansaldo",
-   "f": "2027-01-03",
-   "l": "Torre Ansaldo. Centre d'Interpretació de l'Horta d'Alacant i la Música.",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62047&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/sDcNm7YWN7ae.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-nou-nazareth-2027-01-03",
-   "t": "Carteros Reales - Nou Nazareth",
-   "f": "2027-01-03",
-   "l": "Nou Nazareth - Zona Pistas deportivas",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62048&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/CbQJEwDAqQAa.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-plaza-jose-carreras-2027-01-03",
-   "t": "Carteros Reales - Plaza Jose Carreras",
-   "f": "2027-01-03",
-   "l": "Plaza Jose Carreras",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62049&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/jhc3B6SWyCgq.jpg",
-   "g": [
-    38.40179,
-    -0.43215
-   ]
-  },
-  {
    "id": "piano-jazz-el-cafe-de-la-opera-2027-01-03",
    "t": "Piano Jazz @ El Café de la Ópera",
    "f": "2027-01-03",
@@ -745,38 +622,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "carteros-reales-plaza-maria-auxiliadora-2027-01-04",
-   "t": "Carteros Reales - Plaza Maria Auxiliadora",
-   "f": "2027-01-04",
-   "l": "Plaza María Auxiliadora",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62050&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/6SpQU3aEubuw.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
-  },
-  {
-   "id": "carteros-reales-jardines-juzgado-de-paz-2027-01-04",
-   "t": "Carteros Reales - Jardines Juzgado de Paz",
-   "f": "2027-01-04",
-   "l": "Jardines de Pedro José (Juzgado de Paz)",
-   "z": "San Juan",
-   "u": "https://venta.enterticket.es/buy/?id=62051&theme=dark&color=888888",
-   "s": "Taquilla de Sant Joan",
-   "p": "gratis",
-   "i": "https://d31tcnbxvxtafg.cloudfront.net/images/events/N171B7jTegZN.jpg",
-   "g": [
-    38.4014,
-    -0.4366
-   ],
-   "ga": 1
   },
   {
    "id": "pablo-navarro-gran-teatro-caixabank-principe-pio-2027-01-04",
@@ -1019,6 +864,21 @@
    ]
   },
   {
+   "id": "yakuza-band-alc-soda-bar-2027-01-08",
+   "t": "Yakuza Band ALC @ Söda Bar",
+   "f": "2027-01-08",
+   "l": "Söda Bar",
+   "z": "Alicante",
+   "u": "https://www.songkick.com/es/concerts/43596014-yakuza-band-alc-at-soda-bar?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Alicante",
+   "g": [
+    38.34661,
+    -0.48645
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10422687/huge_avatar",
+   "h": "20:00"
+  },
+  {
    "id": "ocean-race-2027-muelle-12-2027-01-08",
    "t": "Ocean Race 2027 @ Muelle 12",
    "f": "2027-01-08",
@@ -1213,6 +1073,22 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "blau-de-mar-concert-de-presentacio-del-disc-en-alicante-2027-01-10",
+   "t": "Blau de mar: Concert de presentació del disc en Alicante",
+   "f": "2027-01-10",
+   "l": "Palau Altea",
+   "z": "Provincia",
+   "u": "https://ventaoficial.es/c/blau-de-mar-alicante-enero-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/blau-de-mar-alicante-enero-2027-9c0392f6a10cd4ba1bf5ae231df0b3d0.webp",
+   "h": "19:30",
+   "p": "desde 10 €",
+   "g": [
+    38.59943,
+    -0.05816
+   ]
   },
   {
    "id": "piano-jazz-el-cafe-de-la-opera-2027-01-10",
@@ -1632,6 +1508,23 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "tardeo-pop-rock-indie-en-valencia-2027-01-16",
+   "t": "Tardeo POP/ROCK/INDIE en Valencia",
+   "f": "2027-01-16",
+   "l": "Sala FANTASTIC",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tardeo-pop-rock-indie-valencia-enero-2027-b1aec3b5206b2b707037fbdcbb4e955b.webp",
+   "h": "18:30",
+   "p": "desde 8,56 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
+  },
+  {
    "id": "sergio-dalma-en-valencia-2027-01-16",
    "t": "Sergio Dalma en Valencia",
    "f": "2027-01-16",
@@ -1828,6 +1721,22 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "the-jazz-room-un-viaje-al-corazon-de-nueva-orleans-en-valencia-2027-01-17",
+   "t": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans en Valencia",
+   "f": "2027-01-17",
+   "l": "El Loco Club",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/the-jazz-room-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/the-jazz-room-valencia-enero-2027-967784e2977b00d3097b47ba813aa71d.webp",
+   "h": "17:00",
+   "p": "desde 20 €",
+   "g": [
+    39.4712,
+    -0.38705
+   ]
   },
   {
    "id": "dinares-galileo-galilei-2027-01-17",
@@ -3238,6 +3147,21 @@
    "h": "19:00"
   },
   {
+   "id": "maria-rodes-condeduque-2027-01-29",
+   "t": "Maria Rodés @ Condeduque",
+   "f": "2027-01-29",
+   "l": "Condeduque",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43594275-maria-rodes-at-condeduque?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42778,
+    -3.71038
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/3010121/huge_avatar",
+   "h": "19:30"
+  },
+  {
    "id": "pia-tedesco-teatro-monumental-2027-01-29",
    "t": "PIA TEDESCO @ Teatro Monumental",
    "f": "2027-01-29",
@@ -3292,21 +3216,6 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
-  },
-  {
-   "id": "maria-rodes-condeduque-2027-01-29",
-   "t": "Maria Rodés @ Condeduque",
-   "f": "2027-01-29",
-   "l": "Condeduque",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43594275-maria-rodes-at-condeduque?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42778,
-    -3.71038
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/3010121/huge_avatar",
-   "h": "19:30"
   },
   {
    "id": "reality-en-valencia-2027-01-29",
@@ -4209,22 +4118,6 @@
    "g": [
     39.45892,
     -0.38349
-   ]
-  },
-  {
-   "id": "candlelight-lo-mejor-de-hans-zimmer-en-valencia-2027-02-06",
-   "t": "Candlelight: Lo mejor de Hans Zimmer en Valencia",
-   "f": "2027-02-06",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-valencia-febrero-2027-22802b7b9a49a543d0031c12605a7018.webp",
-   "h": "21:00",
-   "p": "desde 29,50 €",
-   "g": [
-    39.4534,
-    -0.34567
    ]
   },
   {
@@ -5435,21 +5328,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/664508/huge_avatar"
   },
   {
-   "id": "malmo-040-movistar-arena-2027-02-19",
-   "t": "Malmö 040 @ Movistar Arena",
-   "f": "2027-02-19",
-   "l": "Movistar Arena",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43072155-malmo-040-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42414,
-    -3.67498
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/9755464/huge_avatar",
-   "h": "19:30"
-  },
-  {
    "id": "almost-monday-sala-wagon-2027-02-19",
    "t": "Almost Monday @ Sala Wagon",
    "f": "2027-02-19",
@@ -5463,6 +5341,21 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/5027828/huge_avatar",
    "h": "20:30"
+  },
+  {
+   "id": "malmo-040-movistar-arena-2027-02-19",
+   "t": "Malmö 040 @ Movistar Arena",
+   "f": "2027-02-19",
+   "l": "Movistar Arena",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43072155-malmo-040-at-movistar-arena?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42414,
+    -3.67498
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/9755464/huge_avatar",
+   "h": "19:30"
   },
   {
    "id": "cecilio-g-unas-chung-lee-2027-02-19",
@@ -5539,6 +5432,20 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/214956/huge_avatar"
   },
   {
+   "id": "swing-machine-orchestra-teatro-monumental-2027-02-19",
+   "t": "Swing Machine Orchestra @ Teatro Monumental",
+   "f": "2027-02-19",
+   "l": "Teatro Monumental",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43392203-swing-machine-orchestra-at-teatro-monumental?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.41255,
+    -3.69917
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10086338/huge_avatar"
+  },
+  {
    "id": "ismael-gonzalez-sala-vesta-2027-02-19",
    "t": "Ismael Gonzalez @ Sala Vesta",
    "f": "2027-02-19",
@@ -5552,20 +5459,6 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/9352179/huge_avatar",
    "h": "21:00"
-  },
-  {
-   "id": "swing-machine-orchestra-teatro-monumental-2027-02-19",
-   "t": "Swing Machine Orchestra @ Teatro Monumental",
-   "f": "2027-02-19",
-   "l": "Teatro Monumental",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43392203-swing-machine-orchestra-at-teatro-monumental?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.41255,
-    -3.69917
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10086338/huge_avatar"
   },
   {
    "id": "memocracia-sala-clamores-2027-02-19",
@@ -5889,20 +5782,6 @@
    "h": "20:00"
   },
   {
-   "id": "disney-movistar-arena-2027-02-24",
-   "t": "Disney @ Movistar Arena",
-   "f": "2027-02-24",
-   "l": "Movistar Arena",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43486619-disney-at-movistar-arena?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42414,
-    -3.67498
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/520066/huge_avatar"
-  },
-  {
    "id": "ora-cogan-barracudas-rock-bar-2027-02-24",
    "t": "Ora Cogan @ Barracudas Rock Bar",
    "f": "2027-02-24",
@@ -5915,6 +5794,20 @@
     -3.66209
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/30821/huge_avatar"
+  },
+  {
+   "id": "disney-movistar-arena-2027-02-24",
+   "t": "Disney @ Movistar Arena",
+   "f": "2027-02-24",
+   "l": "Movistar Arena",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43486619-disney-at-movistar-arena?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42414,
+    -3.67498
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/520066/huge_avatar"
   },
   {
    "id": "alex-sampson-independance-2027-02-25",
@@ -5976,6 +5869,22 @@
    "ga": 1
   },
   {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
+   ]
+  },
+  {
    "id": "los-invaders-2027-02-27",
    "t": "Los Invaders",
    "f": "2027-02-27",
@@ -5990,22 +5899,6 @@
    "g": [
     38.34953,
     -0.48649
-   ]
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
    ]
   },
   {
@@ -6151,22 +6044,6 @@
    "h": "20:00"
   },
   {
-   "id": "kinky-bwoy-2027-03-12",
-   "t": "Kinky Bwoy",
-   "f": "2027-03-12",
-   "l": "Sala The One",
-   "z": "San Vicente",
-   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
-   "h": "20:00",
-   "p": "desde 25 €",
-   "g": [
-    38.38991,
-    -0.51202
-   ]
-  },
-  {
    "id": "siempre-heroes-2027-03-12",
    "t": "Siempre Héroes",
    "f": "2027-03-12",
@@ -6181,6 +6058,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "kinky-bwoy-2027-03-12",
+   "t": "Kinky Bwoy",
+   "f": "2027-03-12",
+   "l": "Sala The One",
+   "z": "San Vicente",
+   "u": "https://www.laganzua.net/conciertos/kinky-bwoy-san-vicente-del-raspeig-1018184",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kinky-bwoy-2027.jpg",
+   "h": "20:00",
+   "p": "desde 25 €",
+   "g": [
+    38.38991,
+    -0.51202
+   ]
   },
   {
    "id": "lepoka-2027-03-13",
@@ -6307,7 +6200,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori de La Nucia",
+   "l": "Auditori De La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",
@@ -6431,6 +6324,22 @@
     -0.5255
    ],
    "ga": 1
+  },
+  {
+   "id": "mundo-chillon-en-alicante-2027-04-03",
+   "t": "Mundo Chillón en Alicante",
+   "f": "2027-04-03",
+   "l": "El Taller Tumbao",
+   "z": "Alicante",
+   "u": "https://ventaoficial.es/c/mundo-chillon-en-alicante-alicante-alacant-abril-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mundo-chillon-en-alicante-alicante-alacant-abril-2027-ee3b1ab4379537e00020f56d98ffd8ef.webp",
+   "h": "20:00",
+   "p": "desde 15 €",
+   "g": [
+    38.34603,
+    -0.48792
+   ]
   },
   {
    "id": "alba-reche-la-llotja-2027-04-03",
