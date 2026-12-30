@@ -1,5 +1,5 @@
 {
- "act": "2026-12-30T19:36",
+ "act": "2026-12-30T21:26",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -5984,7 +5984,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "VB Spaces",
+   "l": "Vb Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6811,21 +6811,6 @@
    "ga": 1
   },
   {
-   "id": "david-bisbal-2027-07-10",
-   "t": "David Bisbal",
-   "f": "2027-07-10",
-   "l": "Plaza de Toros de Alicante",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
-   "p": "desde 55 €",
-   "g": [
-    38.35259,
-    -0.48454
-   ]
-  },
-  {
    "id": "morat-2027-07-10",
    "t": "Morat",
    "f": "2027-07-10",
@@ -6842,6 +6827,21 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "david-bisbal-2027-07-10",
+   "t": "David Bisbal",
+   "f": "2027-07-10",
+   "l": "Plaza De Toros De Alicante",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
+   "p": "desde 55 €",
+   "g": [
+    38.35259,
+    -0.48454
+   ]
   },
   {
    "id": "el-barrio-2027-07-16",

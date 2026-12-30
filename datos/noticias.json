@@ -1,5 +1,5 @@
 {
- "act": "2026-12-30T19:36",
+ "act": "2026-12-30T21:26",
  "titulares": [
   {
    "medios": [
@@ -16,6 +16,12 @@
      "i": "https://static.eldiario.es/clip/22106ba3-e57d-49e3-a128-4f585b191025_16-9-discover-aspect-ratio_default_0_x409y179.jpg"
     },
     {
+     "m": "El Mundo",
+     "t": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
+     "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195316616_150x0.jpg"
+    },
+    {
      "m": "El Español",
      "t": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
      "u": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html",
@@ -25,12 +31,6 @@
      "m": "elEconomista.es",
      "t": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos y augurar su obsolescencia",
      "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZVNwR3R2TVlrZzhpY2tNdnZEQ1BpeExYcTZJUW9LZERPWTcxYmJsMmMzdDdnWFMwbDJiMUp6VDZMMjFySmtlSmpnYU5ocWszTVl0Mkl1SmEzeld2dUN1LUN5VU83eWdON0tENHg3OVlEZnZuemg3UTFVdmE5M3VVZ3lHMXFfaXE3ZE1jbEY3c2ZtTjZ3M0pLdmhRUEJnWE5fOGZHSW1nT1pqRjE5Y1NCZUUzS2RFTFZ0anhXM1dBVXBfRXJzeWZjdFVnYjVWX3VKYnNzY2h4UWZmS1hBUkh0ZkJjbl9UX3F5TE1iaG1wQzd5VlJfNlRiTg?oc=5"
-    },
-    {
-     "m": "Cinco Días",
-     "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-     "u": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
     }
    ]
   },
@@ -182,10 +182,10 @@
     "i": "https://imagenes.elpais.com/resizer/v2/TDQYGLHP35A5VNO6P6DB65WFOQ.webp?auth=c8dc5239158e4c5e5c4958ae051082c479bfdeaf06dd8390001f3c366e63b71a"
    },
    {
-    "t": "Muere Diógenes Vinicius, portero del Santos, en un accidente marítimo en Río de Janeiro",
-    "u": "https://elpais.com/deportes/2026-12-30/muere-diogenes-vinicius-portero-del-club-santos-en-un-accidente-maritimo-en-rio-de-janeiro.html",
-    "x": "La madre del futbolista, su hijo de 11 meses y otra mujer también perdieron la vida",
-    "i": "https://imagenes.elpais.com/resizer/v2/LQN7MJPLGBEBFI225RRKNBV5MQ.jpg?auth=c63b6d06cab132b00e18395449a7237696a7ea9bd756724cd01d66e993b4344b"
+    "t": "Bodhana Sivanandan, el nuevo portento del ajedrez, subcampeona del mundo a los 11 años de la modalidad relámpago",
+    "u": "https://elpais.com/ajedrez/actualidad/2026-12-30/bodhana-sivanandan-el-nuevo-portento-del-ajedrez-subcampeona-del-mundo-a-los-11-anos-de-la-modalidad-relampago.html",
+    "x": "La inglesa, fría e incansable, logra en Estambul ante la china Jiner Zhu, de 24 años, una de las mayores hazañas de precocidad en la historia de todos los deportes",
+    "i": "https://imagenes.elpais.com/resizer/v2/RQURXXTOQNGFNAGY2GJKZXY4KU.jpg?auth=3fa0d5efdfd471c632255c45e2da8fc5d1dddf9e0b7ad01d6f0234e757bbf415"
    }
   ],
   "elDiario.es": [
@@ -266,7 +266,7 @@
    {
     "t": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
     "u": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-    "x": "Hasta ahora había mantenido un perfil bajo limitado a lo estrictamente protocolario Leer",
+    "x": "Protagoniza su último acto político frente al compromiso de PP y Vox de derogar la Ley de Memoria Democrática tras haber mantenido un perfil limitado a lo estrictamente protocolario Leer",
     "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
    },
    {
@@ -288,10 +288,10 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978581156180_150x0.jpg"
    },
    {
-    "t": "Díaz-Canel advierte a Trump de que Cuba no se rendirá: \"No vamos a arrodillarnos ante el imperio\"",
-    "u": "https://www.elmundo.es/internacional/2026/12/30/6b351d6421efa0a4118b456f.html",
-    "x": "Señala que rendirse sería \"entregar el país a una potencia que humillaría a la nación y que borraría las conquistas y los beneficios de la Revolución\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986427377881_150x0.jpg"
+    "t": "Escalada entre La Habana y Washington: Díaz-Canel rechaza rendirse ante el \"imperio\" en pleno aumento de la represión y la tensión militar",
+    "u": "https://www.elmundo.es/internacional/2026/12/30/6b3552b0fdddff13438b459f.html",
+    "x": "El mandatario descarta rendirse ante el ultimátum de la Casa Blanca en medio de la actividad militar estadounidense en Guantánamo, los rumores de fuga de la cúpula castrista y el pico de represión más",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986566698715_150x0.jpg"
    },
    {
     "t": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
@@ -312,22 +312,22 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981188479026_150x0.jpg"
    },
    {
-    "t": "Covite advierte que los 258 actos de apoyo a ETA en 2026 son el \"caldo de cultivo\" de los nuevos actos de violencia en Euskadi",
-    "u": "https://www.elmundo.es/pais-vasco/2026/12/30/6b34f654fdddffce758b45a1.html",
-    "x": "El grupo de víctimas presidido por Consuelo Ordóñez constata un incremento de las movilizaciones durante las fiestas patronales. Denuncia que el Gobierno vasco no ha activado un régimen sancionador po",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986332982182_150x0.jpg"
+    "t": "El Barça se descompone en Estambul y deja a Sekulic contra las cuerdas",
+    "u": "https://www.elmundo.es/deportes/baloncesto/euroliga/2026/12/30/6b355f9cfc6c833d448b4598.html",
+    "x": "El conjunto azulgrana encaja su duodécima derrota en los últimos 15 partidos (101-75 ante el Anadolu Efes) y ofrece una alarmante imagen de impotencia en el año de su centenario. Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986601693569_150x0.jpg"
    },
    {
-    "t": "La DGT lanza un plan para reactivar las 60.000 matriculaciones pendientes por el ciberataque",
-    "u": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
-    "x": "El gestor de tráfico detalla su operativa temporal hasta que consiga reestablecer sus sistemas Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986240268330_150x0.jpg"
+    "t": "Intelectuales y académicos firman un manifiesto que exige a PP y Vox recuperar los topónimos provinciales Gerona y Lérida junto a su actual denominación en catalán",
+    "u": "https://www.elmundo.es/cataluna/2026/12/30/6b352f0be85ece752d8b45ad.html",
+    "x": "Convivencia Cívica Catalana pide a Feijóo y Abascal que la reforma legal se apruebe en los primeros 100 días de la legislatura Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986475321150_150x0.jpg"
    },
    {
-    "t": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
-    "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
-    "x": "La causa está abierta por los delitos de revelación de secretos y acceso ilegal a datos informáticos Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17985854614489_150x0.jpg"
+    "t": "La casa de los horrores en Badajoz: 39 años de prisión para el hombre que violaba a los hijos menores de su pareja, también condenada",
+    "u": "https://www.elmundo.es/espana/extremadura/2026/12/30/6b35484fe85ece0c158b459f.html",
+    "x": "La mujer \"era quien los llevaba a la habitación donde se ejecutaban las prácticas sexuales ilícitas, a sabiendas de que iban a ser agredidos sexualmente\", según la sentencia Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986540313847_150x0.jpg"
    },
    {
     "t": "El CEO de Kering (Gucci) se disculpa después de que un audio comparando a sus clientes con \"vacas a las que ordeñar\" hunda a la empresa en bolsa a niveles de 2016",
@@ -430,10 +430,10 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435035.jpg?p=w:150/h:110&h=slYBtS3M"
    },
    {
-    "t": "Feijóo hace suyas palabras de Abascal y el líder de Vox le anticipa sus posiciones: gestos que auguran la coalición",
-    "u": "https://www.elespanol.com/espana/politica/20261230/feijoo-hace-palabras-abascal-lider-vox-anticipa-posiciones-gestos-auguran-coalicion/1003744510831_0.html",
-    "x": "Vox mantiene la incógnita, pero el traspaso, el pacto en la Mesa del Congreso y los guiños entre ambos líderes dan más opciones a un Gobierno conjunto. Más información: El debate de investidura de Fei",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434454.png?p=w:150/h:110&h=JefhRZc3"
+    "t": "El PSOE apoya una protesta a favor del castrismo y contra \"la dictadura de Trump\" enviando al eurodiputado Cepeda",
+    "u": "https://www.elespanol.com/espana/politica/20261230/psoe-apoya-protesta-favor-castrismo-dictadura-trump-enviando-eurodiputado-cepeda/1003744512116_0.html",
+    "x": "La manifestación ha sido convocada por el Movimiento Estatal de Solidaridad con Cuba, CCOO y UGT y apoyada por partidos de izquierdas. Más información: Sánchez opta por el silencio para que sea Feijóo",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435209.jpg?p=w:150/h:110&h=5GHFw17l"
    },
    {
     "t": "Pedro J. en 'Ana Rosa': \"Abascal no es un doctrinario, no tengo ninguna duda de que tendrá una vicepresidencia\"",
@@ -442,10 +442,10 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434536.png?p=w:150/h:110&h=z6qSjcjn"
    },
    {
-    "t": "El segundo robo de datos en 20 días a la Agencia Tributaria dispara las alarmas sobre el secreto de los contribuyentes",
-    "u": "https://www.elespanol.com/invertia/economia/macroeconomia/20261230/segundo-robo-datos-dias-agencia-tributaria-dispara-alarmas-secreto-contribuyentes/1003744510823_0.html",
-    "x": "Hacienda advierte que nadie debe pagar una presunta deuda fiscal ni intentar cobrar una devolución sin comprobar que la comunicación sea verdadera. Los autores de ambos asaltos podrían ser los mismos.",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434447.jpg?p=w:150/h:110&h=sjrag4Fm"
+    "t": "La RFEF sufre un ciberataque que ha afectado a 'Fénix', su sistema de gestión de licencias",
+    "u": "https://www.elespanol.com/deportes/20261230/rfef-sufre-ciberataque-afectado-fenix-sistema-gestion-licencias/1003744512086_0.html",
+    "x": "Al ser el gran registro único del fútbol federado en España, la base de datos almacena información personal sensible de cientos de miles de usuarios. Más información: El segundo robo de datos en 20 dí",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435193.webp?p=w:150/h:110&h=0FLD2p3H"
    },
    {
     "t": "La oleada de ciberataques dispara las alarmas: el 017 es el teléfono al que llamar si crees que te están estafando",
@@ -486,6 +486,36 @@
   ],
   "elEconomista.es": [
    {
+    "t": "Crítica de 'El mar': la inmensidad de un sueño frente a la crueldad de las fronteras",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0UyLW9tc0ttZ2VKQ2hwRUNIWWF6V05NdExrMVU5ekZ1dnRuNVF4TGF3R25WNzVSUjJxOWhKazVKSTdjUExUVEZ2NzI5bXBPNy1VLThiTXIwTGpMT0M0RzdEZTRJOGRXQUNzTXU0bGR2djVuX3otd29aejdXNlZfUTFxZGQ4NDhEdzlNUHA1bXdoUHdwWXdLYW1Gek5XSmlEVXZjdkN5QTh4SUtqemhoLUtYT0RhcVZ2LUtkRF94eHF5WFRLMFN5YndkWEM3MHUtLTNKRVV1U21FVVh2anNB0gHKAUFVX3lxTE9rNlZuRjEteERsRUQ1RU13a21aOC05aU1nUS10dUZBQ19mQzlmTVVZM28wWnNUMFFmYklPU09qdmwxUi1zOFd4bEVuTWlWTUhkZHEwVm42REtHOFBSeGFoa3ZSenFfRW5YaGxpcU5yQl9TR0NBWk1mM1kwMzVTakhPVjVmaUdKLVZsZFpmVUdlMzVYc0dEeWRzcHhtUXZmaUF3MUUtY1pBZUI1cXdVTWR6WnI5Ti1CSGYxTDJMSC02UGtIekpXSzJwOGc?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Crítica de 'Vaya tropa': una Mary Poppins con disciplina militar",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEtobkJCVXFtUkh3SGhwaXROMDFFZmFJVm52V2NMa1BCSkRjNEc4dlM3MU5QU1JRdjBNc1lxMGtLR1VRSU9mVGZVd1htOXY3OVZjeGVIMmthQmhvcFpJSEZ3RmV3LWpDSzFxcHhLTGRHUy11UEJtLWRfWmdtOHR2b01mcmIwS0EwVmtENVBTNk9hNVgzWWg5ODVwVFp6aDdic3hPVG1zOHdHQmNuOFZvWUlrREdkd3ZCNmRfYnVaWHlHaVRV0gGvAUFVX3lxTE5qZVNFZzNuQU16WDRvcWNzc0wweER6bnVDdEpJVElvVVNUM2VNOXhPa1VmT1l3WXk2XzRTUjUyZ2ZTcGdUbV85bEZHYktPMW14UjhUdThJMDBaNTNFN1RfREVzMjJXUVhvdjVabGNLWVE2OTdFZGNBSVBPOUxLeGczNWRXOURqMHVIV0thMUszNUdjOWpqWl9nbHRydmNrTFFqTEozOG9KTThMazN1LVU?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Crítica de 'Perfectos conocidos': una familia al borde de la erupción",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGJiRGlYWGpKcUt6R25kVHQtMThpdWc5Vy1faDMwZ3pLdEwzUDBpZC16dDY5em1LM1BoWGxQVFFoS0FhNHdTb1ZfZjNfeUlSU0NYWDh3TE91bVlnNWZKRFFNRzBYdEVYWm5IcDNhTlNXb2dYRTRJLWhvc1B3WDVidmduZjZvbkN0QVlTYmJpZ3VBUVpqZ1EyZVhpWkRsUmt3QzZwT1J5MFVwcms1SmRNTl9wRnBNOXA4TEhIb3FqdE10WHgyR0ZieXBaNNIBtgFBVV95cUxOWkZmbDJNTVp3YnVpdl9UTm5Fa3lFTFc1SlNVaU1UZFdkZjZPTjdoczRuRkxYSzcwNmRsMjctTXhScjJsNDlOVUxZa3VidFQwVDg5YUtHWEhhQlJmSG1ybktiLTg2MzdmMEdTOG1rUHhLQUVQQ0dYbFJVY2w2MTZsbDFKbGY1ZEFjUFB0TTJoaWV0UHVNcWJQNzhtb2pKd1lvQWk0WVJUVUNDNkREYWNJeGlEd2JqUQ?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Crítica de 'Cobarde': la valentía de amar en mitad del horror",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcW5JLTk0aXc0TFAxNXR4MGZBbVYzNTdBN21rLW9HVTBxWVpkNlpnSXlObldWTGNGN0VySDljWk5vekRoTFdsalhBQnA5Y1JSMHBMVFZqR2VPTTBJcWZsSUJCSVYwWFlnUVpUczU1ODdsQnhveDVqdUI5SzFxZTFrNmNSWjNXbGFjM3JSMW0xNTA0c3RvdjRIbVI4Snk1RG1ub1FSSmFhV2xxajd2OEhPNkZ5NlRGUllpOC1YTVBUVlTSAasBQVVfeXFMTXRwS3VqR3R1WkxrTmE0V0NsWmd6VXhQSzA2bVFnS2puRW5vZ2tPdnJrNUpySWxSdlNzNWtxYzVUWXdycV9uUEpQMkozZ20xZGM2SmM2QTRuTzRjdUFvaDVucGZTc3hhbkZXYktrM3V6RTlvRzBrSDRmZXRISWtJQkFWT1dIRXpsY0JkNzBsUENla0gtbEZfTXp1WHQ1dEltQVA2enRBek40c21r?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Crítica de 'Angry Birds 3: La película', unos pájaros que han perdido la furia",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSE5iQk9DdmNyX3NTbEVYdElDLWpUWFJNMWVzdHJfaFFqQnQ2UjVKVlRvQ3IzWTlFaDVWczljZ1pwMjN3YkpnVVFISXU3dmkxX2ptMU5WLVRCOGQ3eDdCTFRVd1ZJZEFNN21wTlB2UGhhUldITkNXajFGUWs2R2o1UVo1TnB1eGQyWHJtSjY4M0w1YVZpTmxaNlhuTGhYczJJMDlCNW5QMUhfM185SHJVajA5OFY4cW56cUdvOUlFZGNSNWwxYXYxUWVianpwS3VITElHRERR0gHAAUFVX3lxTE5pUlFDc0MwYW5hUHZLWVRxYng1VjlrMm5YallMQjV0Y2Rzb2FNdmRyb0pBREZORWVWWFpPZ2tSaFE0cW9TNjRFSjRBdDVNQ3lLa1hod3M3dkY4OU5RQVV3MkJyRnNhWGFHajh5UVFBOEl5ZzVVSl9HcC1tS2NNUmtKRGltR2VYOWlmYzM1cGNWNWhzWGhjMHNNS1hKUEE2YmhORDhQQ3VYOE55SEQza3BWNFl1OUh2bHdaVWtjZUx4aw?oc=5",
+    "x": ""
+   },
+   {
+    "t": "Crítica de 'Pinocho': Desatado, cuando la infancia se convierte en pesadilla",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVJHblFKeVM0LVBhMGU3TmdnVjZ1RHMyYkZ4ODNyQUNfNGVzNEJJTXl1bVFTOTFGOUpqejhjeVAzbUprVlR0cjROVTVya3BDNFRfOGlmMmU3OUpiZEl5R2h4VWVlaE1pZDRKS3g4QkFiRy1sOXNJN0JFMVRKZDdac1pRcUczRnY2bVh6SzV6QkZmNEloYWhxV3ExS0N1RmxvRnpvZGw0aERzemZMTE9kSXlNQTlrOWNac3gzZUloTmhEVXJjOTBVSE9iLXNRX3EwcFB30gG-AUFVX3lxTFB3YUtvNXRJTmplWlZKSVJ5Sm9tX2RTcHRJcllCcER4UGgzRGRHLVdSYVo5Q000dDNaVjI5bGVGWkpXMkRNd0VnSS1WX0FveVBaVF9XeXZmaXVqR1pVNkxFM1lCRGdIZml0cGxBNEJnVk5Yc3ptSXN0Nm5yM1pwYWhMcDZoR2k4VHhEOXhEUXJRdGNYLXk2aExPVWp4a251bE1RenBxbkhFNHVoQjl6Z0kxUmdrbk4yWEM3ZnI0dFE?oc=5",
+    "x": ""
+   },
+   {
     "t": "Anthropic veta a SpaceX y Tesla tras descubrir que usaban en secreto su tecnología para entrenar a Grok",
     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbE5rT3BfMVFlakxpdG0yWC14Z1N6ZFQzN0piYWJ5aWUwQ1VDS21rWXgxamlzdlJtSFptaW1vb0I1MDNZZXU1OC1ZaTRaNkVVYmlGMS1CVGVHbVotYk5RUlNiTERUamxnSzE0akw4TWI0VlFaMWVJNEtLQlFrblFHUlV4eWhUbS1VdmpjWWU2WDlXU0VHN1FvNHBuQXNvdlA1akh2Y1ZHZ1cyQXdYNG9VVF81VUQxTHhYVEs0WmM2Z3NkQ2NwRXMyX1NEMS1ZTnpJSjBBM0ZhTGh3MnNtN0wydEZNbXFvSDkxQkZVdmVKbFpSNVZiaHB4LXEweWg1UTNC?oc=5",
     "x": ""
@@ -506,43 +536,13 @@
     "x": ""
    },
    {
+    "t": "Científicos del CSIC y centros valencianos desarrollan un innovador tratamiento con levadura para proteger las naranjas de los hongos",
+    "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNREZscDdUUmIxOXhaeHFtQzhFbEFSeHk3SUYwdEh0Z29iWDV0ZC14Q1FiajRsM0daaGpiZU9QcEp1VmVhV1pORVB4UzZGUWItcnZ5SXNPNDlINlZqUGhQLU5rYi1GcWtvMXpZSGo3aUh2MGpKRnA5SWFsbjk2eXNrS0ZHVHFDcTN6cmZYXzRLVlNoc2dNQTR4bE5GTVgzcHNfam1kdVB6cl9wSktRR1N5YWJCeHlOYzNNYXI4aTFUa1lWdkVEWGJqdnpuNTdxQnVtMG9SQm54WW1FYlZsZi15TmpBM0YwY0JJdVE3aUNiMUR3X0lzTDMxelJOLU1Oc013UzBvVktUNG1PczRiZlROem9nU1AzY1VGMkJCcHB6VXh2MTNGSHlR0gGSAkFVX3lxTE81UkpHUHNvai14c3NENWZwUGNvT2VsVDc5c2dGWFloXzFYN2MzZWlaZlhYZXVtQmFmcl9PLUdibVU2ZEd5U0p3U0FDa3dDRUx3VFJkWGczemFiR1F1SVlXb0JmclZBMVE5SlRCcDY4VG9RNzRPbnlCYkZndVlSaDhGTUJKRmZVWFVZdzVSREJmMXN5NHBZYlZZX1lpaUN2Vm0zU2VhU1FydDN2U3NYV0o2QVJRQnFpSUh2MnhSOTUtR3pST0I2alpXazA0eGFpR2Z4eW1vMExwaG5qQzBMQW9EbHZPaDQwUkVDUVBEM0xLQ0xCV2pnalJiM2lzZ1BwQjVTbXpRRFp0V0lpdGNjYlpJWFE?oc=5",
+    "x": ""
+   },
+   {
     "t": "La OCU publica su informe de roscones de Reyes: \"El Corte Inglés y Lidl lideran la clasificación en un año marcado por la reduflación\"",
     "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcEYwQVllWmtEU1JDSmdyS2Y0RWtvcEpRVzdZUWNsNFhON0FlV2VQbTVWUUJjLWpFN0JYeEhmd2luSzY2ai1iS0FkT3RBam82YmN2SVhNekZQYzZmZk15RDBSYU9VVHZkTEpseGpfTGQyX2FKQUZyMzltcVk5YnNTcWpWaGJXNDB5cjZhSjVUTXd1NURDR3ZsMDUxWkVtTkMwZjFNYlFXZ0Viakxxdy02c1BwX0c5NG1mS1VtWVdBWEc4S2NnVjFuQ1NveVRVZkdNYVAyMGpOYTdVMnZ5dGFSNkVod1BfQ1JYN3VndmF2OElXUkhUamhwM0w0YjV6Q185R0xBTmRzRXhlR3Jnbi0yM2ZWUXZrZUJoWnJ3bDlXbU1aSnFz0gGPAkFVX3lxTE0zaF84QXZJcDByUTJzQ0xiQkNkN1BRdjdQN0xENkJSTHFrYWpQVkR1TjJrdmplZzRCY2VhVXBJUE5rUjhHS3JqNnc5ODB1TVNxTFdJMmRWcTFOMndxUThvMk43eEZzUC1KWjJkM1hUUU02QTYxOUlOQ3c2WkRpc2NoYTJyU2VMa0JoWUpsX21uWHFMalJPdzBiZHctRjJfZUZrOWlZLTcyTDIxZEk1dWtvaXp2NEVSQTJMOHYzYlNuT3h6V3Q3NGpQeUJjSktUR1dvdGh6NUxsMkZvR0NLZnhBQzdHY3JOM1kxZVc1M0FzakhHRTVnMWJULTBfWjdVUXZCSlNJWjc3MENRZEpsNlU?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Las 8 mejores películas de 2026, según los críticos de la BBC, que puedes ver en streaming en España",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdm90Ni1xd0doU19XTzE2Z3YwVGlvWXRvVGNUaU5scGdKdUs3TG5xM25USVktZU50aVRCT3ZGcjNQbmU5MTVtX25Ga0hlc2ZGOExVbVpuN1FVMUFZclJ4SWYyMWgtLTQwdjR2TVN2S1FqYVptcjBSQk9tcVNtZlppU3JTYTVSTXgzQkZES1NMM2otQWxYSUtzOTRKYzFWVFlqVGZyR3NjUXBoX0hpellENC1INXlxYmE5OEZtbHNvV3ZuR2t0OFBDeUEtZzY1enBqWXBvQTVja3pyOXZkZDA2MkRTZTVLVXNRSXFsaVdYbXpFSFNiMmfSAeABQVVfeXFMTndqV3dLSUVnLU94UTFiaFJOdzZlMHBwM2paYmxZNHphMEtMbUxrbzQ1SmhlQks0V1pGU1NHTWlmbzh2dXBQNklZcDhyd1hBenRBMHVTS3lVaS10eVlEOWtjS2ZNcXZyTGdkNlQtZUZ5MTRuRkFJRjZZRVZYM1RVcHNIa0RqeV9yWjVJbDU4OTZZMGhWTElJWnpSdjFUYnZzM1JiSHhwdnRVY3F5NXQxWE1wZnppb0pOR2R0cVdtYzlsZkNXNnRQX2tRU0piS0otNUlSVkFSTXpJd0MwUXhacTA?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Carmen Borrego aclara por qué rompió a llorar en Nochebuena tras su acercamiento con Terelu Campos: \"Estaba llorando de emoción\"",
-    "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxORDJhTDhTV1Z3TWsxaFN5eE9KLWJ0OFFBMEZaQ2hoTUpuLU9DVjktN1lPTFdSdE1LM2UxMEg3SHliYUpLaHl2OGJ0cUtBVUZaaFA3R1h6RWl2N0ZyWXRqX25qNGhxZW9rQTMtNFpQM3BGQ29VWVNOU3cydHdhZm5fWVhxOEJSV2Z5U0M2amN6VFBtWkpTUTR4cG8tNktrZWN3NDRFLUxLaDhXWmVMdjQ5N0RDUnlSNGxSQlRzLXRNQTBhYUlhMXpVX1lyU1RzMC10ZDBHcUY5X3BETDJQLUV6UUxRa1pqYW94bjJIbktLVk9RUUZCYlR3QklsMy1TbjhETzVsazAwNE1CLU90U3dPRjF0M3c5MDJHMFdnQjFXOHlQNkVXSUhYYdIBkwJBVV95cUxNRXRBdFMtTldLX2J4YjZIa05uZXJDbHJnMG9QRzdKZkFVZm4yU0xIUWlMQWJ2YkczWDl3MU1hVGYwbHFhdG5NZFRnaV9MTzVCR0lGazhQM1ljRjBTbm5RQUtzVlVXaWk4cGVMNkpqRHFqQWpFUENVTWdGaFAtd0x1MDJZWkpQUmtGSWN2TEI1S29tb0dmU0FBT09hTldRc1BpakFjVDljWnRqbzR0Skt1VFFaSnoybEpSSGMwV1p4Y3JmbE9WTjJHa2ZYeTkxai02RFQ3YTNoVi1RaHYwRXUxVW5JbEhXWGF0Z19XVTRQTVkzSWd4QV8yQTdfUTB5R3FHTUx6MEw2V1FocEdQcHQ1SU90QQ?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Platanomelón sufre un ciberataque que expone datos personales y pedidos de sus clientes",
-    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnJjZ1FlclRHZE81cEc4amVqUjJwaFFyaWI5UVRYR3lmaUN0eE5TajFQNENkY0JGekdmVnBWVnpNVzhnbi0zbUFtTzdZYzI2QmdMRXdLRm45S1VQejZ0RFpIZUd4LUczejBwYk5HdUpoOGJ4VmxMYTJGY3NaZlBwdjI5LXNwWmdycmNGYjdJcXo5SVFNVG9OQk1FU1NyRjF5SUpfX242UWRwM2RCM1FFZUZkZVMxV29zdkRmOXY0cUk5UzlIWnJ6N1NYYTd3UmxlR18tUVUyZC1jTEhRRElZZDF1cVROTWp6bHdJ0gHWAUFVX3lxTE1FbjREakN2QXJ0d0JNd29SbEZFZDNMc2NMSlRtM0x3dEZNVE16MTVEMlVCZmwwOVZ0dVk0WlRGajhmWGR5UnRjODdGMWNNc1dwdkhxWTNsU0ZXWW1MeXhGWk1nc2FpOWxaRzlSSkF1M25jZjZtblZUN0RDeEtXQmJmVW4weTFkQ3JFNzI5TW1ENzEybHJSTWt3enZyaG9NNHRMMG1xNFI2eTlxMVcxbFVsV0ZVRlF5V3hDeTEzWHB5dzRaQTZma3VrTjlEODNZaXdKalRiOUE?oc=5",
-    "x": ""
-   },
-   {
-    "t": "El secreto del nuevo martillo de la Catedral de Santiago para abrir la Puerta Santa: \"33 centímetros y forjado en acero hueco para aligerar su peso\"",
-    "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQeXh4ZGhjclRsbi1oYjZKd3hvQktjWXBDZHdKNkZMQkUwRWlXUmtMM255YzJnV0VsOHpPNjBYclBBY1lSdGNnUjZZdFVMZFNzT2xSYS1NX2xGOUNhY1VHY2lIMC1zTVFJWlRON2RjMlRRS1U2RTB2bTkyb0FFMWs4YkE0SklRR3Byc0dsU1VDVU1wWUprVkpZQkNvcEhTekItV1U3V29QWlg1UlBfeDZkZjAyTTIxejBQSS1MVlpzajhiUk9UVFhpM1JNSFhaUDZmMUc0R3NUR3dmVDlURTVpS2NBRzFYdGhoY0M3aW5meWlWQjV0Y1A5aEQ0eXJVaGt3QzY4Z3Z5RUhEUWJLMDFZWTVKV3BTM2lUVldleDlfdEFpSlZrVmFDVmZ3S3RHeTdhODFXZ9IBnwJBVV95cUxNNUloSk1oLWtIajJIX1FsNUtINjNxODg4eGtEaXI4TEJiNmN0QXRvM19jbHZIU3dJVy1MMHRyRFo3OGY3T250YXdxcEVYdGlaeVdmanZ3MUpLQ1hya3N1R3VzYTh2dFFsU21ScnRxSEJ2SW9scUZvaXQwQXJyb28tc2hibkNsajlLMjdjWU1Ya2VhcFZ6U1FlTS1LLVJZTWtlNmpnOGd3R3NjOVoxSURJLWZOdGNjNXZSZDNSZEMtVHdaal9KeFJGVktPODRuN3JTRmFOOS15LXBYTUUxb1I3dU04dGVqdWxWUmw1clNFMmdxUEN2TjVPOFBOYnVrek01b3c0d1FiS0IxRnVOdlNTSkVRSWNWZ09iS1NkU3hUYw?oc=5",
-    "x": ""
-   },
-   {
-    "t": "La paradoja del aceite: sube hasta un 30% en el supermercado mientras el precio en origen se desploma en Aragón",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdS1BcjgzMl9sUG5Sd1JpenNQNUJDRUprVFVsOUpwY09vRkRQdDZDTm16OG56LWZ0c0o2WUhXdlFWbnU2NEYtdGhLM1o2RkF5SXlZdVpDcWt6RDlsSk9KYmlPVURZeTBWZWpEZU1uSVVoNjgxcmhZVFhOMG9QamZEcUtKZ05zRlc1aUZ6N0RKbkJXU19MQXA2VkpBYmp2c1I0SERseXpDYTJCbURmVmFfeE1wZ0tSV2M1TUdNZXoyYTBqZHh2Y25zX2hCQkd1dlJvWGpnQmw1X1NiZDNNNTM4WG9TWWVzR0gzWTlwbE9TbWE5WlFfRkk3V1BEYXZXcER5SHVuNnpSUTh2d0RYQkHSAfgBQVVfeXFMUGFJYW9Sa0libGx6Y1ZUaFdnWmlIaHctbVNsWk9FVE85X0JVOG9razJmZkhoaE82dkRXOGRKMHV0a00yZGxCLVFEQ1lBM19QaDB2aUxOcTlLTnJXYzllMjYwd3VfdDNKUXd1dmJha3dCcURTMHNxQlRMSjRaS1dTR1VxdHhuQkZiOWNlZFlzeHFDVXJFNUt0WG5rLTkzeXdLUXYtVkFBSDBkN0xkZHJtUWhxUHB3Rk9GMWh3SnlkUDBuV0NnUjlVYTVzM3hNcUFyazJqYjVBbXVJMHdNWlFJU0I4TG9neFlIR21qYS1wVDlTVF93NnNQbGc?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Sabadell vende un edificio en el centro de Alicante por 10 millones a la Diputación de Alicante",
-    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSGJvb1A1UmdfcTBkSktXc3A3cHRwc2ZaZW5nN0QxNWpLbDJ5cjV6N0d1ZEZIcjcybllaLW85anM1cEhHaDUxWjJTOXRrdmxkWFZsc25nWWZCeXBCcHZDSmotUjBxRXliN0M2WVZPOU1BV0htbzVuR3VVbTNGbGpEVjVuUXNFQ2dWQlgzZkpqRE9GaGZfcjY4TURKVDd6RWppNkRrYnJINHZtN0hGeHhCMTJlS2FKb2UzNzJWSFpidDlCWF9wMm5TT1hKU0FFakpITmFzTFdaWG1lQ3V1TmJGQ1lMZjNvV2hhaTlIX05VSWtsMEJtSlBlZzhidnhYRW52WFBXb9IB7wFBVV95cUxNZHdTSVFkbHhOeHlnQ1FrQVVJLVRZZXdiTS1sdHBSNUtGV2ZoYi00WlJES3c2WFYtSHdBZERySVJHSmxrd3J5bzFZaTk0dmNkYU56TkxmZUxuMWZDM3g2VUFjLUxZblhLeDNueHVoWGZDMGNVS1VGdFJNV0RvRGUwRkJIWlZCNzFQUEpMZVdPSnBNcTZ4NVhSNEV1bkNvSHhrNzhJMThfblRjekRYeFRkdFVoaVBDRldkU2lCaVBMOW1xeUNnZHZxNFNhZG5JUHlZZTc5N2VJQ0g2dWVPQS1uVkw2TU10Q3gxZF9lcWxGRQ?oc=5",
-    "x": ""
-   },
-   {
-    "t": "Urbar Ingenieros prepara su salida definitiva de Bolsa con una OPA de 854.000 euros",
-    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQnQ1MURBNWlucjl3eEhlRVVzQXRieDU4bWR6dHZiYzdvUDJ2MEdoM0tvR05HeFA2NHpNV1JCSzkwMHJZbE5tR1ZtSVdmbXdaSW1EYTltenFkUE1jc0J6NDFVN3hiVXEzLWpkb2todnFEV25yMjRmb0VBUTh6a2hhX1lnMlc4M2VyaTkwX1Byam9fOVJ1T3lua0JiZFpvQWJOR0JhbU9uNUlVY3NqTTBMNkFqbXVpeVp1OGd1YkFoYlhqWDAzWTg0V1ppNG5oNGlyalJSSm5TMkh5VzRkM2tPUVE0eXo3cWhfQ1JXQkFpWnVvZElzWTBQNXp30gHkAUFVX3lxTE9vdHZ4b1dWbm13NnJuN293SGwzcExteWI4T1JDdlE2enBtU2JMd09iUE1rbDFmdkpzV0g5a2dza2NDeDJZLU9MSTZDVG96R1ROcFd0TkEzUFFGTGV2NFBiM2o1M1ZodnBjQXZPcXBpT1d0RzZzaGp0UHZNcDRjZGJkNUt2ZnRiOFhNemZON0hiQldKS3ZzeDkxSzFiNGswYVpuZXQwZTc0Q3lLOFJiWUUtQm1GdC10Z1pFR3NVQlh4Q2kwdUlhMGFoXzlMQkhqYXk3ZGtsSXAzSU1qaU5TWEhobTJjdg?oc=5",
     "x": ""
    }
   ],
@@ -558,6 +558,12 @@
     "u": "https://cincodias.elpais.com/fondos-y-planes/2026-12-30/los-fondos-de-inversion-registran-su-peor-ano-de-captacion-de-dinero-desde-2020.html",
     "x": "Las suscripciones netas caen un 59% respecto a 2025, hasta los 13.305 millones de euros, aunque el sector encadena 14 ejercicios consecutivos de entradas de capital",
     "i": "https://imagenes.elpais.com/resizer/v2/VRLTN5XPA5PFJAOGOUEE2GNQZI.jpg?auth=f9558d2f1e02d6f049847c843320068dc896e31b90a54fb396de2bf927930163"
+   },
+   {
+    "t": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+    "u": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html",
+    "x": "Algunos de los miembros de la Fed vislumbran aumentos más drásticos de las tasas para controlar la inflación pese a las presiones de Trump",
+    "i": "https://imagenes.elpais.com/resizer/v2/IGPFXZNGPJPCHBZVHYUA54JMAA.jpg?auth=c26c759fd5a5dbe0b482e39494da89637adf54b9eb873920eed1755faf5bcfbb"
    },
    {
     "t": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
@@ -584,16 +590,16 @@
     "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
    },
    {
-    "t": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-    "u": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-    "x": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
-    "i": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
-   },
-   {
     "t": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
     "x": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
     "i": "https://imagenes.elpais.com/resizer/v2/BTY6JH7KEZP2RMUE5OA2VEV5AU.jpg?auth=b17e5ec098639f1de68a41731af93533f76441d2489d53ab4f751ed729bc379e"
+   },
+   {
+    "t": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+    "u": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+    "x": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
+    "i": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
    },
    {
     "t": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
@@ -606,12 +612,6 @@
     "u": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
     "x": "Es la única aerolínea española que opera desde Madrid a La Habana. Suspende los viajes ante la recomendación de la agencia de seguridad aérea europea",
     "i": "https://imagenes.elpais.com/resizer/v2/WMTUWOTNAFDDBF3GNUYTKMDYEM.jpg?auth=b08d6d226534eb77c1bfded670075a07e50c1b1972c89cc71ef7cc9670ef297d"
-   },
-   {
-    "t": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-    "u": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-    "x": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
-    "i": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165"
    },
    {
     "t": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
@@ -631,6 +631,12 @@
   "Cinco Días": "datos/iconos/cinco-dias.png"
  },
  "buenas": [
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+   "u": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+   "x": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this ye"
+  },
   {
    "m": "Good News Network (en inglés)",
    "t": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
@@ -684,12 +690,6 @@
    "t": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
    "u": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
    "x": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neu"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-   "u": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-   "x": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
   }
  ],
  "ciencia": [
