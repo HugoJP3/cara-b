@@ -23,6 +23,18 @@
  ],
  "shortcuts": [
   {
+   "name": "Apuntar un plan",
+   "short_name": "Apuntar",
+   "url": "./?apunta=1",
+   "icons": [
+    {
+     "src": "cara-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
    "name": "Jugar",
    "url": "./#reto",
    "icons": [

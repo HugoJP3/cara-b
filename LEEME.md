@@ -51,7 +51,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Mapa y maqueta | OpenFreeMap; si falla, OpenStreetMap; si falla, el IGN |
 | Rareza de los cromos | Lo escasos que son género, década y formato dentro de tu colección |
 | La palabra | Palabra de cinco letras de un titular del día que esté en el diccionario |
-| Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Los grupos por significado («miran al cielo», «saben a algo») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`) |
+| Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Hay grupos por artista, año, década, estilo, músicos, forma del título y significado. Los de significado («sale un animal», «sale una ciudad») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`): categorías y palabras las elige una regla general, sin mirar ninguna colección. Un disco usado descansa un mes si hay bastantes |
 | Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
 | Arriésgate | Sorteo entre setenta estilos, con ventaja para los que menos tienes. El artista sale de las etiquetas de MusicBrainz y el disco, de los más votados ahí mismo (`js/arriesga.js`) |
 | En grupo | Cada persona dice artistas, álbumes o canciones, o responde a diez artistas de las listas de iTunes en España. Se cruzan con los parecidos de ListenBrainz. Los nombres y gustos se quedan en el dispositivo (`js/grupo.js`) |
@@ -70,6 +70,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Poema | Wikisource, categoría Poesías |
 | Prensa | RSS o portada de cada periódico, con el icono que publica cada web |
 | Planes y prácticas | Webs listadas en `recolector/fuentes.json` |
+| Quiero hacer | Lo que apuntas tú, arriba en Planes (`js/apunta.js`). Se queda en el dispositivo y va en las copias |
 
 ## Mantenimiento
 - **Actualizar en el ordenador**: cierra la ventana negra, copia los archivos nuevos encima y vuelve a abrir. Tus datos siguen en el navegador.

@@ -37,7 +37,7 @@ const carga=async(k,o)=>{une(o,await alm.get(k,null));const v=ls.get(k,null);if(
 export const rato0=f=>(self.requestIdleCallback||(f=>setTimeout(f,60)))(f,{timeout:900});
 
 /* ---------- Datos: todo vive en este dispositivo ---------- */
-export const MIAS=['escuchas','mios','cambios','notas','marcas','retos','vetos','votos','cromos','sobres','cosas','duelos','digital','dias','emisoras'];
+export const MIAS=['escuchas','mios','cambios','notas','marcas','retos','vetos','votos','cromos','sobres','cosas','duelos','digital','dias','emisoras','quiero'];
 export const MB={a:{},r:{},s:{},t:{}},IT={a:{},r:{}};const _tb={};
 const cargas=Promise.all([carga('mb',MB),carga('itunes',IT),carga('tablon',_tb)]);
 if(await Promise.race([cargas.then(()=>0),new Promise(r=>setTimeout(r,2500,1))]))cargas.then(()=>dispatchEvent(new Event('datos')));
