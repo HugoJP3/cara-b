@@ -1,152 +1,151 @@
 {
- "act": "2026-12-29T21:57",
+ "act": "2026-12-30T12:51",
  "fuentes": {
-  "El Mundo": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 26,
-   "bien": "2026-12-29",
-   "u": "https://www.elmundo.es/"
-  },
-  "El País": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-29",
-   "u": "https://elpais.com/"
-  },
   "La Vanguardia": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://www.lavanguardia.com/"
   },
-  "elDiario.es": {
+  "El Mundo": {
    "grupo": "noticias",
    "ok": true,
-   "n": 40,
-   "bien": "2026-12-29",
-   "u": "https://www.eldiario.es/"
-  },
-  "Cinco Días": {
-   "grupo": "noticias",
-   "ok": true,
-   "n": 40,
-   "bien": "2026-12-29",
-   "u": "https://cincodias.elpais.com/"
+   "n": 24,
+   "bien": "2026-12-30",
+   "u": "https://www.elmundo.es/"
   },
   "El Español": {
    "grupo": "noticias",
    "ok": true,
    "n": 30,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://www.elespanol.com/"
+  },
+  "elDiario.es": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-30",
+   "u": "https://www.eldiario.es/"
   },
   "elEconomista.es": {
    "grupo": "noticias",
    "ok": true,
    "n": 40,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://www.eleconomista.es/"
+  },
+  "El País": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-30",
+   "u": "https://elpais.com/"
+  },
+  "Cinco Días": {
+   "grupo": "noticias",
+   "ok": true,
+   "n": 40,
+   "bien": "2026-12-30",
+   "u": "https://cincodias.elpais.com/"
   },
   "Good News Network (en inglés)": {
    "grupo": "buenas",
    "ok": true,
    "n": 40,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://www.goodnewsnetwork.org/"
   },
   "El País Ciencia": {
    "grupo": "ciencia",
    "ok": true,
    "n": 27,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://elpais.com/ciencia/"
   },
   "Unidad de Prácticas de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 2,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://sa.ua.es/es/practicas-empresa/"
   },
   "Convocatorias de la UA": {
    "grupo": "practicas",
    "ok": true,
    "n": 0,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://web.ua.es/es/vr-estudiants/convocatorias-del-vicerrectorado-de-estudiantes-y-empleo.html"
   },
   "GIPE": {
    "grupo": "practicas",
-   "ok": false,
-   "n": 0,
-   "bien": "2026-12-27",
-   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas",
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "n": 5,
+   "bien": "2026-12-30",
+   "u": "https://www.gipe.ua.es/es/tablon-de-ofertas-de-practicas"
   },
   "Distrito Digital": {
    "grupo": "ferias",
    "ok": true,
    "n": 0,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://distritodigitalcv.es/"
   },
   "Taquilla de Sant Joan": {
    "grupo": "planes",
    "ok": true,
    "n": 1,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://santjoanentradas.es/"
-  },
-  "El Muelle Live": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 7,
-   "bien": "2026-12-29",
-   "u": "https://www.elmuellelive.com/agenda/"
-  },
-  "Venta Oficial": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 88,
-   "bien": "2026-12-29",
-   "u": "https://ventaoficial.es/conciertos/alicante/"
-  },
-  "Agenda de Alicante": {
-   "grupo": "planes",
-   "ok": true,
-   "n": 15,
-   "bien": "2026-12-29",
-   "u": "https://www.alicante.es/es/agenda"
   },
   "La Ganzúa": {
    "grupo": "planes",
    "ok": true,
    "n": 43,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://www.laganzua.net/conciertos/alicante"
+  },
+  "Agenda de Alicante": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 14,
+   "bien": "2026-12-30",
+   "u": "https://www.alicante.es/es/agenda"
   },
   "Songkick Alicante": {
    "grupo": "planes",
    "ok": true,
-   "n": 50,
-   "bien": "2026-12-29",
+   "n": 51,
+   "bien": "2026-12-30",
    "u": "https://tickets.songkick.com/es/metro-areas/34604-spain-alicante/{anio}"
+  },
+  "Venta Oficial": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 89,
+   "bien": "2026-12-30",
+   "u": "https://ventaoficial.es/conciertos/alicante/"
   },
   "Venta Oficial Valencia": {
    "grupo": "planes",
    "ok": true,
    "n": 60,
-   "bien": "2026-12-29",
+   "bien": "2026-12-30",
    "u": "https://ventaoficial.es/conciertos/valencia/"
+  },
+  "El Muelle Live": {
+   "grupo": "planes",
+   "ok": true,
+   "n": 7,
+   "bien": "2026-12-30",
+   "u": "https://www.elmuellelive.com/agenda/"
   },
   "Songkick Madrid": {
    "grupo": "planes",
    "ok": true,
-   "n": 264,
-   "bien": "2026-12-29",
+   "n": 261,
+   "bien": "2026-12-30",
    "u": "https://www.songkick.com/metro-areas/28755-spain-madrid/{anio}"
   }
  },

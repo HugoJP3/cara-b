@@ -3875,5 +3875,50 @@
     ]
    }
   ]
+ },
+ "https://ventaoficial.es/c/mundo-chillon-en-alicante-alicante-alacant-abril-2027/": {
+  "k": "2026-12-30",
+  "v": 2,
+  "e": [
+   {
+    "id": "mundo-chillon-en-alicante-2027-04-03",
+    "t": "Mundo Chillón en Alicante",
+    "f": "2027-04-03",
+    "l": "El Taller Tumbao",
+    "z": "Alicante",
+    "u": "https://ventaoficial.es/c/mundo-chillon-en-alicante-alicante-alacant-abril-2027/",
+    "s": "Venta Oficial",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/mundo-chillon-en-alicante-alicante-alacant-abril-2027-ee3b1ab4379537e00020f56d98ffd8ef.webp",
+    "h": "20:00",
+    "p": "desde 15 €",
+    "g": [
+     38.34603,
+     -0.48792
+    ]
+   }
+  ]
+ },
+ "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/": {
+  "k": "2026-12-30",
+  "v": 2,
+  "e": [
+   {
+    "id": "tardeo-pop-rock-indie-en-valencia-2027-01-16",
+    "t": "Tardeo POP/ROCK/INDIE en Valencia",
+    "f": "2027-01-16",
+    "l": "Sala FANTASTIC",
+    "z": "Valencia",
+    "u": "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/",
+    "s": "Venta Oficial Valencia",
+    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tardeo-pop-rock-indie-valencia-enero-2027-b1aec3b5206b2b707037fbdcbb4e955b.webp",
+    "h": "18:30",
+    "p": "desde 8,56 €",
+    "g": [
+     39.4699,
+     -0.3763
+    ],
+    "ga": 1
+   }
+  ]
  }
 }
