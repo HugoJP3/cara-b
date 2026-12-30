@@ -40,8 +40,8 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Parte | Fuente |
 |---|---|
 | Disco del día | Sorteo ponderado en tu dispositivo (función `peso` de `app.js`) |
-| Fuera, Descubrir y Disco duro | Artistas parecidos y discos más oídos de ListenBrainz. Cada «me gusta» y «no me gusta» sube o baja a ese artista y a los que se le parecen |
-| Lo que falta | Discos más oídos de tus artistas en ListenBrainz, menos los que tienes |
+| Fuera, Descubrir y Disco duro | Artistas parecidos de ListenBrainz y sus discos más votados en MusicBrainz. Cada «me gusta» y «no me gusta» sube o baja a ese artista y a los que se le parecen |
+| Lo que falta | Discos más votados de tus artistas en MusicBrainz, menos los que tienes |
 | Conexiones | Miembros y colaboraciones de MusicBrainz |
 | Portadas | Cover Art Archive |
 | Sonido del tocadiscos, portadas y «El trozo» | Fragmentos de 30 s y carátulas del buscador público de iTunes |
@@ -53,7 +53,8 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | La palabra | Palabra de cinco letras de un titular del día que esté en el diccionario |
 | Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Los grupos por significado («miran al cielo», «saben a algo») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`) |
 | Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
-| Arriésgate | Sorteo entre setenta estilos, con ventaja para los que menos tienes. El artista sale de las etiquetas de MusicBrainz y el disco, de los más oídos en ListenBrainz (`js/arriesga.js`) |
+| Arriésgate | Sorteo entre setenta estilos, con ventaja para los que menos tienes. El artista sale de las etiquetas de MusicBrainz y el disco, de los más votados ahí mismo (`js/arriesga.js`) |
+| En grupo | Cada persona dice artistas, álbumes o canciones, o responde a diez artistas de las listas de iTunes en España. Se cruzan con los parecidos de ListenBrainz. Los nombres y gustos se quedan en el dispositivo (`js/grupo.js`) |
 | Precios, «Más caros» y «¿Más o menos?» | Discogs, solo si pones tu clave personal gratuita en Discos > Gustos, copias y datos > Precios de Discogs. Se queda en tu dispositivo, no va en las copias. Se guarda qué edición es cada disco, pero no los precios |
 | Letras | LRCLIB, una base abierta y sin clave que escriben sus usuarios. Se leen al momento y no se guardan |
 | El resumen del mes | Lo que ya hay guardado en tu dispositivo: discos propuestos, votos, juegos y planes (`js/mes.js`). Sale el último día del mes y los cinco primeros del siguiente |
@@ -74,6 +75,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 - **Actualizar en el ordenador**: cierra la ventana negra, copia los archivos nuevos encima y vuelve a abrir. Tus datos siguen en el navegador.
 - **Versión nueva en el móvil**: entra sola al abrir la app; si ya la estabas usando, sale un botón «Cargarla».
 - **Colores y movimiento**: botón de media luna en la portada. Por defecto los colores siguen al sol; Periódico y Hi-fi son fijos. «Menos movimiento» para el mar, los brillos y las transiciones, y se pone solo si queda poca batería.
+- **Copia automática**: Discos > Gustos, copias y datos > Copia automática. Con una contraseña tuya, cada semana al abrir la app se guarda en Descargas un archivo cifrado (AES-256, clave derivada con PBKDF2). Si olvidas la contraseña no hay forma de abrirlo. Se recupera con Traer mis datos (`js/respaldo.js`).
 - **Copia de seguridad**: Discos > Gustos, copias y datos > Llevar mis datos > Guardar copia. Tus discos, votos, cromos, notas y partidas viven solo en cada aparato: si borras los datos del navegador, se pierden.
 - **Una fuente falla**: se ve en Prácticas > Estado de las fuentes. Las demás siguen.
 - **Compartirla**: cada persona carga o escribe su lista y ajusta sus gustos. Las webs de planes y prácticas se cambian en `fuentes.json`.
