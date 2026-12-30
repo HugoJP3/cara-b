@@ -1,5 +1,5 @@
 {
- "act": "2026-12-30T12:51",
+ "act": "2026-12-30T14:51",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -1508,23 +1508,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
-   "id": "tardeo-pop-rock-indie-en-valencia-2027-01-16",
-   "t": "Tardeo POP/ROCK/INDIE en Valencia",
-   "f": "2027-01-16",
-   "l": "Sala FANTASTIC",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tardeo-pop-rock-indie-valencia-enero-2027-b1aec3b5206b2b707037fbdcbb4e955b.webp",
-   "h": "18:30",
-   "p": "desde 8,56 €",
-   "g": [
-    39.4699,
-    -0.3763
-   ],
-   "ga": 1
-  },
-  {
    "id": "sergio-dalma-en-valencia-2027-01-16",
    "t": "Sergio Dalma en Valencia",
    "f": "2027-01-16",
@@ -1586,6 +1569,23 @@
     39.47293,
     -0.36076
    ]
+  },
+  {
+   "id": "tardeo-pop-rock-indie-en-valencia-2027-01-16",
+   "t": "Tardeo POP/ROCK/INDIE en Valencia",
+   "f": "2027-01-16",
+   "l": "Sala FANTASTIC",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/tardeo-pop-rock-indie-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tardeo-pop-rock-indie-valencia-enero-2027-b1aec3b5206b2b707037fbdcbb4e955b.webp",
+   "h": "18:30",
+   "p": "desde 8,56 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
   },
   {
    "id": "james-muelle-10-pier-10-2027-01-16",
@@ -3538,21 +3538,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
-   "id": "el-kanka-en-valencia-2027-01-31",
-   "t": "El Kanka en Valencia",
-   "f": "2027-01-31",
-   "l": "Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/el-kanka-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://s1.ticketm.net/dam/a/ba0/83b77406-373c-4b35-8887-9e552ecf3ba0_TABLET_LANDSCAPE_16_9.jpg",
-   "h": "20:30",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
-  },
-  {
    "id": "de-la-chachara-a-la-escucha-2027-02-01",
    "t": "De la cháchara a la escucha",
    "f": "2027-02-01",
@@ -4822,6 +4807,20 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
   },
   {
+   "id": "inazio-en-valencia-2027-02-12",
+   "t": "Inazio en Valencia",
+   "f": "2027-02-12",
+   "l": "Palau Alameda",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/inazio-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/inazio-valencia-febrero-2027-1663dc9c6298a2b17509bdfc0f6c65da.webp",
+   "g": [
+    39.47262,
+    -0.36283
+   ]
+  },
+  {
    "id": "los-zigarros-2027-02-13",
    "t": "Los Zigarros",
    "f": "2027-02-13",
@@ -6044,22 +6043,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -6074,6 +6057,22 @@
     38.38991,
     -0.51202
    ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "lepoka-2027-03-13",
@@ -6200,7 +6199,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori De La Nucia",
+   "l": "Auditori de La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",
@@ -6815,7 +6814,7 @@
    "id": "david-bisbal-2027-07-10",
    "t": "David Bisbal",
    "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
+   "l": "Plaza de Toros de Alicante",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
    "s": "La Ganzúa",
