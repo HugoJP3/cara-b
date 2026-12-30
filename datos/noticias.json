@@ -1,31 +1,36 @@
 {
- "act": "2026-12-30T14:51",
+ "act": "2026-12-30T19:36",
  "titulares": [
   {
    "medios": [
     {
+     "m": "El País",
+     "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+     "u": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
+    },
+    {
      "m": "elDiario.es",
-     "t": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
-     "u": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
-     "i": "https://static.eldiario.es/clip/8d9a0db6-1939-42c9-92e7-209e710c1323_16-9-discover-aspect-ratio_default_0_x810y461.jpg"
-    },
-    {
-     "m": "El Mundo",
-     "t": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-     "u": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-     "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
-    },
-    {
-     "m": "La Vanguardia",
-     "t": "Sánchez homenajea en Francia a Azaña en uno de los últimos actos de su mandato",
-     "u": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34f4e0f108d.r_d.1582-527-0.jpeg"
+     "t": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
+     "u": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
+     "i": "https://static.eldiario.es/clip/22106ba3-e57d-49e3-a128-4f585b191025_16-9-discover-aspect-ratio_default_0_x409y179.jpg"
     },
     {
      "m": "El Español",
-     "t": "Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta porque Feijóo derogará la Ley de Memoria",
-     "u": "https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434773.jpg?p=w:150/h:110&h=eIDtdYZF"
+     "t": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
+     "u": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434658.jpg?p=w:150/h:110&h=lhDZNfjK"
+    },
+    {
+     "m": "elEconomista.es",
+     "t": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos y augurar su obsolescencia",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZVNwR3R2TVlrZzhpY2tNdnZEQ1BpeExYcTZJUW9LZERPWTcxYmJsMmMzdDdnWFMwbDJiMUp6VDZMMjFySmtlSmpnYU5ocWszTVl0Mkl1SmEzeld2dUN1LUN5VU83eWdON0tENHg3OVlEZnZuemg3UTFVdmE5M3VVZ3lHMXFfaXE3ZE1jbEY3c2ZtTjZ3M0pLdmhRUEJnWE5fOGZHSW1nT1pqRjE5Y1NCZUUzS2RFTFZ0anhXM1dBVXBfRXJzeWZjdFVnYjVWX3VKYnNzY2h4UWZmS1hBUkh0ZkJjbl9UX3F5TE1iaG1wQzd5VlJfNlRiTg?oc=5"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+     "u": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
     }
    ]
   },
@@ -48,28 +53,40 @@
      "t": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
      "u": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
      "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17985854614489_150x0.jpg"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+     "u": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/JRYXMD3O6JO3BFAWQGB6ZL2LEU.jpg?auth=f03b95e1f36ca6f25673dce85a4b8f53b5fafc97eeb2352fa46fd9521f657018"
     }
    ]
   },
   {
    "medios": [
     {
-     "m": "El País",
-     "t": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
-     "u": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/Q76S4YNNPNCP7KHWMZDIEHXRUI.jpg?auth=698cdafa1feae770a49f40e63defdadc16721e27f6a11b24bf776d9428f5e24d"
+     "m": "elDiario.es",
+     "t": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
+     "u": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
+     "i": "https://static.eldiario.es/clip/27e6c3c0-56a8-4222-8f3a-a333ba4486d4_16-9-discover-aspect-ratio_default_0_x1170y274.jpg"
     },
     {
      "m": "El Mundo",
-     "t": "Muere a los 46 años el actor Carlos Robles tras precipitarse del tejado de una nave en Pepino (Toledo)",
-     "u": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986200566485_150x0.jpg"
+     "t": "El CEO de Kering (Gucci) se disculpa después de que un audio comparando a sus clientes con \"vacas a las que ordeñar\" hunda a la empresa en bolsa a niveles de 2016",
+     "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html",
+     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986429517254_150x0.jpg"
     },
     {
      "m": "El Español",
-     "t": "Muere en un accidente laboral en Pepino el actor de 'Águila Roja' y 'Mar de plástico' Carlos Robles, a los 46 años",
-     "u": "https://www.elespanol.com/eldigitalcastillalamancha/sociedad/sucesos/20261229/muere-accidente-laboral-pepino-actor-aguila-roja-mar-plastico-carlos-robles-anos/1003744510858_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434464.jpg?p=g:fp:0.54:0.19/w:150/h:110&h=GFRY2Z87"
+     "t": "Kering (Gucci) se hunde hasta un 4% en bolsa tras llamar a sus mejores clientes \"vacas a las que hay que ordeñar\"",
+     "u": "https://www.elespanol.com/invertia/empresas/20261230/kering-gucci-hunde-bolsa-descalificaciones-ceo-mejores-clientes/1003744511746_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434974.jpg?p=w:150/h:110&h=ZE3ZgfCZ"
+    },
+    {
+     "m": "Cinco Días",
+     "t": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
+     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/QQ3GV6NX4ZIDPALDAWMN6FA3ME.jpg?auth=9707f8c23a531a15765dc7f1b414efa0d144b7adc961d14bce1094afd2cb659a"
     }
    ]
   },
@@ -77,21 +94,21 @@
    "medios": [
     {
      "m": "El País",
-     "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-     "u": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
+     "t": "Díaz-Canel asegura que Cuba no va “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+     "u": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/MM3KSYA7YVG3HOOCS6QVDA64H4.jpg?auth=08f6172a7f2bb4c8d2dd48381762d7ab4c732fc761584f9baa44153a54d0f932"
     },
     {
-     "m": "elDiario.es",
-     "t": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
-     "u": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
-     "i": "https://static.eldiario.es/clip/22106ba3-e57d-49e3-a128-4f585b191025_16-9-discover-aspect-ratio_default_0_x409y179.jpg"
+     "m": "La Vanguardia",
+     "t": "Díaz-Canel asegura que Cuba no va a “arrodillarse ante el imperio” tras los ataques estadounidenses",
+     "u": "https://www.lavanguardia.com/internacional/20261230/11719666/diaz-canel-asegura-cuba-arrodillarse-imperio-ataques-estadounidenses.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b352a75a336b.jpeg"
     },
     {
      "m": "El Español",
-     "t": "El jefe de IA de Meta llama \"imbéciles\" a los humanos y opina que la tecnología los acabará sustituyendo",
-     "u": "https://www.elespanol.com/omicrono/20261230/jefe-ia-meta-llama-imbeciles-humanos-opina-tecnologia-acabara-sustituyendo/1003744510925_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434658.jpg?p=w:150/h:110&h=lhDZNfjK"
+     "t": "Díaz-Canel insiste en que no va a rendirse ante EEUU: \"Sería entregar Cuba a una potencia que borraría la Revolución\"",
+     "u": "https://www.elespanol.com/mundo/america/20261230/diaz-canel-insiste-no-va-rendirse-eeuu-entregar-cuba-potencia-borraria-revolucion/1003744511713_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434961.jpg?p=w:150/h:110&h=6RSENn5o"
     }
    ]
   }
@@ -99,16 +116,16 @@
  "portadas": {
   "El País": [
    {
-    "t": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-    "u": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-    "x": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo",
-    "i": "https://imagenes.elpais.com/resizer/v2/LN7UQNL33VGPDJUCRWQ2KBYMWU.jpg?auth=dccfb0094bad2d5b1f30e1cb8eb5b551ddb686761d19720a56a01d1069dd7245"
+    "t": "Díaz-Canel asegura que Cuba no va “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+    "u": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+    "x": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución",
+    "i": "https://imagenes.elpais.com/resizer/v2/MM3KSYA7YVG3HOOCS6QVDA64H4.jpg?auth=08f6172a7f2bb4c8d2dd48381762d7ab4c732fc761584f9baa44153a54d0f932"
    },
    {
-    "t": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-    "u": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-    "x": "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión",
-    "i": "https://imagenes.elpais.com/resizer/v2/T3HTBOFEMNJRRJWXX46C4EEYRA.jpg?auth=f4c45723daaadfd3eff14ff789241ca783f44ee696efd51fdff49eeb4b5f60e2"
+    "t": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+    "u": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+    "x": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
+    "i": "https://imagenes.elpais.com/resizer/v2/LN7UQNL33VGPDJUCRWQ2KBYMWU.jpg?auth=dccfb0094bad2d5b1f30e1cb8eb5b551ddb686761d19720a56a01d1069dd7245"
    },
    {
     "t": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
@@ -117,10 +134,10 @@
     "i": "https://imagenes.elpais.com/resizer/v2/MGTK2Z3MTNGC3HQLPP2OK73P6E.jpg?auth=a051f2c5b52214b39a9ac7979e6f4c720674d9ef9333a1c64ba25e4d68d44c29"
    },
    {
-    "t": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
-    "u": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html",
-    "x": "Un trabajador que adoptó una niña denuncia la desigualdad entre padres y madres, una diferencia que el consistorio atribuye al convenio de 2019 y que los sindicatos sostienen que puede actualizarse si",
-    "i": "https://imagenes.elpais.com/resizer/v2/JUXEHQI7ANHKNOYDSR2MLQRFFQ.jpg?auth=c9b5bb8d17cc72e9bb4db5752935977a297d6ca269ba44d793f1961a78d6bfa6"
+    "t": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+    "u": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+    "x": "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio",
+    "i": "https://imagenes.elpais.com/resizer/v2/PD66NNNSFRADXFMMD7XS4P7N2Y.jpg?auth=9db50ac50bc1c6e9dc14f3f203c8166621594f8563352efa8b7c71add642c13c"
    },
    {
     "t": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
@@ -144,7 +161,7 @@
     "t": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
     "u": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html",
     "x": "El intérprete y especialista de acción, de 46 años, se encontraba trabajando en una nave industrial de Toledo",
-    "i": "https://imagenes.elpais.com/resizer/v2/Q76S4YNNPNCP7KHWMZDIEHXRUI.jpg?auth=698cdafa1feae770a49f40e63defdadc16721e27f6a11b24bf776d9428f5e24d"
+    "i": "https://imagenes.elpais.com/resizer/v2/DZPWG6CIMBF4VOUXMRLAYVQKUU.jpg?auth=6b049b57724f3e695dfc85ef7daf8a1799e5e8543151d35cb530b2fe061c200b"
    },
    {
     "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
@@ -165,30 +182,24 @@
     "i": "https://imagenes.elpais.com/resizer/v2/TDQYGLHP35A5VNO6P6DB65WFOQ.webp?auth=c8dc5239158e4c5e5c4958ae051082c479bfdeaf06dd8390001f3c366e63b71a"
    },
    {
-    "t": "El Fulham se hunde aferrado al extraño Arbeloa",
-    "u": "https://elpais.com/deportes/futbol/2026-12-30/el-fulham-se-hunde-aferrado-al-extrano-arbeloa.html",
-    "x": "Enfrentada al técnico español, la plantilla más cotizada de la clase media de la Premier solo ha ganado dos partidos",
-    "i": "https://imagenes.elpais.com/resizer/v2/A6ZEGP52HJMZXL63N74ODV77GM.jpg?auth=17c3dbc6debf81ac0dce70f855e358fac71420cd16d775e51e025ea1fcd4650a"
+    "t": "Muere Diógenes Vinicius, portero del Santos, en un accidente marítimo en Río de Janeiro",
+    "u": "https://elpais.com/deportes/2026-12-30/muere-diogenes-vinicius-portero-del-club-santos-en-un-accidente-maritimo-en-rio-de-janeiro.html",
+    "x": "La madre del futbolista, su hijo de 11 meses y otra mujer también perdieron la vida",
+    "i": "https://imagenes.elpais.com/resizer/v2/LQN7MJPLGBEBFI225RRKNBV5MQ.jpg?auth=c63b6d06cab132b00e18395449a7237696a7ea9bd756724cd01d66e993b4344b"
    }
   ],
   "elDiario.es": [
+   {
+    "t": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: \"No bastan conjeturas\"",
+    "u": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
+    "x": "La Sala de lo Penal inadmite la denuncia del pseudosindicato ultra y recuerda que lleva dos años rechazando sus iniciativas penales contra el Gobierno por negociar e implantar la amnistía, sin que las",
+    "i": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0_x757y593.jpg"
+   },
    {
     "t": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
     "u": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
     "x": "Álvarez de Toledo cumple los deseos de su jefe político y fija la investidura para el 12 y 13 de enero, con el líder de Vox pidiendo \"comprensión\" a los españoles ante una negociación con \"posiciones ",
     "i": "https://static.eldiario.es/clip/56418dca-bb19-4577-83d4-29b78fe675b8_16-9-discover-aspect-ratio_default_0_x1148y491.jpg"
-   },
-   {
-    "t": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
-    "u": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
-    "x": "Feijóo tiene garantizado que saldrá investido presidente gracias al apoyo \"en cualquier circunstancia\" de Abascal, pero no está claro si llegará al 12 de enero con un acuerdo de medidas, de coalición ",
-    "i": "https://static.eldiario.es/clip/77697a12-4b86-4e3d-834d-c5c201ff0d9d_16-9-discover-aspect-ratio_default_0_x969y296.jpg"
-   },
-   {
-    "t": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: \"No bastan conjeturas\"",
-    "u": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
-    "x": "La Sala de lo Penal inadmite la denuncia del pseudo sindicato ultra y recuerda que lleva dos años rechazando sus iniciativas penales contra el Gobierno por negociar e implantar la amnistía, sin que la",
-    "i": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0_x757y593.jpg"
    },
    {
     "t": "La marquesa Cayetana comienza a dar lecciones de etiqueta a los campesinos",
@@ -197,22 +208,28 @@
     "i": "https://static.eldiario.es/clip/d4ce4151-5eee-4694-8f21-4bc0b21bdda4_16-9-discover-aspect-ratio_default_0_x924y304.jpg"
    },
    {
+    "t": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
+    "u": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+    "x": "Según ha adelantado el diario francés La Dépêche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el Ministerio de Memoria Democrática al que Sánchez h",
+    "i": "https://static.eldiario.es/clip/f93ae3b6-1e2b-4c6c-bb95-35c6274fd80d_16-9-discover-aspect-ratio_default_0_x716y86.jpg"
+   },
+   {
+    "t": "En la redacción con Andrés Gil y María Ramírez: ‘EEUU tras las midterms. Marea demócrata y crisis del trumpismo’",
+    "u": "https://www.eldiario.es/eventos/redaccion-andres-gil-maria-ramirez-eeuu-midterms-marea-democrata-crisis-trumpismo_1_13745883.html",
+    "x": "- Miércoles, 30 de diciembre a las 19h en la redacción de elDiario.es Entradas agotadas. Puedes apuntarte a la lista de espera y, si se libera alguna plaza, te avisaremos. - Andrés Gil, corresponsal e",
+    "i": "https://static.eldiario.es/clip/22dc5b43-2372-43a3-82f9-a3c4c6df6e01_16-9-discover-aspect-ratio_default_0.jpg"
+   },
+   {
+    "t": "Cazas F35, explosiones y vuelos cancelados: así se desarrolló el ataque de EEUU a Cuba, hora a hora",
+    "u": "https://www.eldiario.es/internacional/cazas-f35-explosiones-vuelos-cancelados-desarrollo-ataque-eeuu-cuba-hora-hora_1_13764975.html",
+    "x": "Trump emprendió el bombardeo a instalaciones militares y un astillero en La Habana después de anunciar que su país tiene “la oportunidad de liberar Cuba” ANÁLISIS - Qué pretende Trump con su ataque il",
+    "i": "https://static.eldiario.es/clip/a03f1878-6f8c-4564-ae5c-e93f658e990e_16-9-discover-aspect-ratio_default_0_x433y14.jpg"
+   },
+   {
     "t": "Otro día que Abascal no fue a clase",
     "u": "https://www.eldiario.es/opinion/dia-abascal-no-clase_129_13764952.html",
     "x": "Solo los más ultras entre los ultras, Javier Milei y Abelardo de la Espriella, han obviado el Derecho Internacional y han celebrado el bombardeo ilegal de Trump a Cuba con el mismo entusiasmo que Vox ",
     "i": "https://static.eldiario.es/clip/d3ef862b-cd70-41bd-8ebc-f245c1594300_16-9-discover-aspect-ratio_default_0_x1281y220.jpg"
-   },
-   {
-    "t": "Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
-    "u": "https://www.eldiario.es/politica/grupos-minoritarios-estallan-hachazo-economico-pp-vox-motosierra_1_13765096.html",
-    "x": "Álvarez de Toledo prevé llevar a la reunión de la Mesa del 7 de enero un recorte drástico del 50% en la asignación fija de los grupos parlamentarios, pero solo afectaría a los pequeños porque también ",
-    "i": "https://static.eldiario.es/clip/dcce609a-0c89-4550-bfca-d70a1b2db050_16-9-discover-aspect-ratio_default_0_x1133y164.jpg"
-   },
-   {
-    "t": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
-    "u": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
-    "x": "Según ha adelantado el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez h",
-    "i": "https://static.eldiario.es/clip/8d9a0db6-1939-42c9-92e7-209e710c1323_16-9-discover-aspect-ratio_default_0_x810y461.jpg"
    },
    {
     "t": "Quién manda en Cuba y qué puede pasar con sus líderes tras el ataque de EEUU",
@@ -221,16 +238,16 @@
     "i": "https://static.eldiario.es/clip/d9f0b53e-d191-4f96-aaa6-06fbeac2516d_16-9-discover-aspect-ratio_default_0_x898y769.jpg"
    },
    {
-    "t": "Trump se exhibe desafiante junto a sus aliados latinoamericanos tras el ataque ilegal a Cuba: \"Nunca pediremos permiso por defendernos\"",
-    "u": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html",
-    "x": "El presidente de EEUU mantiene una reunión del Escudo de las Américas, con una quincena de gobiernos afines latinoamericanos, un día después del bombardeo en La Habana con el pretexto de una supuesta ",
-    "i": "https://static.eldiario.es/clip/e0393482-a65e-4606-a090-4c5becbc6eef_16-9-discover-aspect-ratio_default_1158842.jpg"
+    "t": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
+    "u": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html",
+    "x": "La aerolínea, la única española que vuela a Cuba, toma la decisión después de anular los trayectos desde el lunes, en línea con las recomendaciones de la Agencia de Seguridad Aérea europea; los afecta",
+    "i": "https://static.eldiario.es/clip/a4a9098d-39f4-4e6a-bb57-f99106c05f9e_16-9-discover-aspect-ratio_default_0.jpg"
    },
    {
-    "t": "El Papa llama a detener \"la espiral de violencia\" en Cuba tras el ataque de Estados Unidos",
-    "u": "https://www.eldiario.es/internacional/papa-llama-detener-espiral-violencia-cuba-ataque-estados-unidos_1_13766006.html",
-    "x": "León XIV pide diálogo y evitar \"cualquier iniciativa que pueda agravar aún más la situación del pueblo cubano, ya duramente afectado por una grave crisis económica\" Trump vuelve a recurrir a los bulos",
-    "i": "https://static.eldiario.es/clip/6610ffd2-df9a-44eb-bbf3-2aa1f9ec3f4e_16-9-discover-aspect-ratio_default_1158863.jpg"
+    "t": "Rudimentarios, antiguos y baratos: así son los drones que usó Trump para presentar a Cuba como una amenaza",
+    "u": "https://www.eldiario.es/internacional/rudimentarios-antiguos-baratos-son-drones-trump-presentar-cuba-amenaza_1_13766160.html",
+    "x": "Expertos que han analizado las fotografías difundidas por la Casa Blanca tras el ataque contra La Habana creen que sugieren que el programa cubano de armamento no tripulado es rudimentario, obsoleto y",
+    "i": "https://static.eldiario.es/clip/d0632b43-20f0-41e6-8fde-d69a82aefd47_16-9-discover-aspect-ratio_default_1158873.jpg"
    },
    {
     "t": "Trump y sus secuaces se lanzan a por Cuba, pero este nuevo chantaje es más peligroso de lo que piensa",
@@ -239,13 +256,19 @@
     "i": "https://static.eldiario.es/clip/99167507-f70c-4144-95b6-6cc9a2aab51f_16-9-discover-aspect-ratio_default_1158800.jpg"
    },
    {
-    "t": "Trump vuelve a recurrir a los bulos para justificar su ofensiva imperialista contra Cuba",
-    "u": "https://www.eldiario.es/internacional/trump-vuelve-recurrir-bulos-justificar-ofensiva-imperialista-cuba_1_13763812.html",
-    "x": "El presidente de EEUU, que mintió sobre la amenaza inminente de Irán y el supuesto cártel de los Soles en Venezuela, y que miente cada día sobre los peligros de la migración y los supuestos fraudes el",
-    "i": "https://static.eldiario.es/clip/569814b3-285d-476a-9d58-db494e00df9c_16-9-discover-aspect-ratio_default_0_x1225y232.jpg"
+    "t": "Trump se exhibe desafiante junto a sus aliados latinoamericanos tras el ataque ilegal a Cuba: \"Nunca pediremos permiso por defendernos\"",
+    "u": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html",
+    "x": "El presidente de EEUU mantiene una reunión del Escudo de las Américas, con una quincena de gobiernos afines latinoamericanos, un día después del bombardeo en La Habana con el pretexto de una supuesta ",
+    "i": "https://static.eldiario.es/clip/e0393482-a65e-4606-a090-4c5becbc6eef_16-9-discover-aspect-ratio_default_1158842.jpg"
    }
   ],
   "El Mundo": [
+   {
+    "t": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
+    "u": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
+    "x": "Hasta ahora había mantenido un perfil bajo limitado a lo estrictamente protocolario Leer",
+    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+   },
    {
     "t": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
     "u": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
@@ -259,40 +282,34 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986199481956_150x0.png"
    },
    {
-    "t": "Rueda apela a la unidad ante el cambio de Gobierno en su discurso de Navidad: \"Seré defensor de todos los gallegos, piensen como piensen\"",
-    "u": "https://www.elmundo.es/galicia/2026/12/30/6b34df36fc6c8361568b458c.html",
-    "x": "El presidente de la Xunta reivindica el \"gran año de Galicia\" en 2027, marcado por el Xacobeo, las elecciones municipales y la inminente llegada de Feijóo a La Moncloa Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986314197414_150x0.jpg"
-   },
-   {
     "t": "'Delenda est Sánchez': comienza el Año 1 de \"la reconstrucción\"",
     "u": "https://www.elmundo.es/papel/2026/12/29/6b2d6098e4d4d8b8078b4573.html",
     "x": "España se asoma a una inédita etapa política tras la victoria electoral de PP y Vox. Feijóo y Abascal afrontan el reto de enterrar lo peor del legado sanchista, plantear soluciones a los problemas acu",
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978581156180_150x0.jpg"
    },
    {
-    "t": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-    "u": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-    "x": "Hasta ahora había mantenido un perfil bajo limitado a lo estrictamente protocolario Leer",
-    "i": "https://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml"
+    "t": "Díaz-Canel advierte a Trump de que Cuba no se rendirá: \"No vamos a arrodillarnos ante el imperio\"",
+    "u": "https://www.elmundo.es/internacional/2026/12/30/6b351d6421efa0a4118b456f.html",
+    "x": "Señala que rendirse sería \"entregar el país a una potencia que humillaría a la nación y que borraría las conquistas y los beneficios de la Revolución\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986427377881_150x0.jpg"
    },
    {
-    "t": "Cuba, entre la amenaza de los drones iraníes contra Trump, los contactos de Rubio con el Cangrejo y el destino de Raúl Castro",
-    "u": "https://www.elmundo.es/internacional/2026/12/30/6b344a6521efa07f718b45b3.html",
-    "x": "Los medios apuntan a que Israel advirtió a Donald Trump que Cuba tendría la capacidad de atacar objetivos en EEUU con drones iraníes Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17985888825777.jpg"
+    "t": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
+    "u": "https://www.elmundo.es/internacional/2026/12/30/6b33b39efdddffcd7b8b457b.html",
+    "x": "El primer derribo de la OTAN abre una brecha en la defensa aérea de Finlandia Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985683651748_150x0.jpg"
    },
    {
-    "t": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las exportaciones",
-    "u": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html",
-    "x": "Hasta 2025, las entidades que han exportado a la isla durante cuatro años consecutivos habían sido más de 700, pero este año ya se han retirado el 17,4% Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985655651748_150x0.jpg"
+    "t": "Rusia ataca la red energética de Ucrania antes de la tregua de Año Nuevo mientras arranca un canje de 1.400 prisioneros",
+    "u": "https://www.elmundo.es/internacional/2026/12/30/6b351bc7fdddff79598b45ba.html",
+    "x": "Comienza este miércoles a las 22.01 horas (hora peninsular española) y terminará el viernes 1 de enero a la misma hora: 48 horas exactas en las que los cañones deberán callar, al menos sobre el papel ",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986427531944_150x0.jpg"
    },
    {
-    "t": "De Pitágoras a ChatGPT: el año que cambiaron para siempre las matemáticas",
-    "u": "https://www.elmundo.es/ciencia/2026/12/29/6b32b6afe85ece593d8b4581.html",
-    "x": "En apenas unos meses, la inteligencia artificial ha anunciado soluciones a problemas que llevaban desafiando a los mejores matemáticos del mundo desde hace siglos. Es una revolución que transformará l",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984857096708.jpg"
+    "t": "Emma Larreta sobrevivió a 27 puñaladas de su ex pareja: \"Vino a por mí para matarme\"",
+    "u": "https://www.elmundo.es/espana/2026/12/29/6b2d1e9cfdddffad1b8b457e.html",
+    "x": "Su expareja intentó asesinarla el mismo año que se cometieron 71 feminicidios. Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981188479026_150x0.jpg"
    },
    {
     "t": "Covite advierte que los 258 actos de apoyo a ETA en 2026 son el \"caldo de cultivo\" de los nuevos actos de violencia en Euskadi",
@@ -313,10 +330,10 @@
     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17985854614489_150x0.jpg"
    },
    {
-    "t": "El Papa acepta la renuncia del arzobispo de Rabat, el español López Romero, investigado por abusos sexuales a mujeres",
-    "u": "https://www.elmundo.es/espana/2026/12/30/6b34e8f8e9cf4ab8098b458c.html",
-    "x": "El cardenal, de 74 años, se había apartado en julio de sus funciones para \"no entorpecer\" las pesquisas del Vaticano, aaunque rechazó siempre las acusaciones Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/07/17834502817592.jpg"
+    "t": "El CEO de Kering (Gucci) se disculpa después de que un audio comparando a sus clientes con \"vacas a las que ordeñar\" hunda a la empresa en bolsa a niveles de 2016",
+    "u": "https://www.elmundo.es/economia/empresas/2026/12/30/6b351c2ce9cf4ab5578b4582.html",
+    "x": "La filtración de unas palabras de Luca de Meo en la que también decía que los compradores estaban \"enfermos\" ha provocado un desplome en bolsa Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986429517254_150x0.jpg"
    }
   ],
   "La Vanguardia": [
@@ -339,22 +356,22 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/21/6b296e95af8bd.jpeg"
    },
    {
+    "t": "Sánchez homenajea en Francia a Azaña en uno de los últimos actos de su mandato presidencial",
+    "u": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
+    "x": "El jefe del Ejecutivo en funciones ha viajado a Montauban junto con el ministro de Política Territorial y Memoria Democrática, Ángel Víctor Torres",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b34f4de591a2.jpeg"
+   },
+   {
     "t": "Feijóo será investido el día 13, pero aún no sabe si Vox estará en su Gobierno",
     "u": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
     "x": "Abascal enfría la entrada en el Consejo de Ministros y la condiciona al “alcance” del pacto",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
    },
    {
-    "t": "El abrelatas de Abascal",
-    "u": "https://www.lavanguardia.com/opinion/20261230/11719036/abrelatas-abascal.html",
-    "x": "Abascal reprocha a Feijóo que quiera echar al PSOE pero pacte con los socialistas en Bruselas",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
-   },
-   {
-    "t": "Illa, negociar o resistir",
-    "u": "https://www.lavanguardia.com/politica/20261230/11719015/illa-negociar-resistir.html",
-    "x": "",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b297a1e63fe3.r_d.2734-1586-814.jpeg"
+    "t": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
+    "u": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html",
+    "x": "En una carta a las bases socialistas, la presidenta de la gestora pide defender el legado de Sánchez “con la cabeza alta”",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b3534b7b623e.jpeg"
    },
    {
     "t": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
@@ -369,28 +386,28 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33aa4b795bf.r_d.3988-2191-0.jpeg"
    },
    {
-    "t": "EE.UU. controla la economía cubana y ambiciona sus reservas de cobalto",
-    "u": "https://www.lavanguardia.com/internacional/20261230/11719073/ee-uu-controla-economia-cubana-ambiciona-reservas-cobalto.html",
-    "x": "Washington asfixia y a la vez es el cordón umbilical de la isla para sobrevivir, además de haberse convertido en el primer socio comercial de la isla",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b340db68c8da.jpeg"
-   },
-   {
     "t": "León XIV pide anteponer el bien del pueblo cubano y respetar su soberanía nacional",
     "u": "https://www.lavanguardia.com/internacional/20261230/11719361/leon-xiv-pide-respetar-soberania-cuba-ataque-ee-uu.html",
     "x": "El pontífice llama a superar toda forma de violencia y reclama el respeto de los derechos humanos en la isla",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34d5572e550.r_d.1536-1024-0.jpeg"
    },
    {
-    "t": "Una salida cubana para Cuba",
-    "u": "https://www.lavanguardia.com/internacional/20261230/11719057/salida-cubana-cuba.html",
-    "x": "",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b3400bfd1546.jpeg"
+    "t": "Díaz-Canel asegura que Cuba no va a “arrodillarse ante el imperio” tras los ataques estadounidenses",
+    "u": "https://www.lavanguardia.com/internacional/20261230/11719666/diaz-canel-asegura-cuba-arrodillarse-imperio-ataques-estadounidenses.html",
+    "x": "El presidente cubano insiste en que los drones mostrados por Washington nunca representaron una “amenaza” para Estados Unidos",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b352a75a336b.jpeg"
    },
    {
     "t": "La mejora de las lentes intraoculares dispara la demanda de cirugía de la presbicia",
     "u": "https://www.lavanguardia.com/ciencia/20261230/11715205/mejora-lentes-intraoculares-dispara-demanda-cirugia-presbicia.html",
     "x": "La mayoría de pacientes tienen de 55 a 70 años y quieren volver a ver bien de cerca",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2ab7bd64374.r_d.878-571-0.jpeg"
+   },
+   {
+    "t": "Michael Douglas, el hijo de ‘Espartaco’, lo cuenta todo en unas memorias sin filtros",
+    "u": "https://www.lavanguardia.com/cultura/20261230/11700166/michael-douglas-hijo-espartaco-cuenta-memorias-filtros.html",
+    "x": "El actor y productor estadounidense, ganador de dos premios Oscar, repasa su aventurera vida a los 82 años",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/07/14/6692f94edd4ab.r_d.1783-683-0.jpeg"
    }
   ],
   "El Español": [
@@ -407,6 +424,12 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434773.jpg?p=w:150/h:110&h=eIDtdYZF"
    },
    {
+    "t": "Sánchez se despide devolviendo el debate político a 1939",
+    "u": "https://www.elespanol.com/opinion/tribunas/20261230/sanchez-despide-devolviendo-debate-politico/1003744511828_12.html",
+    "x": "",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435035.jpg?p=w:150/h:110&h=slYBtS3M"
+   },
+   {
     "t": "Feijóo hace suyas palabras de Abascal y el líder de Vox le anticipa sus posiciones: gestos que auguran la coalición",
     "u": "https://www.elespanol.com/espana/politica/20261230/feijoo-hace-palabras-abascal-lider-vox-anticipa-posiciones-gestos-auguran-coalicion/1003744510831_0.html",
     "x": "Vox mantiene la incógnita, pero el traspaso, el pacto en la Mesa del Congreso y los guiños entre ambos líderes dan más opciones a un Gobierno conjunto. Más información: El debate de investidura de Fei",
@@ -419,16 +442,16 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434536.png?p=w:150/h:110&h=z6qSjcjn"
    },
    {
-    "t": "Feijóo sugiere que restringirá atribuciones al Gobierno en funciones para no aprobar indultos ni comprometer gasto",
-    "u": "https://www.elespanol.com/espana/politica/20261230/feijoo-sugiere-restringira-atribuciones-gobierno-funciones-no-apruebe-indultos-comprometa-gasto/1003744510739_0.html",
-    "x": "La Ley del Gobierno sólo dedica un artículo al Ejecutivo en funciones y prohíbe 5 cosas pero ninguna es indultar, comprometer gasto ni hacer nombramientos. Más información: El PP se declara engañado e",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434448.jpg?p=w:150/h:110&h=MZZD7EvN"
-   },
-   {
     "t": "El segundo robo de datos en 20 días a la Agencia Tributaria dispara las alarmas sobre el secreto de los contribuyentes",
     "u": "https://www.elespanol.com/invertia/economia/macroeconomia/20261230/segundo-robo-datos-dias-agencia-tributaria-dispara-alarmas-secreto-contribuyentes/1003744510823_0.html",
     "x": "Hacienda advierte que nadie debe pagar una presunta deuda fiscal ni intentar cobrar una devolución sin comprobar que la comunicación sea verdadera. Los autores de ambos asaltos podrían ser los mismos.",
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434447.jpg?p=w:150/h:110&h=sjrag4Fm"
+   },
+   {
+    "t": "La oleada de ciberataques dispara las alarmas: el 017 es el teléfono al que llamar si crees que te están estafando",
+    "u": "https://www.elespanol.com/omicrono/20261230/oleada-ciberataques-dispara-alarmas-telefono-llamar-crees-estafando/1003744511515_0.html",
+    "x": "El 017 es un número de teléfono del INCIBE que ofrece ayuda gratuita ante estafas y robos de datos a usuarios españoles en plena oleada de ciberataques. Más información: Cuidado con tu tarjeta de créd",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434899.jpg?p=w:150/h:110&h=7PT1hNwr"
    },
    {
     "t": "Los precios se disparan un 3,6% en 2026, el mayor aumento de la inflación en cuatro años",
@@ -437,10 +460,10 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/10547589.jpg?p=w:150/h:110&h=fn7AN_Iv"
    },
    {
-    "t": "Las compraventas de vivienda caen un 16,9% en noviembre de 2026 y el precio de los pisos sube un 14,5%",
-    "u": "https://www.elespanol.com/invertia/observatorios/vivienda/20261230/compraventas-vivienda-caen-noviembre-precio-pisos-sube/1003744511262_0.html",
-    "x": "Los préstamos hipotecarios bajan un 18,1% en noviembre, hasta 26.405. El importe medio del préstamo se sitúa en 174.303 euros. Más información: Las herencias se convierten en una de las principales fu",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434684.jpg?p=w:150/h:110&h=bCyRPvzv"
+    "t": "Ayuso lleva el decreto Maricarmen al Constitucional por invasión de competencias y comprometer sus cuentas",
+    "u": "https://www.elespanol.com/madrid/comunidad/20261230/ayuso-lleva-decreto-maricarmen-constitucional-invasion-competencias-comprometer-cuentas/1003744511657_0.html",
+    "x": "La Comunidad cuestiona las medidas de protección a inquilinos vulnerables, la suspensión de desahucios y las nuevas obligaciones de pago a las autonomías. Más información: Madrid invertirá 2,4 millone",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11431652.jpg?p=w:150/h:110&h=cELISwgR"
    },
    {
     "t": "El Supremo avala la decisión del TSJ valenciano sobre Mazón por la dana: \"No hay indicio alguno de responsabilidad penal\"",
@@ -449,98 +472,92 @@
     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434719.jpg?p=w:150/h:110&h=FyZTvQaZ"
    },
    {
-    "t": "La juez amplía los delitos contra 'El Gitano' por matar a Verónica: \"Esa mujer va a ser mi ruina, no me importa pagar 23 años\"",
-    "u": "https://www.elespanol.com/reportajes/20261230/jueza-amplia-delitos-gitano-matar-veronica-mujer-va-ruina-no-importa-pagar-anos/1003744510951_0.html",
-    "x": "El auto que ratifica la prisión contra el autor del último crimen machista en Murcia recoge una \"ampliación\" de su condición de investigado. La magistrada habla de hasta 25 años de condena y sospecha ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434781.jpg?p=w:150/h:110&h=0PXefT7m"
+    "t": "Kering (Gucci) se hunde hasta un 4% en bolsa tras llamar a sus mejores clientes \"vacas a las que hay que ordeñar\"",
+    "u": "https://www.elespanol.com/invertia/empresas/20261230/kering-gucci-hunde-bolsa-descalificaciones-ceo-mejores-clientes/1003744511746_0.html",
+    "x": "Sus acciones han perdido un 50% de su valor en 2026. Más información: Hugo Boss, otra marca premium en el alambre: ¿qué está pasando en el sector del lujo?",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434974.jpg?p=w:150/h:110&h=ZE3ZgfCZ"
    },
    {
-    "t": "El Fiscal opina que la versión de Freire es \"contraria a la lógica\" y tiene \"tintes machistas y de desprecio claro\" a su expareja",
-    "u": "https://www.elespanol.com/reportajes/20261230/fiscal-opina-version-freire-contraria-logica-tintes-machistas-desprecio-claro-expareja/1003744511409_0.html",
-    "x": "EL ESPAÑOL ha accedido al documento de contestación del Ministerio Fiscal en el que se opone a que el exciclista salga de prisión provisional. El texto califica las explicaciones del deportista como \"",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427988.jpg?p=w:150/h:110&h=yuHpsoGk"
-   },
-   {
-    "t": "Muere en un accidente laboral en Pepino el actor de 'Águila Roja' y 'Mar de plástico' Carlos Robles, a los 46 años",
-    "u": "https://www.elespanol.com/eldigitalcastillalamancha/sociedad/sucesos/20261229/muere-accidente-laboral-pepino-actor-aguila-roja-mar-plastico-carlos-robles-anos/1003744510858_0.html",
-    "x": "El intérprete, natural de Talavera de la Reina, cayó desde una altura de diez metros del tejado de una nave situada en la localidad toledana. Más información: Muere un trabajador de 46 años al caer de",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434464.jpg?p=g:fp:0.54:0.19/w:150/h:110&h=GFRY2Z87"
+    "t": "El Papa León XIV acepta la renuncia del arzobispo español de Rabat, investigado por abusos sexuales a 5 feligresas",
+    "u": "https://www.elespanol.com/mundo/europa/20261230/papa-leon-xiv-acepta-renuncia-arzobispo-espanol-rabat-investigado-abusos-sexuales-feligresas/1003744512033_0.html",
+    "x": "López Romero anunció en julio que se apartaba voluntariamente de todas sus funciones públicas y pastorales para \"no entorpecer\" las pesquisas del Vaticano. Más información : La acusación sin denuncia ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435171.webp?p=w:150/h:110&h=8dam-H-D"
    }
   ],
   "elEconomista.es": [
    {
-    "t": "El CEO de Microsoft marca el camino de la \"era de oro\" de la IA y señala lo que se debe hacer",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQmtQOVo2ZE5sQ0VFOUp0cmxYbUVqSWxobktaRER3emJTQUVaR2EzY0RsekgyT2E0RV9oOTlLakphamhDbmdrV0hBcW0wQThlZEZVeUt5ekcyeTNoZUdnOUNCTXdDZXZ4RXJnbklsbGNxQlVSeVhEVk4zRVVBSkxUYWMyLVNRRkdnLVNvZ3hmRDJjYzNWd3ZWLVJZRGVpTmpHU2VZRmJLMXp1X0UyUGxjSFF3VnA1bzFvZ0Y1N1ZRMXVPZk5jYUZ6MG9BeWY1UGZmcDhCQjdiTzlUaUEtZFJzcDFtblFWYUxUdzNZb2piYw?oc=5",
+    "t": "Anthropic veta a SpaceX y Tesla tras descubrir que usaban en secreto su tecnología para entrenar a Grok",
+    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbE5rT3BfMVFlakxpdG0yWC14Z1N6ZFQzN0piYWJ5aWUwQ1VDS21rWXgxamlzdlJtSFptaW1vb0I1MDNZZXU1OC1ZaTRaNkVVYmlGMS1CVGVHbVotYk5RUlNiTERUamxnSzE0akw4TWI0VlFaMWVJNEtLQlFrblFHUlV4eWhUbS1VdmpjWWU2WDlXU0VHN1FvNHBuQXNvdlA1akh2Y1ZHZ1cyQXdYNG9VVF81VUQxTHhYVEs0WmM2Z3NkQ2NwRXMyX1NEMS1ZTnpJSjBBM0ZhTGh3MnNtN0wydEZNbXFvSDkxQkZVdmVKbFpSNVZiaHB4LXEweWg1UTNC?oc=5",
     "x": ""
    },
    {
-    "t": "Los trabajadores con incapacidad permanente parcial no tienen derecho a pensión, pero cobran una indemnización de 24 mensualidades de base reguladora y pagan IRPF",
-    "u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVHdRU3RJS0tGRTN3UHVvWlRoZ0JXeE41YUp5X2hRVV9rZ3F5YmxOSUNEY3R1dlozSmUxSEdHTm5DYmVqd21ibENwMVRxX3BsT0lpQ0FzTzhQZDQ3Qmx2bzBYb21IajFsOTRJb05RYUVNbGdFbVgyRGhNdXJRM2l0SU94VU8xOEg5VEJPT2RRd1J3UnhSWDRRSjBCeFp5S290V2FWM2gzNUVPUWdGUXYzZkRSTm9CZTJ4YzhDN1RHUGktN0xEVUJUNDJvSnIyWUpUcHlkOTZCVFJlWDRucVdBVEdJMFZLOG5FMVhPVFY4cElndDYxelhPaF9pWHI3MFYzM3QzNF84R0kxVFByUWhhYWNIaDIzSVM4M3E0ZGNNX0RDYjViaVhJNWZsei1zWDE5ZUxfYmdJWGlwR3F1U2FGdm1UWmFJVjZ0NW04?oc=5",
+    "t": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos y augurar su obsolescencia",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZVNwR3R2TVlrZzhpY2tNdnZEQ1BpeExYcTZJUW9LZERPWTcxYmJsMmMzdDdnWFMwbDJiMUp6VDZMMjFySmtlSmpnYU5ocWszTVl0Mkl1SmEzeld2dUN1LUN5VU83eWdON0tENHg3OVlEZnZuemg3UTFVdmE5M3VVZ3lHMXFfaXE3ZE1jbEY3c2ZtTjZ3M0pLdmhRUEJnWE5fOGZHSW1nT1pqRjE5Y1NCZUUzS2RFTFZ0anhXM1dBVXBfRXJzeWZjdFVnYjVWX3VKYnNzY2h4UWZmS1hBUkh0ZkJjbl9UX3F5TE1iaG1wQzd5VlJfNlRiTg?oc=5",
     "x": ""
    },
    {
-    "t": "Enrique Rojas, psiquiatra: \"La lectura es a la inteligencia lo que el ejercicio físico es al cuerpo. Un joven que no lee porque está sumergido en el móvil, en las redes sociales, e",
-    "u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPOUtIN2FuNmFjdVlsNG9iS3dTczhWTUZFZjZqdVVINEp6Y09TZjk2VnY5TlFRbG94U1dSMUVNdnpxYWdtTE9oMHlvSG10Ni1UMnQzdURKYThuVXB2czFORTZtaWplazk1bGNMdHBaaFMtQTRGLVE3a3JvWFVZaE5lZE4xNjNlaUg2eC1JZWdhNkdzSThOdnlDNTBvaTNtcWtPdzRPMi1aSFlWTDFoR0MyWE1kak8zT3J4WVJadFk3WVFzRUIzTnRfZS1OZzRhSUIwWTJ5bzFYZ1U3UEZKeVVpX0FUalk1RXB5dXI3TU56QzVqUmdzU25fc2hjOEV1REE2R0gxZVJUcWxyUWdrQVpTQ3lzOV8zb3VjZ3Z6RUluNUdLNDdqdjIteTFwN1pVZ3hMdGVrMUgyMHQ1ZFp5N1ZrbWkzVHpkV2xoOVJfeE9CS29FbmEwSWRLSHVpdnl5Tm9mbmlCcXJHeG1Eb05vSWlRTGkzZnhyWC0yVUV6Mi0wUm9SOVh3YmpPSHhLRUNlQnVTS25N0gH-AkFVX3lxTFBwRnNBX1djZnItQWRxLTNWazRycmlJbGhCZ3hpSkt4Ry1FYjRMODdUdnJLVG9SUW9BOHREdFZySVBZTk9iNmRUaHBZNVBaVVBXRU5Fd0lwY0FfT18yRzVraXNKY3RsT1hjWDNGQ2hPMm9SRG9ndm1EXzdGenhaNzN4ZjN4bmwxc09DT3RGckViVkR2cmZWRUhFZTVGTXVkV2hJQm95aEZ0bEhmY2FvdTdMRHB0Qk8xelRWc1FZTFl6eDNBVEJEaktLQm9wTTY3ZWh0REFCS2lkQ0N0dWROVmM4eTdTa1ZjaW00SWN1X3A2U1FTdU4wT0VfNHVPT3Zkd0h3N1ppcGxIYTlWcWdKWHd2VDBGVUlrc3lkM0xCMWQ5cUNlY2F2LU5QSnZMSWF4aHVCWUFmRUdqazBLenNZeWJ1S3RicGJycXd3X20xcHNiUGVOa29sRDM2MVFObXhlQVBkbERQbEVpeWhwa3E3aEtDbGdxZXpXd3haZEhvVUE?oc=5",
+    "t": "Alivio para el sector ganadero aragonés: la UE rebaja las restricciones sanitarias por la dermatosis nodular",
+    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc1Zuc19ZNVhvcE54TElTanRrT3ZkOExxY2I2Qk4zdFRiZ2JnbG15Y21YWkttazdVd1BmdnQyOHBuRU9MbVh6MGRGOXYzOGVsVWtsY0pKRDVKdmdDaklmWGdaMW5heGRIMmFXR2k2ajVVMlhQMDhuRV84T1hJVElnaElnOUFwWHdzQ2N3ZUJLX1YtWXc2YUVScVBlY25yYThNODJnNTVsRU5OQnFaeWdrSklFQjBXZnRKOE9mS0QzbmR5bnlrUFgwTF9kZmstcmFKQjM5QzFhQ1JsUWVVQXdEVGMtaVhzcVdKeGRGWTlYR1hxTWFsR2R1OFBHbTVxcWRzZnRqX1JrRHBPLXfSAfYBQVVfeXFMTVZqbWtmR19mRG15MVpsZ2daclVSZldNckhUWVhuQ1AyMkhINkFWSzR1UlpaWkxJcXRxZmo5S0JNb0FRS1d4em9FcG4xRkpnOUk2Mm0zbXZKLVdwZXFvQ3NSSWtsYU5KQ0UwQk1VZ2hTZWoyaHVUQS1BYjdkS0RMbTFsSWJDVms0N2ExTFlaenpYakpPbmVJb3E5WVQ4MGMwTlhQT3NrTjJzeW1UcWxoS2RwaUw4eFVLQXdFa1BzMkZEblhLT2ZFeUg4ZFpKc2xyLWJaZUlnT3VKVzhweldTMWMxbVcyNk0wdkJfd2Vqd3ZOTENBaGFR?oc=5",
     "x": ""
    },
    {
-    "t": "Agentes del Seprona inspeccionan un local por vender pescado y marisco sin autorización, incautando 32 kilos de productos sin etiquetado y trazabilidad",
-    "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNUW1jbEx2dktVU2NfOV9aZEZidVo0WjFmaWV0cjlOeENzdnpabXEtd1RpYWFGSjlZazl5OGU4RlRubjZtLXNjbkhFUTdjenVLX3Ezbks5eW4tSHI1QlVuNEQ1NXVrNjdjSUZpWE9weVJrcEM4c1dsSmk2Mkx5TDRhMzB0aWxEZHNPRWxoR211ejhFMHFheGR5c3QwY09YRS1SWlM5SFU4N0JLUXZQd1RkRG5uOTZFNThJMFRmaTlfaVdoa2hzRmptTldEVXJTbkRpelVXaHhWaFV6ZTZpR1I2Nmd6MWhuQUYtUXhPUkROOVRmSmdjdFlGSVVNT2N6V1B1OFpMei1mR0ZlRjUyTko2SnVFNlc0QWpFVjVKdEo5eVJTUHBScXVFLUtucTR0cXFvRjg4Z0JaZms2Mm1NS09F0gGqAkFVX3lxTFAwbF9lSnhpcXlZLVhDeXl6ZFVQTlVmN0ZENzFmMjJIa0NFcElwR1NMSUdEMlZKMjBCSzJCM0Z6VUhPYUtqandFdG90dFVFQUp6ekFYb2tJaHlEMHZWb0dWZnhpQXdJQVBOZC1HWlRBS0tORDZaWHZBREFYVkpZVWFyRGxJZzdqdE50TDhjcWF4bDNjNC1ub2hKTUt2OEVFSVhuVVdST3JuTXVSelRHZGtxS2RZcVFoeEZtWmpISWEwTVA2RVdUMmJfOWJ1cEFZcDc2a0x1T1V6V3VhQy1ydHNzbHFjeENZeG9YOE5Ha0FUSWJwMGNROXpFMXpKck9YeWh4U0tEbXROLWI3UmtscVc4ZUhrTzlyRDRzckdOemJialRFMmt2UVpPaGc?oc=5",
+    "t": "El increíble puente de 18.000 millones de euros construido para conectar tres ciudades de Asia y que desafía al océano con un túnel submarino",
+    "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc3ItazZTR0F1VUNGLWU0QWRucjlWVkhpVDRBSERwNzE2TlVzMWdsMHF4NzJjSGFVY1VvaWhwUWJuN1pTaHU0U2p5aDhxc2RiMzFOYkE4M2tEalRrbDJ6QzI0TlQzWFY3bjVsN29BTmp3MXR6WUVTU3lLeDAwZkx6N1dDYUdyY19HOWl1bUdCeVI5bXpXbW41bWdfMnRnc2s4MFV2ZG5xYkZYdDlDcnREVHJlTUFqeC1sSkZCTmt1ZjBtaWkxNnhjZURwT2RpY2haTklOcS1Xc0t0OTlwRjF3aENKVzNJUmVhVExINmFNcUQ4bU1iRnRLNmk1d00zQkYwZ0FHeGVrSUpSc2hMT2FpdGJLb3NMMEtLUlU2TzdqS0k1cThjRnNXZi1rMXdDWFhJZTRR0gGeAkFVX3lxTE96cDczb3lqbzIzMkdfSDdIUV9BOEhuMEFjOGlyR0tpeEpMek9OaDlvdEY2ME9wUEFmYmlkRXFBZTJGOEthb2NLR21iOHJmRGxBcmhqeDBlVnVrTnE4bXdQR3ExRmMycFEzc2NNb2JKOUVpZmFZZ21JMmUyS09zN0pKMldycjJ0N19xSV91RW80dk1VY3I4Q0tSLVNSVGtCZHRkSUxDSU1keVFDTUV1MGZOVzk2YmNBTU1IM3Q1azY5dllqbnpYOWxPb1RfOWRJME5GNXlVV2c4UlRKX2NnYldNcmdUYXFnX3lfTTQwcEw0ZWRvQnktYlBva3N6MGNGU1VYdUFZOS1Uc3lJQ0U2SDctNnc5WjRfZ1lVMml2LVE?oc=5",
     "x": ""
    },
    {
-    "t": "Red.es estima una ejecución de proyectos un 8% mayor del previsto",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2xnbDlIU1dCT2huOEZsWi13ZEFFVFRRdnhaS3RHVFlBQXJuNGJtWk1PMVlERGF6QUt4MmxUR09TbmVJWE9jUzFfd1YzVVFmeXhvOUtyTEVzSGFFcDR1SF9Nam9PN1RBbWNyeVF0SVNldW9YcFhWUTZ0el9XZkFSLXUyQmpsbE1iNzVvQ29WR2FLdDVhREhqN0tMNUlmYWJKcEMwOVJzMEt2U3lueEt2aTVBNE5aRFpqY3htckw5aVgtWEZwOHZoSUlKMA?oc=5",
+    "t": "La OCU publica su informe de roscones de Reyes: \"El Corte Inglés y Lidl lideran la clasificación en un año marcado por la reduflación\"",
+    "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcEYwQVllWmtEU1JDSmdyS2Y0RWtvcEpRVzdZUWNsNFhON0FlV2VQbTVWUUJjLWpFN0JYeEhmd2luSzY2ai1iS0FkT3RBam82YmN2SVhNekZQYzZmZk15RDBSYU9VVHZkTEpseGpfTGQyX2FKQUZyMzltcVk5YnNTcWpWaGJXNDB5cjZhSjVUTXd1NURDR3ZsMDUxWkVtTkMwZjFNYlFXZ0Viakxxdy02c1BwX0c5NG1mS1VtWVdBWEc4S2NnVjFuQ1NveVRVZkdNYVAyMGpOYTdVMnZ5dGFSNkVod1BfQ1JYN3VndmF2OElXUkhUamhwM0w0YjV6Q185R0xBTmRzRXhlR3Jnbi0yM2ZWUXZrZUJoWnJ3bDlXbU1aSnFz0gGPAkFVX3lxTE0zaF84QXZJcDByUTJzQ0xiQkNkN1BRdjdQN0xENkJSTHFrYWpQVkR1TjJrdmplZzRCY2VhVXBJUE5rUjhHS3JqNnc5ODB1TVNxTFdJMmRWcTFOMndxUThvMk43eEZzUC1KWjJkM1hUUU02QTYxOUlOQ3c2WkRpc2NoYTJyU2VMa0JoWUpsX21uWHFMalJPdzBiZHctRjJfZUZrOWlZLTcyTDIxZEk1dWtvaXp2NEVSQTJMOHYzYlNuT3h6V3Q3NGpQeUJjSktUR1dvdGh6NUxsMkZvR0NLZnhBQzdHY3JOM1kxZVc1M0FzakhHRTVnMWJULTBfWjdVUXZCSlNJWjc3MENRZEpsNlU?oc=5",
     "x": ""
    },
    {
-    "t": "Paradoja inmobiliaria: las ventas y las hipotecas se hunden mientras el precio de los pisos sube un 14,5%",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcHlUY1ZWeVY1djhZdkhnemNKblI2VWFTUFAxQUk1MFBUbWxaZmFoVzdtX3FpaFVCc1dXbVZoRzZtV1M2YWNtc1dWZ0tFWWNwcUI2Z1RpM0Z3QVVzdEw5eUhqd0k1SnRsbFJwamgyc2c0NWlYWmpUYWtFMjVPSV9NSzFNUXlEeE5BekZpcFd6RWhlUE92QTlDcVI2YXg4QzhGVkZEUl9XcnowT0luRFJrdnpzeDdjeW45RlBBT3Zpc2txUHVWTUxGcFJZMmN1RC1ZTWk3NzBlbldaWENkTkQxYmFkLXFmdUdtX093SFVHTGNsU0JKUnlZZjFPQ0s0UWdsdGRrWWt0UzR1YTZHV3fSAfgBQVVfeXFMT2VSaGljOUZPbG9JQV8yeGt3R3Z3WW84OU1hMEhoU0hHZjcydlB4TE5ZYVpmV2dNX0tvM21LMzNpMWllRTcwVUthVWxJZnVkSU1pdE5iMHpTbXB0MmhDaW5JVV9YSmZtZGhJdFhPSDVFZzdZM01oVWNRRnVRUUhPVUxyN1poZVkwTjNSNHd6bzhlMWdjY19qc3VxZEdma1d1cnZOMXVYeEwzZFZiLTVheHFYZDQtYXduNHU5ZENvYVl5UXV3YkZDQlBSbWlBV0tDWHpQVUMxRmlZRUY3cEJjbkN6ZVlXSEp6V2NuY00weWVpR0piRzJJYmQ?oc=5",
+    "t": "Las 8 mejores películas de 2026, según los críticos de la BBC, que puedes ver en streaming en España",
+    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdm90Ni1xd0doU19XTzE2Z3YwVGlvWXRvVGNUaU5scGdKdUs3TG5xM25USVktZU50aVRCT3ZGcjNQbmU5MTVtX25Ga0hlc2ZGOExVbVpuN1FVMUFZclJ4SWYyMWgtLTQwdjR2TVN2S1FqYVptcjBSQk9tcVNtZlppU3JTYTVSTXgzQkZES1NMM2otQWxYSUtzOTRKYzFWVFlqVGZyR3NjUXBoX0hpellENC1INXlxYmE5OEZtbHNvV3ZuR2t0OFBDeUEtZzY1enBqWXBvQTVja3pyOXZkZDA2MkRTZTVLVXNRSXFsaVdYbXpFSFNiMmfSAeABQVVfeXFMTndqV3dLSUVnLU94UTFiaFJOdzZlMHBwM2paYmxZNHphMEtMbUxrbzQ1SmhlQks0V1pGU1NHTWlmbzh2dXBQNklZcDhyd1hBenRBMHVTS3lVaS10eVlEOWtjS2ZNcXZyTGdkNlQtZUZ5MTRuRkFJRjZZRVZYM1RVcHNIa0RqeV9yWjVJbDU4OTZZMGhWTElJWnpSdjFUYnZzM1JiSHhwdnRVY3F5NXQxWE1wZnppb0pOR2R0cVdtYzlsZkNXNnRQX2tRU0piS0otNUlSVkFSTXpJd0MwUXhacTA?oc=5",
     "x": ""
    },
    {
-    "t": "Letizia Ortiz nos presentó el euro hace 25 años: la futura reina y la familia García",
-    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLVk4T0pIVzZhMlJ6NEJYaUJpSWJCX1ZaenJZZThpUmJZakQxYzQzZ0pRU3c5eEtBN3Uwcm5fdWJObWZXQXNKVldLeTdWNUs4UV9RV05keW5fZ09uSXo4TmlKdFFSZ05EMlY1SWNzTkpZMnlUMUF5a0Q5bmgxOEtiMUZadXJKalZHMU5PeEJEbWxJNzRMRVBYaEVXOWJNOWFjWFZWeUJaczcwZjRXMVltUUpjSkdRaVNJTTdyZkhobmg0Z1E4enY3N1NnZ1plOFNUeVZ4UEE3ZXZzb2RsODBfWHd3VEYwcTN0Q2luLUZ0eG1XMmU5ZDhr0gHiAUFVX3lxTE5ucWJGSHBROVpSQUhTeEVySi0xVU5Wd3M1SV8yTkQtbnZyTndHcXJteUVIZmZMY1dlcENjWUZONjRkT282cGk5a1JqWHFPOGRqY3M2RXlOVHVNRTdGbGpadFpobmpqMVl4Zy1BcGtXVFdlUjVoX0I3TzQzZ2FXZWRlVWw3Ni1QeGlQbDF0eEpYUTk1Q01mX210emZRNTlPZmpuelB6VDdaSktkSkgxUVFwdy1aLUpwbG9acnk4aHd4TE1za3V4VWVLaDctZlNkNEdZVzQ5UDgwd0NWSlF0TnotcHc?oc=5",
+    "t": "Carmen Borrego aclara por qué rompió a llorar en Nochebuena tras su acercamiento con Terelu Campos: \"Estaba llorando de emoción\"",
+    "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxORDJhTDhTV1Z3TWsxaFN5eE9KLWJ0OFFBMEZaQ2hoTUpuLU9DVjktN1lPTFdSdE1LM2UxMEg3SHliYUpLaHl2OGJ0cUtBVUZaaFA3R1h6RWl2N0ZyWXRqX25qNGhxZW9rQTMtNFpQM3BGQ29VWVNOU3cydHdhZm5fWVhxOEJSV2Z5U0M2amN6VFBtWkpTUTR4cG8tNktrZWN3NDRFLUxLaDhXWmVMdjQ5N0RDUnlSNGxSQlRzLXRNQTBhYUlhMXpVX1lyU1RzMC10ZDBHcUY5X3BETDJQLUV6UUxRa1pqYW94bjJIbktLVk9RUUZCYlR3QklsMy1TbjhETzVsazAwNE1CLU90U3dPRjF0M3c5MDJHMFdnQjFXOHlQNkVXSUhYYdIBkwJBVV95cUxNRXRBdFMtTldLX2J4YjZIa05uZXJDbHJnMG9QRzdKZkFVZm4yU0xIUWlMQWJ2YkczWDl3MU1hVGYwbHFhdG5NZFRnaV9MTzVCR0lGazhQM1ljRjBTbm5RQUtzVlVXaWk4cGVMNkpqRHFqQWpFUENVTWdGaFAtd0x1MDJZWkpQUmtGSWN2TEI1S29tb0dmU0FBT09hTldRc1BpakFjVDljWnRqbzR0Skt1VFFaSnoybEpSSGMwV1p4Y3JmbE9WTjJHa2ZYeTkxai02RFQ3YTNoVi1RaHYwRXUxVW5JbEhXWGF0Z19XVTRQTVkzSWd4QV8yQTdfUTB5R3FHTUx6MEw2V1FocEdQcHQ1SU90QQ?oc=5",
     "x": ""
    },
    {
-    "t": "El nieto de Fidel Castro parodia a Díaz-Canel horas después del bombardeo: \"Aquí no se rinde nadie, cojones\"",
-    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3pFYTh4cU5GM3BpWFMtSkhhZlFnNlBycDhRc0ZZXzhBWDJra2NqTFZzTG5wWE9fV3QwblRkLURqZTN1aGFDeFZIQTczR3RVTGpVTHdMVkZVc3lvaWkxSXpZYVpGaVRYX2JKNEVBZjlhcWo4TmVWeTlQQnplMTZ4dzBkYk1qRlRodTNnTTBkTlR3T1VkdEdKUU50NmwtNDNqRUlDbVVVWVhRNTgwR20zQTNaUE01UHJPTkYwWmpraFdVRTJjc1FOM0JJTzJQaXI4bzBmek1yVDNxOVRzbm8xX0FuVXlQdElUMnljcVROUUllQW9RUFpFb2x0Mm5rcllNQUlLOEs5SnRyaU3SAfYBQVVfeXFMUG1FbkttMmNITWJGU2NzaTRtaWMwaGhRNnFtczQzMkl0RTZfYUpwVUtzeVQzTHBRZ0NFXy1rSkJscjFUVmlmSEl3cVpxa19CVDliODg5X3lMeGZ6aHEtYzlXVDJuWlhEdXpaTjBHeXZFQzJvZFFLMk9KanRnQ2tMVnJLWEVuVzBUR1RVQVAzZEZKYVZ3ZHJwQ25KYmtDVzhpMXJaSkRnaVBEbDZZR0tlTWlGdmNYWmtwSnVqcEJZWk9pZ3FuNEU4ZjJaTFc2cnUtaXRjdGd3b01QZ1BGU2lkTTY0cGpqU0J2YmxOaklidDk2REx3Uld3?oc=5",
+    "t": "Platanomelón sufre un ciberataque que expone datos personales y pedidos de sus clientes",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnJjZ1FlclRHZE81cEc4amVqUjJwaFFyaWI5UVRYR3lmaUN0eE5TajFQNENkY0JGekdmVnBWVnpNVzhnbi0zbUFtTzdZYzI2QmdMRXdLRm45S1VQejZ0RFpIZUd4LUczejBwYk5HdUpoOGJ4VmxMYTJGY3NaZlBwdjI5LXNwWmdycmNGYjdJcXo5SVFNVG9OQk1FU1NyRjF5SUpfX242UWRwM2RCM1FFZUZkZVMxV29zdkRmOXY0cUk5UzlIWnJ6N1NYYTd3UmxlR18tUVUyZC1jTEhRRElZZDF1cVROTWp6bHdJ0gHWAUFVX3lxTE1FbjREakN2QXJ0d0JNd29SbEZFZDNMc2NMSlRtM0x3dEZNVE16MTVEMlVCZmwwOVZ0dVk0WlRGajhmWGR5UnRjODdGMWNNc1dwdkhxWTNsU0ZXWW1MeXhGWk1nc2FpOWxaRzlSSkF1M25jZjZtblZUN0RDeEtXQmJmVW4weTFkQ3JFNzI5TW1ENzEybHJSTWt3enZyaG9NNHRMMG1xNFI2eTlxMVcxbFVsV0ZVRlF5V3hDeTEzWHB5dzRaQTZma3VrTjlEODNZaXdKalRiOUE?oc=5",
     "x": ""
    },
    {
-    "t": "Expertos en psicología coinciden: \"Aquella persona que encaja en todos los grupos pero no pertenece a ninguno tiene una sensación constante de estar a medio paso detrás\"",
-    "u": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPcFJoRkRLUnB5YlBJVUxrNFpqS2l2ZlM3bG5RUlZfWk9wb1F1U0VrOWg4YkJBTWhSdVZqbGtkV2h4WjB1RFVFczVzeGpsbzFOMFdLaDYtdFV3NDJVNDdIUkpjWHRmRDhZS3NELVBtc1FWOFFQdjIxQllRak85WjBHcDdKZ0xaWVdheUJfejY4czRacEFPYUpMblJHbjVwZGRPMDZxaGZwdlNHR19xWlJaX3BSSE83bmFyWXpZQ3lhT1lvTHV4UUhLN1FTRFpmMmZ5ZWJjc2dPcTVDZDNINWdvNnRxR01pZ0ZDdTk4Ri1vNk5HRmpMUGh3VENzZF9Kak9PWnpBTDhyQ1hMNVcyVl9yX0JQZmlVRlhTUDdxZ1BIWVNDZXhBSm5nVWxxd3FtY0d5VV9VYVVwa1RRclIwUW9hR1g3ZldUU3ZFTnpSOGRQVGNxaW52QWp4LVVhZEdUaUdFOGpGUnVtdXpSd3Q40gHXAkFVX3lxTE9adXhfZHZZam1pUkNDMDg5WG45MWUtd21NS1k2eXdvWnJMdmExOWpjVWNuLUVoa3RGbUViREtlSzlwWnFQTXhrR0d5VlRZSi1IV3NTQk11cHE5dWFKcnU0QW4wZmIyTUdMbVJERzVKM2YxaEJWMElpNEtKSFZ2UVI0N09fdTlSRnI1bkhKQUFCbXBkVVNaNE51UTM2cENPSnF3WDhpSkc1N1ZZM0lZenQ3VVptY0ZUQ0tnRUdpYVNVbGExazFVRmJHQmRKZWtzai1NQmpSVGZqODk1M2tORDF6ajZkMnZzRWV4Wkt0WERxSXFnRHRJeWZPR0wzWTgtQk1mMERDd3J1NFhXX1VBd3JYblpwZGcxN2xjaGZGd3BrY1RrbTE3UjQ1NkprYkl3bFBtTGt1amNjUWdpNU5ZYk1FRjJLRWU3clNuYmZjMVJjbFlqNjhRbEE?oc=5",
+    "t": "El secreto del nuevo martillo de la Catedral de Santiago para abrir la Puerta Santa: \"33 centímetros y forjado en acero hueco para aligerar su peso\"",
+    "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQeXh4ZGhjclRsbi1oYjZKd3hvQktjWXBDZHdKNkZMQkUwRWlXUmtMM255YzJnV0VsOHpPNjBYclBBY1lSdGNnUjZZdFVMZFNzT2xSYS1NX2xGOUNhY1VHY2lIMC1zTVFJWlRON2RjMlRRS1U2RTB2bTkyb0FFMWs4YkE0SklRR3Byc0dsU1VDVU1wWUprVkpZQkNvcEhTekItV1U3V29QWlg1UlBfeDZkZjAyTTIxejBQSS1MVlpzajhiUk9UVFhpM1JNSFhaUDZmMUc0R3NUR3dmVDlURTVpS2NBRzFYdGhoY0M3aW5meWlWQjV0Y1A5aEQ0eXJVaGt3QzY4Z3Z5RUhEUWJLMDFZWTVKV3BTM2lUVldleDlfdEFpSlZrVmFDVmZ3S3RHeTdhODFXZ9IBnwJBVV95cUxNNUloSk1oLWtIajJIX1FsNUtINjNxODg4eGtEaXI4TEJiNmN0QXRvM19jbHZIU3dJVy1MMHRyRFo3OGY3T250YXdxcEVYdGlaeVdmanZ3MUpLQ1hya3N1R3VzYTh2dFFsU21ScnRxSEJ2SW9scUZvaXQwQXJyb28tc2hibkNsajlLMjdjWU1Ya2VhcFZ6U1FlTS1LLVJZTWtlNmpnOGd3R3NjOVoxSURJLWZOdGNjNXZSZDNSZEMtVHdaal9KeFJGVktPODRuN3JTRmFOOS15LXBYTUUxb1I3dU04dGVqdWxWUmw1clNFMmdxUEN2TjVPOFBOYnVrek01b3c0d1FiS0IxRnVOdlNTSkVRSWNWZ09iS1NkU3hUYw?oc=5",
     "x": ""
    },
    {
-    "t": "La historia detrás del perro que vive con el Papa León XIV en el Vaticano: el chow chow tiene seis meses y no es suyo",
-    "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdF9SemwwTFg2QTROcXFWbEdQaDBhVkxQRWw3VU5JeWxFSUUtQUtLX3hueHMxUFFKS19TNXRkb1lGSG1LVm0wNzZ0dGxkVXk5dGR3Ul9vNTQ3Z2E5Y2gyX2tpblVwajlwVEVWeDU3dTJOajdsNnRyRnRjVXozM21UYmhqdXpJX0VhWTZQWUZPeVBCU1FrWmYxR0FMRjNHdFJJRTd2RElnc1JPT2kxUnVidFVIR3c5OVlVTjhnTkxrVGR6SXBveWxHQ3dLcXVrSnhIUlAxRXllVzRYLVppRXNtZGQ5cXdkQmQ3ZWQ4ZDRFdktNakRPQnIwYVNsMlJ3RE1kbTBQcDdlWndaMkJwbjVPdUh4aUE3bFpyNUY5atIBhwJBVV95cUxNblBBa2kyQ2VpcFpieThqOVd2VnRidVRoVlE2OEdrRVEzTHdVY2hQNWk4SkR2dUVtVUx5b1NNMjFPQVRLZUNXTGRHLW5aZldMWlkwMVpGTjVjeWtraXRyanMxOUFsRmRJb2ppY0NCRFExNkpUeWJQRHJxTm5Yb2JZZV9XZXFtbV9qLXFOYUdpRFFGT0pZVlIwQkFYTzdxMUYwM1ZyTVhxbzRFd1lwR1hyeWFubVY3M1dYMXR1bDFERU1uNFVlWGlERnU2bERudUZVa1hybFhDanNRYUdNYnFuSW9KVURObnZVYVFKbS12eWtkZHBBNHNKN3VkUDZxQmFKcEVEUTBQbw?oc=5",
+    "t": "La paradoja del aceite: sube hasta un 30% en el supermercado mientras el precio en origen se desploma en Aragón",
+    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdS1BcjgzMl9sUG5Sd1JpenNQNUJDRUprVFVsOUpwY09vRkRQdDZDTm16OG56LWZ0c0o2WUhXdlFWbnU2NEYtdGhLM1o2RkF5SXlZdVpDcWt6RDlsSk9KYmlPVURZeTBWZWpEZU1uSVVoNjgxcmhZVFhOMG9QamZEcUtKZ05zRlc1aUZ6N0RKbkJXU19MQXA2VkpBYmp2c1I0SERseXpDYTJCbURmVmFfeE1wZ0tSV2M1TUdNZXoyYTBqZHh2Y25zX2hCQkd1dlJvWGpnQmw1X1NiZDNNNTM4WG9TWWVzR0gzWTlwbE9TbWE5WlFfRkk3V1BEYXZXcER5SHVuNnpSUTh2d0RYQkHSAfgBQVVfeXFMUGFJYW9Sa0libGx6Y1ZUaFdnWmlIaHctbVNsWk9FVE85X0JVOG9razJmZkhoaE82dkRXOGRKMHV0a00yZGxCLVFEQ1lBM19QaDB2aUxOcTlLTnJXYzllMjYwd3VfdDNKUXd1dmJha3dCcURTMHNxQlRMSjRaS1dTR1VxdHhuQkZiOWNlZFlzeHFDVXJFNUt0WG5rLTkzeXdLUXYtVkFBSDBkN0xkZHJtUWhxUHB3Rk9GMWh3SnlkUDBuV0NnUjlVYTVzM3hNcUFyazJqYjVBbXVJMHdNWlFJU0I4TG9neFlIR21qYS1wVDlTVF93NnNQbGc?oc=5",
     "x": ""
    },
    {
-    "t": "¿Abre Mercadona el jueves 31 de diciembre? Consulta los horarios de los supermercados el día de Nochevieja 2026",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSm9HRHFyc09DMHpzMFNmbmk1eks0VnlKdXdaVWxaYkdNZjNUSEFhanZqaFRac0tyeFFrcmMtX29kc3N4Q05ZbEJIUGIwUURaSHVlMUdzUG9Ca2tVRUZjcXV6aEx3clBiQWVONVFIZlRCcjFQODR3U1VrazNkYTdQOU9Zd1RraXFvaVh2My1jQjVDS3F5Y1BSYU9zZWNuZDhYQ1JlX3pUSF8zZ1FHd1JtZHVaaVlIQ3Yxb2lrMmgyYy1TY0Y3aHhJeU8yX2RpczJvSnowTGhnMVI4bnRkTjNhaEJKVWR3b1MxdFBrTFFBMHJwNUtrTkFiZ3htS1dzbjlmUzFiUVpnRnZLeDdaNEE?oc=5",
+    "t": "Sabadell vende un edificio en el centro de Alicante por 10 millones a la Diputación de Alicante",
+    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSGJvb1A1UmdfcTBkSktXc3A3cHRwc2ZaZW5nN0QxNWpLbDJ5cjV6N0d1ZEZIcjcybllaLW85anM1cEhHaDUxWjJTOXRrdmxkWFZsc25nWWZCeXBCcHZDSmotUjBxRXliN0M2WVZPOU1BV0htbzVuR3VVbTNGbGpEVjVuUXNFQ2dWQlgzZkpqRE9GaGZfcjY4TURKVDd6RWppNkRrYnJINHZtN0hGeHhCMTJlS2FKb2UzNzJWSFpidDlCWF9wMm5TT1hKU0FFakpITmFzTFdaWG1lQ3V1TmJGQ1lMZjNvV2hhaTlIX05VSWtsMEJtSlBlZzhidnhYRW52WFBXb9IB7wFBVV95cUxNZHdTSVFkbHhOeHlnQ1FrQVVJLVRZZXdiTS1sdHBSNUtGV2ZoYi00WlJES3c2WFYtSHdBZERySVJHSmxrd3J5bzFZaTk0dmNkYU56TkxmZUxuMWZDM3g2VUFjLUxZblhLeDNueHVoWGZDMGNVS1VGdFJNV0RvRGUwRkJIWlZCNzFQUEpMZVdPSnBNcTZ4NVhSNEV1bkNvSHhrNzhJMThfblRjekRYeFRkdFVoaVBDRldkU2lCaVBMOW1xeUNnZHZxNFNhZG5JUHlZZTc5N2VJQ0g2dWVPQS1uVkw2TU10Q3gxZF9lcWxGRQ?oc=5",
     "x": ""
    },
    {
-    "t": "La Audiencia Nacional investiga el entramado de Forestalia que canalizó el pago de comisiones a ex altos cargos del PSOE en Aragón",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOT3VLdEpBOWRWUEV5czZBYlY2dDZEOWdFUk4tZjktNkl2M0xiT2tWUWJ3Zk5WTXU5RFh3MVdnbDN6TVZWeTFCWUo2TEhiRUw4VXd4ZUxhc3NUUE5TenNTUmMzLWNGelA3Vkl3ZUdleTdDdXhZbXB0b3Ita05nSnJuazBTRFJ2RU9ub25lN3JOSndXS2dqWUNHOWZIcVR3d2NuQjhuV3hMMnhLdHdoZXFkaUJIaEdhVG9NZlVIaEUwdHFSd0k4VVJidFZrN3VRQ0F2ZGRxVE5vYzFFOU9vTkNjX0d2bVhVMGZfWXktOGo1WlgxcWgtZm1fakh3RkV5b2dPUHY5N1ZTbF9sNkd3dFHSAfgBQVVfeXFMTXR5cTRxSE5UaC15eG01bGRQVmV4czUyc1dBd2J0aEcyZVBVc3BQN2FnOXlfM0ROc0FJbWZMNXdGQ0Y1UWJuUGp3WkZHQmpRVFlRdnNBd2NkcVhFMHhQVXF1NDhob2tfSEM0b3dpRDVuUEhucWtWcTBwNDlVQVRaZlMxd2FWV3NZdnVzRms4TEI5S0prX0I2ejlycEJiMnpkNzhaZU4wdGFqS0ZjWktaV0UwYUZrLS1FRXRsdGJJUDhLaWQwS3BQY2xIbnBDOHFZZTJ0ZlluQzJXb1RqdUZYaG51X3Fhd19DZ1FtMlZHOGxMSEVEbTI2TWQ?oc=5",
+    "t": "Urbar Ingenieros prepara su salida definitiva de Bolsa con una OPA de 854.000 euros",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQnQ1MURBNWlucjl3eEhlRVVzQXRieDU4bWR6dHZiYzdvUDJ2MEdoM0tvR05HeFA2NHpNV1JCSzkwMHJZbE5tR1ZtSVdmbXdaSW1EYTltenFkUE1jc0J6NDFVN3hiVXEzLWpkb2todnFEV25yMjRmb0VBUTh6a2hhX1lnMlc4M2VyaTkwX1Byam9fOVJ1T3lua0JiZFpvQWJOR0JhbU9uNUlVY3NqTTBMNkFqbXVpeVp1OGd1YkFoYlhqWDAzWTg0V1ppNG5oNGlyalJSSm5TMkh5VzRkM2tPUVE0eXo3cWhfQ1JXQkFpWnVvZElzWTBQNXp30gHkAUFVX3lxTE9vdHZ4b1dWbm13NnJuN293SGwzcExteWI4T1JDdlE2enBtU2JMd09iUE1rbDFmdkpzV0g5a2dza2NDeDJZLU9MSTZDVG96R1ROcFd0TkEzUFFGTGV2NFBiM2o1M1ZodnBjQXZPcXBpT1d0RzZzaGp0UHZNcDRjZGJkNUt2ZnRiOFhNemZON0hiQldKS3ZzeDkxSzFiNGswYVpuZXQwZTc0Q3lLOFJiWUUtQm1GdC10Z1pFR3NVQlh4Q2kwdUlhMGFoXzlMQkhqYXk3ZGtsSXAzSU1qaU5TWEhobTJjdg?oc=5",
     "x": ""
    }
   ],
   "Cinco Días": [
    {
-    "t": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
-    "u": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
-    "x": "El mercado espera el proceso de venta, encargado a JLL, de este negocio con activos en España, Francia e Italia",
-    "i": "https://imagenes.elpais.com/resizer/v2/GECKS5EYXVDTNNMKOOCAB2R2MQ.jpg?auth=f5ce343474780b7629fdf5de6648b03f04f236f9abe8e35688879e52ba5efe9b"
+    "t": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
+    "u": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
+    "x": "Los bancos endurecen su oferta hipotecaria en un año marcado por el regreso de las subidas de tipos y la incertidumbre sobre la inflación",
+    "i": "https://imagenes.elpais.com/resizer/v2/DIR7TLHKXNB47L5IYFPVJKORTQ.JPG?auth=f4213fe710e7b3c9b62ed560d5942263670a2d5e9f9e57c07fd3ead906aca065"
    },
    {
-    "t": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-    "u": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-    "x": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
-    "i": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165"
+    "t": "Los fondos de inversión registran su peor año de captación de dinero desde 2020",
+    "u": "https://cincodias.elpais.com/fondos-y-planes/2026-12-30/los-fondos-de-inversion-registran-su-peor-ano-de-captacion-de-dinero-desde-2020.html",
+    "x": "Las suscripciones netas caen un 59% respecto a 2025, hasta los 13.305 millones de euros, aunque el sector encadena 14 ejercicios consecutivos de entradas de capital",
+    "i": "https://imagenes.elpais.com/resizer/v2/VRLTN5XPA5PFJAOGOUEE2GNQZI.jpg?auth=f9558d2f1e02d6f049847c843320068dc896e31b90a54fb396de2bf927930163"
    },
    {
     "t": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
@@ -549,40 +566,10 @@
     "i": "https://imagenes.elpais.com/resizer/v2/DE7PFVKY7RFFTM32PMKT2VLOHQ.jpg?auth=a5b3883d91ce548fbf548562b6c3fec75cb0de779d5332a98a3661a00840ec83"
    },
    {
-    "t": "La banca privada de Bankinter adquiere el Eurobuilding, el hotel que acoge a DiverXo",
-    "u": "https://cincodias.elpais.com/companias/2026-12-30/la-banca-privada-de-bankinter-adquiere-el-eurobuilding-el-hotel-que-acoge-a-diverxo.html",
-    "x": "La entidad se asocia con GMA en una operación por cerca de 400 millones y que también incluye un NH de Ámsterdam",
-    "i": "https://imagenes.elpais.com/resizer/v2/FWFAJAZ65NGRVGXXENHO6TZKFU.jpg?auth=bb94a9a4526786de1482e1d2e84f58aae6f724b51fe175b04c24de7f8b0bcd5d"
-   },
-   {
-    "t": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
-    "u": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
-    "x": "El valor medio del metro cuadrado es de 2.177 euros según Tinsa, el máximo histórico en sus registros, y apunta a nuevos incrementos en 2027",
-    "i": "https://imagenes.elpais.com/resizer/v2/5N3SL2M7IJHCRDMJBI4KBYUCYY.jpg?auth=5265b5f81ce8cabe02de8ed48ebb82dd2df88a587560b5929f984fd4b0eb47c1"
-   },
-   {
-    "t": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
-    "u": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
-    "x": "La candidatura matiza la configuración anunciada hace meses por el Gobierno, al dejar fuera San Fernando y negociar con Merlin en Tres Cantos",
-    "i": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
-   },
-   {
-    "t": "Aedas nombra a Jordi Argemí nuevo consejero delegado tras la salida de Borja García-Egotxeaga",
-    "u": "https://cincodias.elpais.com/companias/2026-12-30/aedas-nombra-a-jordi-argemi-nuevo-consejero-delegado-tras-la-salida-de-borja-garcia-egotxeaga.html",
-    "x": "El órgano de administración también acuerda nombrar a Javier Lapastora Turpín consejero coordinador, previo informe favorable de la Comisión de Nombramientos",
-    "i": "https://imagenes.elpais.com/resizer/v2/T3B7GJU6IRBE3OBAUKTWF67DJ4.jpg?auth=c3d4636d137b14afef94dd4cb610c48e751d5ddbfaf34ea854646cb0bab9928b"
-   },
-   {
-    "t": "Bolsas estables y petróleo a la baja en la recta final del año",
-    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
-    "x": "El barril de ‘brent’ cae más del 2%. El Ibex cotiza plano y los índices europeos suben ligeramente pese a las dudas sobre la IA y con el foco en las actas de la Fed",
-    "i": "https://imagenes.elpais.com/resizer/v2/BTY6JH7KEZP2RMUE5OA2VEV5AU.jpg?auth=b17e5ec098639f1de68a41731af93533f76441d2489d53ab4f751ed729bc379e"
-   },
-   {
-    "t": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
-    "u": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
-    "x": "Los comentarios sobre una posible invasión de China vuelven a los mercados. El gigante asiático también planea responder a las restricciones de EE UU a la exportación de equipos de última generación",
-    "i": "https://imagenes.elpais.com/resizer/v2/YTSMLZBH3JGYHHC62VRMK4PUBM.jpg?auth=23158da5003121686039ddd2d64bd2de9d6d84c33d32053c21cb2f88de65e9a9"
+    "t": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+    "u": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+    "x": "El veinteañero utilizó una herramienta de IA para burlar los sistemas de seguridad de Tráfico, que ya está recuperando algunos servicios como la matriculación de vehículos",
+    "i": "https://imagenes.elpais.com/resizer/v2/JRYXMD3O6JO3BFAWQGB6ZL2LEU.jpg?auth=f03b95e1f36ca6f25673dce85a4b8f53b5fafc97eeb2352fa46fd9521f657018"
    },
    {
     "t": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
@@ -591,16 +578,46 @@
     "i": "https://imagenes.elpais.com/resizer/v2/QQ3GV6NX4ZIDPALDAWMN6FA3ME.jpg?auth=9707f8c23a531a15765dc7f1b414efa0d144b7adc961d14bce1094afd2cb659a"
    },
    {
-    "t": "El Supremo reactiva la pugna de Santa Bárbara contra los contratos de artillería de Indra y EM&E",
-    "u": "https://cincodias.elpais.com/companias/2026-12-30/el-supremo-reactiva-la-pugna-de-santa-barbara-contra-los-contratos-de-artilleria-de-indra-y-eme.html",
-    "x": "El alto tribunal continúa la tramitación del recurso contra los préstamos públicos para los programas militares y rechaza nuevas pruebas solicitadas por la filial de General Dynamics",
-    "i": "https://imagenes.elpais.com/resizer/v2/XDHLG4OXSRFRXBRUV7QZFHZYGE.jpg?auth=153eac25c2472d9d1820669bd2f8f5420706f69d2f8ea2f8222e745792e129a0"
+    "t": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+    "u": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+    "x": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+    "i": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6"
    },
    {
-    "t": "Audax firma un contrato de financiación de 13 millones para una planta solar en Toledo",
-    "u": "https://cincodias.elpais.com/companias/2026-12-30/audax-firma-un-contrato-de-financiacion-de-13-millones-para-construir-una-planta-fotovoltaica-en-toledo.html",
-    "x": "El convenio tiene una duración de entre 15 y 17 años y se ha estructurado sin recurso a la sociedad matriz",
-    "i": "https://imagenes.elpais.com/resizer/v2/Q6BO37V4LZBB7DNFEXTAHOKXWM.jpg?auth=a72af7bce7e66fb2b822af41329732928e3acab88aa38ae73b1ff135b056a35e"
+    "t": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+    "u": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+    "x": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
+    "i": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068"
+   },
+   {
+    "t": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
+    "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+    "x": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
+    "i": "https://imagenes.elpais.com/resizer/v2/BTY6JH7KEZP2RMUE5OA2VEV5AU.jpg?auth=b17e5ec098639f1de68a41731af93533f76441d2489d53ab4f751ed729bc379e"
+   },
+   {
+    "t": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
+    "u": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
+    "x": "El mercado espera el proceso de venta, encargado a JLL, de este negocio con activos en España, Francia e Italia",
+    "i": "https://imagenes.elpais.com/resizer/v2/GECKS5EYXVDTNNMKOOCAB2R2MQ.jpg?auth=f5ce343474780b7629fdf5de6648b03f04f236f9abe8e35688879e52ba5efe9b"
+   },
+   {
+    "t": "Air Europa cancela sus vuelos a Cuba hasta el 4 de enero",
+    "u": "https://elpais.com/economia/2026-12-30/air-europa-cancela-sus-vuelos-a-cuba-hasta-el-4-de-diciembre.html",
+    "x": "Es la única aerolínea española que opera desde Madrid a La Habana. Suspende los viajes ante la recomendación de la agencia de seguridad aérea europea",
+    "i": "https://imagenes.elpais.com/resizer/v2/WMTUWOTNAFDDBF3GNUYTKMDYEM.jpg?auth=b08d6d226534eb77c1bfded670075a07e50c1b1972c89cc71ef7cc9670ef297d"
+   },
+   {
+    "t": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+    "u": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+    "x": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
+    "i": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165"
+   },
+   {
+    "t": "España presenta la candidatura de Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
+    "u": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
+    "x": "La candidatura matiza la configuración anunciada hace meses por el Gobierno, al dejar fuera San Fernando y negociar con Merlin en Tres Cantos",
+    "i": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f"
    }
   ]
  },
@@ -614,6 +631,24 @@
   "Cinco Días": "datos/iconos/cinco-dias.png"
  },
  "buenas": [
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+   "u": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "x": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year’s Eve. Alliso"
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+   "u": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "x": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator "
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+   "u": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "x": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of fores"
+  },
   {
    "m": "Good News Network (en inglés)",
    "t": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
@@ -655,24 +690,6 @@
    "t": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
    "u": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
    "x": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
-   "u": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
-   "x": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could h"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
-   "u": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-   "x": "With a new year on the way, many need a reminder that it’s never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University "
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-   "u": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-   "x": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital."
   }
  ],
  "ciencia": [
