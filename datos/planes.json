@@ -1,5 +1,5 @@
 {
- "act": "2026-12-31T13:18",
+ "act": "2026-12-31T21:41",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -885,6 +885,21 @@
    "ga": 1
   },
   {
+   "id": "alex-sescribano-2027-01-09",
+   "t": "Alex Sescribano",
+   "f": "2027-01-09",
+   "l": "Overdrive Rock Café",
+   "z": "Provincia",
+   "u": "https://www.laganzua.net/conciertos/alex-sescribano-nucia-1019595",
+   "s": "La Ganzúa",
+   "h": "19:00",
+   "g": [
+    38.4783,
+    -0.5686
+   ],
+   "ga": 1
+  },
+  {
    "id": "warcry-movistar-arena-2027-01-09",
    "t": "WarCry @ Movistar Arena",
    "f": "2027-01-09",
@@ -957,21 +972,6 @@
     40.41878,
     -3.71018
    ]
-  },
-  {
-   "id": "javier-botella-babylon-madrid-2027-01-10",
-   "t": "Javier Botella @ Babylon Madrid",
-   "f": "2027-01-10",
-   "l": "Babylon Madrid",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43531934-javier-botella-at-babylon-madrid?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.4173,
-    -3.69833
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10208254/huge_avatar",
-   "h": "12:30"
   },
   {
    "id": "wah-espacio-5-1-ifema-2027-01-10",
@@ -5708,6 +5708,21 @@
    "h": "19:30"
   },
   {
+   "id": "carrera-blanca-sala-el-sol-2027-02-25",
+   "t": "Carrera Blanca @ Sala El Sol",
+   "f": "2027-02-25",
+   "l": "Sala El Sol",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43397564-carrera-blanca-at-sala-el-sol?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.41898,
+    -3.70162
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10272771/huge_avatar",
+   "h": "21:00"
+  },
+  {
    "id": "alvaro-de-luna-2027-02-26",
    "t": "Álvaro De Luna",
    "f": "2027-02-26",
@@ -5721,6 +5736,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
+   ]
   },
   {
    "id": "los-invaders-2027-02-27",
@@ -5737,22 +5768,6 @@
    "g": [
     38.34953,
     -0.48649
-   ]
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
    ]
   },
   {
@@ -5808,7 +5823,7 @@
    "id": "catherine-russell-2027-03-06",
    "t": "Catherine Russell",
    "f": "2027-03-06",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/catherine-russell-la-nucia-1017244",
    "s": "La Ganzúa",
@@ -5839,7 +5854,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "VB Spaces",
+   "l": "Vb Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",

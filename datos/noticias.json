@@ -1,36 +1,31 @@
 {
- "act": "2026-12-31T13:18",
+ "act": "2026-12-31T21:41",
  "titulares": [
   {
    "medios": [
     {
      "m": "El País",
-     "t": "Adif limita la velocidad en un nuevo tramo de la línea Madrid-Sevilla por “el estado de la vía”, según la SER",
-     "u": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/O7ZSK57BGJPVDHVNN7B7AKHBDI.jpg?auth=22773499e0fcc5158e05e8fde3cd38f1b79a51dc5df8f49fe5b84f34859cc639"
+     "t": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
+     "u": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/FH2EDY3GUFAY5BWZ2JVVGXAAEA.jpg?auth=1090aee50baf9ce743742d112a887c984ca181b081fb624088feb8f5c0a801ce"
     },
     {
-     "m": "El Mundo",
-     "t": "Adif limita la velocidad a 120 km/h en un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "u": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987165932510_150x0.jpg"
+     "m": "elDiario.es",
+     "t": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+     "u": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+     "i": "https://static.eldiario.es/clip/04e8c6ad-0983-433c-87b9-09628e64177f_16-9-discover-aspect-ratio_default_0_x1023y429.jpg"
     },
     {
      "m": "La Vanguardia",
-     "t": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
-     "u": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b361f28a3e47.r_d.1890-1294-1199.jpeg"
+     "t": "Junts se suma a ERC y BNG y tampoco acudirá a la cita con Feijóo",
+     "u": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
     },
     {
      "m": "El Español",
-     "t": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "u": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435503.jpg?p=w:150/h:110&h=hA3Ju1yV"
-    },
-    {
-     "m": "elEconomista.es",
-     "t": "El \"estado de la vía\" obliga a Adif a limitar la velocidad del AVE Madrid-Andalucía en un tramo de 23km",
-     "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPek5mNGJjYW53aXpKOTRxNllUdmR0TGZxU3AwRy1Id2YzdV9FTVB4bWdfVWlXVXVzMVFZWFJnbERPeTdQQXFJTk5jak9hcHRMdkxIOHdsejVlZzAtTHotRmRjVGFDSzJ4WWp6Mnc4RzZXeWt1N0JrLU1OZExXNVhlN2p0RERnSWVlbmltX2hUM3VfSC1KT1RSNndRSDJoajNUYy1YVEdCME1qdHowUVg3RjZ0NFRycVB4bXJTXzBwb09iUGU3X21DRDNzWGZtek9QZHlHZTdXTC1MeHJFYUdWa21wcjQ2NEtrYjhmWmwzZHhjMm9aTTF4ZkFQdDFpblJ3UF9EYk00VFJmR0xRZkZ3RVdB0gH8AUFVX3lxTE9wc0EzNkF2ak1KWEtlM1hZa3VhdGQ5LXdFVklxNmVtYmRnVEdYM0lrX2NuUTJyc1hHRmYyQVpJSDBqSzFuNnZDQ2NaLUR5WHdDakhLanJ2NGNobklnTW9zVUFVMnF6anpfdnFFemZCUnBRZDRTRzhMYW1nMFVoc182VE1Lal9QV2ltZjZ0R3Fvdm5saERpMTFpMzB1aUVrdy1xcEhVZll4QUlaT3FnODdvVHRnWEVjenp6N1JidmxYczZjWUhOUkpTRlRhRjZTTTVhSVc2endwbWFwTUVpbnB5QWF2cTRmb2NTcjh0a1c5UTB1bVVabEdyRkxzVw?oc=5"
+     "t": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
+     "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
+     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435819.jpg?p=w:150/h:110&h=EQXWwGI7"
     }
    ]
   },
@@ -40,7 +35,7 @@
      "m": "El País",
      "t": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
      "u": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-     "i": "https://imagenes.elpais.com/resizer/v2/JLDMTTWMBFD4ZA25GU3ZBPB37Q.jpg?auth=df7dc28b1cb83b870d2992289799b301d264f8d34f0181b60720c862f3c488a7"
+     "i": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e"
     },
     {
      "m": "elDiario.es",
@@ -49,10 +44,10 @@
      "i": "https://static.eldiario.es/clip/dce1bf79-895d-453e-9a6c-9ae4e7c45738_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "m": "El Mundo",
-     "t": "La CIA concluye que los drones cubanos no podían alcanzar el territorio estadounidense como dijo Trump",
-     "u": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
-     "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987070813990_150x0.jpg"
+     "m": "La Vanguardia",
+     "t": "La CIA desmiente a Trump y dice que Cuba no desarrolla misiles y los drones no eran peligrosos",
+     "u": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b3211d89f02a.r_d.478-212-0.jpeg"
     }
    ]
   },
@@ -68,7 +63,7 @@
      "m": "La Vanguardia",
      "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
      "u": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35ea1ed63a8.r_d.4426-2452-552.jpeg"
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     },
     {
      "m": "Cinco Días",
@@ -81,22 +76,22 @@
   {
    "medios": [
     {
-     "m": "elDiario.es",
-     "t": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más",
-     "u": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
-     "i": "https://static.eldiario.es/clip/b9f2bc57-4307-4d63-a9ae-a49f94cb6361_16-9-discover-aspect-ratio_default_1158886.jpg"
+     "m": "El País",
+     "t": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
     },
     {
      "m": "La Vanguardia",
-     "t": "El año en el que Vox apuntalará el Gobierno de Feijóo",
-     "u": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html",
-     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b352d2e060b1.r_d.3127-2332-771.jpeg"
+     "t": "El Ibex cierra 2026 con subida anual del 12,8%",
+     "u": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html",
+     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365456973b5.r_d.1579-1600-1325.jpeg"
     },
     {
-     "m": "El Español",
-     "t": "Feijóo convoca una ronda de consultas para el 7, apostando por tener cerrado antes el acuerdo de investidura con Vox",
-     "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-comenzara-enero-ronda-contactos-grupos-parlamentarios-excepto-bildu/1003744512314_0.html",
-     "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435341.jpg?p=w:150/h:110&h=1g6De-3h"
+     "m": "Cinco Días",
+     "t": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+     "i": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
     }
    ]
   }
@@ -107,7 +102,7 @@
     "t": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
     "u": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
     "x": "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país",
-    "i": "https://imagenes.elpais.com/resizer/v2/JLDMTTWMBFD4ZA25GU3ZBPB37Q.jpg?auth=df7dc28b1cb83b870d2992289799b301d264f8d34f0181b60720c862f3c488a7"
+    "i": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e"
    },
    {
     "t": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
@@ -116,34 +111,22 @@
     "i": "https://imagenes.elpais.com/resizer/v2/BJ32YOZAUBF2VGO53EVHRZFOOA.jpg?auth=940f7742787f52fc630670bafbf081e3d8313e411dc713e34d52b85c27ddc0ae"
    },
    {
-    "t": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-    "u": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-    "x": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
-    "i": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df"
+    "t": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+    "u": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
+    "x": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+    "i": "https://imagenes.elpais.com/resizer/v2/RGNRKETMPZHYLFA4MPVROVKWZM.JPG?auth=0f94d9bf2317092a0b749723320a655f4afc06603e1d06aace0e117a91b85a1f"
    },
    {
-    "t": "Ceuta: cronología del mayor colapso de la frontera",
-    "u": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
-    "x": "EL PAÍS reconstruye el episodio migratorio más grave de la historia de la ciudad autónoma a través del relato de migrantes, policías y guardias civiles, la Administración central, las autoridades ceut",
-    "i": "https://imagenes.elpais.com/resizer/v2/KZTNIKSKABFIZNGRAAX7WGOWMI.jpg?auth=3997fc6bfbb6160eedd115dc0a5d747ac998792eb8388cd038518e50c6d32d37"
-   },
-   {
-    "t": "2026: el año histórico para el cine español",
-    "u": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
-    "x": "Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional ",
-    "i": "https://imagenes.elpais.com/resizer/v2/RSBC54RV7FGRFEHHVCF4BYASIM.jpg?auth=8c9be2c8ce44f648804ff2038a0a927a90bb788f7ba7e2db2a2785e784a68935"
-   },
-   {
-    "t": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-    "u": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-    "x": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
-    "i": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7"
-   },
-   {
-    "t": "Qué ver esta Nochevieja: guía de TV, hora de las Campanadas y quién da las uvas en cada cadena",
+    "t": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena",
     "u": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html",
     "x": "TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
     "i": "https://imagenes.elpais.com/resizer/v2/AJKMEOQ3GREUFH6FQVRMYDN6VQ.jpg?auth=2a84373cba2a7e56b361e98ea7c4a08c6bd05370511f633ea7037835885ecbea"
+   },
+   {
+    "t": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
+    "u": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html",
+    "x": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida ",
+    "i": "https://imagenes.elpais.com/resizer/v2/A45VG6SNRFE7ZKHDVBJCQ4DUAM.jpg?auth=99868495b46ba1cb1f405819cb3ae6db496854d31514fb1ab8fa953008bc3379"
    },
    {
     "t": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
@@ -152,10 +135,16 @@
     "i": "https://imagenes.elpais.com/resizer/v2/5AGFI2RM5NBVVMG3GHX4IOYJAQ.jpg?auth=4371171fec18fac3fe79ca920baa926539e51f91cf1d4051ddeb5356f3f80e45"
    },
    {
-    "t": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
-    "u": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
-    "x": "Anillos inteligentes, relojes y ‘apps’ han convertido el descanso en un mercado que mueve obsesiones y millones. Recomendaciones como cenar pronto y ligero o apagar el móvil dos horas antes de dormir ",
-    "i": "https://imagenes.elpais.com/resizer/v2/CXNYMSTIEND3HHN2SOK6K3NIVA.jpg?auth=60557205e40781a50efd515a9532b5e145cf38dedf8c66b3c4ac2f2a85027d7c"
+    "t": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
+    "u": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+    "x": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
+    "i": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df"
+   },
+   {
+    "t": "Llamar locos a sus clientes: la última polémica de la industria del lujo protagonizada por el jefe de Gucci",
+    "u": "https://elpais.com/smoda/2026-12-31/llamar-locos-a-sus-clientes-la-ultima-polemica-de-la-industria-del-lujo.html",
+    "x": "El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que m",
+    "i": "https://imagenes.elpais.com/resizer/v2/EXBM77XMARNUXIKECKZURZJHVU.jpg?auth=2303dab1a6f2085a8c39a0ca36ca60341c7daaed4320fe65f2e0fec9e772731a"
    },
    {
     "t": "Blanca Romero y Quique Sánchez Flores, Paz Vega y Orson Salazar, Ariana Grande y Ethan Slater y otras sonadas rupturas de este 2026",
@@ -164,16 +153,22 @@
     "i": "https://imagenes.elpais.com/resizer/v2/QR6YSWVXIFA77LWIYH53ZQEV2M.jpg?auth=0688f464ca5f155bbcc93e8900ca55b667724dad16bc913e2b2a950e7cbcc72f"
    },
    {
-    "t": "El test de la personalidad que te descarta para trabajar en el metro de Madrid si sacas un 10",
-    "u": "https://elpais.com/espana/madrid/2026-12-31/el-test-de-la-personalidad-que-te-descarta-para-trabajar-en-el-metro-de-madrid-si-sacas-un-10.html",
-    "x": "Una prueba psicológica para 30 puestos de maquinistas y jefes de estación ha indignado a cientos de aspirantes que denuncian “opacidad” en la evaluación",
-    "i": "https://imagenes.elpais.com/resizer/v2/C6HHDO24ZJHJHL3E3IYVFD7N3Q.JPG?auth=0f40931a40dbfcc7a3a18eab609644ac1d78280835ec81b5d9992ee377e102b5"
+    "t": "Un vino que ridiculiza a Pedro Sánchez, en una antigua comisaría de la Policía Nacional en Albacete",
+    "u": "https://elpais.com/espana/2026-12-31/un-vino-que-ridiculiza-a-pedro-sanchez-en-una-antigua-comisaria-de-la-policia-nacional-en-albacete.html",
+    "x": "Lágrimas de Sánchez, un tinto “con sabor a derrota”, había sido adquirido por una asociación de agentes jubilados y ya ha sido retirado de las dependencias policiales",
+    "i": "https://imagenes.elpais.com/resizer/v2/O4E43RU7AREIDJLOLJ4F4DOKKY.jpg?auth=e8d36cd02a420a9a1544e6cb350c0fd8add982c87a30bada459a96f1b4fb181f"
    },
    {
-    "t": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
-    "u": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
-    "x": "Solo el diésel mantiene el descuento intacto a partir de enero, mientras que el de la gasolina se reduce a 15 céntimos por litro",
-    "i": "https://imagenes.elpais.com/resizer/v2/FBD6H5L4RVBS7PIX45X3746W3M.jpg?auth=d426a439c62872953cf2eceb8a9081d75f6037ec899c8fa2e046922b3174145a"
+    "t": "“¡Recordad el ‘Maine’!”: la vieja tradición de empezar guerras con débiles excusas",
+    "u": "https://elpais.com/opinion/2026-12-31/recordad-el-maine-la-vieja-tradicion-de-empezar-guerras-con-debiles-excusas.html",
+    "x": "Desde Troya hasta Cuba en 1898, pasando por la invasión de Irak, cualquier pretexto ha sido bueno para arrancar un conflicto",
+    "i": "https://imagenes.elpais.com/resizer/v2/ZOY2RQKYVJAKZAE5Q7TYJQGKGE.jpg?auth=ff68944f10699f22a55f5e903afa8031e621f28ea68726bdcb6dba14f817723d"
+   },
+   {
+    "t": "Mi primer vestido de Nochevieja",
+    "u": "https://elpais.com/opinion/2026-12-31/mi-primer-vestido-de-nochevieja.html",
+    "x": "Me sublevan quienes se mofan de tantos jóvenes que, esta noche, se pondrán de tiros largos baratos para un cotillón de barrio llamándoles “charca”. Bendita charca",
+    "i": "https://imagenes.elpais.com/resizer/v2/ET6BXPQV55DJ3HEI7LHWYBLT5M.jpg?auth=2396f027645ab36012971624f7677fde8d7c07e130b96279948374f54bc54b55"
    }
   ],
   "elDiario.es": [
@@ -190,10 +185,10 @@
     "i": "https://static.eldiario.es/clip/6c24cc49-659a-4b64-9f3f-c91f8de22717_16-9-discover-aspect-ratio_default_0_x1009y417.jpg"
    },
    {
-    "t": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más",
-    "u": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
-    "x": "El líder del PP insiste en un Gobierno de coalición, que Abascal se resiste a aceptar por miedo a desgastarse, y busca ampliar sus apoyos más allá de la extrema derecha y sus aliados de UPN Feijóo pre",
-    "i": "https://static.eldiario.es/clip/b9f2bc57-4307-4d63-a9ae-a49f94cb6361_16-9-discover-aspect-ratio_default_1158886.jpg"
+    "t": "El Supremo avala que Bolaños llamase \"denuncia falsa\" al bulo de las cuentas del Gobierno en República Dominicana",
+    "u": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html",
+    "x": "La Sala de lo Civil rechaza la demanda presentada por un abogado contra el ministro en funciones por cargar en el Senado contra la información llevada por el PP hasta los tribunales basada en document",
+    "i": "https://static.eldiario.es/clip/727edfc6-a624-4415-a56a-2be6962d7138_16-9-discover-aspect-ratio_default_0_x826y317.jpg"
    },
    {
     "t": "Cómo cabrear a media España",
@@ -202,10 +197,10 @@
     "i": "https://static.eldiario.es/clip/d0e33a7b-7d84-4022-b90f-0fe9b726772e_16-9-discover-aspect-ratio_default_0_x1244y200.jpg"
    },
    {
-    "t": "El Supremo avala que Bolaños llamase \"denuncia falsa\" al bulo de las cuentas del Gobierno en República Dominicana",
-    "u": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html",
-    "x": "La Sala de lo Civil rechaza la demanda presentada por un abogado contra el ministro en funciones por cargar en el Senado contra la información llevada por el PP hasta los tribunales basada en document",
-    "i": "https://static.eldiario.es/clip/727edfc6-a624-4415-a56a-2be6962d7138_16-9-discover-aspect-ratio_default_0_x826y317.jpg"
+    "t": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más",
+    "u": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+    "x": "El líder del PP insiste en un Gobierno de coalición, que Abascal se resiste a aceptar por miedo a desgastarse, y busca ampliar sus apoyos más allá de la extrema derecha y sus aliados de UPN Feijóo pre",
+    "i": "https://static.eldiario.es/clip/b9f2bc57-4307-4d63-a9ae-a49f94cb6361_16-9-discover-aspect-ratio_default_1158886.jpg"
    },
    {
     "t": "El último espejo en Montauban",
@@ -252,96 +247,84 @@
   ],
   "El Mundo": [
    {
-    "t": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
-    "u": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html",
-    "x": "Las calles de Ceuta muestran una aparente calma navideña: 20.000 inmigrantes han vuelto a sus casas y otros 7.500 están cobijados en centros del Estado. Sin embargo, un grupo de entre \"2.000 y 3.000\" ",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986523041376_150x0.jpg"
+    "t": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+    "u": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+    "x": "El 36% opina que España debe ser neutral y el 31% pide defender la integridad de la isla Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987384215611_150x0.jpg"
    },
    {
-    "t": "Ruina y oportunidades en la Ceuta de la crisis: desplome de tiendas y restaurantes; 'boom' de farmacias, taxistas y loteros",
-    "u": "https://www.elmundo.es/espana/2026/12/30/6b34fc4521efa0d2748b459c.html",
-    "x": "Los empresarios ceutíes estiman las pérdidas acumuladas en 76 millones, pero las cifras 'macro' como el paro son positivas. Algunos sectores 'afortunados' han disparado su caja, mientras crece la econ",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986346839883_150x0.jpg"
+    "t": "Cuba, trampolín a la Casa Blanca o Bahía de Cochinos para Marco Rubio",
+    "u": "https://www.elmundo.es/internacional/2026/12/31/6b360064e9cf4a120d8b4573.html",
+    "x": "El secretario de Estado busca capitalizar una eventual transición en la isla mientras crecen las dudas sobre el coste político de la intervención militar de Trump Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987101248372_150x0.jpg"
    },
    {
-    "t": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
-    "u": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
-    "x": "El líder del PP se dirige por carta a las fuerzas parlamentarias para anunciarles los encuentros y emplazarse a \"escuchar sus planteamientos\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987064582997_150x0.jpg"
+    "t": "Trump bombardea lo menos valioso de Cuba",
+    "u": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html",
+    "x": "El ataque estadounidense destruyó drones baratos pero dejó intactos el verdadero activo de La Habana, su temida Inteligencia, y las antenas de escucha de Rusia y China. Si fracasan las negociaciones, ",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987104346103_150x0.jpg"
    },
    {
-    "t": "El detenido en Barcelona usó la IA maliciosa Artex para convertir su ordenador en \"un ejército\" de 'hackers' atacando la DGT",
-    "u": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html",
-    "x": "Un error al colarse en la plataforma, que más tarde corrigió, le delató ante la Guardia Civil y el Centro Criptológico Nacional Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986453717658_150x0.jpg"
+    "t": "Así fue la 'quedada trampa' de los ultras de fútbol marroquíes en Paiporta",
+    "u": "https://www.elmundo.es/cronica/2026/12/30/6b35166efdddff1f738b4583.html",
+    "x": "Los radicales del Wydad y el Raja de Casablanca se convocaron por X a las 10 de la mañana del día 26 y fueron interceptados por la Guardia Civil. Iban con pasamontañas, tenían entre 18 y 30 años y ale",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986516258846.jpg"
    },
    {
-    "t": "Fracaso del almacenamiento del aceite: precios en mínimos históricos y los olivareros en pie de guerra",
-    "u": "https://www.elmundo.es/economia/2026/12/31/6b351dc7e9cf4a1d218b45aa.html",
-    "x": "La orden del Ministerio de Agricultura de no sacar al mercado el 12% de la producción no impide que los productores se vean obligados a vender por debajo de los costes de producción y que incluso se h",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986434977881_150x0.jpg"
+    "t": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+    "u": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+    "x": "ERC, Compromís, BNG y Junts 'plantarán' al líder 'popular' en las reuniones que agendará para arrancar el año Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430_150x0.jpg"
    },
    {
-    "t": "Entre las chabolas de Cuba rozadas por el ataque: preocupa más el hambre que los misiles estadounidenses",
-    "u": "https://www.elmundo.es/internacional/2026/12/31/6b36205d21efa0d2748b45cb.html",
-    "x": "La población, al límite de sus fuerzas, entre las bombas y la miseria. Hoteles desiertos, turistas desaparecido: \"La culpa es del embargo\" Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987097988653_150x0.jpg"
+    "t": "El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor",
+    "u": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+    "x": "La ausencia de IA entre sus cotizadas protege ganancias para el Ibex en 2026, el año de la conquista de los 20.000 puntos. Repsol brilla con el petróleo disparado tras estallar la guerra en Irán Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987157442316_150x0.jpg"
    },
    {
-    "t": "La CIA concluye que los drones cubanos no podían alcanzar el territorio estadounidense como dijo Trump",
-    "u": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
-    "x": "EEUU recomienda a sus ciudadanos abandonar Cuba Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987070813990_150x0.jpg"
+    "t": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
+    "u": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html",
+    "x": "Un gran volumen de datos de los propios agentes muestra que utilizaron chatbots en prácticamente todas las fases de una operación que afectó a más de 1.400 víctimas y que, según el FBI, robó 400 millo",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986453427575_150x0.jpg"
    },
    {
-    "t": "Los presidentes socialistas de Navarra y Asturias advierten a Feijóo de que no darán \"ni un paso atrás\" en derechos y que la victoria electoral \"no es un cheque en blanco\"",
-    "u": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
-    "x": "Chivite, que gobierna la comunidad foral con el respaldo de EH Bildu, enarbola el \"autogobierno\" ante el \"avance de las posiciones reaccionarias\" y Barbón ofrece \"lealtad institucional\", pero avisa de",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137_150x0.jpg"
+    "t": "El año del gran regreso a Venezuela: \"Aunque no sea perfecto, este es el pueblo que queremos para nuestros hijos\"",
+    "u": "https://www.elmundo.es/cronica/2026/12/31/6b2eb80fe9cf4a901c8b459d.html",
+    "x": "Tras años de éxodo, algunos venezolanos han vuelto a casa este 2026. Unos lo hicieron por nostalgia y por el deseo de estar cerca de sus familias; otros, por oportunidades laborales o porque creen que",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982237410822.jpg"
    },
    {
-    "t": "Trump firma la ley que prohíbe la venta de vehículos chinos en EEUU durante 15 años",
-    "u": "https://www.elmundo.es/economia/2026/12/31/6b3627e3e9cf4ac7388b4589.html",
-    "x": "La iniciativa fue aprobada por la Cámara de Representantes y el Senado en diciembre y también y contempla restricciones sobre determinados programas informáticos y componentes de hardware Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987122814546_150x0.jpg"
+    "t": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
+    "u": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html",
+    "x": "Diez comunidades irán a las urnas este 2027 y habrá comicios municipales por toda la geografía española Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987411978277_150x0.jpg"
    },
    {
-    "t": "Adif limita la velocidad a 120 km/h en un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-    "u": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
-    "x": "La retención influye entre el punto kilométrico 163 y 183 por vía dos, entre el municipio de Malagón y la comarca del Campo de Calatrava, dirección Madrid Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987165932510_150x0.jpg"
+    "t": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\"",
+    "u": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html",
+    "x": "Díaz Ayuso anima a recibir 2027 \"sin miedo\" tras las elecciones generales y ensalza a su Comunidad: \"Un lugar lleno de alegría, de vida, de futuro. Una región abierta, de integración y de oportunidade",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987171254959_150x0.png"
    },
    {
-    "t": "Decenas de muertos por un alud de nieve en la Cachemira India",
-    "u": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
-    "x": "Al menos 65 personas han muerto. Las intensas nevadas y lluvias torrenciales de los últimos días habían dejado ya al menos otros 25 muertos en esta región del Himalaya Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987189379345_150x0.jpg"
+    "t": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+    "u": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+    "x": "El partido que Sánchez dejó descabezado con su dimisión acudirá a la ronda de contactos para la investidura de Feijóo por \"respeto institucional\" Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987399550892_150x0.jpg"
    },
    {
-    "t": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
-    "u": "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html",
-    "x": "Los cortes del suministro eléctrico coinciden con una ola de calor extremo Leer",
-    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986426558846_150x0.jpg"
+    "t": "Caso Andic, dos años después: el papel de la terapeuta y la ruta en Collbató, en el epicentro de la investigación",
+    "u": "https://www.elmundo.es/cataluna/2026/12/31/6b36970ffc6c839e388b457a.html",
+    "x": "La causa, la más mediática de los últimos años, entra en su fase decisiva y en 2027 la juez instructora deberá decidir si hay suficientes indicios para llevar a Jonathan a juicio Leer",
+    "i": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987398016616_150x0.jpg"
    }
   ],
   "La Vanguardia": [
    {
-    "t": "La IA impulsa la oleada de ciberataques por parte de hackers inexpertos",
-    "u": "https://www.lavanguardia.com/vida/20261231/11719729/ciberataques-herramientas-ia-explotan-atacantes-conocimientos-limitados.html",
-    "x": "Software de ataque al alcance de todo el mundo, modelos de inteligencia artificial que operan casi sin intervención humana y sistemas informáticos mal protegidos desatan una tormenta perfecta",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b3534536fafd.r_d.1988-1662-1122.jpeg"
-   },
-   {
-    "t": "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
-    "u": "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html",
-    "x": "La vuelta a la normalidad total en la operativa puede requerir semanas",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/07/01/6a44ceb6b36bb.r_d.4827-3042-0.jpeg"
-   },
-   {
-    "t": "El jefe de Anthropic explica que ellos también han resistido ciberataques esta semana",
-    "u": "https://www.lavanguardia.com/vida/20261231/11720180/amodei-explica-anthropic-resistido-ciberataques-semana.html",
-    "x": "El líder de la compañía apunta que la resistencia a los ataques propiciados con IA “puede depender en gran medida de la suerte”",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/10/6b1abb0347652.jpeg"
+    "t": "La CIA desmiente a Trump y dice que Cuba no desarrolla misiles y los drones no eran peligrosos",
+    "u": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
+    "x": "La CIA concluye que los drones cubanos no podían alcanzar territorio estadounidense",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b3211d89f02a.r_d.478-212-0.jpeg"
    },
    {
     "t": "Fiesta y supervivencia en Cuba: la normalidad escalofriante después del ataque de EE.UU.",
@@ -350,201 +333,213 @@
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b3541ade5ac3.jpeg"
    },
    {
-    "t": "Cuba: ¿ahogará Trump la democratización desde dentro?",
-    "u": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261231/11719603/cuba-ahogara-trump-democratizacion.html",
-    "x": "Robespierre dijo, a propósito del expansionismo de la Revolución francesa, que a nadie le gustan los “misioneros armados”. Trump, con Cuba, ha hecho caso omiso de este consejo. El resultado puede ser ",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33d7b85248c.r_d.2438-1917-0.jpeg"
+    "t": "Trump dice que su gobierno está trabajando para sacar a los estadounidenses de Cuba",
+    "u": "https://www.lavanguardia.com/internacional/20261231/11720426/trump-dice-gobierno-esta-trabajando-sacar-estadounidenses-cuba.html",
+    "x": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice el mandatario estadounidense",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/31/6b36b043c714a.jpeg"
    },
    {
-    "t": "Pese al “love fest” en Mar-a-Lago, Cuba complica la vida a los aliados de Trump en América Latina",
-    "u": "https://www.lavanguardia.com/internacional/20261231/11718923/pese-love-fest-mar-lago-cuba-complica-vida-aliados-trump-america-latina.html",
-    "x": "De los grandes países en la región, solo Milei y De la Espriella apoyan la agresión contra Cuba",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34edea55879.r_d.3550-3397-0.jpeg"
+    "t": "La batalla por las campanadas de 2027: así despiden el año las cadenas de televisión",
+    "u": "https://www.lavanguardia.com/television/20261231/11719373/batalla-campanadas-2027-asi-despediran-ano-cadenas-television.html",
+    "x": "RTVE y 3Cat buscan revalidar su liderazgo mientras Atresmedia incorpora un sorteo de 100.000 euros",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b34f12d820f3.jpeg"
    },
    {
-    "t": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice Trump",
-    "u": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
-    "x": "La CIA concluye que los drones cubanos no podían alcanzar territorio estadounidense",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b3211d89f02a.r_d.478-212-0.jpeg"
-   },
-   {
-    "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
-    "u": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
-    "x": "La seguridad y la defensa de la industria, entre los grandes argumentos para impulsar la medida",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35ea1ed63a8.r_d.4426-2452-552.jpeg"
-   },
-   {
-    "t": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+    "t": "Junts se suma a ERC y BNG y tampoco acudirá a la cita con Feijóo",
     "u": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
     "x": "Las reuniones empezarán a partir del jueves de la próxima semana, cinco días antes de la celebración del pleno de investidura",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
    },
    {
-    "t": "Adif limita la velocidad en un tramo de la línea Madrid-Sevilla por el “estado de la vía”",
-    "u": "https://www.lavanguardia.com/vida/20261231/11720123/adif-limita-velocidad-tramo-linea-madrid-sevilla.html",
-    "x": "La vía presenta ocho limitaciones de velocidad sentido Sevilla y cinco sentido Madrid",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b361f28a3e47.r_d.1890-1294-1199.jpeg"
+    "t": "Macron defiende sus diez años de mandato: “La historia juzgará”",
+    "u": "https://www.lavanguardia.com/internacional/20261231/11720417/macron-defiende-diez-anos-mandato-historia-juzgara.html",
+    "x": "Desplegados 93.000 policías para evitar los habituales actos vandálicos en la noche de san Silvestre",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36b487951fd.r_d.4068-2629-555.jpeg"
    },
    {
-    "t": "Los fondos europeos acaban con reformas pendientes en vivienda, industria y lobbies",
-    "u": "https://www.lavanguardia.com/economia/20261231/11720159/fondos-europeos-llegan-reformas-pendientes-vivienda-industria-administracion-lobbies.html",
-    "x": "Fedea concluye que la inestabilidad parlamentaria desde el 2023 ha ralentizado la transformación.",
-    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2afd06c7f48.jpeg"
+    "t": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
+    "u": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
+    "x": "La seguridad y la defensa de la industria, entre los grandes argumentos para impulsar la medida",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
+   },
+   {
+    "t": "Francia suspende la web de expedición de DNI y pasaportes tras un ciberataque con robo de datos",
+    "u": "https://www.lavanguardia.com/internacional/20261231/11720354/francia-suspende-temporalmente-web-france-titres-filtracion-datos-personales.html",
+    "x": "El Ministerio del Interior francés confirma que la brecha afecta a información personal de los usuarios y que la interrupción del servicio se mantendrá hasta completar las medidas de seguridad",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3675f9607df.r_d.2717-1811-826.jpeg"
    },
    {
     "t": "2027, otro año de vértigo",
     "u": "https://www.lavanguardia.com/internacional/20261231/11719782/2027-ano-vertigo.html",
     "x": "Elecciones decisivas en Francia, guerras inacabadas y el declive de Trump frente a un Congreso hostil marcan el nuevo ejercicio",
     "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b353f8885b16.r_d.2517-1266-1098.jpeg"
+   },
+   {
+    "t": "El Ibex cierra 2026 con subida anual del 12,8%",
+    "u": "https://www.lavanguardia.com/economia/20261231/11720238/ibex-despide-2026-caida-0-24-ganancia-anual-12-79.html",
+    "x": "La guerra de Irán, el encarecimiento del petróleo y las dudas sobre la rentabilidad de la inteligencia artificial han marcado el ejercicio bursátil",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365456973b5.r_d.1579-1600-1325.jpeg"
+   },
+   {
+    "t": "Los retos de la economía española en 2027: frenándose y sin fondos europeos",
+    "u": "https://www.lavanguardia.com/economia/20261231/11719803/retos-economia-espanola-2027-frenandose-fondos-europeos.html",
+    "x": "Empresas y familias afrontan el año con varias incertidumbres en el horizonte. Vivienda, la prometida rebaja de impuestos, inflación y la gestión migratoria serán carpetas clave del nuevo Gobierno",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b35456aefcf6.jpeg"
+   },
+   {
+    "t": "El año en el que Vox apuntalará el Gobierno de Feijóo",
+    "u": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html",
+    "x": "Feijóo deberá encajar su programa regeneracionista con lo acordado con Vox, la nueva frugalidad europea y las urgencias como la vivienda o las infraestructuras",
+    "i": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b352d2e060b1.r_d.3127-2332-771.jpeg"
    }
   ],
   "El Español": [
    {
-    "t": "Feijóo convoca una ronda de consultas para el 7, apostando por tener cerrado antes el acuerdo de investidura con Vox",
-    "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-comenzara-enero-ronda-contactos-grupos-parlamentarios-excepto-bildu/1003744512314_0.html",
-    "x": "El único grupo que no ha sido convocado es Bildu, \"por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\". Más información: Feijóo hace suyas palabras de Abascal y ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435341.jpg?p=w:150/h:110&h=1g6De-3h"
+    "t": "El cambio desata el optimismo con un vuelco histórico: los que creen que la política mejorará sacan 15 puntos a los que no",
+    "u": "https://www.elespanol.com/espana/politica/20261231/cambio-desata-optimismo-vuelco-historico-creen-politica-mejorara-sacan-puntos-no/1003744512127_0.html",
+    "x": "La confianza económica recupera el nivel previo a la pandemia: empate entre optimistas y pesimistas. ¿Y a usted cómo le irá? Sube en 12 puntos el porcentaje que considera que 2027 será mejor que 2026.",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435495.png?p=w:150/h:110&h=48C1wNul"
    },
    {
-    "t": "Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
-    "u": "https://www.elespanol.com/espana/politica/20261231/sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512105_0.html",
-    "x": "\"Pocas veces se ha visto a un derrotado tan popular\", declaran políticos franceses de izquierda presentes. Más información: Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta por",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435216.jpg?p=w:150/h:110&h=lZ2_aYQi"
+    "t": "Feijóo choca con el muro de la izquierda radical que arropa a Bildu: Compromís, BNG y ERC le plantarán y Colau lo piensa",
+    "u": "https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html",
+    "x": "Arnaldo Otegi aprovecha la debilidad del PSOE, en manos de una gestora, para ponerse al frente de los partidos de la izquierda balcanizada. Más información: ERC, BNG y Compromís boicotean la ronda de ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435819.jpg?p=w:150/h:110&h=EQXWwGI7"
    },
    {
-    "t": "Sánchez rechaza la involución saludando ante la tumba de Azaña al alcalde socio de Le Pen que alertó del \"peligro socialista\"",
-    "u": "https://www.elespanol.com/reportajes/20261231/sanchez-rechaza-involucion-saludando-tumba-azana-alcalde-socio-pen-alerto-peligro-socialista/1003744511784_0.html",
-    "x": "Didier Lallemand, alcalde de Montauban desde marzo, llegó al poder con el respaldo de Agrupación Nacional. Es la tercera vez que el presidente del Gobierno visita la sepultura del último presidente de",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435075.jpg?p=w:150/h:110&h=lPh3QCPR"
+    "t": "Los 13 anuncios de Ayuso en su mensaje de Año Nuevo: de la subida salarial a los médicos a las ayudas a las familias",
+    "u": "https://www.elespanol.com/madrid/comunidad/20261231/anuncios-ayuso-mensaje-ano-nuevo-subida-salarial-medicos-ayudas-familias/1003744512514_0.html",
+    "x": "La presidenta de la Comunidad de Madrid ha adelantado que el próximo ejercicio marcará el inicio de una \"nueva etapa de reconstrucción nacional\". Más información: Ayuso: 'La desigualdad entre españole",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435490.png?p=w:150/h:110&h=eP8VNbkd"
    },
    {
-    "t": "La muerte no es el final: Sánchez alimenta ya el 'mito del Ausente'",
-    "u": "https://www.elespanol.com/opinion/columnas/20261231/muerte-no-final-sanchez-alimenta-mito-ausente/1003744511138_12.html",
-    "x": "Sánchez no está muerto, claro. Pero está ausente, como José Antonio Primo de Rivera.",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434929.jpg?p=w:150/h:110&h=v6OMKgaB"
+    "t": "La entrada de migrantes irregulares se disparó un 48% en 2026 sin contar la invasión de Ceuta y un 296% al incluirla",
+    "u": "https://www.elespanol.com/reportajes/20261231/entrada-migrantes-irregulares-disparo-sin-contar-invasion-ceuta-incluirla/1003744512348_0.html",
+    "x": "El repunte de la ruta canaria y las llegadas a la Península y Baleares coinciden con el impacto de la entrada masiva en Ceuta, que dispara las cifras globales. Más información: Feijóo heredará una cre",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436005.jpg?p=w:150/h:110&h=sCAKwh2R"
    },
    {
-    "t": "Torres dice tras visitar a Azaña que Vox \"anhela regresar\" al franquismo y el PP \"agacha la cabeza\": \"Que no den pasos atrás\"",
-    "u": "https://www.elespanol.com/espana/politica/20261231/torres-dice-visitar-azana-vox-anhela-regresar-dictadura-pp-agacha-cabeza-no-den-pasos/1003744512568_0.html",
-    "x": "El ministro en funciones afirma que el PP asume la tesis de Vox de \"ir contra la democracia\". Más información: Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435521.png?p=w:150/h:110&h=bYvdsCSy"
+    "t": "La invasión de Ceuta acumula ya 76 millones en pérdida: más de 618.000 euros cada día y una caída del 4% en su PIB",
+    "u": "https://www.elespanol.com/espana/politica/20261231/invasion-ceuta-acumula-millones-perdida-euros-dia-caida-pib/1003744510502_0.html",
+    "x": "Cinco meses después del asalto masivo, ni un solo menor devuelto a Marruecos cinco meses después del asalto a Ceuta, con el sistema al 1.200%. Más información: Ángel Víctor Torres confirma que no habr",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434297.jpg?p=w:150/h:110&h=Uaz9fh6n"
    },
    {
-    "t": "El PSOE apoya una protesta a favor del castrismo y contra \"la dictadura de Trump\" enviando al eurodiputado Cepeda",
-    "u": "https://www.elespanol.com/espana/politica/20261230/psoe-apoya-protesta-favor-castrismo-dictadura-trump-enviando-eurodiputado-cepeda/1003744512116_0.html",
-    "x": "La manifestación ha sido convocada por el Movimiento Estatal de Solidaridad con Cuba, los sindicatos CCOO y UGT y apoyada por partidos de izquierdas. Más información: Sánchez opta por el silencio para",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435209.jpg?p=w:150/h:110&h=5GHFw17l"
+    "t": "Todo lo que sube desde este 1 de enero: tasas, luz y gas, gasolina, internet, peajes, cotizaciones sociales, sellos...",
+    "u": "https://www.elespanol.com/invertia/economia/macroeconomia/20261231/sube-enero-tasas-luz-gas-gasolina-internet-peajes-cotizaciones-sociales-sellos/1003744512533_0.html",
+    "x": "También aumentan las pensiones, los sueldos de los funcionarios y el salario mínimo. Se espera que la vivienda siga encareciéndose este año. Más información: Los precios se disparan un 3,6% en 2026, e",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435477.png?p=w:150/h:110&h=1YC8_JyN"
    },
    {
-    "t": "Chivite pide \"firmeza\" frente a las \"posiciones reaccionarias\" del futuro Gobierno PP-Vox y presume de pactar con Bildu",
-    "u": "https://www.elespanol.com/espana/politica/20261231/chivite-pide-firmeza-frente-posiciones-reaccionarias-futuro-gobierno-pp-vox-presume-pacto-bildu/1003744512445_0.html",
-    "x": "La presidenta navarra, que ha aprobado sus ocho Presupuestos gracias a la formación de Otegi, avisa de que hará valer los fueros. Más información: Chivite firma su octavo Presupuesto con Bildu el día ",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435411.png?p=w:150/h:110&h=tS_-g2dG"
+    "t": "El Pentágono alerta de que China estará lista para invadir Taiwán y disputar a EEUU el poder del Indo-Pacífico en 2027",
+    "u": "https://www.elespanol.com/observatorio-defensa/20261231/pentagono-alerta-china-lista-invadir-taiwan-disputar-eeuu-poder-indo-pacifico/1003744511940_0.html",
+    "x": "Pekín refuerza su capacidad para bloquear Taiwán, invadirla por mar y frenar una intervención de EEUU. El Fujian , los cazas de sexta generación y los nuevos buques amenazan con alterar el equilibrio ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435769.jpg?p=w:150/h:110&h=krNU4qDP"
    },
    {
-    "t": "La peor Nochevieja de un presidente 20 años después, ZP tras la T-4: \"Necesito saber en qué nos hemos equivocado\"",
-    "u": "https://www.elespanol.com/espana/20261231/peor-nochevieja-presidente-anos-despues-zp-t-4-necesito-saber-equivocado/1003744511348_0.html",
-    "x": "\"No puedes contarlo, pero la víspera de Nochebuena habíamos tenido una reunión y no dijeron nada que pudiera hacer suponer esto\". Más información: Crónica de “una mala tarde”: el día que me echaron de",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/10493995.jpg?p=w:150/h:110&h=mCJP4jcG"
+    "t": "Málaga registra el peor dato de muertes en accidentes de tráfico en 16 años: han fallecido más de 45 personas en 2026",
+    "u": "https://www.elespanol.com/malaga/20261231/malaga-registra-peor-dato-muertes-accidentes-trafico-anos-fallecido-personas/1003744508060_0.html",
+    "x": "La provincia es la tercera del país con más fallecidos en vías interurbanas, solo por detrás de Madrid y Barcelona, y la única andaluza donde la cifra crece. Más información: La eterna lacra de los ac",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432945.png?p=w:150/h:110&h=5JZkV5Bp"
    },
    {
-    "t": "El Gobierno en funciones publica el plan del Segura que regula el agua hasta 2033 sin contar con Pérez Llorca",
-    "u": "https://www.elespanol.com/alicante/economia/20261231/gobierno-funciones-publica-plan-segura-regula-agua-sin-contar-perez-llorca/1003744511242_0.html",
-    "x": "El Ministerio de Aagesen no respondió a la petición de aplazar la consulta: la publicó en el BOE ocho días después, y con el plazo del Consejo del Agua ya vencido. Más información: La falsa tregua del",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435219.jpg?p=w:150/h:110&h=0xz1kuQ7"
+    "t": "Diez magistrados del TSJ y del Supremo responden a la jueza de la dana: no ven delito en Mazón por las muertes",
+    "u": "https://www.elespanol.com/valencia/20261231/magistrados-tsj-supremo-responden-jueza-dana-no-ven-delito-mazon-muertes/1003744512553_0.html",
+    "x": "Los dos órganos judiciales avisan de que la causa ha de probar qué fallecimientos se habrían evitado con una actuación diferente de Pradas y Argüeso. Más información : El Supremo avala la decisión del",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435614.jpg?p=g:fp:0.44:0.41/w:150/h:110&h=rmRKnXZA"
    },
    {
-    "t": "Adif limita la velocidad a 120 km/h en 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-    "u": "https://www.elespanol.com/invertia/observatorios/movilidad/20261231/adif-limita-velocidad-kmh-kilometros-linea-alta-madrid-andalucia/1003744512575_0.html",
-    "x": "Se trata de una limitación temporal de velocidad (LTV). Más información: La Agencia de Seguridad Ferroviaria alertó de fallos de comunicación entre Adif y los maquinistas como los de Urda tras Adamuz",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435503.jpg?p=w:150/h:110&h=hA3Ju1yV"
+    "t": "El año que puede cambiar a la UE tal y como la conocemos: el antieuropeísmo se la juega en Francia, Italia y Polonia",
+    "u": "https://www.elespanol.com/mundo/europa/20261231/ano-puede-cambiar-ue-conocemos-antieuropeismo-juega-francia-italia-polonia/1003744504080_0.html",
+    "x": "De lo que voten dependen la moneda común, el apoyo a Ucrania y la libre circulación de ciudadanos, es decir, casi todo lo que hoy entendemos por Unión Europea. Más información: Europa frustra el plan ",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11430463.jpg?p=w:150/h:110&h=rVL1iyWd"
    },
    {
-    "t": "Trump impone un bloqueo de 15 años a los vehículos chinos en EEUU con una ley que apela a la \"seguridad nacional\"",
-    "u": "https://www.elespanol.com/mundo/america/eeuu/20261231/trump-impone-bloqueo-anos-vehiculos-chinos-eeuu-nueva-ley-frenar-expansion/1003744512183_0.html",
-    "x": "La medida busca limitar la presencia de tecnologías extranjeras en el sector automovilístico por motivos de seguridad nacional. Más información: Estados Unidos pide retirar varios cifrados de internet",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435258.jpg?p=w:150/h:110&h=QQh90oJt"
+    "t": "El interés por comprar vivienda de obra nueva cae a mínimos de una década en plena crisis de oferta residencial",
+    "u": "https://www.elespanol.com/invertia/observatorios/vivienda/20261231/interes-comprar-vivienda-obra-nueva-cae-minimos-decada-plena-crisis-oferta-residencial/1003744510085_0.html",
+    "x": "El 42% de los compradores descarta por completo adquirir una casa a estrenar, cuyo precio supera en un 59% al de la segunda mano. Más información: El precio de la vivienda cierra 2026 con una subida d",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434270.jpg?p=w:150/h:110&h=ZjIqh86v"
    },
    {
-    "t": "Alexandr Wang, jefe de IA de Meta, se disculpa tras llamar \"retrasados\" a los humanos: \"Fue estúpido e incorrecto\"",
-    "u": "https://www.elespanol.com/omicrono/software/20261231/alexandr-wang-jefe-ia-meta-disculpa-llamar-retrasados-humanos-estupido-incorrecto/1003744512182_0.html",
-    "x": "El directivo ha pedido perdón en sus redes sociales después de que se filtrara una charla a fundadores emergentes en Silicon Valley. Más información: El jefe de IA de Meta llama \"imbéciles\" a los huma",
-    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11434505.jpg?p=w:150/h:110&h=QTUZfkAX"
+    "t": "Última oportunidad para ver un eclipse solar total desde España hasta 2053: 6 minutos y 23 segundos, el más largo del siglo",
+    "u": "https://www.elespanol.com/ciencia/20261231/ultima-oportunidad-ver-eclipse-solar-total-espana-minutos-segundos-largo-siglo/1003744503816_0.html",
+    "x": "En Ceuta la fase de oscuridad total alcanzará casi cinco minutos, más del doble de tiempo que en el eclipse que abrió el trío de fenómenos en nuestro país. Más información: Bachiller, el astrónomo que",
+    "i": "https://s3.elespanol.com/k/imgp/cms/elespanol/11334287.jpg?p=w:150/h:110&h=kEAGJE5M"
    }
   ],
   "elEconomista.es": [
    {
-    "t": "Hallan abundantes restos de sangre en un corralón y envían a prisión al presunto homicida del desaparecido en Ribera del Fresno",
-    "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUGtYUEExNHFwdGZqaTJXeExSV1lqN1NfdnhmWllTd05mUkRha3pTUUM2aVRJT0VjcUlJZEdWZE5tT2pzUWVZLS1uSHY1Ujd4QlFMQWxnRlJXR216V1FzS0t0azZnR2NrYU9nVU8wbWNzdnhMVWoxcno2aFdoNmFEdDd2M3lNN3ozRlVBZy16VVhPdHdELUJTRy1zd2tpV3hRU18yeUJVMmh0aWl1dVdmMVYyUDVqTW5WSlZEUFZhaEZPcTVCZ2xpY2s4UDRGZEhUR0QwOUdZWUxOWnBYOWozUE5XcDUtT3Y0bkdrMjN1OGhhNjRtT2ZrMG9ObEpheWRZbDNPQXhlNWVjYjZ1WUx6UkNWcjRRSzdCUEpQbTJENkjSAYsCQVVfeXFMT2VLSDczOE51NGlFdVRNQjNDbXo0ZTRkUlVMMVRtbEpfUDl3UDU4VEVVelJWUTV2QXdZWFV3MWRPbXUzMGNLQjBwQjBWVG0tUXJuLXY4YUowZWhsTWpfNk53VmFKS0xOZkFYSVhQQzdiZGYtdG9tQ3VCNjZHSk1LNjZVNndYVU5QYmJaenBQeHg2bWZBS0ZpNjhjbnBfN3FxUHJVVWdFZnBZNHMyVUNKSnN4VGxHYS0xMGJmN1lnaEhGOXNYNjAyeDN6czRnajdNVzhtazU3V0EwNW1WNHNZQXJQY0R0S0ZkOEtORHNjeG9BRUR1OWdBYzJ2d1pqZWJONVQtMUk5Y2RkeUFZ?oc=5",
+    "t": "Pérez Llorca afirma que demandará agua, financiación e infraestructuras con la \"misma firmeza\" a Feijóo que a Sánchez",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWprZnhtOS1uMDNsV2xYemJrLWZlVzlFNmZCTWtueEdyMFlsMGxxb2FpaHdJRmlIWUxIYVhrNEw1U1ZLYmdlTGd6b0dlTnpkbXRtV1c1ME1rWFhYY3RfSXNLUnlrVUpLNXFQdWhuWmprUW9HY09oSi1mZHFNSjBKdlNtc2l1LXVVbDFBR3l1cGRCUTIyQ2wxTk53Rm5iS000THhOWWR4RFR3NzBRWVBQSkI2V0lUdWtJeHE0UldSVkxWMFd6WE5scjNqT21ZRWtrZzN5bXRpRlZ2blRwbDFXRXh0UFV0YWdGTWVYVEUxamlkUGVMYTM1c1FnaVVUZU9GWE9VMUgtc1YtVy1E?oc=5",
     "x": ""
    },
    {
-    "t": "Qué hacer si alguien se atraganta con las uvas en Nochevieja: \"La tos es el mejor mecanismo defensivo que tenemos para evitar el paso a zonas de la vía respiratoria inferiores y qu",
-    "u": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQV2hneDJRVzRUQ3JQMFNydHdPMjJHMXNuOTF3OFlPOWZlZVh4UW9MX1p0enA2TWF3TTdyQ3N3ZDBmWnFIUUV2MEJHcnQ0bVB2MXNad25vQlhtT3c0b3Y4S2lSbUlBRlhpc0w3R29FYkwzSngzQXQ4dnZXamtlN1lUUGhKekRRa1pfdGpLbldCcGV0ZW45ODZRWkZueV9PQ2RtakhwX1RFWk5jZWJCRmJGRm9KXzdYdDVTbkZBZGV0TDhBSU1wNTJqT1BEWWswUVBqaDRSOEhFbjJ6U3JVenFBQVA2d2wxTXlmY2ZMRWZHeEVzSTlVWk9adkh2ZU9uZlJES0NNQi1hdkZjLVJXTmY5a1M0UUhNLTFuSXRIbDZfeWFObWVUOXhYbWkydjhzUEc1d1otM1o0U2tWV1IzU3dWcVJlTzNkUkFnM0o0NGt6Y2hVX0dSeWd2WndJeGxMXzN6a0o2M0RycVpzcVBndkpGTnM5TTBfZlNWSXF2VHVNV1NXS3Bab0ppT0s2QThlNG0tSXpjMVJDUkZWaWVXdXhyRzBn0gGMA0FVX3lxTFB6OHRlRHJZM1E2U1F5QS03STBXN0RXc2wwZEZ5WjRoNWU4TmhZSUJOMWM5OVVsSndPNy1JdEhoNWJDREV6Uk9wc3JVVGlfbDY2Mi1kdjlENUdTSDl3d2d4SlRIakZvUkVtWk0yOEtQc25yZndjNHE1RmN4NVV1VFBXWFpkSFVDbzUzaTY2NG9MSEFjU1M0UF9GVzg5d1EtMUc5cEZCdVRWeTdsekZxX1IxZlZIdTR3OU04STB0RDBMMFBhQmJ5anBiWGltUU5LcVB2ZjRtaUQyMnFldzdqckZMZVRPMTAxTnlrMUtnWklDNUYxcVZEZ0RBenBxTHluVXlaQ0hEMGhfeUtqQWhnR0U2aGMyVmZRUUl2blpyN0NvYUN5MlppTFYteFZEU1JCcHlSeUFjN3dNeDZEajBrQnJWTzItZjE2QjNuUWQwZFM0V1Bsc2oxQkdtVnR2VGU3bkIyWmY4WUdZZmROQ3dJbloxcFNlT1RsQXl6SklHMnlBdXJqcUxrR0x5dTR2RQ?oc=5",
+    "t": "Noticias filtradas por Video Extendido 14025618",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCMV9TMkVFNWkzSl9zWnNGRlh3Q1BCZWZ3aGZNenlKZGNhYk9NNWRwWk9tdFBGdllFZHBPZnd6NEcyRXctU1Z1SG9kN3lpYnJMbFJNeFA2RWVXcHlYRlNsTUtIeFZtQnZhV3o3ejVJVlU2TU9CVU1wMA?oc=5",
     "x": ""
    },
    {
-    "t": "Guardiola reivindica la bajada del paro y la continuidad de Almaraz en su balance del ejercicio",
-    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaWEzU2dMcGZfcF9RekZJNkk2YWY5a3BMSEpYSG4zUHpTcHlYYlp1d3I5NUYwN1B2QVlVLUxMM3QtQmFHdUhkZ1UteVdGLWpMNGVaM2ZxX0VpM1hNb2FYNDVJU2NTSXBMWTJ4d3BvcU5GRXdRRm03d1FKaDdZdjQydy11a3R4eDRuS2dseHo1YlB5dTBRWFFnOUdodTM3OHJTcU1kLXA2NVZieTQwNllxTGdMT2lXejJ1cGxDRUZSUklsRnlZNkZCS19nLXVfS25DY3JrM2lzZG9sNkJCZUY2UVk2cE5VbldGMk9qdnhiOXVyWVE?oc=5",
+    "t": "Portada Resultados de la Busqueda Noticias",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUV3QVVsNk1ObFVjZUVTbkVIdzExXzBaMXo1bHlzTjFLYU9YV0tlcUQ4aFVZb2RxajF0TXVFU0JPb1JNcjFjWFllcld5bkJLWnF6MGdpOGRKWnprM0ZMaE5kUFRYY1liTldGc3lCbFc3bmdtMWU0TmRJbTRMQWJIWUxVbzBDUVY0S3hSaksySlVLaEV0OXZjdFNsQjVjaWRIS0J3M2ZKQW9aYXh5WXBB?oc=5",
     "x": ""
    },
    {
-    "t": "Qué significa tener WhatsApp lleno de mensajes sin responder, según la psicología",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONmFLa2hQZXZsYk1QT20yNGxHbFFqaTlKRFB0RXNvclpaU25veUZGRnlJdk1CQlFKRlNZLXVKekthVFJpQlZlTjU1V2FqOGhBNElrOGNWNkYxRlIwc1NFSG42ekdjMDN0TXFDZFJfckxHVG5zd1dJeUlOSUI0V1k4SWZWQmRPM0NQZndRVFozY3VuSVpfYjhBc3FxRUN2LVBqcU9HZHBiMEEwSU1ObnByYUE4S0F3Mk5CUnJvdGZFeTNhRVd4ZzdOUFYtOUdjQU5NUUI5Wm9qeVlGVGhnVWF6a1Rn?oc=5",
+    "t": "Noticias filtradas por Video Extendido 14022820",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mYW0tVW5RYkhuOUpZUm05TFp0em54QTg0N1hmRUswYXQxb3dnZlJZS00zOU5vV2FsZVdlME43QzN6bmZKazFLd2wwOGxESVlSZnFXVkhLTTdNWjZaU0lBd1RWdjFBSjFqM1B5a0Q3UF9aYk9ZUlZrTg?oc=5",
     "x": ""
    },
    {
-    "t": "Los arqueólogos coinciden: \"el hallazgo de una torre andalusí del siglo X en Guadalajara desmonta lo que se creía sobre la muralla islámica\"",
-    "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcDBtMVdRRnpyMF9pQ3dkeDZFa08wYk9CbWRJN1FUd21YZjhSWWNoWGxtSEpVY2FNTm9SUlBJdTcxUEZlRUNyWmVxb25IcEt5UkF4UXdKdTE1a01lT0szNzhNaWVBUE5ibGl5QzFQdERUdEJBUzB3RVk5UV9SajhJZFdnZnBuR3VwYjhCZHQ3RkhmejRnZjY2anM4enZxaEExeDgxZWZSZzY5MzBBYnVHRVUxZUJabmtoeXVpbVBQckpLRkdiTENIRTRKUkNUdlJPVVBtdU16RGZpYlMyVENsdDg5N3UwUFBNNXNoYXFBX2NkS2FTLWp0VkhiMEtQbVVHa2ZaODhHelR2WEluVlJQc2ljVGV0dll5a2JyY29zNVJ5cU1iM1EyOTRB0gGUAkFVX3lxTE5ta2dCOGxEZUFqNHNKZWk5UW9hWkQ5dXRLakNVWnphY0FGVkVrN1ZNcnZmQmVkZTE1eU1iZmRhUEtSRXR4dkZlUkhzcE5feXBMMWNfcm9PMk9TZ1lPQkc4ekFyMFB3Smw4TXZXNVBDWV9sMnBadlBIMm1wcVZObVVqdnFJNFZQT0gwcGxtSDFOMXA0YkhCa3JLV1hpREpZSmhtUnNOWVFoaFJRN2RtcWtCLVd1VnNhS2FYNUtUTGNxdkJnWXkyVWNkRHF2QzcwZkFidktFekVhRVdIRl9IZ0RzYU9KLVI2NmZnN3VURzdDM21BMVFYeE9ZNjIwaHdlb055TGRYUmhKbjFQMHVUbHpuRmFxUg?oc=5",
+    "t": "Los más ricos del mundo cierran 2026 ganando 617.000 millones de dólares más, pero Elon Musk no consigue hacerlo como 'billonario'",
+    "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNQlhWMzYwRldfaTFHeERlQ0Zhd2dZZGZuLWhTdTlNVzFUcTdFeTFvYUEtdzF2SS1EaGdaaXRTMHRKYjFBcVJfSjNMcDJ4TXlPZGNxUHZTc2Rfb1d2cVNZejRsZkMyV1ZLRDJCeWtYdnk5WUN0R3lsejV4VHJaQXJ1VXdIWHdXcERaYkRubGhGSWJZRXZFNTN2ZkxLV25WVUhQMnJZdkF3SHN5YWNGSFI1QWFOeXZrTzZRNTZpTUZXT3lfSTBpRF9ocGhIRldYV1FpTVUzN0t0U1M3bHc2WmpyaTVrdEVidThnX3VtZmY0dWVUV2NWX3Vmal93WWlINnJaV205Qnllb3dkM0JUNmlQUW1fODdnSjJSMHpvVGljNDItN3AwakVUdUR6ZTRFd9IBmAJBVV95cUxQM3k4T2c3Sk93QVpjdHNkX1NCd1prU2J1NjhIMUU0SVc3Tk9nUS1wRDJxQkNyYS01aVpzTEpTRGFtWm41M1l4NWF6MVpnZ2x3ZVFXSUtKb2Rld0U2dk9NdDMxRFVOc1FfY0thVDUyWlZnb2xrUEVURWJ1cXZmd2p1SGN4NFY2X25MYXlRdVVOMThEdnBMLW96Z0FUQmwtX2UxaW5sbXRKd3h0QzBmNlFqREQzY2h3RUc3a2xjeG85RUxnel84dmJ5bkNFelFPYUZPbjdUd3IzNE1HdGd2bVpSTEx2VFdtMXdzWmN5WC1fY2YxckJXRmFaOW1Jd0g3dXVGT0MxTFZlQXV4MHI5UThrWG11ajBRa3g4?oc=5",
     "x": ""
    },
    {
-    "t": "Adiós a las tuberías atascadas: usa este sencillo truco casero para limpiar los desagües del lavabo y el fregadero en pocos minutos",
-    "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVHQyZS0wVzd0cEtYVkc0MnU1S3NUTlFISWY2ZkR5TG1vUndjblVBSDZLVExpTUVUZHJsMF9aN0pQQUZhNDZGZjVGdVFMeDNGbkpzSHNRdUdyNW5sSjFUalAxRjlvUTJzanJjZU4wcGk4WU9mSkY3OTRSRElUTFF1TERmVzJwU25pYXVpU2hEQmdtZC12VGJsdlI1TUEyd3ZBX29qUE5FVUFHZHRxeVdhY0tZZE9kQzlaWklyNEpnV3F3MDAzZzFmYU5VUHNYT0FtdTZnQXUxSkpVRlpWR0xxZk9Tb1pXUVpfeGM2SzVSM29IUTEzZDFfWkQxdGdEdmM2Zk9oQjliU0xwYzZDLWZwLWlzUDJpeXh2YWZEN0M4Z1IxNEI40gGPAkFVX3lxTE13T0FnR0h3TGxpNkpsYmlnVUtWWU9CczZKS09IV01kNmY3NV9DOGtqR1lIcTBTeldNRHdBYl93MVZOQ21JRjJNY3hJTkVDVmRVNlNWMzlLdkJUR0hXMUFnS210QkF0VWlPWGxSMXhCSGV0SEFvM3Q5QWd0aHctNzYzOEh1Zl9tTGNUa1A3NGsycFRTbFNJd0RObFhQendYVVZ6a3VmZFphNHN5eUxENEhkV3ZwS2ZMeERnZUdmUFZvbFNYZjVDaDBMWi1ZeWFGY1NocUZZR1k1UU9CNFhZQ2t6UjBIeGRDdEFXaXQxUm9PUEtsVTBjM2ZISndsLWdySGdURUFtQ1VJMjJZNHpqb0E?oc=5",
+    "t": "Portada Resultados de la Busqueda Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFF5SVZ1NWJjYXFKSVAxdGpha1BXSHRpZ08tQzA1MXZzdTZTSjlma1RfcWNXbkxfWUVfZnE5eERjUnNkSFNqc1g1TVdrMzBDemJhVzdKMmVqbUhxdkZWV0xLQXNQakZ0WFZwLUx6OUdKVnF3bVJJZDNiSWloc01QbzFBQjZhVWgyZkMxMGtSX2E1dTgxaktMUDhrU3hHQXZLTUsyZlNGVkdEVkE?oc=5",
     "x": ""
    },
    {
-    "t": "La patronal CEV prevé que la economía valenciana crecerá un 2% en 2027 pero advierte del freno en sectores industriales",
-    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS2hiQmhBM2RvcC11V3pZVkt0aE9kd3BfZzluWmpDTDRvX29EV3lDZ2d5bFZaaWwxU3pLQ2Rsdkt2bzYtVldTNmtiejR2Vjd3RTRFbENPRGN2MlBBSUtKSzhjbTlDeFlQMEJGMlN3Vmw5YjA2eGVwUVJjUEhiZDBnSHNrNFFTTVR5akdSamtfWC1qcTAyazloTk9lazVJWk5GZlE0N0RtQjIyZTBURWowT2dPajhhRDRlNEtxOURnWTA1b0RoTGNsNklpaDB2OXNLenMtWXlxS3lTZnlvNkdXbnhIeHhGOEFTcVFUVmFaZ2VuZ2JlcWNfazl3a2V6SlI3bWE5d0VHU192M2hfZXJZUDZ3?oc=5",
+    "t": "Anthropic frustra un ciberataque como el registrado en los modelos de Google y frenará su desarrollo para elevar la seguridad",
+    "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVZuUGI2Vy1JSlFYdmluOHRKQXBETEdHaFI5eUFuY3pMS0ExSXQ2VmVIM1poeEFzajFpODNodU5ScmVMbElvM0pwWW0zdXpUNUwyTXppTGhHb0VNcEJBakhzWjZSZ094TERBZE5JVVNpdmt4Q0VWR01pQkVWOVBWcHBtTy14VEstQnpHTGhKZDdSVXJDc0twNTA4aXhVQ3FDTXRtRXhodW9qYlJDdWJTY01tTlkydFEzdEJMUEhKN0sxTjBpRFZyUjBSR3lCc0lvNEtIdXV1ZHR4alZTa05IUHI1WUdvTG9OOXplUl9XTGVXU09MLXM1QkY3SkktZEExVnBoYVpwRUF1YVJJOUw3MHRxOXRVT2xDZDdtZVRR?oc=5",
     "x": ""
    },
    {
-    "t": "Mañueco destaca el impulso económico de Castilla y León y su posición de referencia en los servicios públicos",
-    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPd0pDSkh3VmdLY0xqcjE3V2hHbW1uOC1jdC1tLUZmTGxfN0lVSDI0VGROV2Jvc3dRS2tydmlZMkNTSzZFeHl5LVpjWE1uV3M1d19RV3BITFdHZ0VmamJzQlVMeVMtSlJLNmlfTnI2VGlmZHZFWUhRZDFzdGcwaTJVZ2FuZXBwdmNCQmpLVV9RWmVYbThYVE5wMk1lUnNKUmZxeFhqNDY0M25idndPNkZnN3NiRXlvQXZIUGVXNW83T3N4dVpQTTFRQTcxZERJcXVDS19uRGJCclNvNjB4LV9Oc1lDNW9pX1ROejFTUkg4NXpMa08yX2lxREZvcmdQOUNTWE5Hb05TcmHSAfMBQVVfeXFMTndiSFRFYklOUkhoTy16ZFUxVnRNZ1hWV2dKSURVNERESVdTZTVzdWxsZFNTZF9GamZ4dmJaMHFZRTZYSkUzMEhfQVB2NVdDWXZBWXFxM2ozWVdrQjV0YjJ3U2JyMmNhWUJBYUUwcDlwQVRaaS1nT2sybTFmQzVzNzJ2TFhzOFBzdGR5bTVZaS1hd1NRS2dEemdMb1RqdDhtV2FDTlhnMm5FclJEaGFzcmt2UHFGVzJ1a2RET0hlT3FvaktxLXFUZ19TNk02cFM3SHFYNkVUaDJuZEx3VmpJVHJDMkJhN2RaTnpyc2tKTEJodHhR?oc=5",
+    "t": "Sonia Díaz, coach: \"Este año nuevo, no te propongas nada especial: vive cada día como si fuera una pequeña vida. Tanto nuestro contexto como nuestras necesidades pueden ir cambiand",
+    "u": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNenhmREd0RFh5S2gxclg4eUE2NEp2T1FFRUdVX1I2UE1EOW1sRm5GZ2lrNzZxb09RTTVPYU9Wb29SOVZsa1JYdnN0R3BrNVlLWk9pTXlJWUdFOWd5SElRSDZqZGktVmktTENuTE9EMnhjSFo2SkZ4cG5salRYT3JBXzR3OTltV2hDZEljNUktUkJENFpJODRJZUpma3dCckhEeU5Kb25xbV9UYzlEOE5VM1NDT0V4WEJIUFVDYXlaM091NDBJankzSDljZ2p6VjU5M1hUY0lLNGtfbDczdnhpcmNEMldVUGxHbU5vNmZ2WHlqY1dpQ3lmVnE4Q09FTkdHUlZUR3VYUnhGT1NlVENteFctOU5RdVh6N291Y3RqRjhVdEpEeUZpbE1Jc2dDTDNBaEJVWmRiUnM5QTZEbEhFcEpqWkZPeGFvaWl1dmticXZQRjE2aUNPVld4V0xaNGltREwyZzhkTHhPd1AxQ25MSGhKc2RtWkZV0gHjAkFVX3lxTE1BUEZoMjZvWWZKbl9hQ3ZsQ2tMWTZ0dEdVdVNHdGF5YVEzcXpNYVVuc05RbTBua0puMEFCOGthaTQ3ZE04a2lURzE3UHJGeWhvTXpkbUtMN3d6empoS3Fzd21qY3Z2dFJSODZWenczNjBoTmtmb1NDb2MtRlQzZkt6bGNtQ1YzNUpWYXloOC1WQ3pEY2Z1M2xjM2ctaXRTX21UdUZ3YjZZOGhmQlFwVjU2T0stMTBxcXZJaUJuQkY0emhxUHp3c0hveVJEbTNWYWl0UFhsRXdTQjNXZVl2MEEtOFR2amxMSHhTLXQwWVN5VW9UZEE5dWh5a014RThrSEZFYnk2QTBsUTdCNHdCN0U0dXBqY1c1MlNlZ1pzRVFnNTFzOGlPakRiN2xvcGtJV1g1VkZRcFhnMkt1bkdtNm5raEVNMVhFd09wYjhEV3pMbUFWMGl2ZTRZUTB1SjBTWXlxeGs?oc=5",
     "x": ""
    },
    {
-    "t": "El \"estado de la vía\" obliga a Adif a limitar la velocidad del AVE Madrid-Andalucía en un tramo de 23km",
-    "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPek5mNGJjYW53aXpKOTRxNllUdmR0TGZxU3AwRy1Id2YzdV9FTVB4bWdfVWlXVXVzMVFZWFJnbERPeTdQQXFJTk5jak9hcHRMdkxIOHdsejVlZzAtTHotRmRjVGFDSzJ4WWp6Mnc4RzZXeWt1N0JrLU1OZExXNVhlN2p0RERnSWVlbmltX2hUM3VfSC1KT1RSNndRSDJoajNUYy1YVEdCME1qdHowUVg3RjZ0NFRycVB4bXJTXzBwb09iUGU3X21DRDNzWGZtek9QZHlHZTdXTC1MeHJFYUdWa21wcjQ2NEtrYjhmWmwzZHhjMm9aTTF4ZkFQdDFpblJ3UF9EYk00VFJmR0xRZkZ3RVdB0gH8AUFVX3lxTE9wc0EzNkF2ak1KWEtlM1hZa3VhdGQ5LXdFVklxNmVtYmRnVEdYM0lrX2NuUTJyc1hHRmYyQVpJSDBqSzFuNnZDQ2NaLUR5WHdDakhLanJ2NGNobklnTW9zVUFVMnF6anpfdnFFemZCUnBRZDRTRzhMYW1nMFVoc182VE1Lal9QV2ltZjZ0R3Fvdm5saERpMTFpMzB1aUVrdy1xcEhVZll4QUlaT3FnODdvVHRnWEVjenp6N1JidmxYczZjWUhOUkpTRlRhRjZTTTVhSVc2endwbWFwTUVpbnB5QWF2cTRmb2NTcjh0a1c5UTB1bVVabEdyRkxzVw?oc=5",
+    "t": "CEOE Castilla y León mira a 2027 con \"cautela\" ante posible ralentización económica aunque abre la puerta a \"sorpresas agradables\"",
+    "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdUZBamxXY211d0FOMFNwWlhjaFJTYkYyTklFZk9DZHpkTnZONlViZzVqZWN3RTR6MGhEbkxRSWVYd01EalV6WHBWd0lqdzNwelJiaE5ETlJlUlN5SHVTVC1KMDZ3MUFfNHJNSlVzSlJqNnNPRGNyYTlnNTAwNnY2dXNqUjNWZ0ROWmFzV3FuQ2ZOU1BWbDZPUC1RLWdBNE1FMlY4ZHZnX1RXLXlIRjFnSW5DTk1zMFF2OVJIcU1XbDJ6Y1pKLWNVcXh3cjh2blNLdUhvdHA2RHg5RUoydGVWeEVINENCc0FDOG1rOXZyVU1UcnIwaUNjMmYwc2tmai1ZdlpweUNLbU5kX0VlOFp0TllIQ3pEY0Z5UDZUYw?oc=5",
     "x": ""
    },
    {
-    "t": "Una confitería de León esconde 10.000 euros en sus roscones de Reyes: \"Se sortearán ante notario el 6 de enero y se envían a toda España\"",
-    "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTkExa1FGejFWT1M2TnotMl9RaHNGZ2tIbTVseFJoa2hnWDk3bUVUZGxlU2o5TU82Vk1lV0QzRW9sNEp6Wlk4UWs3UDROMkwxU2V0WWdZNTQ1XzNtaEYtMEhQdXowY0xjOWJnS0RKS253ajlFclU4bFh6OW1Ha3hITUlVX2VERVhKNDhIN09IWkl1bHhqa0VkVW1TUS1MMXZ4MnpGZDJKU2I1TzF4R1J2SGdhZ2k0aWZ4TlZvNjA0MFFqaU9MV2JSWFNicHN4bTNaX2c4ZEJtQ1g3bEVPSllXRDdMdEVUOVBEYWZ6LTY1MlNlUDQ5ZlRST0t5bkt6X3BENGY4Z1FOWU1pTGlQV25wanZvZThGU3lOcDdPQVRaNE5uaFlI0gGPAkFVX3lxTE56R01EWno2WjhCSVFFVnVsUkZKQ0pJUF9IQXFhYXFVVkdDYzU5VTJncmdWUE9ScjJLOUxvbXZpYlR6QzBfVXR3cmxYM3hhNXRJRWNrcTRDRUI0NUd1ZlVVQnlyS01UUmZJc1BOd29reXRfMmRCSGZnaFlvOExVX3BYMTdVX0VtWl92OWcyUFFmQVlKRERUeTE0U0t4T3U0VzVjci1vaDVlSGFDVzI2c1dQQjJKMlVrZVRsY1YzS0JBVHJyd3dSSkZDLXBzalJOakpZRVZicWJRRzIwendvR3VubnF4bkxkUzAzMkxFa1hmMjZCa2Rxd2RSVHVFNjFFYXVva01MbDEwZGdidDN6R1U?oc=5",
+    "t": "Portada Resultados de la Busqueda Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG1ab0tYMXNQNmlvT2x4aFlwdVlEN0hrdVRfMEo3YWIzMDdjdi1qQVMxYlF6aUtwV2tsa2tmejVYYXJwcUZYMFQycmtJV1lTNmdYU01aSGNCZlgyWFozbW5Wbm1LcWRVMGJFM2MtWE52OWJ1RmFjR2hQSjNnc0Q1VmU4cmN3eEhmQ0VuNVZfd1BCSVVqcTBQX2E5U0F1NGJ4QnZyeS1sOVhJczg?oc=5",
     "x": ""
    },
    {
-    "t": "Noticias filtradas por Video Extendido -14017427",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tdXVjZWROdS1BUXpiM0pyeHNBd1NMeHN4TmxKLVdkMnlDRGpMaWd5cWR2UUNBZmpsLUgtMGlwMjdXTjdFd0lkSWpHSzdBanFXRWdodmFXSHFGZnlUYm1yZnN3ZUV5Y1VlcXV2NW51eTB3X2lZcG1TNkdB?oc=5",
+    "t": "Las bolsas despiden 2026 con un alza del 7% pese a la guerra en Oriente Medio, los tipos y el escepticismo ante la IA",
+    "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRlpHS0tuMno0ejdfYVV4N3ExNEhwUGNhbnc1SF9WSGgzT3E0UjZVRW5NQzN6dU40bF9IQ0pCWDdrbUJUSGZURnhsMWtjblhzY3NuUDYtM3hYNkllVjVXdjVfRGN3dkJBZzNzZGY3R3JvVnZrWUYzRDl3dXNpaERveTZoMjU4dUozaHg5WFZZMlM0cGMzWDg3ZGE5bm1ZRTdXQjdGVTVFMnRDZUtBczFsNEZrVEx4X0hTNzNtSEJmTUZPR0hIZTd6dVllckp5bFgxUng2OFhYb0tYSTlnTno1MUtaQ0VyNlVIZFEzb1ViMG5TaE9URHROanZPMGJuQkNlc2k4c0Flem8zLTViTmd3VEIxVUdnandNZ0dwanh4RdIBigJBVV95cUxNU293Q2FMVGdISFNsSDNIMHRVZzA4azFsdUV2Z2xVNVkyTHNHVV93YkRQb18zMTdkWTNSV3Y0bXdISnowcjhBZFVFRXFVRHJkOENFdE0zV1NOUHZLaDkzQm5sd2NZcHVzcDBRVTF2OXhFVkFaM05qNVVhWjR2alp1Q2tlMEVhbWdBUnhrdHpJUlo1TXRKNllHRUZtcWtSNzE1Mm1HYUxweWdhcElUSWtSMkFBQmwzMVMwNFJUVFNFYkgwcjdIRHdTV0hhZDB4TGl6anB1U0s5MV80NHNUWUxSeXFBdzdUSnAySVJnT3dkck1EMjlxNzFoWHdpWUhnRW5neDRnbllfNDcwZw?oc=5",
     "x": ""
    },
    {
-    "t": "El dueño de La Sirena, José Elías, sobre los sueldos: \"No tiene sentido que un repartidor acabe ganando lo mismo que un médico en la sanidad pública\"",
-    "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOcGRUazR0VGJSbjBSM29rUG5ET0JhWG1FbWktS0ZsNTJpRVhMYVpOUXpGaF8zYjJaMXFYQ0tLQUk2RUNvQnZFbHlLN3oxMDJTWF9WMEc4b1Qwc1RoS2tfXzR1VGxFYlB0RGVIMGFDeGRiR2syUE1IcnpKZU5Tb1lxTHRJTF9wSEIzd0ljSDJ0c0EwNDA4ek1zZUJFeUM4eG5XZXhoOU5PQmxrRVNxeEtWdTNOYU0wcG00d0x4eUtYcXBfWjZPQXpSVTVBRWZXUnRaNkZoOU1oNXlkYkpZaUp2QW4xcjJfTWxsY2dSQW9iTEpueTQwcDF4d2hHYTFPeWFHczhGUnhUN1hPMEszVlZwNkR0anQwU2NTWVhhd0hlWHFDdktMcm91QmtsMWRsM0p4YVdBeQ?oc=5",
+    "t": "Portada Resultados de la Busqueda Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSDdReTlVMXRHWERVS2lzd1ptbkhUUnN1b3VWT1RFX0hBNnhWc01ZV2Jvb0x0WmdUbHZDUjJHTkhHc05OV3VjRnpQOWM4NTBSOFFvNmp6WXczVkNmQ2hVOTMxaHNnTll4REtONjJhRndNRHA1NXBLSndrRGFCOTNfcXFrbFFvSUl5bXB2SFk1R3Z4OTZsUV9rcDNtcENUaUtBdEE3aGc1QUJRUnc?oc=5",
     "x": ""
    }
   ],
   "Cinco Días": [
    {
-    "t": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
+    "t": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-    "x": "El Ibex sube un 13%, encadena cuatro ejercicios al alza y se vuelve a colocar entre los mejores del mundo, pese a la pérdida de fuelle de los bancos",
+    "x": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
     "i": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
    },
    {
     "t": "El precio del petróleo repunta más de un 5% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
     "u": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
-    "x": "Las Bolsas recortan en la última sesión del año, lastradas por las actas de la Fed",
+    "x": "El Ibex recorta el 0,24% en la última sesión del año, lastrado por las actas de la Fed",
     "i": "https://imagenes.elpais.com/resizer/v2/LPDLV4COIBPVXNJGQJJMC2ESHU.jpg?auth=e81a08f3d8f3af6e19dba2df18dc4f14bbe68e7cf36e48a3acdcef3b99566c56"
    },
    {
@@ -560,10 +555,34 @@
     "i": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7"
    },
    {
+    "t": "Varios bancos de Italia se ven obligados a paralizar sus servicios digitales hasta el 4 de enero tras un ciberataque",
+    "u": "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html",
+    "x": "Apenas unos días antes de esta intrusión que ha afectado a Banca Generali, Cassa di Ravenna, Banca di Piacenza, Banca Popolare Pugliese y a otras entidades locales, el mayor banco de Portugal tuvo que",
+    "i": "https://imagenes.elpais.com/resizer/v2/H3VFABKLHRFIZGH52RUVVJLVJA.jpg?auth=7f6b78220e126086cfd03eca737275fde9d16c4cce8e70e70dcb84e51b77a720"
+   },
+   {
     "t": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
     "u": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
     "x": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
     "i": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df"
+   },
+   {
+    "t": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+    "u": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
+    "x": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
+    "i": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7"
+   },
+   {
+    "t": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
+    "u": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
+    "x": "El grupo tecnológico suministrará a través de su filial AIoTWave unos tres millones de estos aparatos, que permitirán a las compañías recolectar los datos de consumo a distancia",
+    "i": "https://imagenes.elpais.com/resizer/v2/BFGJFORGEJAYZLSYZ3NLHQTQMQ.jpg?auth=2f1ded60b0d4c9cfb4c898373e1f8f512df0469019f1a48f06ddae61fa473f6f"
+   },
+   {
+    "t": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+    "u": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+    "x": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
+    "i": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d"
    },
    {
     "t": "Naturgy frena en los tribunales a Hacienda en un litigio de 400 millones por el impuesto a las energéticas",
@@ -582,30 +601,6 @@
     "u": "https://cincodias.elpais.com/companias/2026-12-31/los-escribano-cierran-el-grifo-del-dividendo-en-pleno-record-de-beneficios-de-eme.html",
     "x": "Los hermanos reciben 850.000 euros de la matriz, frente a los casi cinco millones de 2024 y los 16 de 2023. La filial de defensa ganó 161 millones y prevé dejarlo todo en reservas",
     "i": "https://imagenes.elpais.com/resizer/v2/PYONVZGFTBEMTE3DW7SYIMATFU.jpg?auth=f01c03ce93fd83b1c3bf8fc60eb505e768d9189e11a4303f77f71fc4025ff28e"
-   },
-   {
-    "t": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-    "u": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-    "x": "El organismo de Hacienda rastrea comportamientos anómalos para bloquear cuanto antes los accesos no autorizados",
-    "i": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9"
-   },
-   {
-    "t": "La cadena de supermercados australiana Woolworths pierde 650 millones en ingresos por una ola de ciberataques",
-    "u": "https://cincodias.elpais.com/companias/2026-12-31/la-cadena-de-supermercados-australiana-woolworths-pierde-650-millones-en-ingresos-por-una-ola-de-ciberataques.html",
-    "x": "Los sistemas de distribución y gestión se han visto afectados durante más de dos semanas, forzando el cierre de la venta online y provocando problemas de suministro",
-    "i": "https://imagenes.elpais.com/resizer/v2/LH6OADM3S5MWJOPPSRABBV3CBM.jpg?auth=f903ce46b907492e50f35a43339b24f4806ecd9f0feb22e1075529bad54c3e54"
-   },
-   {
-    "t": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
-    "u": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
-    "x": "Solo el diésel mantiene el descuento intacto a partir de enero, mientras que el de la gasolina se reduce a 15 céntimos por litro",
-    "i": "https://imagenes.elpais.com/resizer/v2/FBD6H5L4RVBS7PIX45X3746W3M.jpg?auth=d426a439c62872953cf2eceb8a9081d75f6037ec899c8fa2e046922b3174145a"
-   },
-   {
-    "t": "El euríbor cierra 2026 con su mayor subida en cuatro años y encarece más las hipotecas variables",
-    "u": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
-    "x": "Los bancos endurecen su oferta hipotecaria en un año marcado por el regreso de las subidas de tipos y la incertidumbre sobre la inflación",
-    "i": "https://imagenes.elpais.com/resizer/v2/DIR7TLHKXNB47L5IYFPVJKORTQ.JPG?auth=f4213fe710e7b3c9b62ed560d5942263670a2d5e9f9e57c07fd3ead906aca065"
    }
   ]
  },
@@ -619,6 +614,24 @@
   "Cinco Días": "datos/iconos/cinco-dias.png"
  },
  "buenas": [
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+   "u": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "x": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant "
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+   "u": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "x": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves. By measuring "
+  },
+  {
+   "m": "Good News Network (en inglés)",
+   "t": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
+   "u": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+   "x": "A woman’s lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look i"
+  },
   {
    "m": "Good News Network (en inglés)",
    "t": "The Year People Showed Up: 10 Stories of Kindness From 2026",
@@ -660,24 +673,6 @@
    "t": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
    "u": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
    "x": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-   "u": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-   "x": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his run"
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-   "u": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-   "x": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address "
-  },
-  {
-   "m": "Good News Network (en inglés)",
-   "t": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "u": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "x": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down a"
   }
  ],
  "ciencia": [
