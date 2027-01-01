@@ -1,5 +1,5 @@
 {
- "act": "2027-01-01T13:46",
+ "act": "2027-01-01T22:00",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -718,22 +718,6 @@
    ]
   },
   {
-   "id": "candlelight-queen-abba-en-valencia-2027-01-09",
-   "t": "Candlelight: Queen & ABBA en Valencia",
-   "f": "2027-01-09",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-queen-abba-valencia-9-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-queen-abba-valencia-9-enero-2027-b876f8ff53ca34418e71a4cd1faf77cc.webp",
-   "h": "21:00",
-   "p": "desde 31 €",
-   "g": [
-    39.4534,
-    -0.34567
-   ]
-  },
-  {
    "id": "triangulo-de-amor-bizarro-en-valencia-2027-01-09",
    "t": "Triángulo de Amor Bizarro en Valencia",
    "f": "2027-01-09",
@@ -794,6 +778,22 @@
    "g": [
     39.52817,
     -0.41214
+   ]
+  },
+  {
+   "id": "candlelight-queen-abba-en-valencia-2027-01-09",
+   "t": "Candlelight: Queen & ABBA en Valencia",
+   "f": "2027-01-09",
+   "l": "Auditorio Mar Rojo - Oceanogràfic València",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-queen-abba-valencia-9-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-queen-abba-valencia-9-enero-2027-b876f8ff53ca34418e71a4cd1faf77cc.webp",
+   "h": "21:00",
+   "p": "desde 31 €",
+   "g": [
+    39.4534,
+    -0.34567
    ]
   },
   {
@@ -1122,22 +1122,6 @@
    ]
   },
   {
-   "id": "candlelight-las-cuatro-estaciones-de-vivaldi-en-valencia-2027-01-15",
-   "t": "Candlelight: Las Cuatro Estaciones de Vivaldi en Valencia",
-   "f": "2027-01-15",
-   "l": "Ateneo Mercantil de Valencia, 46002",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-las-cuatro-estaciones-de-vivaldi-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/3c5bb5c416690badeb8ab06a97ec7ad4.webp",
-   "h": "21:00",
-   "p": "desde 20,50 €",
-   "g": [
-    39.47084,
-    -0.37601
-   ]
-  },
-  {
    "id": "walls-2027-01-15",
    "t": "Walls",
    "f": "2027-01-15",
@@ -1167,6 +1151,38 @@
    "g": [
     39.47468,
     -0.38136
+   ]
+  },
+  {
+   "id": "javi-medina-en-valencia-2027-01-15",
+   "t": "Javi Medina en Valencia",
+   "f": "2027-01-15",
+   "l": "Repvblicca",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
+   "h": "22:00",
+   "p": "desde 30,25 €",
+   "g": [
+    39.47266,
+    -0.42673
+   ]
+  },
+  {
+   "id": "candlelight-las-cuatro-estaciones-de-vivaldi-en-valencia-2027-01-15",
+   "t": "Candlelight: Las Cuatro Estaciones de Vivaldi en Valencia",
+   "f": "2027-01-15",
+   "l": "Ateneo Mercantil de Valencia, 46002",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-las-cuatro-estaciones-de-vivaldi-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/3c5bb5c416690badeb8ab06a97ec7ad4.webp",
+   "h": "21:00",
+   "p": "desde 20,50 €",
+   "g": [
+    39.47084,
+    -0.37601
    ]
   },
   {
@@ -1562,6 +1578,22 @@
     -3.61659
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/499978/huge_avatar"
+  },
+  {
+   "id": "junior-mackenzie-transmision-alternativa-de-cultura-biblioteca-eugenio-trias-2027-01-16",
+   "t": "Junior Mackenzie @ Transmisión alternativa de cultura. Biblioteca Eugenio Trias",
+   "f": "2027-01-16",
+   "l": "Transmisión alternativa de cultura. Biblioteca Eugenio Trias",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43597954-junior-mackenzie-at-transmision-alternativa-de-cultura-biblioteca-eugenio-trias?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/2255391/huge_avatar",
+   "h": "12:00",
+   "g": [
+    40.4168,
+    -3.7038
+   ],
+   "ga": 1
   },
   {
    "id": "the-jazz-room-un-viaje-al-corazon-de-nueva-orleans-en-valencia-2027-01-17",
@@ -2180,38 +2212,6 @@
    ]
   },
   {
-   "id": "candlelight-lo-mejor-de-joe-hisaishi-en-valencia-2027-01-23",
-   "t": "Candlelight: Lo mejor de Joe Hisaishi en Valencia",
-   "f": "2027-01-23",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-joe-hisaishi-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-joe-hisaishi-valencia-enero-2027-74a8ad0032f0ad3d3f90973d356acee4.webp",
-   "h": "19:00",
-   "p": "desde 22 €",
-   "g": [
-    39.4534,
-    -0.34567
-   ]
-  },
-  {
-   "id": "candlelight-tributo-a-michael-jackson-en-valencia-2027-01-23",
-   "t": "Candlelight: Tributo a Michael Jackson en Valencia",
-   "f": "2027-01-23",
-   "l": "Auditorio Mar Rojo - Oceanogràfic València",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-tributo-a-michael-jackson-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-michael-jackson-valencia-enero-2027-4be63ba5188db058796a7c1589738683.webp",
-   "h": "21:00",
-   "p": "desde 44,50 €",
-   "g": [
-    39.4534,
-    -0.34567
-   ]
-  },
-  {
    "id": "exodia-spheres-eder-pullhammer-y-betania-2027-01-23",
    "t": "Exodia, Spheres, Eder Pullhammer y Betania",
    "f": "2027-01-23",
@@ -2245,6 +2245,22 @@
    ]
   },
   {
+   "id": "candlelight-lo-mejor-de-joe-hisaishi-en-valencia-2027-01-23",
+   "t": "Candlelight: Lo mejor de Joe Hisaishi en Valencia",
+   "f": "2027-01-23",
+   "l": "Auditorio Mar Rojo - Oceanogràfic València",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-lo-mejor-de-joe-hisaishi-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-joe-hisaishi-valencia-enero-2027-74a8ad0032f0ad3d3f90973d356acee4.webp",
+   "h": "19:00",
+   "p": "desde 22 €",
+   "g": [
+    39.4534,
+    -0.34567
+   ]
+  },
+  {
    "id": "muse-en-valencia-2027-01-23",
    "t": "Muse en Valencia",
    "f": "2027-01-23",
@@ -2258,6 +2274,22 @@
    "g": [
     39.4491,
     -0.36435
+   ]
+  },
+  {
+   "id": "candlelight-tributo-a-michael-jackson-en-valencia-2027-01-23",
+   "t": "Candlelight: Tributo a Michael Jackson en Valencia",
+   "f": "2027-01-23",
+   "l": "Auditorio Mar Rojo - Oceanogràfic València",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-tributo-a-michael-jackson-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-michael-jackson-valencia-enero-2027-4be63ba5188db058796a7c1589738683.webp",
+   "h": "21:00",
+   "p": "desde 44,50 €",
+   "g": [
+    39.4534,
+    -0.34567
    ]
   },
   {
@@ -3367,6 +3399,21 @@
    ]
   },
   {
+   "id": "candlelight-la-ley-innata-en-valencia-2027-01-31",
+   "t": "Candlelight: La Ley Innata en Valencia",
+   "f": "2027-01-31",
+   "l": "Ateneo Mercantil de Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-la-ley-innata-valencia-enero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-la-ley-innata-valencia-enero-2027-a22ac2bc796c9c438c23120f10bc6568.webp",
+   "p": "desde 17,50 €",
+   "g": [
+    39.47084,
+    -0.37601
+   ]
+  },
+  {
    "id": "candlelight-coldplay-imagine-dragons-en-valencia-2027-01-31",
    "t": "Candlelight: Coldplay & Imagine Dragons en Valencia",
    "f": "2027-01-31",
@@ -3377,21 +3424,6 @@
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-coldplay-imagine-dragons-valencia-enero-2027-9bf6245d4fe3e3236947b61082982a5c.webp",
    "h": "21:00",
    "p": "desde 19 €",
-   "g": [
-    39.47084,
-    -0.37601
-   ]
-  },
-  {
-   "id": "candlelight-la-ley-innata-en-valencia-2027-01-31",
-   "t": "Candlelight: La Ley Innata en Valencia",
-   "f": "2027-01-31",
-   "l": "Ateneo Mercantil de Valencia",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/candlelight-la-ley-innata-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-la-ley-innata-valencia-enero-2027-a22ac2bc796c9c438c23120f10bc6568.webp",
-   "p": "desde 17,50 €",
    "g": [
     39.47084,
     -0.37601
@@ -4318,22 +4350,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "parquesvr-2027-02-11",
-   "t": "Parquesvr",
-   "f": "2027-02-11",
-   "l": "Sala Moon",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/parquesvr-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/9c2f6c59770558a27dee6d118ccf4720.webp",
-   "h": "21:00",
-   "p": "desde 24,20 €",
-   "g": [
-    39.45892,
-    -0.38349
-   ]
   },
   {
    "id": "mujeres-la-riviera-2027-02-11",
@@ -5711,21 +5727,6 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10146639/huge_avatar"
   },
   {
-   "id": "knats-cafe-berlin-old-location-2027-02-25",
-   "t": "Knats @ Cafe Berlin - Old Location",
-   "f": "2027-02-25",
-   "l": "Cafe Berlin - Old Location",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43543470-knats-at-cafe-berlin-old-location?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.42022,
-    -3.70739
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10199421/huge_avatar",
-   "h": "19:30"
-  },
-  {
    "id": "alvaro-de-luna-2027-02-26",
    "t": "Álvaro De Luna",
    "f": "2027-02-26",
@@ -5739,22 +5740,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
-   ]
   },
   {
    "id": "los-invaders-2027-02-27",
@@ -5771,6 +5756,22 @@
    "g": [
     38.34953,
     -0.48649
+   ]
+  },
+  {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
    ]
   },
   {
@@ -5916,22 +5917,6 @@
    "h": "20:00"
   },
   {
-   "id": "siempre-heroes-2027-03-12",
-   "t": "Siempre Héroes",
-   "f": "2027-03-12",
-   "l": "Sala Marmarela",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "p": "desde 38,50 €",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "kinky-bwoy-2027-03-12",
    "t": "Kinky Bwoy",
    "f": "2027-03-12",
@@ -5946,6 +5931,22 @@
     38.38991,
     -0.51202
    ]
+  },
+  {
+   "id": "siempre-heroes-2027-03-12",
+   "t": "Siempre Héroes",
+   "f": "2027-03-12",
+   "l": "Sala Marmarela",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-alicante-1017854",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "p": "desde 38,50 €",
+   "g": [
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "lepoka-2027-03-13",
@@ -5964,22 +5965,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "candlelight-tributo-a-mecano-en-alicante-2027-03-13",
-   "t": "Candlelight: Tributo a Mecano en Alicante",
-   "f": "2027-03-13",
-   "l": "Museo Arqueológico de Alicante MARQ",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/candlelight-tributo-a-mecano-alicante-marzo-2027/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-mecano-alicante-marzo-2027-c599f5169362cead5fabb06d91119eef.webp",
-   "h": "20:30",
-   "p": "desde 31 €",
-   "g": [
-    38.35388,
-    -0.47621
-   ]
   },
   {
    "id": "gilipollas-por-el-mundo-en-alicante-2027-03-13",
@@ -6025,6 +6010,22 @@
    "g": [
     38.29223,
     -0.62137
+   ]
+  },
+  {
+   "id": "candlelight-tributo-a-mecano-en-alicante-2027-03-13",
+   "t": "Candlelight: Tributo a Mecano en Alicante",
+   "f": "2027-03-13",
+   "l": "Museo Arqueológico de Alicante MARQ",
+   "z": "Alicante",
+   "u": "https://ventaoficial.es/c/candlelight-tributo-a-mecano-alicante-marzo-2027/",
+   "s": "Venta Oficial",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-mecano-alicante-marzo-2027-c599f5169362cead5fabb06d91119eef.webp",
+   "h": "20:30",
+   "p": "desde 31 €",
+   "g": [
+    38.35388,
+    -0.47621
    ]
   },
   {
@@ -6407,7 +6408,7 @@
    "id": "los-secretos-2027-04-25",
    "t": "Los Secretos",
    "f": "2027-04-25",
-   "l": "Auditori de la Nucía",
+   "l": "Auditori De La Nucía",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/los-secretos-la-nucia-1018412",
    "s": "La Ganzúa",
@@ -6684,6 +6685,21 @@
    "ga": 1
   },
   {
+   "id": "david-bisbal-2027-07-10",
+   "t": "David Bisbal",
+   "f": "2027-07-10",
+   "l": "Plaza De Toros De Alicante",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
+   "p": "desde 55 €",
+   "g": [
+    38.35259,
+    -0.48454
+   ]
+  },
+  {
    "id": "morat-2027-07-10",
    "t": "Morat",
    "f": "2027-07-10",
@@ -6700,21 +6716,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "david-bisbal-2027-07-10",
-   "t": "David Bisbal",
-   "f": "2027-07-10",
-   "l": "Plaza De Toros De Alicante",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/david-bisbal-alicante-1017370",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
-   "p": "desde 55 €",
-   "g": [
-    38.35259,
-    -0.48454
-   ]
   },
   {
    "id": "el-barrio-2027-07-16",
