@@ -52,7 +52,7 @@ Al traer una copia puedes juntarla con lo que hay o sustituirlo, y deshacerlo si
 | Rareza de los cromos | Lo escasos que son género, década y formato dentro de tu colección |
 | La palabra | Palabra de cinco letras de un titular del día que esté en el diccionario |
 | Cuatro cajones | Discos tuyos con un rasgo en común, comprobando que solo hay una solución por disco. Hay grupos por artista, año, década, estilo, músicos, forma del título y significado. Los de significado («sale un animal», «sale una ciudad») salen de WordNet, un diccionario que ordena las palabras por su sentido (`fijo/temas.json`): categorías y palabras las elige una regla general, sin mirar ninguna colección. Un disco usado descansa un mes si hay bastantes |
-| Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`) |
+| Juegos de pensar | Los inventa el móvil cada día y comprueba que solo tienen una solución (`js/logica-gen.js`). En «Cara A, cara B», además, que se llega sin adivinar, y la pista explica el porqué |
 | Arriésgate | Sorteo entre setenta estilos, con ventaja para los que menos tienes. El artista sale de las etiquetas de MusicBrainz y el disco, de los más votados ahí mismo (`js/arriesga.js`) |
 | En grupo | Cada persona dice artistas, álbumes o canciones, o responde a diez artistas de las listas de iTunes en España. Se cruzan con los parecidos de ListenBrainz. Los nombres y gustos se quedan en el dispositivo (`js/grupo.js`) |
 | Precios, «Más caros» y «¿Más o menos?» | Discogs, solo si pones tu clave personal gratuita en Discos > Gustos, copias y datos > Precios de Discogs. Se queda en tu dispositivo, no va en las copias. Se guarda qué edición es cada disco, pero no los precios |

@@ -18,7 +18,7 @@ const ESTILOS={cielo:['La hora que es','Los colores cambian con el sol: mañana 
 const viste=()=>{const e=ESTILOS[AJ.estilo]?AJ.estilo:'cielo',h=document.documentElement,f=franja();if(h.dataset.estilo===e&&h.dataset.franja===f)return;h.dataset.estilo=e;h.dataset.franja=f;$('tema').content=getComputedStyle(h).getPropertyValue('--bg').trim();mapa?.colores();E&&E.astros()};let mapa=null,E=null;viste();
 document.documentElement.classList.toggle('reves',delReves());
 const ic=n=>`<svg aria-hidden="true"><use href="#i-${n}"/></svg>`,foto=(u,g)=>url(u)?`<img class="foto" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${url(u)}">`:'';
-let tDecir;const decir=(t,deshacer)=>{const n=$('aviso');n.textContent=t;if(deshacer){const b=document.createElement('button');b.type='button';b.textContent='Deshacer';b.onclick=()=>{n.textContent='';deshacer()};n.append(b)}clearTimeout(tDecir);tDecir=setTimeout(()=>n.textContent='',deshacer?9000:3800)};
+let tDecir;const decir=(t,deshacer)=>{const n=$('aviso');n.textContent=t;if(deshacer){const b=document.createElement('button');b.type='button';b.textContent='Deshacer';b.onclick=()=>{n.textContent='';deshacer()};n.append(b)}/* Por encima de juegos y fichas, que van en la capa superior. */if(n.showPopover){n.popover='manual';if(n.matches(':popover-open'))n.hidePopover();n.showPopover()}clearTimeout(tDecir);tDecir=setTimeout(()=>n.textContent='',deshacer?9000:3800)};
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const graba=(k,v)=>ls.set(k,v)||(decir('El navegador no ha dejado guardar. Haz una copia desde Discos.'),false);
 function guardar(col,id,data){const n={...D[col],[id]:data};if(!graba('d-'+col,n))return false;D[col]=n;repinta(1);return true}
