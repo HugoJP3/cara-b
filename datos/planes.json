@@ -1,5 +1,5 @@
 {
- "act": "2027-01-01T22:00",
+ "act": "2027-01-02T11:24",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -136,68 +136,6 @@
     -0.4831
    ],
    "ga": 1
-  },
-  {
-   "id": "concierto-ano-nuevo-en-valencia-2027-01-01",
-   "t": "Concierto Año Nuevo en Valencia",
-   "f": "2027-01-01",
-   "l": "Roig Arena",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/concierto-ano-nuevo-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/concierto-ano-nuevo-valencia-enero-2027-28c985a0486e3974231d0306cc7f9138.webp",
-   "p": "desde 105 €",
-   "g": [
-    39.4491,
-    -0.36435
-   ]
-  },
-  {
-   "id": "tiraya-sala-villanos-2027-01-01",
-   "t": "Tiraya @ Sala Villanos",
-   "f": "2027-01-01",
-   "l": "Sala Villanos",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43524464-tiraya-at-sala-villanos?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.40395,
-    -3.70022
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/10293007/huge_avatar",
-   "h": "00:45"
-  },
-  {
-   "id": "loop-nyd-festival-2027-2027-fabrik-2027-01-01",
-   "t": "LOOP NYD FESTIVAL 2027 2027 @ Fabrik",
-   "f": "2027-01-01",
-   "l": "Fabrik",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/festivals/3805611-loop-nyd-2027/id/43418061-loop-nyd-festival-2027-2027?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.26519,
-    -3.84025
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/events/43418061/huge_avatar?series_id=3805611",
-   "h": "17:00",
-   "h2": "2027-01-02"
-  },
-  {
-   "id": "candlelight-queen-vs-abba-en-alicante-2027-01-02",
-   "t": "Candlelight: Queen vs. ABBA en Alicante",
-   "f": "2027-01-02",
-   "l": "Museo Arqueológico de Alicante MARQ",
-   "z": "Alicante",
-   "u": "https://ventaoficial.es/c/candlelight-queen-vs-abba-alicante-enero-2027/",
-   "s": "Venta Oficial",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-queen-vs-abba-alicante-enero-2027-6f74ad52499fb506d93faac8b4e92359.webp",
-   "h": "20:30",
-   "p": "desde 47,50 €",
-   "g": [
-    38.35388,
-    -0.47621
-   ]
   },
   {
    "id": "dj-symphonic-latino-en-valencia-2027-01-02",
@@ -588,7 +526,7 @@
    "s": "Venta Oficial",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-queen-vs-the-beatles-alicante-enero-2027-2c42a2bef04a02f389ede7a81c5170b3.webp",
    "h": "20:30",
-   "p": "desde 24 €",
+   "p": "desde 32,50 €",
    "g": [
     38.35388,
     -0.47621
@@ -711,7 +649,7 @@
    "s": "Venta Oficial",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-ennio-morricone-alicante-enero-2027-be708bd88340b19c080a475bea2cf40e.webp",
    "h": "18:30",
-   "p": "desde 22 €",
+   "p": "desde 34 €",
    "g": [
     38.35388,
     -0.47621
@@ -1154,22 +1092,6 @@
    ]
   },
   {
-   "id": "javi-medina-en-valencia-2027-01-15",
-   "t": "Javi Medina en Valencia",
-   "f": "2027-01-15",
-   "l": "Repvblicca",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
-   "h": "22:00",
-   "p": "desde 30,25 €",
-   "g": [
-    39.47266,
-    -0.42673
-   ]
-  },
-  {
    "id": "candlelight-las-cuatro-estaciones-de-vivaldi-en-valencia-2027-01-15",
    "t": "Candlelight: Las Cuatro Estaciones de Vivaldi en Valencia",
    "f": "2027-01-15",
@@ -1594,22 +1516,6 @@
     -3.7038
    ],
    "ga": 1
-  },
-  {
-   "id": "the-jazz-room-un-viaje-al-corazon-de-nueva-orleans-en-valencia-2027-01-17",
-   "t": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans en Valencia",
-   "f": "2027-01-17",
-   "l": "El Loco Club",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/the-jazz-room-valencia-enero-2027/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/the-jazz-room-valencia-enero-2027-967784e2977b00d3097b47ba813aa71d.webp",
-   "h": "17:00",
-   "p": "desde 20 €",
-   "g": [
-    39.4712,
-    -0.38705
-   ]
   },
   {
    "id": "dinares-galileo-galilei-2027-01-17",
@@ -3036,21 +2942,6 @@
    "h": "20:00"
   },
   {
-   "id": "show-me-the-body-sala-nazca-2027-01-29",
-   "t": "Show Me the Body @ Sala Nazca",
-   "f": "2027-01-29",
-   "l": "Sala Nazca",
-   "z": "Madrid",
-   "u": "https://www.songkick.com/concerts/43497914-show-me-the-body-at-sala-nazca?utm_medium=organic&utm_source=microformat",
-   "s": "Songkick Madrid",
-   "g": [
-    40.45146,
-    -3.69482
-   ],
-   "i": "https://images.sk-static.com/images/media/profile_images/artists/5022538/huge_avatar",
-   "h": "20:00"
-  },
-  {
    "id": "sidecars-movistar-arena-2027-01-29",
    "t": "Sidecars @ Movistar Arena",
    "f": "2027-01-29",
@@ -3064,6 +2955,21 @@
    ],
    "i": "https://images.sk-static.com/images/media/profile_images/artists/425918/huge_avatar",
    "h": "19:00"
+  },
+  {
+   "id": "show-me-the-body-sala-nazca-2027-01-29",
+   "t": "Show Me the Body @ Sala Nazca",
+   "f": "2027-01-29",
+   "l": "Sala Nazca",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43497914-show-me-the-body-at-sala-nazca?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.45146,
+    -3.69482
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/5022538/huge_avatar",
+   "h": "20:00"
   },
   {
    "id": "maria-rodes-condeduque-2027-01-29",
@@ -3178,7 +3084,7 @@
    "s": "Venta Oficial",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-lo-mejor-de-hans-zimmer-alicante-enero-2027-080039e591c3461670e0deec009ab51d.webp",
    "h": "20:30",
-   "p": "desde 22 €",
+   "p": "desde 31 €",
    "g": [
     38.35388,
     -0.47621
@@ -3392,7 +3298,7 @@
    "s": "Venta Oficial",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-joan-manuel-serrat-alicante-enero-2027-ecb96058e90849157404c55d9c795295.webp",
    "h": "20:30",
-   "p": "desde 20,25 €",
+   "p": "desde 31 €",
    "g": [
     38.35388,
     -0.47621
@@ -3407,7 +3313,8 @@
    "u": "https://ventaoficial.es/c/candlelight-la-ley-innata-valencia-enero-2027/",
    "s": "Venta Oficial Valencia",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-la-ley-innata-valencia-enero-2027-a22ac2bc796c9c438c23120f10bc6568.webp",
-   "p": "desde 17,50 €",
+   "h": "19:00",
+   "p": "desde 38 €",
    "g": [
     39.47084,
     -0.37601
@@ -4352,6 +4259,38 @@
    "ga": 1
   },
   {
+   "id": "parquesvr-2027-02-11",
+   "t": "Parquesvr",
+   "f": "2027-02-11",
+   "l": "Sala Moon",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/parquesvr-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/9c2f6c59770558a27dee6d118ccf4720.webp",
+   "h": "21:00",
+   "p": "desde 24,20 €",
+   "g": [
+    39.45892,
+    -0.38349
+   ]
+  },
+  {
+   "id": "candlelight-canciones-de-amor-de-disney-en-valencia-2027-02-11",
+   "t": "Candlelight: Canciones de Amor de Disney en Valencia",
+   "f": "2027-02-11",
+   "l": "Ateneo Mercantil de Valencia",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/candlelight-canciones-de-amor-de-disney-valencia-febrero-2027/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-canciones-de-amor-de-disney-valencia-febrero-202-07a039e0327d683471a7edbf594620c6.webp",
+   "h": "19:00",
+   "p": "desde 23 €",
+   "g": [
+    39.47084,
+    -0.37601
+   ]
+  },
+  {
    "id": "mujeres-la-riviera-2027-02-11",
    "t": "Mujeres @ La Riviera",
    "f": "2027-02-11",
@@ -4545,6 +4484,23 @@
     38.34655,
     -0.4863
    ]
+  },
+  {
+   "id": "tabu-de-dani-ales-2027-02-12",
+   "t": "Tabú de Dani Ales",
+   "f": "2027-02-12",
+   "l": "Teatro Carolina",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
+   "h": "20:45",
+   "p": "desde 16 €",
+   "g": [
+    39.4699,
+    -0.3763
+   ],
+   "ga": 1
   },
   {
    "id": "xoel-lopez-marmarela-club-2027-02-12",
@@ -4767,7 +4723,7 @@
    "s": "Venta Oficial",
    "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/candlelight-tributo-a-taylor-swift-alicante-febrero-2027-4b572591be1b4f0983abe83e2738443e.webp",
    "h": "20:30",
-   "p": "desde 22 €",
+   "p": "desde 31 €",
    "g": [
     38.35388,
     -0.47621
@@ -5727,6 +5683,36 @@
    "i": "https://images.sk-static.com/images/media/profile_images/artists/10146639/huge_avatar"
   },
   {
+   "id": "knats-cafe-berlin-old-location-2027-02-25",
+   "t": "Knats @ Cafe Berlin - Old Location",
+   "f": "2027-02-25",
+   "l": "Cafe Berlin - Old Location",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43543470-knats-at-cafe-berlin-old-location?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.42022,
+    -3.70739
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10199421/huge_avatar",
+   "h": "19:30"
+  },
+  {
+   "id": "carrera-blanca-sala-el-sol-2027-02-25",
+   "t": "Carrera Blanca @ Sala El Sol",
+   "f": "2027-02-25",
+   "l": "Sala El Sol",
+   "z": "Madrid",
+   "u": "https://www.songkick.com/concerts/43397564-carrera-blanca-at-sala-el-sol?utm_medium=organic&utm_source=microformat",
+   "s": "Songkick Madrid",
+   "g": [
+    40.41898,
+    -3.70162
+   ],
+   "i": "https://images.sk-static.com/images/media/profile_images/artists/10272771/huge_avatar",
+   "h": "21:00"
+  },
+  {
    "id": "alvaro-de-luna-2027-02-26",
    "t": "Álvaro De Luna",
    "f": "2027-02-26",
@@ -5740,6 +5726,22 @@
     -0.4831
    ],
    "ga": 1
+  },
+  {
+   "id": "vega-2027-02-27",
+   "t": "Vega",
+   "f": "2027-02-27",
+   "l": "Magma Club",
+   "z": "Alicante",
+   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
+   "s": "La Ganzúa",
+   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
+   "h": "20:00",
+   "p": "desde 33 €",
+   "g": [
+    38.36876,
+    -0.44722
+   ]
   },
   {
    "id": "los-invaders-2027-02-27",
@@ -5756,22 +5758,6 @@
    "g": [
     38.34953,
     -0.48649
-   ]
-  },
-  {
-   "id": "vega-2027-02-27",
-   "t": "Vega",
-   "f": "2027-02-27",
-   "l": "Magma Club",
-   "z": "Alicante",
-   "u": "https://www.laganzua.net/conciertos/vega-alicante-1019356",
-   "s": "La Ganzúa",
-   "i": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vega-2027.jpg",
-   "h": "20:00",
-   "p": "desde 33 €",
-   "g": [
-    38.36876,
-    -0.44722
    ]
   },
   {
@@ -5858,7 +5844,7 @@
    "id": "splean-2027-03-07",
    "t": "Splean",
    "f": "2027-03-07",
-   "l": "Vb Spaces",
+   "l": "VB Spaces",
    "z": "Alicante",
    "u": "https://www.laganzua.net/conciertos/splean-alicante-1017231",
    "s": "La Ganzúa",
@@ -6089,7 +6075,7 @@
    "id": "orquesta-mondragon-2027-03-14",
    "t": "Orquesta Mondragón",
    "f": "2027-03-14",
-   "l": "Auditori De La Nucia",
+   "l": "Auditori de La Nucia",
    "z": "Provincia",
    "u": "https://www.laganzua.net/conciertos/orquesta-mondragon-la-nucia-1017412",
    "s": "La Ganzúa",
@@ -6177,8 +6163,8 @@
    "h": "17:00",
    "p": "desde 18 €",
    "g": [
-    38.78409,
-    0.16611
+    38.78387,
+    0.1641
    ]
   },
   {
@@ -6525,9 +6511,10 @@
    "h": "23:59",
    "p": "desde 16,50 €",
    "g": [
-    38.37489,
-    -0.45557
-   ]
+    38.3453,
+    -0.4831
+   ],
+   "ga": 1
   },
   {
    "id": "ultimate-coldplay-en-alicante-2027-05-22",
