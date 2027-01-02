@@ -1,5 +1,5 @@
 {
- "act": "2027-01-02T12:28",
+ "act": "2027-01-02T20:08",
  "items": [
   {
    "id": "exposicion-sube-2026-09-26",
@@ -750,20 +750,6 @@
    ]
   },
   {
-   "id": "doble-concierto-con-pionera-y-gripp-2027-01-09",
-   "t": "Doble concierto con Pionera y Gripp!",
-   "f": "2027-01-09",
-   "z": "Alicante",
-   "u": "https://www.alicante.es/es/agenda/doble-concierto-pionera-y-gripp",
-   "s": "Agenda de Alicante",
-   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/amistat-09-010-27.png?itok=aDpt_WJx",
-   "g": [
-    38.3453,
-    -0.4831
-   ],
-   "ga": 1
-  },
-  {
    "id": "alex-sescribano-2027-01-09",
    "t": "Alex Sescribano",
    "f": "2027-01-09",
@@ -775,6 +761,20 @@
    "g": [
     38.4783,
     -0.5686
+   ],
+   "ga": 1
+  },
+  {
+   "id": "doble-concierto-con-pionera-y-gripp-2027-01-09",
+   "t": "Doble concierto con Pionera y Gripp!",
+   "f": "2027-01-09",
+   "z": "Alicante",
+   "u": "https://www.alicante.es/es/agenda/doble-concierto-pionera-y-gripp",
+   "s": "Agenda de Alicante",
+   "i": "https://www.alicante.es/sites/default/files/styles/img_imagen_nodo/public/imagenes/202612/amistat-09-010-27.png?itok=aDpt_WJx",
+   "g": [
+    38.3453,
+    -0.4831
    ],
    "ga": 1
   },
@@ -1089,6 +1089,22 @@
    "g": [
     39.47468,
     -0.38136
+   ]
+  },
+  {
+   "id": "javi-medina-en-valencia-2027-01-15",
+   "t": "Javi Medina en Valencia",
+   "f": "2027-01-15",
+   "l": "Repvblicca",
+   "z": "Valencia",
+   "u": "https://ventaoficial.es/c/javi-medina-en-valencia-sala-repvblicca/",
+   "s": "Venta Oficial Valencia",
+   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/javi-medina-en-valencia-sala-repvblicca-0cbc0a8455fd71c27cdaa4fe91a6df27.webp",
+   "h": "22:00",
+   "p": "desde 30,25 €",
+   "g": [
+    39.47266,
+    -0.42673
    ]
   },
   {
@@ -4484,23 +4500,6 @@
     38.34655,
     -0.4863
    ]
-  },
-  {
-   "id": "tabu-de-dani-ales-2027-02-12",
-   "t": "Tabú de Dani Ales",
-   "f": "2027-02-12",
-   "l": "Teatro Carolina",
-   "z": "Valencia",
-   "u": "https://ventaoficial.es/c/tabu-de-dani-ales-en-valencia/",
-   "s": "Venta Oficial Valencia",
-   "i": "https://ventaoficial.es/wp-content/uploads/vo-fotos/tabu-de-dani-ales-en-valencia-bb18b1540d6cff8622dfd25b4b07d159.webp",
-   "h": "20:45",
-   "p": "desde 16 €",
-   "g": [
-    39.4699,
-    -0.3763
-   ],
-   "ga": 1
   },
   {
    "id": "xoel-lopez-marmarela-club-2027-02-12",
